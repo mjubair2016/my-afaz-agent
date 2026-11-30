@@ -1,0 +1,406 @@
+# নাম চূড়ান্ত (2026-11-29): Impact Contribution Limited (ICP) — আগে IIP (Impact Investment PLC) বলা হতো। এখন থেকে ICP বলতে হবে।
+
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42600f4fe06381018f4ec882b9e9bc7e as of 2026-11-28T17:57:56.651Z:
+<page url="https://app.notion.com/p/42600f4fe06381018f4ec882b9e9bc7e" icon="🧭">
+<ancestor-path></ancestor-path>
+<properties>
+{"title":"Jubair — Central Business & Project Knowledge Hub"}
+</properties>
+<iconMetadata>{"type":"emoji","emoji":"🧭"}</iconMetadata>
+<content>
+<b>উদ্দেশ্য:</b> Jahidul Hasan Jubair-এর ব্যবসা, বিনিয়োগ, কমিউনিটি, প্রজেক্ট, ব্র্যান্ডিং এবং চলমান সিদ্ধান্তগুলোর একক রেফারেন্স। এই পেজের তথ্য ChatGPT-তে হওয়া পূর্ববর্তী আলোচনা থেকে সংকলিত; এটি কোনো আইনগত, আর্থিক বা নিবন্ধন-সংক্রান্ত যাচাইকৃত দলিল নয়।
+
+> <b>তথ্য ব্যবহারের নিয়ম:</b> “সিদ্ধান্ত” মানে ব্যবহারকারীর নিশ্চিত করা তথ্য; “প্রস্তাব” মানে আলোচনায় আসা পরিকল্পনা, যা এখনো অনুমোদিত/বাস্তবায়িত বলে ধরা যাবে না; “যাচাই প্রয়োজন” মানে সর্বশেষ অবস্থা নিশ্চিত নয়। নতুন সিদ্ধান্ত হলে পুরোনো তথ্য মুছে না দিয়ে তারিখসহ আপডেট করতে হবে।
+
+## দ্রুত সূচি
+
+- IIP — কোম্পানি, কমিউনিটি ও পরিচালনা
+- IIP — প্রজেক্ট প্রপোজাল ও বিনিয়োগ মূল্যায়ন
+- UMBC — সদস্যপদ ও কমিউনিটি উন্নয়ন
+- Garments — Buying House, Wholesale & Export
+- Garments — Stocklot Business Proposal
+- Agro Feed Mill — Project Proposal
+- Event & Sourcing Company
+- Personal Brand — Jahidul Hasan Jubair
+- ব্যক্তিগত কাজ, নোট ও ফলো-আপ সিস্টেম
+- Master Register — সিদ্ধান্ত, অনিশ্চয়তা ও পরবর্তী পদক্ষেপ
+
+---
+
+<toggle heading="h1">
+IIP — Impact Investment / Business & Investment Community
+
+<b>পরিচিতি ও উদ্দেশ্য</b>
+
+- আলোচনায় ব্যবহৃত নাম: Impact Investment PLC (IIP)। ব্যবহারকারী Founder হিসেবে নিজেকে পরিচয় দিয়েছেন।
+- মূল লক্ষ্য: উদ্যোক্তা, ব্যবসায়ী, বিনিয়োগকারী, স্টার্টআপ প্রতিষ্ঠাতা ও কর্পোরেট নেতৃত্বকে নিয়ে শক্তিশালী Business & Investment Community গঠন।
+- ব্র্যান্ড লাইন: <b>Building Connections. Creating Impact.</b>
+- পজিশনিং: Business & Investment Ecosystem।
+- গুরুত্বপূর্ণ নাম-সংক্রান্ত বিষয়: সাম্প্রতিক আলোচনায় জানানো হয়েছে, কোম্পানি নিবন্ধনের ক্ষেত্রে “Investment” শব্দটি ব্যবহার করা যাচ্ছে না। তাই বিকল্প “I” দিয়ে শুরু হওয়া অর্থবহ, আর্থিক/কর্পোরেট শব্দ খোঁজা হচ্ছে। <b>বিকল্প নাম এখনো চূড়ান্ত নয়; Impact Investment PLC-কে নিবন্ধিত আইনগত নাম হিসেবে ধরে নেওয়া যাবে না।</b>
+
+<b>সদস্য ও কমিউনিটি অবস্থা</b>
+
+- সাম্প্রতিক আলোচনায় WhatsApp কমিউনিটিতে ১৩০+ সদস্যের কথা বলা হয়েছে; পরবর্তী সময়ে ১৫১-এর লক্ষ্য এবং দীর্ঘমেয়াদে ১০,০০০ সদস্য ও ৫০–১০০টি গ্রুপের উচ্চাকাঙ্ক্ষা আলোচিত হয়েছে।
+- বর্তমান সমস্যা: গ্রুপে অংশগ্রহণ কম, সদস্যদের মধ্যে পরিচিতি ও পারস্পরিক আস্থা কম, পণ্য/প্রমোশন পোস্ট তুলনামূলক বেশি, সহযোগিতামূলক আলোচনা কম।
+- প্রস্তাবিত সাপ্তাহিক কার্যক্রম: Member Introduction, Business Discussion, Networking, Opportunity Sharing, Learning/Review।
+- সম্ভাব্য সদস্য কাঠামো: Founding / Active / General Member; এটি কার্যকর নীতিমালা হিসেবে অনুমোদিত হয়েছে কি না যাচাই প্রয়োজন।
+- প্রচারণামূলক পোস্টে অ্যাডমিন অনুমোদনের প্রস্তাব এসেছে; চূড়ান্ত নীতিমালা নিশ্চিত করতে হবে।
+
+<b>পরিচালনা ও নেতৃত্ব</b>
+
+- Founder: Jahidul Hasan Jubair — সামগ্রিক নেতৃত্ব/দিকনির্দেশনা।
+- Overall Leader হিসেবে Junaed/Junaid-এর নাম আলোচনায় এসেছে।
+- নেতৃত্ব/সমন্বয়ের আলোচনায় Diamond Rony, Aslam ভাই, Julhas ভাই, Imran Huzur/Majur, Choto Bhai Rony, Sajjadul Hossain এবং Shuvo-র নাম এসেছে। দায়িত্বের চূড়ান্ত তালিকা ও সম্মতি যাচাই প্রয়োজন।
+- Project Proposal Committee-এর আলোচ্য কাঠামো: Chairman/overall oversight — Founder; Core Committee — Junaed, Diamond Rony, Aslam ভাই (কমিটির শিরোনাম/দায়িত্বে Aslam-এর ভূমিকা চাওয়া হয়েছিল), Hedayet ভাই। এটি সর্বশেষ অনুমোদিত কাঠামো কি না নিশ্চিত করতে হবে।
+- সিদ্ধান্ত গ্রহণে সদস্যদের সম্মতি নিয়ে আলোচনা; সাপ্তাহিক মিটিংয়ের প্রস্তাব রয়েছে।
+
+<b>অর্থায়ন ও সদস্য অবদান</b>
+
+- সম্ভাব্য ১১০–১১২ জন সদস্যের কাছ থেকে জনপ্রতি ৳৩০,০০০ নিয়ে কোম্পানির ব্যবস্থাপনা, অফিস ও পরিচালন ব্যয় মেটানোর একটি প্রস্তাব আলোচনা হয়েছে। এটি প্রস্তাব; অনুমোদিত বাজেট বা সংগৃহীত অর্থ হিসেবে গণ্য নয়।
+- Director Board-এর জন্য জনপ্রতি ৳৫০,০০০ অবদানের ঘোষণা আলোচনা হয়েছে।
+- ঘোষিত সম��সীমা ছিল ২৫ নভেম্বর ২০২৬। ওই সময়ের মধ্যে অর্থ জমা না দিলে Director Board-এর বদলে General Member হিসেবে বিবেচিত হওয়ার শর্ত জানানো হয়েছিল। <b>২৫ নভেম্বর পার হয়ে গেছে; কে অর্থ দিয়েছেন এবং বর্তমান বোর্ড-স্ট্যাটাস কী, তা আপডেট করতে হবে।</b>
+- পেমেন্টের জন্য Bank Asia অ্যাকাউন্টের তথ্য পূর্বে দেওয়া হয়েছিল। নিরাপত্তার জন্য পূর্ণ অ্যাকাউন্ট নম্বর এখানে পুনরায় সংরক্ষণ করা হয়নি; অফিসিয়াল পেমেন্ট নির্দেশনা থেকে যাচাই করতে হবে।
+
+<b>চলমান কাজ / পরবর্তী পদক্ষেপ</b>
+
+- [ ] “Investment” ছাড়া বিকল্প কোম্পানি নামের shortlist ও RJSC-তে গ্রহণযোগ্যতা যাচাই।
+- [ ] Director contribution-এর প্রকৃত payment status ও সদস্য-শ্রেণি আপডেট।
+- [ ] কমিটি ও দায়িত্বপ্রাপ্তদের চূড়ান্ত সম্মতি/তালিকা নিশ্চিত।
+- [ ] সদস্য অবদান, অফিস ও পরিচালন ব্যয়ের প্রস্তাবকে বাস্তব বাজেট, অনুমোদন ও হিসাবের সঙ্গে আলাদা করা।
+- [ ] সাপ্তাহিক কমিউনিটি কার্যক্রমের দায়িত্ব, সময়সূচি ও রিপোর্টিং পদ্ধতি নির্ধারণ।
+- [ ] কোম্পানির আইনগত কাঠামো, নাম, শেয়ার/অবদান, অডিট, কর ও RJSC ব্যয় পেশাদারদের দিয়ে যাচাই।
+</toggle>
+
+<toggle heading="h1">
+IIP — Project Proposal & Investment Evaluation System
+
+<b>উদ্দেশ্য</b>
+
+IIP-এর অধীনে সদস্য বা উদ্যোক্তাদের কাছ থেকে ব্যবসার প্রস্তাব সংগ্রহ, প্রাথমিক যাচাই, আর্থিক ও বাজার বিশ্লেষণ, ঝুঁকি মূল্যায়ন এবং বোর্ডে উপস্থাপনের একটি নিয়মতান্ত্রিক ব্যবস্থা তৈরি করা।
+
+<b>আলোচিত পরিচালন কাঠামো</b>
+
+- Founder/Chairman: সামগ্রিক তদারকি।
+- Project Proposal Committee: প্রাথমিকভাবে Junaed, Diamond Rony, Aslam ভাই ও Hedayet ভাইয়ের নাম আলোচিত।
+- প্রস্তাব জমা ও ট্র্যাক করার জন্য Google Form এবং Excel/Google Sheet ব্যবহারের কথা হয়েছে।
+- প্রস্তাবের তথ্য যেন একই ফরম্যাটে আসে এবং প্রতিটি প্রস্তাবের অবস্থা ট্র্যাক করা যায়—এটাই মূল উদ্দেশ্য।
+
+<b>প্রস্তাবিত মূল্যায়ন ধাপ (কাজের কাঠামো; অনুমোদিত নীতি নয়)</b>
+
+1. Proposal Submission — উদ্যোক্তা, প্রকল্প, অবস্থান, প্রয়োজনীয় মূলধন ও ব্যবসার বিবরণ।
+2. Initial Screening — তথ্যের পূর্ণতা, বাস্তবতা ও প্রাথমিক যোগ্যতা।
+3. Market & Technical Review — বাজার, সরবরাহ, অপারেশন, প্রযুক্তি ও প্রতিযোগিতা।
+4. Financial Review — CAPEX, OPEX, Working Capital, Revenue Assumptions, Cash Flow, Break-even।
+5. Risk & Compliance — আইন, লাইসেন্স, কর, পরিবেশ, পরিচালন ও বাজারঝুঁকি।
+6. Committee Review — প্রশ্ন, সংশোধন ও সুপারিশ।
+7. Board Decision — অনুমোদন/স্থগিত/প্রত্যাখ্যান; সিদ্ধান্ত লিখিতভাবে সংরক্ষণ।
+8. Monitoring — অনুমোদিত প্রকল্পের অগ্রগতি ও বাস্তব ফলাফল পর্যবেক্ষণ।
+
+<b>প্রতিটি প্রস্তাবের রেকর্ডে থাকা উচিত</b>
+
+- Proposal ID ও জমার তারিখ
+- উদ্যোক্তা/প্রস্তাবদাতার পরিচিতি
+- প্রকল্পের নাম, খাত, অবস্থান
+- মোট বিনিয়োগ ও অর্থের ব্যবহার
+- বাজার ও প্রতিযোগী বিশ্লেষণ
+- আয়-ব্যয়ের অনুমান ও অনুমানের ভিত্তি
+- ঝুঁকি, লাইসেন্স ও প্রয়োজনীয় অনুমোদন
+- কমিটির মন্তব্য, সংশোধনের অনুরোধ
+- বোর্ডের সিদ্ধান্ত ও সিদ্ধান্তের তারিখ
+- দায়িত্বপ্রাপ্ত ব্যক্তি ও পরবর্তী পদক্ষেপ
+
+<b>সতর্কতা:</b> কোনো প্রকল্পের লাভ, রিটার্ন বা অনুমোদন নিশ্চিত বলে প্রচার করা যাবে না। সব আর্থিক অনুমানকে Assumption হিসেবে চিহ্নিত করতে হবে।
+</toggle>
+
+<toggle heading="h1">
+UMBC — Uttara Business / Members Community
+
+<b>প্রেক্ষাপট</b>
+
+- ব্যবহারকারী UMBC-তে Founding Member হিসেবে যুক্ত হয়েছেন এবং ৳৪০,০০০ দেওয়ার কথা জানিয়েছেন; ব্যাংক বা bKash/Nagad প্রমাণ দেওয়ার কথাও বলেছেন।
+- প্রাথমিক আলোচনায় ১০১ জন Founder Member, সমান মালিকানা এবং জনপ্রতি ৳৪০,০০০ অবদানের পরিকল্পনা ছিল।
+- UMBC-কে উত্তরা-ভিত্তিক ব্যবসায়ী কমিউনিটি হিসেবে বর্ণনা করা হয়েছে; শুরুতে ফার্মেসি/মেডিসিন ব্যবসায়ী, প্যারামেডিক ও অন্যান্য ব্যবসার মানুষ রয়েছেন। ব্যবহারকারীর ব্যবসার খাত Garments।
+- তখনকার আলোচনায় প্রতিষ্ঠান নিবন্ধন সম্পন্ন হয়নি বলে জানানো হয়েছিল। বর্তমান নিবন্ধন ও আইনি অবস্থা যাচাই প্রয়োজন।
+- ব্যবহারকারীর উদ্বেগ: PLC/কোম্পানি হলে অডিট, RJSC, ট্যাক্স, CS/CA খরচ, TIN/রিটার্ন এবং সদস্যদের সম্ভাব্য দায়-ঝুঁকি কী হবে।
+
+<b>কমিউনিটি কাঠামো</b>
+
+- বড় Official/Community Group: আনুমানিক ৩০০–৪০০ সদস্য।
+- আলাদা Founding Members Group: আনুমানিক ১০০ জন।
+- বড় গ্রুপে বর্তমানে পরিচিতি ব্যানার, জন্মদিন, ব্যবসার লোকেশন/অফিস পোস্ট বেশি; নিয়মিত ব্যবসায়িক আলোচনা ও সহযোগিতা কম।
+- লক্ষ্য: সদস্যদের পরিচিতি, আস্থা, নেটওয়ার্কিং ও বাস্তব সহযোগিতা বাড়ানো।
+
+<b>প্রস্তাবিত সাপ্তাহিক কার্যক্রম</b>
+
+- সপ্তাহে ২–৩টি কম চাপের কার্যক্রম।
+- Member Introduction / Know Your Business।
+- Business Need & Support — কে কী খুঁজছেন বা কী সহায়তা দিতে পারেন।
+- Opportunity Sharing — ক্রয়-বিক্রয়, সোর্সিং, পার্টনারশিপ বা কাজের সুযোগ।
+- Experience Sharing — বাস্তব অভিজ্ঞতা ও শেখা।
+- অংশগ্রহণ সহজ, সংক্ষিপ্ত ও নিয়মিত রাখা।
+
+<b>পরবর্তী পদক্ষেপ</b>
+
+- [ ] কোম্পানির নিবন্ধন, মালিকানা, শেয়ার, সদস্য-দায় ও পরিচালন ব্যয় সম্পর্কে লিখিত নথি সংগ্রহ।
+- [ ] ৳৪০,০০০ অবদানের রসিদ/ব্যাংক বা মোবাইল ফাইন্যান্সিয়াল প্রমাণ ও তার বিনিময়ে অধিকার কী—নিশ্চিত করা।
+- [ ] Founding Member ও সাধারণ সদস্যের অধিকার/দায় লিখিতভাবে যাচাই।
+- [ ] বড় গ্রুপের জন্য সাপ্তাহিক ২–৩টি কার্যক্রম বাস্তবায়ন ও অংশগ্রহণ পরিমাপ।
+- [ ] UMBC-এর উদ্দেশ্য, সদস্য-সুবিধা ও ব্যবসায়িক সহযোগিতার বাস্তব মডেল পরিষ্কার করা।
+
+<b>গুরুত্বপূর্ণ:</b> UMBC-তে অবদান বা সমান মালিকানার মৌখিক ব্যাখ্যাকে চূড়ান্ত আইনগত মালিকানা হিসেবে ধরে নেওয়া যাবে না; সংবিধি, নিবন্ধন ও চুক্তি যাচাই করতে হবে।
+</toggle>
+
+<toggle heading="h1">
+Garments Business — Buying House, Wholesale & Export
+
+<b>ব্যবসার পরিচিতি</b>
+
+- ব্যবহারকারী Garments buying house / wholesale garments business পরিচালনা করেন এবং নিজেকে Director হিসেবে উল্লেখ করেছেন।
+- ব্যবসার একটি গুরুত্বপূর্ণ দিক বিদেশি ক্রেতা/ম্যানেজমেন্টের জন্য sourcing ও export-focused কাজ।
+- পাশাপাশি বাংলাদেশে hostel-related items সরবরাহের স্থানীয় wholesale ব্যবসার অভিজ্ঞতা রয়েছে।
+- ব্যবহারকারী আগে ৫টি house এবং ৩–৪টি showroom থাকার কথা বলেছেন; পরে স্থানীয় ব্যবসার দায়িত্ব হস্তান্তর/transition করার কথা জানিয়েছেন।
+- প্রধান পণ্য ক্যাটাগরি হিসেবে gents’ items উল্লেখ করা হয়েছে।
+
+<b>পণ্য ও বিক্রয় যোগাযোগ</b>
+
+- উদাহরণ হিসেবে Twill Pant, premium fabric, বড় অর্ডারে ৳৩৫০ মূল্য দাবি নিয়ে বিদেশি/Arabian buyer-দের কাছে WhatsApp-এ ছোট sales message তৈরির অনুরোধ এসেছে।
+- বিদেশি ক্রেতার কাছে যোগাযোগ সংক্ষিপ্ত, পেশাদার, স্পষ্ট ও পণ্য-কেন্দ্রিক হওয়া উচিত।
+- মূল্য, MOQ, fabric composition, size range, sample, lead time, payment terms, inspection ও shipment terms অর্ডারভেদে লিখিতভাবে নিশ্চিত করতে হবে।
+
+<b>ব্যবসার যোগাযোগ ও অনলাইন উপস্থিতি</b>
+
+- Facebook: [https://facebook.com/safitrading24](https://facebook.com/safitrading24)
+- YouTube: [https://youtube.com/@safitrading](https://youtube.com/@safitrading)
+- পূর্বে দেওয়া অফিস লোকেশন: House 25, Road 2, Sector 11, Uttara, Dhaka — Shwapno supershop-এর পেছনে।
+- এই ঠিকানা ও অনলাইন লিংক পূর্বে ব্যবহারকারীর দেওয়া; বর্তমান কার্যকারিতা/অবস্থান প্রকাশের আগে যাচাই করা উচিত।
+
+<b>Export shipment documentation — আলোচিত প্রয়োজন</b>
+
+পণ্য ও লেনদেনের ধরন অনুযায়ী সাধারণত Proforma Invoice/Commercial Invoice, Packing List, Sales Contract/LC বা সংশ্লিষ্ট payment document, EXP/Export declaration, Certificate of Origin, Bill of Lading/Air Waybill, Insurance (যদি প্রযোজ্য), inspection/test certificates (যদি চাওয়া হয়), customs ও bank documentation প্রয়োজন হতে পারে। সুনির্দিষ্ট তালিকা পণ্য, দেশ, payment method, shipment mode ও ব্যাংকের নিয়ম অনুযায়ী নিশ্চিত করতে হবে।
+
+<b>পরবর্তী পদক্ষেপ</b>
+
+- [ ] Buying house profile ও product catalogue প্রস্তুত।
+- [ ] Buyer database ও follow-up tracker তৈরি।
+- [ ] পণ্যভিত্তিক costing, MOQ, capacity ও lead time নির্ধারণ।
+- [ ] Export documentation checklist ব্যাংক/C&F/রপ্তানি পরামর্শকের সঙ্গে যাচাই।
+- [ ] Local wholesale ও export buying-house কার্যক্রমের হিসাব/দায়িত্ব আলাদা রাখা।
+</toggle>
+
+<toggle heading="h1">
+Garments — Stocklot Business Proposal
+
+<b>প্রকল্পের ধারণা</b>
+
+Stocklot garments sourcing, buying ও resale/export-কেন্দ্রিক ব্যবসার জন্য একটি বাস্তবভিত্তিক business proposal তৈরি করার আলোচনা হয়েছে। ব্যবহারকারী এই ব্যবসার proposal চেয়েছেন।
+
+<b>এখনো যেসব তথ্য নিশ্চিত নয়</b>
+
+- Target market: দেশীয়, বিদেশি, নাকি উভয়
+- পণ্যের ধরন: knit, woven, denim, tops, bottoms বা mixed stocklot
+- Stock source: factory surplus, cancelled order, excess production, seconds/defect বা liquidation
+- প্রাথমিক মূলধন ও working capital
+- ���ুদাম, sorting, quality grading ও logistics ব্যবস্থা
+- Buyer network, sales channel ও payment terms
+- পণ্য কেনার আগে inspection ও defect/claim policy
+
+<b>Proposal তৈরির কাঠামো</b>
+
+1. Executive Summary ও Business Model
+2. Stocklot sourcing channel ও supplier due diligence
+3. Product category, quality grade ও inspection protocol
+4. Target buyer ও market demand
+5. Purchase price, sorting/handling, storage ও transport cost
+6. Sales price, gross margin ও cash conversion cycle
+7. Working capital ও inventory risk
+8. Legal, customs, tax ও export compliance
+9. Pilot plan, KPI ও scale-up criteria
+
+<b>ঝুঁকি</b>
+
+- গুণগত মান/defect ও buyer rejection
+- Stock-এর প্রকৃত quantity ও usable ratio
+- ভুল size/style mix বা seasonality
+- Supplier-এর title/ownership ও payment fraud
+- Inventory আটকে থাকা এবং cash-flow চাপ
+- Export হলে documentation ও destination-country requirements
+
+<b>পরবর্তী পদক্ষেপ</b>
+
+- [ ] পণ্য ও sourcing model নির্ধারণ।
+- [ ] প্রাথমিক বিনিয়োগের সীমা ও pilot size নির্ধারণ।
+- [ ] Supplier ও buyer evidence সংগ্রহ।
+- [ ] Conservative/Base/Upside financial model তৈরি।
+- [ ] বাস্তব quotation ও sample inspection ছাড়া লাভের নিশ্চয়তা না দেওয়া।
+</toggle>
+
+<toggle heading="h1">
+Agro Feed Mill — Integrated Agro Feed Mill Project
+
+<b>ব্যবহারকারীর প্রাথমিক সিদ্ধান্ত/নির্দেশনা</b>
+
+- Project Segment: Integrated Agro Feed Mill
+- Indicative Investment: ৳২–৫ কোটি
+- Scale: Medium Scale
+- Location: এখনো নির্ধারিত নয়
+- ব্যবহারকারী পূর্ণাঙ্গ গবেষণা ও Board-ready proposal চেয়েছেন।
+
+<b>প্রকল্পের সম্ভাব্য পরিধি</b>
+
+Integrated feed mill-এর মধ্যে পণ্য ও বাজার অনুযায়ী poultry, fish, cattle feed বা নির্দিষ্ট feed segment অন্তর্ভুক্ত হতে পারে। কোন কোন segment রাখা হবে তা এখনো চূড়ান্ত নয়; বাজার যাচাই ও technical feasibility দিয়ে নির্ধারণ করতে হবে।
+
+<b>Board-ready proposal-এর আবশ্যিক অধ্যায়</b>
+
+1. Executive Summary ও investment thesis
+2. Target market, demand, competitor ও customer mapping
+3. Product mix, formulation ও quality standards
+4. Raw material sourcing, storage ও supplier risk
+5. Plant capacity, machinery, utilities ও layout
+6. Location selection ও logistics
+7. Land/building, civil works, machinery ও installation CAPEX
+8. Working capital, inventory ও receivables
+9. Staffing, production process ও quality control
+10. Licences, environmental, food/feed safety ও regulatory compliance
+11. Revenue assumptions, gross margin, operating cost, cash flow
+12. Break-even, sensitivity analysis ও risk register
+13. Implementation timeline ও stage-gate decisions
+
+<b>যে তথ্যগুলো এখনো প্রয়োজন</b>
+
+- কোন feed segment-এ অগ্রাধিকার
+- দৈনিক/মাসিক উৎপাদন ক্ষমতা
+- জমি কেনা/ভাড়া/নিজস্ব—কোনটি
+- সম্ভাব্য জেলা/লোকেশন
+- প্রযুক্তি ও machinery supplier quotation
+- কাঁচামাল sourcing geography
+- নিজস্ব অর্থ বনাম external investment/debt
+- সম্ভাব্য buyer/distributor ও sales network
+
+<b>পরবর্তী পদক্ষেপ</b>
+
+- [ ] Target segment ও capacity নির্ধারণ।
+- [ ] ২–৩টি সম্ভাব্য location shortlist।
+- [ ] Machinery ও land/building quotation সংগ্রহ।
+- [ ] Raw material ও finished feed market survey।
+- [ ] তিনটি financial scenario ও sensitivity analysis।
+- [ ] আইন/লাইসেন্স এবং পরিবেশগত অনুমোদন যাচাই।
+</toggle>
+
+<toggle heading="h1">
+Event & Sourcing Company — New Venture
+
+<b>প্রাথমিক পরিচিতি</b>
+
+- নতুন event ও sourcing business শুরু করার পরিকল্পনা।
+- Working name: <b>Radiant Event’s & Sourcing Ltd</b> (ব্যবহারকারীর দেওয়া বানান; আইনগত নাম হিসেবে যাচাই হয়নি)।
+- প্রাথমিক WhatsApp group-এ ৩–৫ জন core partner নিয়ে আলোচনা।
+- Naming preference: luxury feel, “S” দিয়ে শুরু হওয়া unique/powerful corporate style-ও পছন্দ; “Radiant Soreva” নামটি ভালো লেগেছে।
+- “Event(s) & Sourcing Ltd” শব্দবন্ধটি সম্ভব হলে রাখতে চান।
+
+<b>এখনো নির্ধারণ বাকি</b>
+
+- চূড়ান্ত কোম্পানি নাম ও RJSC name clearance
+- Event service scope: corporate, social, exhibition, activation, conference ইত্যাদি
+- Sourcing scope: garments, corporate procurement, product sourcing বা অন্য খাত
+- Partner identity, shareholding, capital contribution
+- Role, decision rights, profit/loss distribution
+- Client acquisition, vendor network ও delivery process
+- Brand identity, pricing ও initial operating budget
+
+<b>পরবর্তী পদক্ষেপ</b>
+
+- [ ] ৩–৫ জন core partner-এর পরিচয় ও ভূমিকা লিখিত করা।
+- [ ] নামের shortlist ও নিবন্ধনযোগ্যতা যাচাই।
+- [ ] Partnership/shareholding ও exit terms লিখিত করা।
+- [ ] Service catalogue ও target client নির্ধারণ।
+- [ ] প্রথম ৩টি pilot service ও vendor shortlist তৈরি।
+</toggle>
+
+<toggle heading="h1">
+Personal Brand — Jahidul Hasan Jubair
+
+<b>পরিচিতি</b>
+
+- Name: Jahidul Hasan Jubair
+- Positioning: Entrepreneur & Business Leader
+- পরিচিতি/সম্পর্কিত ভূমিকা: Founder, IIP (নাম-সংক্রান্ত নিবন্ধন বিষয়টি আলাদা করে যাচাইযোগ্য)
+- Brand line: <b>Building Connections. Creating Impact.</b>
+- Audience: Entrepreneurs, business owners, investors, startup founders, corporate/business leaders।
+- Geography: Bangladesh / Dhaka।
+- Language: বাংলা + English।
+- Platforms: Facebook, LinkedIn, Instagram, YouTube, TikTok।
+
+<b>Content pillars</b>
+
+- Entrepreneurship & Business Insights
+- Investment Literacy ও Responsible Business Thinking
+- Leadership & Decision-making
+- Networking & Community Building
+- Project Development ও বাস্তব ব্যবসায়িক অভিজ্ঞতা
+
+<b>Visual direction</b>
+
+- Luxury Business Leader; natural, confident ও professional look।
+- Black + Emerald Green + Gold brand palette (পূর্বে Navy/Gold/White-ও আলোচিত হয়েছিল; সর্বশেষ visual preference হিসেবে Green/Black/Gold বেশি গুরুত্ব পেয়েছে)।
+- বাস্তব ছবির মুখের গঠন ও বৈশিষ্ট্য অক্ষুণ্ণ রাখতে হবে; generic replacement face নয়।
+- Suit/Corporate portrait; ছবির পোজ প্রয়োজনমতো বদলানো যেতে পারে, তবে পরিচয় ও facial features যেন বদলে না যায়।
+
+<b>Content integrity rules</b>
+
+- কোনো অর্জন, বিনিয়োগের রিটার্ন, ব্যবসায়িক ফলাফল বা গ্যারান্টি বানিয়ে বলা যাবে না।
+- কনটেন্ট প্রস্তুত করা হবে; ব্যবহারকারীর স্পষ্ট নির্দেশ ছাড়া কোনো প্ল্যাটফর্মে প্রকাশ করা হবে না।
+- বাংলা ও ইংরেজি—দুই ভাষাতেই ব্যবহারযোগ্য কনটেন্ট, ক্যাপশন, ভিডিও স্ক্রিপ্ট ও visual concept তৈরি করা যায়।
+
+<b>পরবর্তী পদক্ষেপ</b>
+
+- [ ] Bio ও profile positioning একীভূত করা।
+- [ ] Founder vision, business insight ও networking নিয়ে pinned content তৈরি।
+- [ ] বাস্তব ছবি দিয়ে consistent corporate visual library তৈরি।
+- [ ] দৈনিক ছোট action plan ও সাপ্তাহিক content review বজায় রাখা।
+</toggle>
+
+<toggle heading="h1">
+Personal Notes & Follow-up System
+
+<b>ব্যবহারকারীর পছন্দের নোট পদ্ধতি</b>
+
+- ব্যবহারকারী কোনো তথ্যকে “এই নোটটা রেখে দাও” বললে তা বিষয়ভিত্তিকভাবে সংরক্ষণ করতে চান।
+- তারিখ/সময় নির্দিষ্ট থাকলে reminder বা follow-up তৈরি করতে চান।
+- শুধু নোট হিসেবে দেওয়া তথ্যকে নিজে থেকে reminder হিসেবে ধরে নেওয়া যাবে না।
+- প্রতিটি নোটে সম্ভব হলে Topic, Date Added, Due Date, Status, Next Action রাখা উচিত।
+
+<b>সীমাবদ্ধতা ও গোপনীয়তা</b>
+
+ব্যক্তিগত ঋণ, ব্যাংক অ্যাকাউন্ট নম্বর, পরিচয়পত্র, পাসওয়ার্ড বা সংবেদনশীল আর্থিক তথ্য সাধারণ Project Hub-এ না রেখে প্রয়োজন হলে আলাদা সুরক্ষিত রেকর্ডে রাখতে হবে। পুরোনো নোটের বর্তমান অবস্থা যাচাই ছাড়া “সম্পন্ন” বলা যাবে না।
+</toggle>
+
+## Master Register — Current Status & Open Questions
+
+| Workstream | আলোচনায় থাকা অবস্থা | পরবর্তী যাচাই |
+| --- | --- | --- |
+| IIP company naming | বিকল্প নাম খোঁজা হচ্ছে | নাম shortlist ও name clearance |
+| IIP director contribution | ২৫ Nov 2026 deadline পেরিয়েছে | payment/status reconciliation |
+| IIP community | engagement ও scale-up পরিকল্পনা | সদস্যসংখ্যা, activity owner, weekly report |
+| IIP proposal committee | সদস্যদের নাম আলোচিত | final approval ও responsibility |
+| UMBC | Founding Member; ৳৪০,০০০ দেওয়ার কথা জানিয়েছেন | receipt, legal status, ownership rights |
+| Buying House / Export | চলমান/অভিজ্ঞ ব্যবসা | বর্তমান buyer, order, product & export status |
+| Stocklot garments | proposal requested | capital, product, source, target market |
+| Agro Feed Mill | ৳২–৫ কোটি, medium scale, location undecided | segment, capacity, location, quotations |
+| Event & Sourcing | working name ও core partner planning | final name, partner terms, service scope |
+| Personal Brand | ongoing content & visual development | profile consistency, weekly review |
+
+## তথ্যের উৎস ও নির্ভরযোগ্যতা
+
+- এই নথি ChatGPT-তে ব্যবহারকারীর সঙ্গে হওয়া পূর্ববর্তী কথোপকথন ও সংরক্ষিত প্রাসঙ্গিক তথ্য থেকে তৈরি।
+- ব্যবহারকারীর সরাসরি নিশ্চিত করা তথ্যকে “ব্যবহারকারীর দেওয়া তথ্য” হিসেবে রাখা হয়েছে।
+- সহকারী-প্রস্তাবিত কাঠামোকে “প্রস্তাবিত” হিসেবে চিহ্নিত করা হয়েছে; অনুমোদিত সিদ্ধান্ত হিসেবে নয়।
+- পুরোনো সংখ্যা, সদস্যসংখ্যা, ব্যবসার অবস্থা ও সময়সীমা পরিবর্তিত হতে পারে।
+- আইন, কর, নিবন্ধন, বিনিয়োগ ও আর্থিক সিদ্ধান্তের আগে মূল দলিল/পেশাদার পরামর্শ দিয়ে যাচাই করতে হবে।
+
+<b>Update Protocol:</b> নতুন কোনো সিদ্ধান্ত হলে সংশ্লিষ্ট অংশে তারিখসহ যোগ করো। পুরোনো সিদ্ধান্ত বদলালে আগের সিদ্ধান্ত, পরিবর্তনের কারণ ও নতুন সিদ্ধান্ত—তিনটিই সংরক্ষণ করো।
+
+<database url="https://app.notion.com/p/42600f4fe06381f4be27c3c1df962bf8" data-source-url="collection://42600f4f-e063-81e4-9867-000b1391e8fe" inline="false">
+Radiant Buyer List
+</database>
+</content>
+</page>
