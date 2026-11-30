@@ -29,7 +29,7 @@
 >
 > Best regards,
 > Afaz
-> [Firm name — to be decided by Boss]
+> PreserveDesk
 > [Professional email — to be set up]
 > [Phone/WhatsApp — to be decided]
 

@@ -1,61 +1,74 @@
 # ট্রান্সক্রিপ্ট — অবস্থা ও পদ্ধতি
 
-**আপডেট:** ৩০ নভেম্বর ২০২৬
+**আপডেট:** ৩০ নভেম্বর ২০২৬ (রাত ২২:১৩)
 
 ## যা আছে (ডিস্কে)
+
+**পূর্ণ ট্রান্সক্রিপ্ট — ৩৫টি ফাইল, মোট ~৩,৯৬,২০৪ শব্দ:**
 
 | ফাইল | ভিডিও | শব্দ | অবস্থা |
 |---|---|---|---|
 | `EP2-master-risk-management.md` | EP-2 Master Risk Management (VmOVGTeIrdI) | ~৩,৯৩৭ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
 | `why-you-keep-losing-money.md` | Why You Keep Losing Money (UuIC8EiVfWI) | ~৪,৬২৪ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
-| `scalping-9-15-ema-strategy-SUMMARY.md` | 9 and 15 EMA Strategy (RMwUsnJB40c) | সারাংশ | ✅ বিস্তারিত সারাংশ (পূর্ণ ট্রান্সক্রিপ্ট বাকি) |
-| `live-crypto-gold-2026-11-03.md` | Live Crypto & Gold 3 Nov 2026 (qh6iEy8G3MU) | ~১,৪৬১ (৫৫৬ লাইন) | ⚠️ আরবি অটো-ক্যাপশন ট্র্যাক — হিন্দি অরিজিনাল নয়; বাক্য-স্তরের উদ্ধৃতি দেওয়া যাবে না |
+| `ep1-how-to-start-trading.md` | EP-1 How To Start Trading (TU88i946Bgw) | ~১৩,২৮০ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `ep3-candlestick-psychology.md` | EP-3 Candlestick Psychology (iCbM5VL5zMg) | ~৮,৪৩৪ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `master-scalping-big-move.md` | Master Scalping — Big Move (CeHFDebhZwA) | ~৬,৫২৬ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `master-scalping-accept-your-loss.md` | Master Scalping — Accept your Loss (Vw1zn3GkCxs) | ~৫,১০৩ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `master-scalping-recover-big-loss.md` | Master Scalping — Recover Big Loss (aXxxaJlTO1A) | ~৮,৯৭৫ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `master-scalping-risk-reward.md` | Master Scalping — Risk:Reward (zpFH6GhsBR8) | ~৫,১৭৪ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `master-scalping-ep2.md` | Master Scalping EP-2 (XurmC12Wp08) | ~৫,৬১৩ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `master-scalping-small-stop-loss.md` | Master Scalping — Small Stop loss (DsZ0mYyQXec) | ~২,১৯৬ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `master-scalping-trade-on-phone.md` | Master Scalping — Trade on Phone (C-DuAT2WvuQ) | ~২,১১০ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `scalping-9-15-ema-strategy.md` | 9 and 15 EMA Strategy (RMwUsnJB40c) | ~৪,০৯৭ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `option-greeks-explained.md` | Option Greeks (f36ki-zqJak) | ~৩,০২২ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2025-11-18.md` | Live Crypto & Gold, ১৮ নভে ২০২৫ (8ofoNNQ5Ur0) | ~৯,৮২০ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2025-12-17.md` | Live Crypto & Gold, ১৭ ডিসে ২০২৫ (zkLEJopG0WQ) | ~১৭,২৩৭ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-01-02.md` | Live Crypto & Gold, ২ জানু ২০২৬ (Pq3bUnMR5jI) | ~১৩,১৬৫ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-06-18.md` | Live Crypto & Gold, ১৮ জুন ২০২৬ (MyPiQGYR4t8) | ~১৪,৯৮২ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-09-08.md` | Live Crypto & Gold, ৮ সেপ্টে ২০২৬ (nLn3_C361j8) | ~১৪,৩৭৩ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-09-10.md` | Live Crypto & Gold, ১০ সেপ্টে ২০২৬ (Jta4qVH7Vfs) | ~২১,৭৪৩ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-09-14.md` | Live Crypto & Gold, ১৪ সেপ্টে ২০২৬ (rOAeBCXc1PA) | ~৯,৪৬৬ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-10-19.md` | Live Crypto & Gold, ১৯ অক্টো ২০২৬ (XrGsQxthK3k) | ~১৪,৩৮৭ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-10-20.md` | Live Crypto & Gold, ২০ অক্টো ২০২৬ (FOmPI8AcReM) | ~১৭,৬২৮ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-10-21.md` | Live Crypto & Gold, ২১ অক্টো ২০২৬ (byPdIG6fjy0) | ~৮,৩৫০ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-10-22.md` | Live Crypto & Gold, ২২ অক্টো ২০২৬ (RhoAvjhWa9A) | ~২২,৮২৬ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-10-26.md` | Live Crypto & Gold, ২৬ অক্টো ২০২৬ (6FsqMIBY6V4) | ~৮,৪৯০ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-10-27.md` | Live Crypto & Gold, ২৭ অক্টো ২০২৬ (5OZvGm5j4qU) | ~১৫,৩৫০ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-10-29.md` | Live Crypto & Gold, ২৯ অক্টো ২০২৬ (lljuElLY0FU) | ~২৫,০৮৯ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-10-30.md` | Live Crypto & Gold, ৩০ অক্টো ২০২৬ (8MHoWYIX1f4) | ~১৪,০৬৮ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-11-02.md` | Live Crypto & Gold, ২ নভে ২০২৬ (JSetkeDxS1g) | ~১৭,২৬২ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-11-03.md` | Live Crypto & Gold, ৩ নভে ২০২৬ (qh6iEy8G3MU) | ~১২,১৫৬ | ✅ পূর্ণ ট্রান্সক্রিপ্ট — হিন্দি অরিজিনাল (আগের আরবি ট্র্যাকের ফাইল বদলে দেওয়া হয়েছে) |
+| `live-crypto-gold-2026-11-05.md` | Live Crypto & Gold, ৫ নভে ২০২৬ (uGowTGk-0ro) | ~১৫,৪২৯ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-11-06.md` | Live Crypto & Gold, ৬ নভে ২০২৬ (drS8GY1Bnsg) | ~৯,৯৩২ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-11-10.md` | Live Crypto & Gold, ১০ নভে ২০২৬ (egPhH9jaylo) | ~২১,১৬০ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-11-24.md` | Live Crypto & Gold, ২৪ নভে ২০২৬ (CNI2j6nIG4k) | ~১৬,৬৮৩ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
+| `live-crypto-gold-2026-11-25.md` | Live Crypto & Gold, ২৫ নভে ২০২৬ (zZFFtX0AhnE) | ~৩,৫১৭ | ✅ পূর্ণ ট্রান্সক্রিপ্ট |
 
-**মোট:** ২টি পূর্ণ ট্রান্সক্রিপ্ট (~৮,৫৬১ শব্দ) + ১টি বিস্তারিত সারাংশ + ১টি লাইভ ট্রান্সক্রিপ্ট (আরবি ট্র্যাক)।
+**মোট:** ৩৫টি পূর্ণ ট্রান্সক্রিপ্ট (~৩,৯৬,২০৪ শব্দ)। এর মধ্যে ৩০ নভে রাতে ব্রাউজার-PDF থেকে নতুন আনা ২০টি লাইভ ট্রান্সক্রিপ্ট (~৩,০২,৯১৩ শব্দ) — গত ২ বছরের ২২ লাইভের সবগুলোর ট্রান্সক্রিপ্ট এখন ডিস্কে আছে (২২/২২ ✅)।
+
+**সারাংশ (রেফারেন্স হিসেবে রাখা):** `scalping-9-15-ema-strategy-SUMMARY.md` — ৯/১৫ EMA ভিডিওর বিস্তারিত সারাংশ; এখন একই ভিডিওর পূর্ণ ট্রান্সক্রিপ্টও আছে (`scalping-9-15-ema-strategy.md`)।
 
 ## কীভাবে আনা হয়েছে
 
-- **সোর্স:** transcript-yt.com — YouTube অটো-জেনারেটেড ক্যাপশন থেকে নেওয়া টেক্সট (হিন্দি/হিংলিশ)।
-- **পদ্ধতি:** `curl` দিয়ে transcript-yt.com/watch?v=VIDEO_ID পাতা এনে HTML থেকে টেক্সট বের করা।
-- **সীমা:** ওই সাইটে শুধু আগে থেকে ক্যাশে থাকা ভিডিওগুলোর ট্রান্সক্রিপ্ট সার্ভার-রেন্ডার হয়। বেশিরভাগ ভিডিওতে সাধারণ পাতা ফেরত আসে (ট্রান্সক্রিপ্ট নেই)। ৩০ নভে ২০২৬-এ ২০টি লাইভের ক্যাশে চেক করা হয়েছে — শুধু **৩ নভে ২০২৬-এর লাইভটাই ক্যাশে ছিল** (আরবি ট্র্যাক রেন্ডার হয়; হিন্দি ট্র্যাক সার্ভার-সাইডে বদলানো যায় না — `lang`/`track` প্যারামিটার চেষ্টা করা হয়েছে, কাজ হয়নি)।
-- **যা চেষ্টা করে ব্যর্থ হয়েছে (আর চেষ্টা করবে না):** YouTube-এ সরাসরি yt-dlp / youtube-transcript-api / timedtext API — এই VM-এর IP-তে YouTube বট-চেক দেয় ("Sign in to confirm you're not a bot")। youtubetotranscript.com — Cloudflare ৪০৩। Invidious/Piped মিরর — বন্ধ বা খালি (inv.nadeko.net, inv.tux.pizza, iv.datura.network — ৩০ নভে পরীক্ষা)। transcript-yt.com-এর API (`/api/v1/transcript`, `api.transcript-yt.com`) — ৪০৪/অপ্রাপ্য।
+- **আগের ২টি:** transcript-yt.com — YouTube অটো-জেনারেটেড ক্যাপশন থেকে নেওয়া টেক্সট (হিন্দি/হিংলিশ)।
+- **১৩টি (৩০ নভে ২০২৬, প্রথম ব্যাচ):** ব্রাউজার টাস্ক দিয়ে YouTube-এ "Show transcript" প্যানেল খুলে PDF আকারে সংগ্রহ, তারপর `pdftotext` দিয়ে টেক্সট বের করে শুধু ট্রান্সক্রিপ্ট প্যানেলের অংশ রাখা হয়েছে (কমেন্ট/সাইডবার বাদ)। প্রতিটা ফাইলের শেষ টাইমস্ট্যাম্প ভিডিওর দৈর্ঘ্যের ~৯৫–৯৯% — বাকিটা আউটরো/সঙ্গীত।
+- **২০টি লাইভ (৩০ নভে ২০২৬, দ্বিতীয় ব্যাচ):** একই পদ্ধতি — ব্রাউজার-PDF → `pdftotext -layout` → শুধু ট্রান্সক্রিপ্ট প্যানেল। এবার ঘণ্টার ফরম্যাটের টাইমস্ট্যাম্প (H:MM:SS) ঠিকমতো ধরা হয়েছে, আর চ্যানেল-ইনফো/বিবরণ/সাইডবারের জঞ্জাল পুরোপুরি বাদ দেওয়া হয়েছে। প্রতিটা ফাইলের কভারেজ ৯৮–৯৯%। পাতার ফুটারের আর্টিফ্যাক্ট ("BD", "Create", পাতার নম্বর) সরানো হয়েছে।
+- **সীমা:** YouTube অটো-ক্যাপশনের — কিছু শব্দ ভুল থাকতে পারে। এই VM থেকে YouTube সরাসরি ট্রান্সক্রিপ্ট দেয় না — yt-dlp, youtube-transcript-api, timedtext API সব বট-চেকে আটকায় ("Sign in to confirm you're not a bot"); youtubetotranscript.com Cloudflare ৪০৩; Invidious/Piped বন্ধ।
 
-## শাকিলের জন্য — বাকি ট্রান্সক্রিপ্ট আনার পদ্ধতি (প্রথম কাজ)
+## লাইভ কিউ — সম্পন্ন ✅
 
-**সবচেয়ে নির্ভরযোগ্য উপায় — ব্রাউজার দিয়ে (Afaz-এর কাছে চাইবে):**
-1. YouTube-এ ভিডিও খুলে Description-এর নিচে "Show transcript" → পুরো ট্রান্সক্রিপ্ট কপি করে এই ফোল্ডারে `<slug>.md` হিসেবে রাখবে।
-2. অথবা transcript-yt.com-এ ভিডিওর লিংক বসিয়ে "Get transcript" → টেক্সট ডাউনলোড।
-3. প্রতিটা ফাইলের শুরুতে একই হেডার রাখবে: শিরোনাম, ভিডিও ID, URL, সোর্স, সংগ্রহের তারিখ, ভাষা, শব্দ সংখ্যা।
+গত ২ বছরের ২২টি লাইভের সবগুলোর ট্রান্সক্রিপ্ট এখন ডিস্কে আছে (দেখো `../MAYANK-LIVE-CATALOG.md`):
+১৮ নভে ২০২৫ ✅ | ১৭ ডিসে ২০২৫ ✅ | ২ জানু ২০২৬ ✅ | ১৮ জুন ২০২৬ ✅ | ৮ সেপ্টে ২০২৬ ✅ | ১০ সেপ্টে ২০২৬ ✅ | ১৪ সেপ্টে ২০২৬ ✅ | ১৯ অক্টো ২০২৬ ✅ | ২০ অক্টো ২০২৬ ✅ | ২১ অক্টো ২০২৬ ✅ | ২২ অক্টো ২০২৬ ✅ | ২৬ অক্টো ২০২৬ ✅ | ২৭ অক্টো ২০২৬ ✅ | ২৯ অক্টো ২০২৬ ✅ | ৩০ অক্টো ২০২৬ ✅ | ২ নভে ২০২৬ ✅ | ৩ নভে ২০২৬ ✅ (হিন্দি) | ৫ নভে ২০২৬ ✅ | ৬ নভে ২০২৬ ✅ | ১০ নভে ২০২৬ ✅ | ২৪ নভে ২০২৬ ✅ | ২৫ নভে ২০২৬ ✅
 
-**কিউ (অগ্রাধিকার ক্রমে)** — দেখো `../MAYANK-CHANNEL-CATALOG.md`-এর শেষ অংশ:
-1. TU88i946Bgw — EP-1 How To Start Trading
-2. iCbM5VL5zMg — EP-3 Candlestick Psychology
-3. CeHFDebhZwA — Master Scalping Big Move
-4. Vw1zn3GkCxs — Accept your Loss
-5. aXxxaJlTO1A — Recover Big Loss
-6. zpFH6GhsBR8 — Risk:Reward
-7. XurmC12Wp08 — Master Scalping EP-2
-8. DsZ0mYyQXec — Small Stop loss
-9. C-DuAT2WvuQ — Trade on Phone
-10. RMwUsnJB40c — 9/15 EMA (পূর্ণ ট্রান্সক্রিপ্ট — সারাংশ আছে)
-11. f36ki-zqJak — Option Greeks
-12. zZFFtX0AhnE — Live Crypto & Gold 25 Nov 2026
-13. CNI2j6nIG4k — Live Crypto & Gold 24 Nov 2026
+## অগ্রাধিকার কিউ — সম্পন্ন ✅
 
-## লাইভের কিউ — বাকি ২০টি (ব্রাউজার দিয়ে, নতুন থেকে পুরনো)
+ক্যাটালগের ১৩টি অগ্রাধিকার ভিডিওর সবগুলোর পূর্ণ ট্রান্সক্রিপ্ট এখন ডিস্কে আছে:
+১. TU88i946Bgw — EP-1 How To Start Trading ✅ | ২. iCbM5VL5zMg — EP-3 Candlestick Psychology ✅ | ৩. CeHFDebhZwA — Master Scalping Big Move ✅ | ৪. Vw1zn3GkCxs — Accept your Loss ✅ | ৫. aXxxaJlTO1A — Recover Big Loss ✅ | ৬. zpFH6GhsBR8 — Risk:Reward ✅ | ৭. XurmC12Wp08 — Master Scalping EP-2 ✅ | ৮. DsZ0mYyQXec — Small Stop loss ✅ | ৯. C-DuAT2WvuQ — Trade on Phone ✅ | ১০. RMwUsnJB40c — 9/15 EMA ✅ | ১১. f36ki-zqJak — Option Greeks ✅ | ১২. zZFFtX0AhnE — Live Crypto & Gold 25 Nov 2026 ✅ | ১৩. CNI2j6nIG4k — Live Crypto & Gold 24 Nov 2026 ✅
 
-বিস্তারিত: `../MAYANK-LIVE-PLAN.md` (ধাপ L1) ও `../MAYANK-LIVE-CATALOG.md`। **২৫ + ২৪ নভের লাইভ চলমান ব্রাউজার টাস্কে আছে — আবার চাইবে না।**
+## জানা সীমা / বাকি
 
-1. egPhH9jaylo — 10 Nov 2026 | 2. drS8GY1Bnsg — 6 Nov 2026 | 3. uGowTGk-0ro — 5 Nov 2026
-4. **qh6iEy8G3MU — 3 Nov 2026 (হিন্দি — আরবি ট্র্যাক আছে, হিন্দি দিয়ে মেলাতে হবে)**
-5. JSetkeDxS1g — 2 Nov 2026 | 6. 8MHoWYIX1f4 — 30 Oct 2026 | 7. lljuElLY0FU — 29 Oct 2026
-8. 5OZvGm5j4qU — 27 Oct 2026 | 9. 6FsqMIBY6V4 — 26 Oct 2026 | 10. RhoAvjhWa9A — 22 Oct 2026
-11. byPdIG6fjy0 — 21 Oct 2026 | 12. FOmPI8AcReM — 20 Oct 2026 | 13. XrGsQxthK3k — 19 Oct 2026
-14. rOAeBCXc1PA — 14 Sep 2026 | 15. Jta4qVH7Vfs — 10 Sep 2026 | 16. nLn3_C361j8 — 8 Sep 2026
-17. MyPiQGYR4t8 — 18 Jun 2026 | 18. Pq3bUnMR5jI — 2 Jan 2026
-19. zkLEJopG0WQ — 17 Dec 2025 | 20. 8ofoNNQ5Ur0 — 18 Nov 2025
-
-ফাইলের নাম: `live-crypto-gold-YYYY-MM-DD.md`। হিন্দি ট্র্যাক বেছে নেবে — আরবি/অন্য ভাষার ট্র্যাক নয়।
+- প্রথম ব্যাচের ২টি লাইভ ফাইলে (`live-crypto-gold-2026-11-24.md`, `live-crypto-gold-2026-11-25.md`) আগের পরিষ্কারের কিছু "BD" আর্টিফ্যাক্ট লাইন রয়ে গেছে (২৪ নভে ~১৯টি, ২৫ নভে ~৪টি) — টেক্সট ঠিক আছে, শুধু পরিষ্কার করা বাকি। দ্বিতীয় ব্যাচের ২০টি ফাইলে এই আর্টিফ্যাক্ট নেই (যাচাই করা)।
+- দেবনাগরী লিগেচার ভেঙে যাওয়া (`मार्के ट`-জাতীয়) — PDF টেক্সট-স্তরের সীমা, আগের ব্যাচেও একই; টেক্সট যেমন আছে তেমনই রাখা হয়েছে।
 
 ## নিয়ম
 
