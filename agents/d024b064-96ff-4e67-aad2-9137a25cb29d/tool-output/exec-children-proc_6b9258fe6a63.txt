@@ -1,0 +1,8 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/trading/mayank/data && nohup python3 histdata_batch.py > histdata_batch.log 2>&1 & echo "started pid $!"'
+
+'python3' 'histdata_batch.py'
+
+'/usr/bin/python3' '/home/hatch/workspace/trading/mayank/data/histdata_dl.py' '2025' '12' '/home/hatch/workspace/trading/mayank/data/raw_histdata'
+
