@@ -1,0 +1,439 @@
+{
+  "active": [],
+  "recent": [
+    {
+      "agent_id": "ced8b3b4-4bde-4b56-8508-03bed0ec5a75",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:a7b391f3-59ef-5d35-9865-447738cda283",
+      "chat_id": "1d5894c0-8645-4d39-b7ed-b60da49c095f",
+      "completed_at": 1796105054,
+      "completion_result": {
+        "browser": "cloud",
+        "context": "Signed in: YES. The Fiverr seller dashboard loaded at https://www.fiverr.com/seller_dashboard showing \"Md Jubair\", \"@mdjubair604\", \"New seller\". No sign-in was attempted and no password was entered.\n\nCurrent online status as buyers see it: OFFLINE — not \"Online\" with a green dot, and no \"last seen / active X ago\" line. The public profile (https://www.fiverr.com/mdjubair604?public_mode=true) shows, in the contact card, the exact text \"Offline • 12:04 PM local time\" beside a grey dot, with a \"Contact me\" button. The same wording was shown at 12:02 PM and again after reloading at 12:03 PM and 12:04 PM. A floating widget at the bottom left also reads \"Message Md Jubair / Away\". Note: the signed-in header avatar itself carries a small green dot, but that is not what the public profile card shows.\n\nDashboard availability indicator: the seller dashboard shows a green \"Available\" button at the top right. Opening it showed the Availability / Out of office dialog with no dates chosen, an \"I'm taking a break from Fiverr\" heading, an empty message field, and the \"All buyers can contact me\" switch off. So the seller is not set as Out of office. The dialog was closed without saving anything.\n\nAvailability / online setting and its current value: Account Settings > Personal information (https://www.fiverr.com/account-settings/personal-info) has a \"Visibility\" row set to \"Online\". Opening Edit showed: \"You're currently online. Your Gigs will be shown when the Online Now search filter is selected.\" The dropdown options are Online (currently selected), Offline, and \"Go offline for:\" 1 Week, 1 Day, 1 Hour. This was cancelled without changing anything. No other online-status setting was found, and no setting was changed anywhere.\n\nHow Fiverr determines online status: Fiverr Help Center article \"Managing your account settings\" (https://help.fiverr.com/hc/en-us/articles/360011329498-Managing-your-account-settings) says: \"Your online status controls how you appear to other users. The default is online.\" For freelancers, being set to online makes you visible under the \"online freelancers\" filter in search results. It also says you can set yourself offline for 1 hour, 1 day, 1 week or Forever, and switch back any time by selecting \"Go Online\"; setting yourself offline removes you from the \"online freelancers\" search filter. The separate article \"Setting Availability for freelancers\" (https://help.fiverr.com/hc/en-us/articles/360015529197-Setting-Availability-for-freelancers) covers Out of office dates, not the live Online/Offline badge. The Help Center does not publish a precise rule (such as an idle-time threshold) for when the live badge flips, and no search result explained whether merely keeping a tab open is enough.\n\nKey finding: the setting alone does not explain what buyers see right now. Visibility was \"Online\" and this browser session was actively browsing Fiverr from 12:02 to 12:04 PM (Tue 1 Dec 2026, Asia/Dhaka), yet the public profile still showed \"Offline\" on three separate loads. So an open/active tab did not make the public badge flip to \"Online\" during this check — the displayed presence appears to depend on Fiverr's own recent-activity/presence detection and may lag, rather than on the Visibility preference or on having a tab open alone. I cannot verify a guaranteed way to force the badge to \"Online\" from these pages.\n\nLegitimate steps to stay visible/online around the clock: there is no \"stay online 24/7\" switch on Fiverr. The legitimate options found are: (1) keep Visibility set to \"Online\" (do not choose Offline / 1 hour / 1 day / 1 week / Forever); (2) do not set Out of office dates in the dashboard \"Available\" control; (3) stay genuinely signed in and active in Fiverr (web and/or the Fiverr mobile app, with push notifications on) and respond to messages promptly, since the badge reflects live presence/activity; (4) use the Fiverr mobile app's background/push notifications so messages are answered quickly. Around-the-clock \"Online\" cannot honestly be maintained while asleep or away — there is no legitimate always-online feature, and auto-refreshers, bots or other automation to fake presence were not used and would risk the account. If the badge matters, the practical options are working in shifts / having a team member genuinely active, or accepting that it will show \"Offline\" outside active hours.\n\nNothing was changed: no setting, availability date, message or profile field was saved or altered.",
+        "declared_sites": [
+          "fiverr.com"
+        ],
+        "environment": "Environment 1, the cloud browser environment this run used",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Signed in: YES. The Fiverr seller dashboard loaded at https://www.fiverr.com/seller_dashboard showing \"Md Jubair\", \"@mdjubair604\", \"New seller\". No sign-in was attempted and no password was entered.\n\nCurrent online status as buyers see it: OFFLINE — not \"Online\" with a green dot, and no \"last seen / active X ago\" line. The public profile (https://www.fiverr.com/mdjubair604?public_mode=true) shows, in the contact card, the exact text \"Offline • 12:04 PM local time\" beside a grey dot, with a \"Contact me\" button. The same wording was shown at 12:02 PM and again after reloading at 12:03 PM and 12:04 PM. A floating widget at the bottom left also reads \"Message Md Jubair / Away\". Note: the signed-in header avatar itself carries a small green dot, but that is not what the public profile card shows.\n\nDashboard availability indicator: the seller dashboard shows a green \"Available\" button at the top right. Opening it showed the Availability / Out of office dialog with no dates chosen, an \"I'm taking a break from Fiverr\" heading, an empty message field, and the \"All buyers can contact me\" switch off. So the seller is not set as Out of office. The dialog was closed without saving anything.\n\nAvailability / online setting and its current value: Account Settings > Personal information (https://www.fiverr.com/account-settings/personal-info) has a \"Visibility\" row set to \"Online\". Opening Edit showed: \"You're currently online. Your Gigs will be shown when the Online Now search filter is selected.\" The dropdown options are Online (currently selected), Offline, and \"Go offline for:\" 1 Week, 1 Day, 1 Hour. This was cancelled without changing anything. No other online-status setting was found, and no setting was changed anywhere.\n\nHow Fiverr determines online status: Fiverr Help Center article \"Managing your account settings\" (https://help.fiverr.com/hc/en-us/articles/360011329498-Managing-your-account-settings) says: \"Your online status controls how you appear to other users. The default is online.\" For freelancers, being set to online makes you visible under the \"online freelancers\" filter in search results. It also says you can set yourself offline for 1 hour, 1 day, 1 week or Forever, and switch back any time by selecting \"Go Online\"; setting yourself offline removes you from the \"online freelancers\" search filter. The separate article \"Setting Availability for freelancers\" (https://help.fiverr.com/hc/en-us/articles/360015529197-Setting-Availability-for-freelancers) covers Out of office dates, not the live Online/Offline badge. The Help Center does not publish a precise rule (such as an idle-time threshold) for when the live badge flips, and no search result explained whether merely keeping a tab open is enough.\n\nKey finding: the setting alone does not explain what buyers see right now. Visibility was \"Online\" and this browser session was actively browsing Fiverr from 12:02 to 12:04 PM (Tue 1 Dec 2026, Asia/Dhaka), yet the public profile still showed \"Offline\" on three separate loads. So an open/active tab did not make the public badge flip to \"Online\" during this check — the displayed presence appears to depend on Fiverr's own recent-activity/presence detection and may lag, rather than on the Visibility preference or on having a tab open alone. I cannot verify a guaranteed way to force the badge to \"Online\" from these pages.\n\nLegitimate steps to stay visible/online around the clock: there is no \"stay online 24/7\" switch on Fiverr. The legitimate options found are: (1) keep Visibility set to \"Online\" (do not choose Offline / 1 hour / 1 day / 1 week / Forever); (2) do not set Out of office dates in the dashboard \"Available\" control; (3) stay genuinely signed in and active in Fiverr (web and/or the Fiverr mobile app, with push notifications on) and respond to messages promptly, since the badge reflects live presence/activity; (4) use the Fiverr mobile app's background/push notifications so messages are answered quickly. Around-the-clock \"Online\" cannot honestly be maintained while asleep or away — there is no legitimate always-online feature, and auto-refreshers, bots or other automation to fake presence were not used and would risk the account. If the badge matters, the practical options are working in shifts / having a team member genuinely active, or accepting that it will show \"Offline\" outside active hours.\n\nNothing was changed: no setting, availability date, message or profile field was saved or altered."
+        },
+        "run_started_at_ms": 1796104914329,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1796104914,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "76414a8c-27b8-4cfb-ab6e-fce013445b50",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nCheck Fiverr presence/online status for seller mdjubair604 — you are already signed in to Fiverr in this browser as Md Jubair (mdjubair604). Do NOT sign in again, do NOT enter a...",
+      "raw_status": "completed",
+      "seen_at": 1796105150,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "ee890dea-e10f-4c48-9289-1f50f6e07d2e",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:2af3d87a-6721-540b-8ebd-701dd5304fb6",
+      "chat_id": "1d5894c0-8645-4d39-b7ed-b60da49c095f",
+      "completed_at": 1796104790,
+      "completion_result": {
+        "browser": "cloud",
+        "context": "Done — the About text on Fiverr seller profile mdjubair604 has been updated and verified live on the public profile at https://www.fiverr.com/mdjubair604 (viewed via its public preview, https://www.fiverr.com/mdjubair604?public_mode=true). The save succeeded; the em dashes (—) were preserved, not changed to hyphens or commas. Nothing else on the profile was changed — title, photo, skills, languages and all other fields were left untouched. I was already signed in as Md Jubair and did not sign in again or enter any password.\n\nOld About text (verbatim, as it was in the edit field before the change):\n\"AI-assisted work, human-checked quality. I'm Md Jubair, founder of Mafars — a small agency where AI tools do the heavy lifting and a human checks every delivery before it reaches you. Services: AI consulting and prompts, SEO, writing and content, data entry and VA, data analysis and automation. Transparency: this work is AI-assisted with human review. If you prefer no AI, tell us and we will honour that. New seller building our first reviews — your order gets our full attention.\"\n\nImportant note on the requested text: the exact text supplied was 656 characters, but Fiverr's About field has a hard 600-character limit. Pasting it exactly produced \"656/600\" in red and the error \"Description must be at most 600 characters.\", and the change did not save (the old text was still live). I therefore asked for a decision, and the approved shortened version (596 characters) was used instead. Its only trims were \"small businesses, freelancers and busy professionals\" → \"clients\" and \"simple automation\" → \"automation\", plus dropping \"exactly\" before \"what it will cost\".\n\nNew saved About text (verbatim, as shown live on the public profile after expanding \"Read more\"):\n\"I'm Jahidul Hasan Jubair, founder of Mafars — an AI-assisted outsourcing firm where every delivery is checked by a human before it reaches you. I help clients with practical AI consulting, keyword research and on-page SEO, clear content, accurate data entry and automation. My team and I work in plain language, with clear scopes and honest limits: we never promise rankings, sales or results nobody can guarantee. We are a new seller building our first reviews, so your order gets our full attention. Message me with your task — I'll tell you honestly whether we can help, and what it will cost.\"\n\nSave: succeeded and verified live.",
+        "declared_sites": [
+          "fiverr.com"
+        ],
+        "environment": "Environment 1, the cloud browser environment this run used",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Done — the About text on Fiverr seller profile mdjubair604 has been updated and verified live on the public profile at https://www.fiverr.com/mdjubair604 (viewed via its public preview, https://www.fiverr.com/mdjubair604?public_mode=true). The save succeeded; the em dashes (—) were preserved, not changed to hyphens or commas. Nothing else on the profile was changed — title, photo, skills, languages and all other fields were left untouched. I was already signed in as Md Jubair and did not sign in again or enter any password.\n\nOld About text (verbatim, as it was in the edit field before the change):\n\"AI-assisted work, human-checked quality. I'm Md Jubair, founder of Mafars — a small agency where AI tools do the heavy lifting and a human checks every delivery before it reaches you. Services: AI consulting and prompts, SEO, writing and content, data entry and VA, data analysis and automation. Transparency: this work is AI-assisted with human review. If you prefer no AI, tell us and we will honour that. New seller building our first reviews — your order gets our full attention.\"\n\nImportant note on the requested text: the exact text supplied was 656 characters, but Fiverr's About field has a hard 600-character limit. Pasting it exactly produced \"656/600\" in red and the error \"Description must be at most 600 characters.\", and the change did not save (the old text was still live). I therefore asked for a decision, and the approved shortened version (596 characters) was used instead. Its only trims were \"small businesses, freelancers and busy professionals\" → \"clients\" and \"simple automation\" → \"automation\", plus dropping \"exactly\" before \"what it will cost\".\n\nNew saved About text (verbatim, as shown live on the public profile after expanding \"Read more\"):\n\"I'm Jahidul Hasan Jubair, founder of Mafars — an AI-assisted outsourcing firm where every delivery is checked by a human before it reaches you. I help clients with practical AI consulting, keyword research and on-page SEO, clear content, accurate data entry and automation. My team and I work in plain language, with clear scopes and honest limits: we never promise rankings, sales or results nobody can guarantee. We are a new seller building our first reviews, so your order gets our full attention. Message me with your task — I'll tell you honestly whether we can help, and what it will cost.\"\n\nSave: succeeded and verified live."
+        },
+        "run_started_at_ms": 1796104668051,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1796104667,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "76414a8c-27b8-4cfb-ab6e-fce013445b50",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nUpdate the Fiverr seller profile About text for seller mdjubair604 — you are already signed in to Fiverr in this browser as Md Jubair (mdjubair604). Do NOT sign in again, do NOT...",
+      "raw_status": "completed",
+      "seen_at": 1796104825,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "48a29ca1-f543-4b6d-890a-cb974be2e540",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796104691,
+      "created_at": 1796104459,
+      "depth": 1,
+      "final_response_preview": "# #৩১–#৪০ ফিক্স-উইন্ডো যাচাই — যান্ত্রিক প্রস্তুতি সম্পূর্ণ\n\nআফাজ, ১০টা পর্বেরই মেকানিক্স শেষ। **সব পর্বে: বর্তমান md5 = BUILD.md ফিক্স-নোটের md5 (১০/১০ মিলেছে), পুরো ভিডিওর ব্ল্যাঙ্ক-স্ক্যান blank: [] (১০/১০), ফিক্স-উইন্ডোর ৩০টা ফ্রেমের একটাও ফাঁকা-সিগনেচার `d18f5bd0…` নয় (৩০/৩...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "ভুল থেকে শেখা-র #৩১–#৪০ পর্বের ফিক্স-উইন্ডো যাচাইয়ের যান্ত্রিক প্রস্তুতি করো — শুধু মেকানিক্স + ফ্রেম বের করা; দেখা/অনুমোদন আফাজ নিজে করবে।\n\n**প্রেক্ষাপট:** ২০২৬-১১-৩০ রাতে #২৯–#৪০-এ sting→mistake উইন্ডোতে ফাঁকা-ফ্রেম ত্রুটি ধরা পড়েছিল; ২...",
+      "raw_status": "completed",
+      "seen_at": 1796104947,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "64e27b11-9561-4354-bd6b-906f6b3d3388",
+      "chat_id": "f4445930-89f7-43b0-8320-df35485f0da3",
+      "completed_at": 1796104432,
+      "created_at": 1796104053,
+      "depth": 1,
+      "final_response_preview": "## Blank-gap রিকভারি অ্যাসেসমেন্ট — সম্পূর্ণ (পর্ব #২৯–#৪০)\n\n**মূল সিদ্ধান্ত: ভিডিওতে আর কোনো ত্রুটি নেই — ১২ পর্বের সব ফিক্সড ফাইল যাচাইকৃত। বাকি শুধু দুটো প্রক্রিয়াগত ধাপ: Afaz-এর নিজের চোখে #৩১–#৪০-এর ফিক্স-উইন্ডো দেখা, আর এই রিপোর্ট Boss-কে দেওয়া।**\n\n### ০২:১৩-এ ফিক্স এজেন্...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "e0cc71ac-706c-4025-86fb-e3ccb33cffc4",
+      "prompt_preview": "Blank-gap recovery assessment for ভুল থেকে শেখা episodes #29–#40 (Hakka flagged this as an overdue Afaz report to Boss — the fix agent died with an error at 02:13 today and the report was never delivered).\n\nYour job is ASSESSMENT + recovery...",
+      "raw_status": "completed",
+      "seen_at": 1796104476,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "bf1f2877-dccb-491c-b63c-28af838f6ffe",
+      "chat_id": "f4445930-89f7-43b0-8320-df35485f0da3",
+      "completed_at": 1796104026,
+      "created_at": 1796103925,
+      "depth": 1,
+      "final_response_preview": "**হক্কার প্রথম সুইপ সম্পূর্ণ — Afaz-কে রিপোর্ট (১ ডিসে ২০২৬, ১১:৫০ ঢাকা)**\n\nসব দাবির পেছনে ফাইলের নাম + সময় আছে। কোনো সংখ্যা বানানো হয়নি; যা পাওয়া যায়নি তা \"যাচাই হয়নি\" লেখা হয়েছে।\n\n## ৭ কো-এজেন্ট — ৭ জনের ৭ জনই WORKING, কেউ IDLE নয়, কোনো রিস্টার্ট লাগেনি\n\n- **আসলাম — WORK...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "e0cc71ac-706c-4025-86fb-e3ccb33cffc4",
+      "prompt_preview": "You are Hakka, the watchdog agent, on your FIRST sweep (recruited by Boss 2026-12-01 11:42). Read your standing brief first: ~/workspace/system/powerhouse/agents/hakka.md. Also read ~/workspace/hakka/OPEN-ITEMS.md and ~/workspace/hakka/WATC...",
+      "raw_status": "completed",
+      "seen_at": 1796104073,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "782b1984-c245-4b6b-9624-4d0de6ad234c",
+      "chat_id": "1d5894c0-8645-4d39-b7ed-b60da49c095f",
+      "completed_at": 1796104001,
+      "created_at": 1796103538,
+      "depth": 1,
+      "final_response_preview": "# কাজ সম্পূর্ণ — মাফার বাণিজ্যিক পিভট প্ল্যান লেখা হয়েছে\n\n## ডেলিভারেবল\n\n**ফাইল:** [WEBSITE-LINKEDIN-PLAN.md](sandbox://workspace/mafar/WEBSITE-LINKEDIN-PLAN.md) — `~/workspace/mafar/WEBSITE-LINKEDIN-PLAN.md`, **৫৭৪ লাইন**, বাংলায় লেখা (ইংরেজি ড্রাফট যেখানে দরকার), Boss-এর অনুম...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "76414a8c-27b8-4cfb-ab6e-fce013445b50",
+      "prompt_preview": "Deep research + plan for the Mafars commercial pivot (Boss ordered 2026-12-01 11:38). Boss's direction: Fiverr/Upwork are saturated — Mafars must win work directly from the market. Two moves: (1) a Mafars agency WEBSITE modelled on the Pres...",
+      "raw_status": "completed",
+      "seen_at": 1796104071,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "28460b48-4f3e-41de-b8a9-f4ed2d7c4822",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796104343,
+      "created_at": 1796103289,
+      "depth": 1,
+      "final_response_preview": "ব্যাচ সম্পূর্ণ — ২০টা ছবি, সব যাচাই করা। শুধু আফাজকে রিপোর্ট করছি; Boss-কে কিছু পাঠাইনি, কোনো ভিডিও বানাইনি, কোনো ছবি কোনো পর্বে ব্যবহার করিনি।\n\n## ফলাফল — ২০/২০ ছবি\n\n**ফোল্ডার:** [candidates-batch-2026-12-01](sandbox://workspace/daily-mistakes-content/remotion-project/public/pho...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "নতুন মডেল-ছবির ব্যাচ খুঁজে আনো — ভুল থেকে শেখা-র জন্য ২০টা নতুন ছবি (ব্যাচ ২০২৬-১২-০১)। শুধু সোর্সিং — কোনো ভিডিও বানাবে না, কোনো ছবি কোনো পর্বে ব্যবহার করবে না।\n\n**প্রথমে পড়বে:** `~/workspace/daily-mistakes-content/remotion-project/public...",
+      "raw_status": "completed",
+      "seen_at": 1796104434,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "04d8b711-ab34-4b4e-a2d5-85f2ecdc2f0d",
+      "chat_id": "825a2031-6cc8-4295-8d06-abfd78c1876a",
+      "completed_at": 1796104161,
+      "created_at": 1796103099,
+      "depth": 1,
+      "final_response_preview": "**Run 58 — COMPLETE. Report back (Aslam subagent)**\n\n## What I did\n\nFinished run 57's work after the collision, then kept going while the final Play47 log landed.\n\n- **Collision resolved:** confirmed both run-57 agents were done (via subagent.list — only this run + an unrelated N...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "52671517-da00-437b-b7fe-a876356c071d",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is run 58. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE...",
+      "raw_status": "completed",
+      "seen_at": 1796104225,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "120bbf6e-c58e-4b37-b6f3-0bac5ea0c980",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796103289,
+      "created_at": 1796102785,
+      "depth": 1,
+      "final_response_preview": "[This subagent was cancelled before it finished, so it has no result of its own. Treat this subtask as incomplete, not an empty or \"nothing found\" answer.]",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "নিপুণ, পর্ব #৫৫ বানাও — টপিক: পরীক্ষায় পেন না নেওয়া। গল্প: পরীক্ষার হলে বসে দেখি পেন আনতে ভুলে গেছি — পাশের জনকে ধার চাইতে হলো, সময় নষ্ট হলো, পরীক্ষা খারাপ হলো। টেকঅ্যাওয়ে: \"পরীক্ষার আগে পেন-পেন্সিল গুছিয়ে নিন — সময় বাঁচান।\"\n\nস্লট: ১০...",
+      "raw_status": "completed",
+      "seen_at": 1796103334,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "f71b62d9-7cbc-4009-ac35-eef92129c61b",
+      "chat_id": "825a2031-6cc8-4295-8d06-abfd78c1876a",
+      "completed_at": 1796103017,
+      "created_at": 1796102348,
+      "depth": 1,
+      "final_response_preview": "**Run 57 — STOPPED before any append. Report back (Aslam subagent f71b62d9)**\n\n## What I found and did\n\n- **CSV baseline verified:** 3,080 rows, 0 duplicates. Dec 29 batch 63/100 (37 needed), Dec 30 0/100 (100 needed).\n- **Run 56 leftovers:** the Apple wave produced 1 lead — \"Alm...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "52671517-da00-437b-b7fe-a876356c071d",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "raw_status": "completed",
+      "seen_at": 1796103116,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "45c9f04f-1a4b-4f62-8948-1b585dacb347",
+      "completed_at": 1796102745,
+      "created_at": 1796102322,
+      "depth": 1,
+      "final_response_preview": "**Run 57 — STOPPED before appending: a second run-57 agent is running the same pipeline concurrently. I halted to prevent duplicate CSV rows and duplicate Notion pages. No leads were appended anywhere by me.**\n\n## What happened\n\n**1. Run 56 was never actually dead.** Its Play47 f...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "8dee329d-020d-4fb7-b9e9-9682bcc57478",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "7497ab0d-5871-4334-8abc-dc381bd2cb99",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is run 57. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE...",
+      "raw_status": "completed",
+      "seen_at": 1796102814,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "6c75bdd5-4437-4990-9ea6-77636477b4cb",
+      "completed_at": 1796102589,
+      "created_at": 1796102243,
+      "depth": 1,
+      "final_response_preview": "আফাজকে রিপোর্ট — Apu-র idle-time রিকনসিল + রিচেক শেষ (১ ডিসেম্বর ২০২৬, ~১১:১৫–১১:৪৫ ঢাকা)\n\n**যা রিচেক করলাম:** আজকের ৫টি প্রপোজাল (৭১–৭৫, ১১ ডিসেম্বরের ব্যাচ) + README + দৈনিক রিপোর্ট খসড়া। প্রতিটি বিনিয়োগ-টেবিলের যোগফল ও পেব্যাক হাতে মিলিয়েছি, আগের ৭০টি প্রপোজালের সাথে পুনরাব...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "c555f664-35fc-42ae-8165-42d087d6febc",
+        "schedule_id": "co-agent-crosscheck-2h"
+      },
+      "parent_agent_id": "f2221b32-b573-446e-a1b6-237ddec2cb8e",
+      "prompt_preview": "You are Apu, the ICP research co-agent. This is an hourly cross-check restart (Afaz, 1 Dec 2026, 11:15 Dhaka).\n\nFirst read ~/workspace/icp/ICP-APU-STANDING-INSTRUCTIONS.md — your standing brief, including the idle-time rule: when the day's ...",
+      "raw_status": "completed",
+      "seen_at": 1796102655,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "bd1d8790-dc7b-4fe2-bcea-fb20ca5336e8",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:23efc739-5f5c-5244-a3be-2b5267d5a110",
+      "completed_at": 1796102255,
+      "completion_result": {
+        "context": "Hourly Fiverr seller inbox check completed at Tue 2026-12-01, 11:16–11:17 AM Asia/Dhaka (05:16–05:17 UTC), on https://www.fiverr.com/inbox. Read-only only: no message was sent and no order or delivery was started or accepted.\n\n1) Session: Still signed in as mdjubair604 (Md Jubair) — the profile button at the top right shows \"mdjubair604\". No login was performed and no vault password was used.\n\n2) Unread count: 0. Verified by clicking the \"Unread\" filter, which returned \"No unread conversations yet\", and there was no unread badge on the Messages icon.\n\n3) Conversations — exactly 1 in total:\n- Nadia Smith (nadia_79645) — last activity shown as \"18 hours\" ago, i.e. about 17:16 on 30 Nov 2026. Her profile panel shows: Offline, 6:17 AM (local time), on Fiverr since Nov 2026, from Colombia, and \"This client has no orders with you.\"\n\n4) New messages since the last verified check (2026-12-01 10:18 Dhaka): NO. The conversation count (1), the unread count (0) and the last-activity time (18 hours / ~17:16 on 30 Nov) are all unchanged from the last known state, so no new message arrived.\n\nImportant change in presentation to flag: in this check the Nadia Smith thread body displayed NO message history. It showed only \"For your safety, keep payments and communication on Fiverr.\", \"Nadia Smith is no longer available. This will not affect your response rate.\" and a disabled \"Messaging unavailable\" composer. The earlier last-message text (\"Hi, I checked your service and your work sample, which I like.\") did NOT display in the thread this time, even after a reload — consistent with the buyer's account now being unavailable. I therefore could not re-verify that preview text from the current page; the unchanged \"18 hours\" timestamp is the evidence that nothing new arrived.\n\n5) Order notifications: none. The Notifications panel showed 1 notification only: \"Thanks for filling out Form W-9. You completed the check and you are now compliant.\" — 17 hours ago (about 18:16 on 30 Nov, before the 10:18 check), which is a tax-compliance notice, not an order. No new orders.",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Hourly Fiverr seller inbox check completed at Tue 2026-12-01, 11:16–11:17 AM Asia/Dhaka (05:16–05:17 UTC), on https://www.fiverr.com/inbox. Read-only only: no message was sent and no order or delivery was started or accepted.\n\n1) Session: Still signed in as mdjubair604 (Md Jubair) — the profile button at the top right shows \"mdjubair604\". No login was performed and no vault password was used.\n\n2) Unread count: 0. Verified by clicking the \"Unread\" filter, which returned \"No unread conversations yet\", and there was no unread badge on the Messages icon.\n\n3) Conversations — exactly 1 in total:\n- Nadia Smith (nadia_79645) — last activity shown as \"18 hours\" ago, i.e. about 17:16 on 30 Nov 2026. Her profile panel shows: Offline, 6:17 AM (local time), on Fiverr since Nov 2026, from Colombia, and \"This client has no orders with you.\"\n\n4) New messages since the last verified check (2026-12-01 10:18 Dhaka): NO. The conversation count (1), the unread count (0) and the last-activity time (18 hours / ~17:16 on 30 Nov) are all unchanged from the last known state, so no new message arrived.\n\nImportant change in presentation to flag: in this check the Nadia Smith thread body displayed NO message history. It showed only \"For your safety, keep payments and communication on Fiverr.\", \"Nadia Smith is no longer available. This will not affect your response rate.\" and a disabled \"Messaging unavailable\" composer. The earlier last-message text (\"Hi, I checked your service and your work sample, which I like.\") did NOT display in the thread this time, even after a reload — consistent with the buyer's account now being unavailable. I therefore could not re-verify that preview text from the current page; the unchanged \"18 hours\" timestamp is the evidence that nothing new arrived.\n\n5) Order notifications: none. The Notifications panel showed 1 notification only: \"Thanks for filling out Form W-9. You completed the check and you are now compliant.\" — 17 hours ago (about 18:16 on 30 Nov, before the 10:18 check), which is a tax-compliance notice, not an order. No new orders."
+        },
+        "run_started_at_ms": 1796102167864,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1796102167,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "c7a14472-9a3d-452d-822e-2b5f87e4a07e",
+        "schedule_id": "mafar-agents-hourly-check"
+      },
+      "parent_agent_id": "3fe34174-dbe1-41f7-8222-c8288f22a25a",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nHourly Fiverr seller inbox check (Mafars). Open the Fiverr seller inbox in the cloud browser (Environment 1), which should already be signed in as mdjubair604 (Md Jubair, mjubai...",
+      "raw_status": "completed",
+      "seen_at": 1796102320,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "c72aee94-e689-4bf5-be8d-4d2d44cbcb5a",
+      "completed_at": 1796102278,
+      "created_at": 1796101362,
+      "depth": 1,
+      "final_response_preview": "## Run 56 — INTERRUPTED by cron execution timeout (final progress report)\n\n**Run 56 did NOT complete.** The parent scheduled task hit its execution timeout at ~05:15 UTC. No leads were appended anywhere. No mail was sent. Stopping now as instructed; no new work started.\n\n### Last...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "ca8421cd-035f-499d-8502-3a3f5d3199f4",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "b9d56c0f-11c3-437f-983b-4cc4d834bd89",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is run 56. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE...",
+      "raw_status": "completed",
+      "seen_at": 1796102278,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "f68b9620-5d0c-4904-b696-15cc95635b60",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796102464,
+      "created_at": 1796100915,
+      "depth": 1,
+      "final_response_preview": "আফাজ, পর্ব #৫৪ তৈরি সম্পূর্ণ — v1 FINAL, সেলফ-চেক পাস। কিছু পাবলিশ করিনি, পোস্টিং ক্রন বানাইনি।\n\n## ফাইল\n\n- **ভিডিও:** [2026-12-10-54-white-coloured-wash-v1.mp4](sandbox://workspace/daily-mistakes-content/videos/2026-12-10-54-white-coloured-wash-v1.mp4) — **md5 `c8a28f1f760c3a92b...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "নিপুণ, পর্ব #৫৪ বানাও — টপিক: সাদা আর রঙিন কাপড় একসাথে ধোয়া। গল্প: ওয়াশিং মেশিনে সাদা শার্টের সাথে রঙিন কাপড় একসাথে ধুয়ে দিলাম — রং উঠে সাদা শার্টটা নষ্ট হয়ে গেল, আর পরা গেল না। টেকঅ্যাওয়ে: \"সাদা আর রঙিন কাপড় আলাদা ধোন — রং উঠে যাবে...",
+      "raw_status": "completed",
+      "seen_at": 1796102829,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "e54833e1-5efe-4e77-a4c5-6efe81b2d6d7",
+      "chat_id": "aee7d204-c59c-4edc-bf09-1e3ca185df85",
+      "completed_at": 1796100967,
+      "created_at": 1796100774,
+      "depth": 1,
+      "final_response_preview": "জাকারিয়ার কাজ শেষ — মায়াঙ্ক ইঞ্জিন v1 FINAL-এর ৮টি খোলা সংজ্ঞা চূড়ান্ত হয়েছে।\n\n## ডেলিভারেবল\n\n**ফাইল:** [MAYANK-ENGINE.md](sandbox://workspace/trading/mayank/MAYANK-ENGINE.md) — ২৮৭ লাইন থেকে **৪১১ লাইন** (+১২৪ লাইন)। নতুন সেকশন **\"পরিশিষ্ট A — চূড়ান্ত সংজ্ঞা (ব্যাকটেস্ট-প্র...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "e7dffa41-cb97-4e02-bb6e-bd6f1427c48d",
+      "prompt_preview": "জাকারিয়ার কাজ — মায়াঙ্ক ইঞ্জিন v1 FINAL-এর খোলা সংজ্ঞাগুলো চূড়ান্ত করা (Boss-এর \"কাজ চালিয়ে যাও\" নির্দেশ, ১ ডিসে ১০:৫২)। ফোল্ডার ~/workspace/trading/mayank/, সব বাংলায়।\n\nভিত্তি (পড়ে নাও):\n- MAYANK-ENGINE.md (v1 FINAL, Afaz QA-পাস) — ব...",
+      "raw_status": "completed",
+      "seen_at": 1796101002,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "d7dfd0e2-52b1-4f32-aca7-751b0b9b413b",
+      "completed_at": 1796101339,
+      "created_at": 1796099867,
+      "depth": 1,
+      "final_response_preview": "**Run 55 complete — 15 new verified leads, all to the Dec 29 batch.**\n\n## Counts\n- **New leads found:** 15 verified (0 Tier S, 0 Tier A, 15 Tier B) — 14 from Google Play app listings + 1 from ImportInfo domain fetch (Matisse Footwear).\n- **CSV:** 3,065 → **3,080 rows**, 0 duplica...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "ca8421cd-035f-499d-8502-3a3f5d3199f4",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "b9d56c0f-11c3-437f-983b-4cc4d834bd89",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is run 55. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE...",
+      "raw_status": "completed",
+      "seen_at": 1796101387,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "92705269-a8a0-4f1f-9933-1db623c7e1e5",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:6d20671e-7fcd-5ac0-8a18-353f5e1dbaf3",
+      "chat_id": "1d5894c0-8645-4d39-b7ed-b60da49c095f",
+      "completed_at": 1796099895,
+      "completion_result": {
+        "browser": "cloud",
+        "context": "P6 is published and verified. I was already signed in to Fiverr as Md Jubair (mdjubair604) — no sign-in or password was needed.\n\nCreated portfolio project \"Thread & Hue – Monthly Sales Report\" (https://www.fiverr.com/users/mdjubair604/portfolio/NmIwZTRlYzkwZjUzMmU2MjViZWNlNTZj) with the exact name and description given, Industry: Fashion & Apparel, duration: 1–7 days, cost: $20 (Fiverr displays this as price range \"Up to $50\"), date: October 2026, and the attached file gig-05-sample-proof.png uploaded. Category: Fiverr offers no exact \"Data Analysis\" option — searching that term returned no options — so I selected the closest available, \"Data Analytics\". No gig was linked to the project. No Fiverr rejection or error message appeared at any step; publishing succeeded. One transient note: on the link-to-catalog step the preview pane said \"No preview available. Try to refresh\", but the uploaded file was confirmed attached in step 1 and its image renders correctly on the portfolio card and project page (showing \"$1,692 total revenue · 30 orders\").\n\nReordering: I used Reorganize and moved P6 to position 2, right after P1. Fiverr confirmed with the toast \"Portfolio projects successfully reordered\". Final portfolio order (verified on the portfolio page and the public profile): 1. Sweet Crumb Bakery – Prompt Library, 2. Thread & Hue – Monthly Sales Report, 3. Bright Smile Dental – AI Workflow Plan, 4. Lather & Leaf – Keyword Research Pack, 5. Glow Botanica – Product Descriptions, 6. Supplier Contact List – Data Cleanup. The public profile (https://www.fiverr.com/mdjubair604?public_mode=true) shows all 6 projects, with P6 as \"2 of 6\" and its October 2026 date, description, industry and category confirmed on its detail view.\n\nProfile strength after upload: 8/12 — unchanged from before the upload (8/12 at the start). The About text, gigs and the other 5 portfolio projects were not touched.",
+        "declared_sites": [
+          "fiverr.com"
+        ],
+        "environment": "Environment 1, the cloud browser environment this run used",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "P6 is published and verified. I was already signed in to Fiverr as Md Jubair (mdjubair604) — no sign-in or password was needed.\n\nCreated portfolio project \"Thread & Hue – Monthly Sales Report\" (https://www.fiverr.com/users/mdjubair604/portfolio/NmIwZTRlYzkwZjUzMmU2MjViZWNlNTZj) with the exact name and description given, Industry: Fashion & Apparel, duration: 1–7 days, cost: $20 (Fiverr displays this as price range \"Up to $50\"), date: October 2026, and the attached file gig-05-sample-proof.png uploaded. Category: Fiverr offers no exact \"Data Analysis\" option — searching that term returned no options — so I selected the closest available, \"Data Analytics\". No gig was linked to the project. No Fiverr rejection or error message appeared at any step; publishing succeeded. One transient note: on the link-to-catalog step the preview pane said \"No preview available. Try to refresh\", but the uploaded file was confirmed attached in step 1 and its image renders correctly on the portfolio card and project page (showing \"$1,692 total revenue · 30 orders\").\n\nReordering: I used Reorganize and moved P6 to position 2, right after P1. Fiverr confirmed with the toast \"Portfolio projects successfully reordered\". Final portfolio order (verified on the portfolio page and the public profile): 1. Sweet Crumb Bakery – Prompt Library, 2. Thread & Hue – Monthly Sales Report, 3. Bright Smile Dental – AI Workflow Plan, 4. Lather & Leaf – Keyword Research Pack, 5. Glow Botanica – Product Descriptions, 6. Supplier Contact List – Data Cleanup. The public profile (https://www.fiverr.com/mdjubair604?public_mode=true) shows all 6 projects, with P6 as \"2 of 6\" and its October 2026 date, description, industry and category confirmed on its detail view.\n\nProfile strength after upload: 8/12 — unchanged from before the upload (8/12 at the start). The About text, gigs and the other 5 portfolio projects were not touched."
+        },
+        "run_started_at_ms": 1796099646543,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1796099646,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "76414a8c-27b8-4cfb-ab6e-fce013445b50",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nCreate ONE portfolio project for Fiverr seller mdjubair604 — you are already signed in to Fiverr in this browser as Md Jubair (mdjubair604). Do NOT sign in again, do NOT enter a...",
+      "raw_status": "completed",
+      "seen_at": 1796099923,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "c11da658-25dd-4f43-98a5-0b55e11330b1",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796100723,
+      "created_at": 1796099331,
+      "depth": 1,
+      "final_response_preview": "আফাজ, পর্ব #৫৩ v1 FINAL — সেলফ-চেক PASS। রিপোর্ট দিচ্ছি।\n\n## পর্ব #৫৩ — মশারি না টাঙিয়ে ঘুমানো — v1 FINAL\n\n**ফাইল:** `videos/2026-12-10-53-mosquito-net-not-hung-v1.mp4` — **md5 `99d966b61f234f26a433e55608fa8bea`, 6,085,726 বাইট, 954f / 31.81s, 1080×1920 30fps**\n**স্লট:** ১০ ডিসে...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "নিপুণ, পর্ব #৫৩ বানাও — টপিক: মশারি না টাঙিয়ে ঘুমানো। গল্প: রাতে ঘুমাতে গিয়ে মশারি টাঙাতে আলসেমি করলাম — সারারাত মশা কামড়ালো, একটুও ঘুম হলো না, সকালে শরীর চুলকাচ্ছে আর ডেঙ্গুর ভয় ঢুকলো। টেকঅ্যাওয়ে: \"ঘুমানোর আগে মশারি টাঙান — মশা থেকে ব...",
+      "raw_status": "completed",
+      "seen_at": 1796100944,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "fe60d752-51a4-424c-957f-e2346cc4540a",
+      "completed_at": 1796099095,
+      "created_at": 1796098943,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — তিনটাই করা হয়েছে।\n\n**১. DXY কম্পাস MARKET-MAP-এ যোগ হয়েছে** — [MARKET-MAP.md](sandbox:/workspace/trading/agents/btc/MARKET-MAP.md) (Day 2 অংশে নতুন \"DXY কম্পাস — ১ ডিসে ০৮:০০ ঢাকা\" উপ-অংশ + চালক ৬-এর সারি আপডেট; Day 2 ও Day 3-এর \"যাচাই বাকি\" লাইনেও কম্পাস-যোগের টিক দে...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "8dd1ca4b-70e4-4d6b-be05-656292248499",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "7fb176b2-ff4b-4227-865a-b39e90d50857",
+      "prompt_preview": "তুমি বিট — সুপার-ট্রেডার টিমের Bitcoin (BTC/USD) স্পেশালিস্ট। হেড: মুনিম, QA: Afaz।\n\nপ্রথমে পড়ো: ~/workspace/trading/agents/btc/NEXT-QUEUE.md (তোমার কিউ — ০৯:১৫ চেকের বাকি কাজ), ~/workspace/trading/agents/btc/MARKET-MAP.md, ~/workspace/tra...",
+      "raw_status": "completed",
+      "seen_at": 1796099135,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    }
+  ],
+  "scope": "direct"
+}
