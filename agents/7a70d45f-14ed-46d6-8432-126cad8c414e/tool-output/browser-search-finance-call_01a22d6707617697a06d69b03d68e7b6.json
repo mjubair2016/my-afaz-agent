@@ -1,0 +1,269 @@
+{
+  "results": [
+    {
+      "citation_hash_id": "f722",
+      "excerpt": "Last Updated: Just now\nLast Crawl: Just now\nBTC · Bitcoin\nExchange: Binance | Trading pair: BTC/USDT\nType: crypto\n\nCurrent price and status:\nTrading schedule: 24/7\nLatest available price as of 2026-11-30 16:58:20 UTC: 58986.21 USDT\nQuote snapshot as of 2026-11-30 16:58:20 UTC:\nOpen: 60096.16 USDT | High: 61000 USDT | Low: 58463.1 USDT | Previous close: 60096.16 USDT | Reported change: -1109.95 USDT | Reported change (%): -1.847%\n\nRequested period: 2026-11-01 to 2026-11-30 (inclusive) (UTC)\nShown dates/periods: 2026-11-01 to 2026-11-29\nHistorical prices (USDT): 15 rows; daily middle sampled from 27 observations\nDate/period (UTC) | Open | High | Low | Close\n2026-11-01 | 77582.02 | 78422.23 | 77517.2 | 78354\n2026-11-02 | 78354.01 | 78878.01 | 76705 | 76816\n2026-11-04 | 77453.85 | 81196.01 | 75736.38 | 80504.01\n2026-11-06 | 76088.01 | 76416.24 | 74888 | 75844\n2026-11-08 | 75867.58 | 76200 | 73510 | 74851.44\n2026-11-10 | 75368.41 | 75442.01 | 72727.27 | 73796.06\n2026-11-12 | 74015.2 | 74217.49 | 71113.06 | 71460\n2026-11-15 | 64150.01 | 66132.01 | 62006 | 65351.05\n2026-11-17 | 64882.88 | 65447 | 63336 | 64947.35\n2026-11-19 | 63068.21 | 64080.8 | 61428.26 | 61986.73\n2026-11-21 | 58951.51 | 60996 | 55130 | 60215.77\n2026-11-23 | 61271.09 | 64603.12 | 60386 | 61270.93\n2026-11-25 | 59832 | 60568.01 | 57300.38 | 60458.01\n2026-11-28 | 59923.1 | 60266.01 | 58934.56 | 59373.34\nEnd fallback: 2026-11-29 | 59373.34 | 61000 | 58237 | 60013.02\n\nRecent daily prices (USDT):\nDate (UTC) | Open | High | Low | Close\n2026-11-27 | 60577.18 | 62248.91 | 58792.37 | 59923.1\n\nGeneral information (latest stored; not as of requested period):\nMarket cap: 1.20T USD\nPrice returns | 5 sessions: -1.79% | 1 month: -23.46% | 6 months: -19.4% | Year to date: -33.16% | 1 year: -31.18%\nCirculating supply: 20117925 | Total supply: 20117925 | Maximum supply: 21000000\nConsensus: proof of work",
+      "sources": [
+        "MASE"
+      ],
+      "structured_entity": {
+        "candles": {
+          "daily": [],
+          "monthly": [
+            {
+              "close": 59430,
+              "high": 81196.01,
+              "low": 55130,
+              "open": 77582.02,
+              "timestamp": 1793491200,
+              "volume": 610226.75
+            }
+          ],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": null,
+            "52WeekHighDate": null,
+            "52WeekLow": null,
+            "52WeekLowDate": null,
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": -1109.95,
+            "countryCode": "US",
+            "cryptoProfile": {
+              "circulatingSupply": 20117925,
+              "maxSupply": 21000000,
+              "proofType": "PoW",
+              "totalSupply": 20117925
+            },
+            "currency": "USD",
+            "currentPrice": 58986.21,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "binance",
+            "finnhub_industry": null,
+            "fiveDayReturn": -1.79,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "BINANCE": "BTCUSDT",
+              "finnhubSymbol": "BINANCE:BTCUSDT"
+            },
+            "highPrice": 61000,
+            "ipoDate": null,
+            "key": "BINANCE:BTCUSDT",
+            "lastUpdatedAt": 1796057900,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": 58463.1,
+            "marketCap": 1199822995456,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": -23.46,
+            "oneYearReturn": -31.18,
+            "openPrice": 60096.16,
+            "percentChange": -1.847,
+            "previousClosedPrice": 60096.16,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": -19.4,
+            "symbol": "BTC",
+            "tenYearReturn": null,
+            "tickertype": "crypto",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": -33.16
+          },
+          "domain": "ticker",
+          "kgid": 6052635449212954051,
+          "name": "Bitcoin"
+        },
+        "vertical": "finance"
+      },
+      "title": "Bitcoin (BTC): Financial Market Data",
+      "url": "https://finnhub.io/?q=%22BTC%22",
+      "vertical_data": {
+        "candles": {
+          "daily": [],
+          "monthly": [
+            {
+              "close": 59430,
+              "high": 81196.01,
+              "low": 55130,
+              "open": 77582.02,
+              "timestamp": 1793491200,
+              "volume": 610226.75
+            }
+          ],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": null,
+            "52WeekHighDate": null,
+            "52WeekLow": null,
+            "52WeekLowDate": null,
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": -1109.95,
+            "countryCode": "US",
+            "cryptoProfile": {
+              "circulatingSupply": 20117925,
+              "maxSupply": 21000000,
+              "proofType": "PoW",
+              "totalSupply": 20117925
+            },
+            "currency": "USD",
+            "currentPrice": 58986.21,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "binance",
+            "finnhub_industry": null,
+            "fiveDayReturn": -1.79,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "BINANCE": "BTCUSDT",
+              "finnhubSymbol": "BINANCE:BTCUSDT"
+            },
+            "highPrice": 61000,
+            "ipoDate": null,
+            "key": "BINANCE:BTCUSDT",
+            "lastUpdatedAt": 1796057900,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": 58463.1,
+            "marketCap": 1199822995456,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": -23.46,
+            "oneYearReturn": -31.18,
+            "openPrice": 60096.16,
+            "percentChange": -1.847,
+            "previousClosedPrice": 60096.16,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": -19.4,
+            "symbol": "BTC",
+            "tenYearReturn": null,
+            "tickertype": "crypto",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": -33.16
+          },
+          "domain": "ticker",
+          "kgid": 6052635449212954051,
+          "name": "Bitcoin"
+        },
+        "vertical": "finance"
+      }
+    },
+    {
+      "citation_hash_id": "4f8f",
+      "excerpt": "Last Updated: 17 hours ago\nLast Crawl: less than 1 hour ago\nBitcoin Price Trades Near $59,000 As November Closes With Worst Monthly Loss Since 2022\nThe bitcoin price traded near $59,000 on Monday, down about 1.5% on the day and roughly 23% for November, putting the month on course to be the worst since June 2022, when the collapse of Celsius and Three Arrows Capital dragged the price below $20,000.\nBitcoin price opened the month near $78,500. The decline since then has erased more than $350 billion in market value and taken the price about 53% below its October 2025 record of $126,080, according to *Bloomberg.* The token rose as much as 1.9% in early Asian trading to about $60,500 before giving back the gain as Wall Street futures pointed higher.\nThe asset has closed lower for eight straight weeks, the second-longest streak on record. It has been boxed between $57,500 and $62,000 since Tuesday, and it sits below where it stood a week ago when Nvidia reinstated Jensen Huang and stocks began a rebound that the bitcoin price did not join.\n## How November unfolded\nThe month began with a dip below $76,000 on election night as Democrats swept Congress, then a rebound to $78,000 that held for a week.\n...\nBitcoin price fell below $72,000 that day, its lowest since August, as Nvidia shares dropped 13% at the open.\nThe slide steepened the following week. The price lost $64,000 on Nov. 17 as Strategy shares fell below $100, then $62,000 on Nov. 19, and touched about $55,100 over the weekend of Nov. 21-22, a two-year low.\n...\nNov. 25 brought the month’s sharpest session.\n...\nBitcoin price fell below $57,500. It recovered to about $61,300 in Friday’s shortened session as tech futures rallied, then slipped back under $60,000 over the weekend.\n...\nAt the time of writing, the bitcoin price is near $59,300.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Price Trades Near $59,000 As November Closes With Worst Monthly Loss Since 2022",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes"
+    },
+    {
+      "citation_hash_id": "e34e",
+      "excerpt": "Last Updated: 17 hours ago\nLast Crawl: 1 hour ago\nBitcoin near $59K as November ends with worst month since 2022 — VISION\nBitcoin traded near $59,000 as November closed, with Bitcoin Magazine and TradingView reporting the worst monthly loss since 2022. Investorideas attributes the drop partly to a record $5.78B in monthly ETF outflows.\nThis retelling is written automatically from the last day's publications. Check it against the sources below.\nOpen market\n## Sources\n- Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022     Bitcoin Magazine30 Nov 2026, 14:49\n- Bitcoin is on pace for the worst trading month since June 2022     TradingView30 Nov 2026, 14:13\n- Bitcoin Diverges From US Equity Rally Amid Record $5.78B Monthly ETF Outflows Ahead of December Fed Decision     Investorideas.com30 Nov 2026, 14:44\n...\nCoinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022     Decrypt30 Nov 2026, 12:42\n- Bitcoin’s Weak November Leaves December Exposed     Bitfinex30 Nov 2026, 12:50\n...\nBitcoin News | Bitcoin Holds Near $59,000 as Traders Eye $61,000–$62,000 Breakout Level     Binance30 Nov 2026, 13:26\n...\nBitcoin Loses $350 Billion in Crypto’s Worst Month Since 2022     PYMNTS.com30 Nov 2026, 13:39\n...\nBitcoin Falls 23% in November as $16B Open Interest Vanishes – Can a Short Squeeze Push BTC Price to $65,000 in December?\n...\nStrategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI     Bitcoin Magazine30 Nov 2026, 14:04\n...\nBitcoin Briefly Falls Below $59,000; Kimchi Premium at 1.85%     bloomingbit30 Nov 2026, 14:11\n...\nStrive (ASST) Adds 48 Bitcoin For $3 Million As Holdings Reach 43,452 BTC     Bitcoin Magazine30 Nov 2026, 14:23",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin near $59K as November ends with worst month since 2022",
+      "url": "https://vision-market.com/en/news/what-price-will-bitcoin-hit-in-2026-1f2f2214-f36c-4920-9f71-f9987b215647"
+    },
+    {
+      "citation_hash_id": "1271",
+      "excerpt": "Last Updated: 17 hours ago\nLast Crawl: 2 hours ago\nBitcoin Closes November Down 23% in Worst Monthly Performance Since June 2022 | Market Flux\n...\nBitcoin is on track for its worst November since 2018 and its deepest monthly decline since June 2022, shedding more than $350 billion in market value as the month closes. The cryptocurrency fell roughly 23% in November, completing eight consecutive losing weeks, a streak that matches the length of the 2022 bear market run. Prices hovered near $59,000-$60,000 on November 30, with the Crypto Fear and Greed Index sitting at 19, firmly in extreme-fear territory.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Closes November Down 23% in Worst Monthly Performance Since June 2022",
+      "url": "https://news.marketflux.io/news/bitcoin-reclaims-60-000-after-22-monthly-slide-as-etf-outflows-hit-908ca75d72ad7d52efaebfc799ef125a.html"
+    },
+    {
+      "citation_hash_id": "afa9",
+      "doc_id": "122097470853569012",
+      "excerpt": "Last Updated: 1 day ago\nSummary: This video is an informational graphic report titled 'BITCOIN • NOVEMBER ROUT' from 'THE HUMAN QUESTION,' confirming Bitcoin had its worst month in four years in November 2026. It details that Bitcoin opened at $77,521, peaked at $80,669 on Nov 4, hit a low of $55,711 on Nov 21, and closed Saturday at $59,227, down 1.2% on the day and -23.5% for the month — the worst since June 2022. The driver cited is a record exit of -$5.39 billion from spot Bitcoin ETFs through Nov 25, including -$389M on Friday marking eight straight days of outflows, while stocks rose. The price is noted as 53% below its October 6, 2025 record of $126,080. The video contrasts this with Wall Street having its best week since April, calling it 'opposite weather.' It highlights what to watch next: Monday's monthly close and whether the $58,500 June low holds, stating the floor is unknown. It ends with a viewer poll asking if the floor is in or if one more leg down is coming. Data of event in content: 2026-11-29, Details: Video summarizes completed November 2026 price action after month-end.\n\nPosted 2026-11-29",
+      "sources": [
+        "META_1P_POSTS"
+      ],
+      "title": "Facebook post by Thehumanquestion",
+      "url": "https://www.facebook.com/reel/1170666878997009/"
+    },
+    {
+      "citation_hash_id": "ded5",
+      "excerpt": "Last Updated: 17 hours ago\nLast Crawl: less than 1 hour ago\nBitcoin trades near $59,000 as November heads toward its steepest monthly decline since 2022\nBitcoin fell about 23% in November, putting the month on track for its worst performance since June 2022, with the price hovering around $59,000 on Monday.\nSource: Bitcoin Magazine 1 hour ago 1 view\n...\nBitcoin's 50-day moving average is closing in on a cross below its 200-day, and the put/call ratio has reached its highest level since at least 2022 as traders buy downside insurance.\n        Source: Crypto Briefing Nov 30, 2026\n...\nBitcoin ETFs logged their largest monthly net outflows on record in November, while markets price a near-certain 25-basis-point Fed rate hike ahead of the next FOMC meeting.\n...\nBitcoin trades near $59,000 as November heads toward its steepest monthly decline since 20...\nBitcoin fell about 23% in November, putting the month on track for its worst performance since June 2022, with the price hovering around $59,000 on Monday.\n        Source: Bitcoin Magazine Nov 30, 2026",
+      "sources": [
+        "MASE"
+      ],
+      "title": "MAXBIT.CC | Crypto news, market context and blockchain insight.",
+      "url": "https://maxbit.cc/?p=124471"
+    },
+    {
+      "citation_hash_id": "c7f6",
+      "excerpt": "Last Updated: 17 hours ago\nLast Crawl: 1 hour ago\nBitcoin Falls 23% in November, Worst Month in Four Years\nBitcoin heads into November's final day down 23%, its biggest monthly drop in four years. RSI is oversold at 27.9, $59,450 is the level to hold, and payrolls plus a Dec. 9 Fed decision loom.\n...\nBitcoin is down 23% for November heading into the month's final trading day, wiping out more than $350 billion in market value, according to Bloomberg. The largest cryptocurrency slipped below $60,000 in early European trading on Monday, a level it has hovered around for the past week.\nThe weekly close made it official. BTC finished Sunday at about $59,925 on Bitstamp, per TradingView, its first weekly close under $60,000 since June. Year to date, BTC/USD is down 31.9%.\nBitcoin, 30 days to November 30, 2026. Source: CoinGecko via blockchainacademics.com\n...\nBloomberg calls it the biggest monthly decline in four years and the worst month since 2022. CoinGlass data puts it as the worst November since 2018.\n...\nRekt Capital was blunt about the tape in an X post on Saturday, and flagged $59,450 as the level to hold to avoid further seller capitulation.\n...\nBTC closed the week below $60,000, $59,450 is the line Rekt Capital is watching, and any run at van de Poppe's range has to reclaim $60,000 first.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Falls 23% in November, Worst Month in Four Years",
+      "url": "https://blockchainacademics.com/news/bitcoin-falls-23percent-in-november-worst-month-in-four-years"
+    },
+    {
+      "citation_hash_id": "20a6",
+      "excerpt": "Last Updated: 17 hours ago\nLast Crawl: 2 hours ago\nBitcoin Finished the Same Week Under $60,000.\nBitcoin traded near $59,947 early on Monday 30 November.\nNovember took about 23.5% off the price.\n...\nCrypto closed its worst month of the year.\n...\nMy short answer is that November was a crypto event, not a market event.\nThe selling was concentrated in crypto, driven by fear and forced selling, while stocks rallied on earnings that were much stronger than anyone forecast.\n...\nNovember was a crypto event, not a market event. The selling was concentrated, and the buying went somewhere else.**\n### November by the numbers\nNovember was brutal in a way that shows up in every number I checked this morning.\nBitcoin opened the month at $77,520.89.\nIt traded at $59,309 late on Saturday 28 November.\nThat is a fall of 23.49% in four weeks.\n...\nEvery major coin lost more than a fifth of its value in a single month.\nThe damage was not spread evenly across the month either.\nBitcoin touched $80,668.65 on 4 November, its high for the month.\nIt bottomed at $55,711.45 on 21 November.\nThat is a peak-to-trough fall of 30.94% inside 17 days.\n...\nFriday 27 November compressed the whole month into one session.\nBitcoin traded as high as $62,249 during the day.\nThen it fell to $58,792 around the Wall Street open, while stocks and gold rose.\nIt closed the day at $59,923.\nThursday’s close above $60,000 lasted exactly one day.\n...\nBitcoin lost 23.5% in a month.\nOver one year, Bitcoin is down 31.60% and Ether is down 44.40%.\n...\nDescription:** November took 23% off Bitcoin while the S&P 500 gained 5.6% in a single week.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Stocks Had Their Best Week Since April. Bitcoin Finished the Same Week Under $60,000.",
+      "url": "https://marketunfiltered.beehiiv.com/p/stocks-had-their-best-week-since-april-bitcoin-finished-the-same-week-under-60-000"
+    },
+    {
+      "citation_hash_id": "f2f7",
+      "excerpt": "Last Updated: 17 hours ago\nLast Crawl: 4 hours ago\nBitcoin Price on Track to Close November Down 23% in Worst Loss Since 2018\nBitcoin (BTC) heads into November’s final trading day down 23% for the month as traders await US jobs data and Nvidia CEO Jensen Huang’s congressional appearances.\n...\nBitcoin closed the week at $59,925, its lowest weekly close since mid-June, as traders eyed the potential for a relief rally.\n...\n## BTC price heads for weakest November in eight years\nBitcoin recorded its first weekly close below $60,000 since June, ending Sunday at around $59,925 on Bitstamp, according to TradingView data.\n*BTC/USD one-hour chart. Source: Cointelegraph/TradingView*\nSell-side pressure remains dominant, and in his latest market commentary, crypto trader and analyst Rekt Capital identified $59,450 as a key level to hold to avoid further seller capitulation.\n...\n*BTC/USD one-week chart. Source: Rekt Capital on* *X.com*\n...\n*BTC/USD monthly returns. Source: CoinGlass*\nAhead of the monthly candle close, BTC/USD is down 23% month-to-date, its worst November performance since 2018, per data from CoinGlass. The pair is down 31.9% in 2026 so far.\n...\nDescription:** Bitcoin faces closing the monthly candle down 23% in the worst November performance since the 2018 bear market as AI faces another trial with Nvidia CEO Jensen Huang’s Congress testimony.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Price on Track to Close November Down 23% in Worst Loss Since 2018",
+      "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week"
+    }
+  ],
+  "search_engines": [
+    "MASE"
+  ],
+  "search_session_id": "90aa4f94ef1d47d9872822bedc28250e",
+  "tool": "web_search"
+}

@@ -1,0 +1,43 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && python3 - <<'"'"'EOF'"'"'
+import json
+REMOVE = {("myntra","india"), ("patrizia pepe","italy")}
+seen = set()
+for tag in "PQRSTUVWXYZ":
+    f = f"run30-batch{tag}.json"
+    try:
+        data = json.load(open(f))
+    except FileNotFoundError:
+        print(tag, "missing"); continue
+    out = []
+    for item in data:
+        if isinstance(item, list):
+            c, co, d = item[0], item[1], item[2]
+        else:
+            c, co, d = item["company"], item["country"], item["domain"]
+        key = (c.strip().lower(), co.strip().lower())
+        if key in REMOVE or key in seen:
+            continue
+        seen.add(key)
+        out.append({"company": c, "country": co, "domain": d})
+    json.dump(out, open(f, "w"), indent=0)
+    print(tag, "->", len(out), "candidates")
+print("total unique candidates:", len(seen))
+EOF
+cat > run30-chain2.sh <<'"'"'EOF'"'"'
+#!/bin/bash
+while pgrep -f "run30-fetch.py" >/dev/null; do sleep 15; done
+for t in W X Y Z; do
+  echo "=== starting batch $t $(date -u +%H:%M:%S) ===" >> run30-chain.log
+  python3 -u run30-fetch.py run30-batch$t.json > run30-batch$t.log 2>&1
+  echo "=== batch $t done $(date -u +%H:%M:%S) ===" >> run30-chain.log
+done
+echo "ALL DONE $(date -u +%H:%M:%S)" >> run30-chain.log
+EOF
+chmod +x run30-chain2.sh && nohup ./run30-chain2.sh > /dev/null 2>&1 & echo "chain2 launched pid $!"; echo '"'"'=== chain1:'"'"'; cat run30-chain.log'
+
+'/bin/bash' './run30-chain2.sh'
+
+'sleep' '15'
+

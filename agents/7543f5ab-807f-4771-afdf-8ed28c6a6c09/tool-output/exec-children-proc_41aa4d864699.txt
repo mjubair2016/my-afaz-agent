@@ -1,0 +1,18 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && cat > run30-chain.sh <<'"'"'EOF'"'"'
+#!/bin/bash
+while kill -0 10787 2>/dev/null; do sleep 10; done
+for t in Q R S T U V; do
+  echo "=== starting batch $t $(date -u +%H:%M:%S) ===" >> run30-chain.log
+  python3 -u run30-fetch.py run30-batch$t.json > run30-batch$t.log 2>&1
+  echo "=== batch $t done $(date -u +%H:%M:%S) ===" >> run30-chain.log
+done
+echo "ALL DONE $(date -u +%H:%M:%S)" >> run30-chain.log
+EOF
+chmod +x run30-chain.sh && nohup ./run30-chain.sh > /dev/null 2>&1 & echo "chain launched pid $!"'
+
+'/bin/bash' './run30-chain.sh'
+
+'sleep' '10'
+

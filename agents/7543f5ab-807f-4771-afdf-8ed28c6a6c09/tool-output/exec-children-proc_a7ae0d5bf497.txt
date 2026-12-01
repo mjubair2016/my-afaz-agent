@@ -1,0 +1,8 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup bash run30-chain3.sh > run30-chain3.out 2>&1 & echo "chain3 pid $!" && ps aux | grep -E "run30-(fetch|chain)" | grep -v grep | awk '"'"'{print $2, $11, $12, $13}'"'"' && echo "--- S/T/U/V/W/X/Y/Z status ---" && for b in S T U V W X Y Z AA AB AC; do f="run30-batch${b}-leads.json"; if [ -f "$f" ]; then echo "$b: $(python3 -c "import json;print(len(json.load(open('"'"'$f'"'"'))))" 2>/dev/null) leads"; else echo "$b: not done"; fi; done'
+
+'bash' 'run30-chain3.sh'
+
+'sleep' '30'
+
