@@ -1,0 +1,51 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && cat > /tmp/run44-fetch-missing.sh <<'"'"'EOF'"'"'
+#!/bin/bash
+cd /home/hatch/workspace/radiant-sourcing
+for b in CJ CK CL CM CN CO CP CQ CR DE DF DG DH DI DJ DS DT DU DV DW DX DY DZ EA EB EP EQ ER ES ET EU EV; do
+  echo "=== FETCH $b $(date +%H:%M:%S) ==="
+  python3 run44-fetch.py run44-batch$b.json 2>&1 | tail -5
+done
+echo "ALL FETCH DONE $(date +%H:%M:%S)"
+python3 -c "
+import json,glob
+tot=0
+for f in sorted(glob.glob('"'"'run44-batch*-leads.json'"'"')):
+    d=json.load(open(f)); tot+=len(d)
+print('"'"'TOTAL raw leads now:'"'"', tot)
+"
+EOF
+chmod +x /tmp/run44-fetch-missing.sh && nohup /tmp/run44-fetch-missing.sh > /tmp/run44-fetch-missing.log 2>&1 &
+echo started $!'
+
+'/bin/bash' '/tmp/run44-fetch-missing.sh'
+
+'python3' 'run44-fetch.py' 'run44-batchCJ.json'
+
+'tail' '-5'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://pama.com.mt'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://sms.fo'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://bigmarket.al'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://vero.com.mk'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://ecomarket.al'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://tinex.com.mk'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://interex-ks.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://ramstore.com.mk'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://voli.me'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://hdl.me'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://bingo.ba'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://vivafresh-ks.com/contact'
+

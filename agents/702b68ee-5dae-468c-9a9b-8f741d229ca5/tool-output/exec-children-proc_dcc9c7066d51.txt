@@ -1,0 +1,6 @@
+Child commands observed after the shell exited:
+
+'timeout' '600' '/home/hatch/workspace/tools/scrapling-venv/bin/python' 'fetch_emails.py' 'urls_ca_latam_asia.txt'
+
+'/home/hatch/workspace/tools/scrapling-venv/bin/python' 'fetch_emails.py' 'urls_ca_latam_asia.txt'
+
