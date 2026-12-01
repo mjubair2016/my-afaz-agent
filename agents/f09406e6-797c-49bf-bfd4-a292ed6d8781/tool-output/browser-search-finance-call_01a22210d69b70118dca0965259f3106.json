@@ -1,0 +1,287 @@
+{
+  "results": [
+    {
+      "citation_hash_id": "05f9",
+      "excerpt": "Last Updated: Just now\nLast Crawl: Just now\nUSD/BDT\nType: currency pair | Quote currency: BDT\nInstrument: Finnhub rates USD/BDT\n\nCurrent exchange rate:\nLatest exchange rate: 1 USD = 125.4 BDT (as of 2026-11-28 12:01:18 UTC)",
+      "sources": [
+        "MASE"
+      ],
+      "structured_entity": {
+        "candles": {
+          "daily": [],
+          "monthly": [],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": null,
+            "52WeekHighDate": null,
+            "52WeekLow": null,
+            "52WeekLowDate": null,
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": null,
+            "countryCode": "US",
+            "cryptoProfile": null,
+            "currency": "BDT",
+            "currentPrice": 125.4,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "finnhub",
+            "finnhub_industry": null,
+            "fiveDayReturn": null,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "FINNHUB_RATES": "USD_BDT",
+              "finnhubSymbol": "FINNHUB_RATES:USD_BDT"
+            },
+            "highPrice": null,
+            "ipoDate": null,
+            "key": "FINNHUB_RATES:USD_BDT",
+            "lastUpdatedAt": 1795867278,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": null,
+            "marketCap": null,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": null,
+            "oneYearReturn": null,
+            "openPrice": null,
+            "percentChange": null,
+            "previousClosedPrice": null,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": null,
+            "symbol": "USD/BDT",
+            "tenYearReturn": null,
+            "tickertype": "forex",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": null
+          },
+          "domain": "ticker",
+          "kgid": 1088315136854835082,
+          "name": "USD/BDT"
+        },
+        "vertical": "finance"
+      },
+      "title": "USD/BDT (USD/BDT): Financial Market Data",
+      "url": "https://finnhub.io/?q=%22USD%2FBDT%22",
+      "vertical_data": {
+        "candles": {
+          "daily": [],
+          "monthly": [],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": null,
+            "52WeekHighDate": null,
+            "52WeekLow": null,
+            "52WeekLowDate": null,
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": null,
+            "countryCode": "US",
+            "cryptoProfile": null,
+            "currency": "BDT",
+            "currentPrice": 125.4,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "finnhub",
+            "finnhub_industry": null,
+            "fiveDayReturn": null,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "FINNHUB_RATES": "USD_BDT",
+              "finnhubSymbol": "FINNHUB_RATES:USD_BDT"
+            },
+            "highPrice": null,
+            "ipoDate": null,
+            "key": "FINNHUB_RATES:USD_BDT",
+            "lastUpdatedAt": 1795867278,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": null,
+            "marketCap": null,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": null,
+            "oneYearReturn": null,
+            "openPrice": null,
+            "percentChange": null,
+            "previousClosedPrice": null,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": null,
+            "symbol": "USD/BDT",
+            "tenYearReturn": null,
+            "tickertype": "forex",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": null
+          },
+          "domain": "ticker",
+          "kgid": 1088315136854835082,
+          "name": "USD/BDT"
+        },
+        "vertical": "finance"
+      }
+    },
+    {
+      "citation_hash_id": "e095",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 2 hours ago\n1,100.00 USD = 137,864 BDT November 28, 2026 at 9:00 AM UTC\n1,100 US Dollars are worth Tk 137,864 today as of 9:00 AM UTC.\n...\n1 USD = 125.33 BDT 1 BDT = 0.007979 USD  \nLast update 2026-11-28 at 9:00 AM UTC\n...\n2026, January 2026, March 2026, May 2026, July 2026, September 2026, November\n...\nThis chart shows data from **2025-11-28** to **2026-11-27**. The average exchange rate over this period was **122.92** Bangladeshi Takas per US Dollar.\n...\nThe high point for the **USD/BDT** rate\nwas **125.38** Bangladeshi Takas per US Dollar on November 26, 2026.\n...\nIn the **past 30 days**, the USD to BDT exchange rate reached a high of 125.38 and a low of 124.06, with an average rate of 124.57.\n...\n1,100 US Dollars = 137,864 Bangladeshi Takas as of November 28, 2026 09:00 AM UTC.\n...\nIn the last 10 years, the highest rate from USD to BDT was on November 26, 2026 when each USD was worth Tk 125.38.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "1100 Dollars to Taka",
+      "url": "https://www.exchange-rates.org/converter/usd-bdt/1100"
+    },
+    {
+      "citation_hash_id": "69c4",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 2 days ago\n| 1 USD | 125.433 BDT |\n...\n| 1 BDT | 0.00797238 USD |\n...\n1 USD = 125.433 BDT\n26 Nov 2026, 00:24 UTC\n...\nRates obtained as of 11/25/2026\n...\n| Metric | Last 7 days | Last 30 days | Last 90 days |\n...\nA: As of 00:24 UTC, the mid-market USD to BDT rate is $1 = ৳125.43.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "26,000 USD to BDT - US Dollars to Bangladeshi Takas Exchange Rate",
+      "url": "https://www.xe.com/en-gb/currencyconverter/convert/?Amount=26000&From=USD&To=BDT"
+    },
+    {
+      "citation_hash_id": "5811",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 2 hours ago\nBangladesh Foreign Exchange Market Spot Reference Exchange Rate (RR) is a transaction-based weighted average rate\n that comprises of FX spot transactions (interbank and client level) of USD 100,000 or above in the Forex market of Bangladesh.  \n| Date | Operation till 11:00 AM | Operation till 05:00 PM |\n...\n| 26 November, 2026 | 124.3319 | 125.0304 |\n| 25 November, 2026 | 124.6763 | 125.0346 |\n| 24 November, 2026 | 124.8264 | 124.7845 |\n| 23 November, 2026 | 124.5903 | 124.6241 |\n| 22 November, 2026 | 124.8561 | 124.6104 |\n| 19 November, 2026 | 124.7007 | 124.6598 |\n| 18 November, 2026 | 124.9831 | 124.8171 |\n| 17 November, 2026 | 124.6824 | 124.7522 |\n| 16 November, 2026 | 124.9738 | 124.9506 |\n| 15 November, 2026 | 124.9900 | 124.7123 |\n| 12 November, 2026 | 124.7748 | 124.8614 |\n| 11 November, 2026 | 124.6021 | 124.6263 |\n...\n| 09 November, 2026 | 124.2640 | 124.6335 |\n| 08 November, 2026 | 124.0360 | 124.4008 |\n| 05 November, 2026 | 124.3322 | 124.6248 |\n| 04 November, 2026 | 124.3569 | 124.5008 |\n| 03 November, 2026 | 124.2587 | 124.4151 |\n| 02 November, 2026 | 123.8029 | 124.3106 |\n| 01 November, 2026 | 124.1732 | 124.1057 |\n**Source :** FRTMD, Bangladesh Bank",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bangladesh Bank",
+      "url": "https://www.bb.org.bd/en/index.php/econdata/rfrexrate"
+    },
+    {
+      "citation_hash_id": "be4e",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 2 days ago\n| 1 USD | 125.411 BDT |\n...\n| 1 BDT | 0.0079738 USD |\n...\n1 USD = 125.411 BDT\n25 Nov 2026, 21:10 UTC\n...\nRates obtained as of 11/25/2026\n...\n| Metric | Last 7 days | Last 30 days | Last 90 days |\n...\nA: As of 21:10 UTC, the mid-market USD to BDT rate is $1 = ৳125.41.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "1 USD to BDT - US Dollars to Bangladeshi Takas Exchange Rate",
+      "url": "https://www.xe.com/en-nz/currencyconverter/convert/?Amount=1&From=USD&To=BDT"
+    },
+    {
+      "citation_hash_id": "299f",
+      "excerpt": "Last Updated: 12 hours ago\nLast Crawl: 3 hours ago\n1,000 US dollars equal 124,990 Bangladeshi Taka at the reference rate dated November 28, 2026.\n...\nUSD / BDT, You send, United States Dollar, You get, Bangladeshi Taka, Exchange rate\n1,000 USD = 124,990 BDT\n↗ 0.00 BDT (0.00%) over 24 hours 1 BDT = 0.008001 USD\nUpdated: November 28, 2026, 08:10 UTC\n## USD / BDT chart\nHistorical data for USD / BDT is available since 1998\n...\n## United States Dollar to Bangladeshi Taka rate by central banks\nOfficial and reference rates of the banks that publish both currencies of the pair. The rate date is the day the bank set the rate for: banks publish on different days, so the dates may differ.\n| Bank | Country | Rate per 1 USD | Rate date |\n| --- | --- | --- | --- |\n| Bangladesh Bank | Bangladesh | 124.75 BDT | November 26, 2026 |\n| Saudi Central Bank | Saudi Arabia | 125.42 BDT | November 28, 2026 |\n| Banca d'Italia | Italy | 124.75 BDT | November 27, 2026 |\n...\nCurrent rate 124,990.00 BDT\n| Period | Change | Minimum | Average | Maximum |\n...\n| 24 hours | 0.00% | 124,990.00 | 124,990.00 | 124,990.00 |\n| 7 days | +0.33% | 124,560.00 | 124,756.25 | 124,990.00 |\n| 30 days | +0.82% | 123,920.00 | 124,539.68 | 124,990.00 |\n...\n## Exchange rate for 30 days\nUSD / BDT rate for every day of the last 30 days\n| Date | Weekday | 1,000 USD in BDT | Change, BDT | Change, % |\n| --- | --- | --- | --- | --- |\n| Nov 28, 2026Today | Saturday | 124,990.00 | 0.00 | 0.00% |\n| Nov 27, 2026 | Friday | 124,990.00 | +70.00 | +0.06% |\n| Nov 26, 2026 | Thursday | 124,920.00 | +120.00 | +0.10% |\n| Nov 25, 2026 | Wednesday | 124,800.00 | +180.00 | +0.14% |\n| Nov 24, 2026 | Tuesday | 124,620.00 | +60.00 | +0.05% |\n| Nov 23, 2026 | Monday | 124,560.00 | −30.00 | −0.02% |\n| Nov 22, 2026 | Sunday | 124,590.00 | +10.00 | +0.01% |\n| Nov 21, 2026 | Saturday | 124,580.00 | 0.00 | 0.00% |\n| Nov 20, 2026 | Friday | 124,580.00 | +20.00 | +0.02% |\n| Nov 19, 2026 | Thursday | 124,560.00 | −160.00 | −0.13% |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "1,000 USD to BDT",
+      "url": "https://exchangerate.guru/usd/bdt/1000/"
+    },
+    {
+      "citation_hash_id": "b09f",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 1 hour ago\nLatest · 27 Nov 2026\n৳125.32\nPrevious · 26 Nov 2026\n৳125.18\nMarket reference rate Daily · market reference rate\n## Latest reading\nBangladesh's USD/BDT exchange rate stood at ৳125.32 on 27 Nov 2026, up 0.14 BDT from ৳125.18 on 26 Nov 2026.\n...\nComputed automatically from the sourced series on this page — updates with each new release.\n## History\n2 Mar 2024 27 Nov 2026\nSource: Market reference rate\n...\n| Latest | ৳125.32 | 27 Nov 2026 |\n...\n| Previous | ৳125.18 | 26 Nov 2026 |\n...\nThe USD/BDT rate is the price of one US dollar in Bangladeshi taka. This page reports a daily market reference rate — the mid-market rate published once a day by ExchangeRate-API’s free public feed (open.er-api.com) — which tracks the level that anchors import costs, export earnings, and the taka value of remittances. It is not Bangladesh Bank’s own interbank print, and it is not the kerb-market (street) rate, which typically sits above it; this page never substitutes one for another.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "USD to BDT Exchange Rate — Bangladesh Taka, Live & History",
+      "url": "https://www.bdeconomist.com/data/usd-bdt-exchange-rate"
+    },
+    {
+      "citation_hash_id": "50d5",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 2 days ago\n| 1 USD | 125.41 BDT |\n...\n| 1 BDT | 0.00797384 USD |\n...\n1 USD = 125.41 BDT\nNov 25, 2026, 21:05 UTC\n...\nRates obtained as of 11/24/2026\n...\nA: As of 21:05 UTC, the mid-market USD to BDT rate is $1 = ৳125.41.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "1 USD to BDT - US Dollars to Bangladeshi Takas Exchange Rate",
+      "url": "https://www.xe.com/en-us/currencyconverter/convert/?Amount=1&From=USD&To=BDT"
+    },
+    {
+      "citation_hash_id": "60e4",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 1 hour ago\n1.0000 USD = 125.33 BDT November 27, 2026 at 9:00 AM UTC\n...\n1 US Dollar 125.33 Bangladeshi Takas  \n1 USD = 125.33 BDT 1 BDT = 0.007979 USD  \nLast update 2026-11-27 at 9:00 AM UTC\n...\nThis chart shows data from **2025-11-27** to **2026-11-26**. The average exchange rate over this period was **122.91** Bangladeshi Takas per US Dollar.\n...\nThe high point for the **USD/BDT** rate\nwas **125.38** Bangladeshi Takas per US Dollar on November 26, 2026.\n...\n1 US Dollar = 125.33 Bangladeshi Takas as of November 27, 2026 09:00 AM UTC.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "USD to BDT - US Dollar to Bangladeshi Taka Conversion",
+      "url": "https://www.exchange-rates.org/converter/usd-bdt"
+    },
+    {
+      "citation_hash_id": "c178",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 1 hour ago\n220,000,000,000 USD = 27,572,813,670,600 BDT November 28, 2026 at 10:00 AM UTC\n220,000,000,000 US Dollars are worth Tk 27,572,813,670,600 today as of 10:00 AM UTC.\n...\n1 USD = 125.33 BDT 1 BDT = 0.007979 USD  \nLast update 2026-11-28 at 10:00 AM UTC\n...\n2026, January 2026, March 2026, May 2026, July 2026, September 2026, November\n...\nThis chart shows data from **2025-11-28** to **2026-11-27**. The average exchange rate over this period was **122.92** Bangladeshi Takas per US Dollar.\n...\nThe high point for the **USD/BDT** rate\nwas **125.38** Bangladeshi Takas per US Dollar on November 26, 2026.\n...\nThe low point was **121.69** Bangladeshi Takas per US Dollar on December 1, 2025.\n...\nIn the **past 30 days**, the USD to BDT exchange rate reached a high of 125.38 and a low of 124.06, with an average rate of 124.57. The overall change in this period was +1.04%.<br>Over the **last 90 days**, the USD to BDT exchange rate peaked at 125.38 and dipped to a low of 122.63, averaging 123.65.\n...\n220,000,000,000 US Dollars = 27,572,813,670,600 Bangladeshi Takas as of November 28, 2026 10:00 AM UTC.\n...\nIn the last 10 years, the highest rate from USD to BDT was on November 26, 2026 when each USD was worth Tk 125.38.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "220 Billion Dollars in Taka",
+      "url": "https://www.exchange-rates.org/converter/usd-bdt/220000000000"
+    },
+    {
+      "citation_hash_id": "b7be",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 2 hours ago\n280.00 USD = 35,093 BDT November 28, 2026 at 9:00 AM UTC\n280 US Dollars are worth Tk 35,093 today as of 9:00 AM UTC.\n...\n1 USD = 125.33 BDT 1 BDT = 0.007979 USD  \nLast update 2026-11-28 at 9:00 AM UTC\n...\n2026, January 2026, March 2026, May 2026, July 2026, September 2026, November\n...\nThis chart shows data from **2025-11-28** to **2026-11-27**. The average exchange rate over this period was **122.92** Bangladeshi Takas per US Dollar.\n...\nThe high point for the **USD/BDT** rate\nwas **125.38** Bangladeshi Takas per US Dollar on November 26, 2026.\n...\nIn the **past 30 days**, the USD to BDT exchange rate reached a high of 125.38 and a low of 124.06, with an average rate of 124.57.\n...\n280 US Dollars = 35,093 Bangladeshi Takas as of November 28, 2026 09:00 AM UTC.\n...\nIn the last 10 years, the highest rate from USD to BDT was on November 26, 2026 when each USD was worth Tk 125.38.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "280 USD to BDT",
+      "url": "https://www.exchange-rates.org/converter/usd-bdt/280"
+    },
+    {
+      "citation_hash_id": "1fa3",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 2 days ago\n| 1 USD | 125.431 BDT |\n...\n| 1 BDT | 0.00797248 USD |\n...\n1 USD = 125.431 BDT\n26 Nov 2026, 01:42 UTC\n...\nRates obtained as of 11/25/2026\n...\n| Metric | Last 7 days | Last 30 days | Last 90 days |\n...\nA: As of 01:42 UTC, the mid-market USD to BDT rate is $1 = ৳125.43.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "1 USD to BDT - US Dollars to Bangladeshi Takas Exchange Rate",
+      "url": "https://www.XE.Com/en-au/currencyconverter/convert/?Amount=1&From=USD&To=BDT"
+    },
+    {
+      "citation_hash_id": "5e10",
+      "doc_id": "122198201204827746",
+      "excerpt": "Last Updated: 16 days ago\nSummary: The image is a dark-mode mobile screenshot of a currency conversion tool dated Nov 11, 5:08 PM UTC, sourced from Morningstar. It displays that 1 United States Dollar equals 126.11 Bangladeshi Taka. Below the headline rate is a 1-year chart (with 1D, 5D, 1M, 1Y, 5Y, Max options) showing the exchange rate hovering around 120-122 Taka per Dollar from early 2026 through October 2026, followed by a sharp upward spike in November 2026 reaching the displayed 126.11 level. The interface includes input fields confirming the conversion from 1 USD to 126.11 BDT. The overall tone is neutral and informational, presenting financial market data without any people, products, or editorial commentary. Data of event in content: 2026-11-11, Details: The post shares a real-time exchange rate dated Nov 11, 2026.\n\nPosted 2026-11-11 | 26 likes | 1 comments | Author has 44K followers",
+      "sources": [
+        "META_1P_POSTS"
+      ],
+      "title": "Facebook post by Political Thoughts",
+      "url": "https://www.facebook.com/polticalthoughts/posts/pfbid08WCRR3Kf4ju6Wq73JMHppbMntwAajeQ5f7X2BoXQHcL6iKUk1MHugRNp5FYvF1GGl"
+    },
+    {
+      "citation_hash_id": "e800",
+      "doc_id": "29169596066026415",
+      "excerpt": "Last Updated: 13 days ago\nSummary: The image is a news graphic published by Bonik Barta English on November 14, 2026. The headline states: 'Bangladesh Bank sells dollars to stabilise exchange rate despite strong remittances,' marked as a LONG READ. Below, a chart sourced from Bangladesh Bank illustrates the depreciation of the Bangladeshi taka against the US dollar over time. The exchange rate rises from BDT 85 per dollar on 1 January 2022 to BDT 103 in 2023, BDT 110 in 2024, BDT 118 in June 2024, BDT 120 in January 2025, BDT 122.31 in January 2026, and BDT 124.75 on 12 November 2026. An icon shows currency exchange between the dollar ($) and taka (৳) symbols, labeled 'Depreciation of the taka against the dollar.' To the right, stacks of US $100 bills are pictured against an orange-yellow gradient background. The overall tone is informational and economic, presenting data on currency trends without sensationalism. Data of event in content: 12 November 2026, Details: Post date November 14, 2026 follows the reported data point of November 12, 2026.\n\nPosted 2026-11-14 | 1 likes | Author has 5K followers",
+      "sources": [
+        "META_1P_POSTS"
+      ],
+      "title": "Facebook post by Palash Kajol",
+      "url": "https://www.facebook.com/palash.kajol/posts/pfbid026pTPWc8hwTNsrT65ryDf2jSfabYrYazw4a46VA8wx3pNkHxreQo41CQAAqBuTWVyl"
+    }
+  ],
+  "search_engines": [
+    "MASE"
+  ],
+  "search_session_id": "f4c3a68f678340789c0bb88e92bfa247",
+  "tool": "web_search"
+}
