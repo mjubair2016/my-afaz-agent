@@ -1,0 +1,256 @@
+# Memory file `memory/2026-11-29.md`
+
+```markdown
+- প্রথম প্রয়োগ: ভিডিও #৩ v3 Afaz নিজে approve করেছে (নিচে দেখো)।
+
+## ভুল থেকে শেখা চ্যাট — Nightly report + Insights panel নিয়ম (2026-11-29 ~20:01 Asia/Dhaka — STANDING RULE)
+- প্রতিদিন রাত **22:30**-এ Afaz এই চ্যাটে Boss-কে nightly update দেবে: আজ কী কাজ হয়েছে + Insights panel-এ আজকের পোস্টগুলোর views (per-post + total overall)।
+- Panel-এর data FB/YT/IG/TikTok থেকে, শুধু verified numbers; metric পাওয়া না গেলে "—"।
+
+## ভুল থেকে শেখা চ্যাট — ভিডিও #৩ Afaz self-approval ও পোস্ট-শিডিউল (2026-11-29 ~20:01–20:05 Asia/Dhaka)
+- ভিডিও #৩ (মেয়াদোত্তীর্ণ ওষুধ) **v3 Afaz নিজে APPROVE করেছে** — QA: 36.01s, 1080×1920, audio mean −21.0 dB, max −2.3 dB, clipping নেই।
+- পোস্ট-শিডিউল বসানো হয়েছে (cron add যাচাইকৃত): `bhul-post-video3-2026-11-30` — runonce **2026-11-30 19:30 Asia/Dhaka**, ক্রম Facebook → YouTube → Instagram → TikTok; v4 ready হলে swap-in হবে, না হলে v3-ই যাবে (পোস্ট আটকাবে না)।
+- **ধরা পড়া ভুল:** #৩ v3-এর end card-এ tease "পরের পর্ব: OTP" — কিন্তু OTP (#২) আগেই aired। Fix: tease বদলে **"পরের পর্ব: ঘুমের আগে ফোন"** (#৪) করে v4 বানাতে Nipun-কে dispatch করা হয়েছে (2026-11-29 ~20:14); v4 এখনো pending — শুধু end-card লাইন বদলাবে, বাকি সব হুবহু একই থাকবে।
+
+## ভুল থেকে শেখা চ্যাট — Insights Panel তৈরি ও যাচাই সম্পন্ন (2026-11-29 ~20:09–20:11 Asia/Dhaka)
+- Panel তৈরি হয়েছে: slug `bhul-theke-shekhaa-insights-panel` ("shekhaa" — দুটো a), বাংলায় UI, brand রং dark green #0E2A1D + gold #D8B45A। Build যাচাই পাস: desktop + mobile (390px) screenshot-এ সব সংখ্যা `latest.json`-এর সঙ্গে হুবহু মিলেছে, console error নেই, কোনো সংখ্যা বানানো হয়নি।
+- আজকের যাচাইকৃত সংখ্যা (2026-11-29 রাত 20:09): **Facebook 383 views** (#১: 257 views, 227 unique viewers, 1 share, 1 engagement; #২: 126 views, 115 unique viewers — lifetime, Pages insights); **TikTok 0** (যাচাইকৃত — কোনো ভিডিও পোস্ট হয়নি); **যাচাইকৃত মোট 383** (শুধু Facebook-এর যোগফল, আসল মোট বেশি হতে পারে)। FB page followers 0; 28-day page views 252 (post-level lifetime views থেকে আলাদা)।
+- পাওয়া যায়নি (কারণসহ): YouTube Short #১/#২-এর views — public page text-এ view সংখ্যা নেই (স্বয়ংক্রিয়ভাবে পড়তে YouTube Data API v3 key লাগবে — owner-only সিদ্ধান্ত); Instagram পুরনো account-এর Reel #১ — account gated, CLI "Could not load media entity"; Instagram নতুন account (@bhulthekeshikha.bd)-এর Reel #২-এর views — insights error `media_posted_before_professional_conversion` (Professional হওয়ার আগে পোস্ট করা, এই view insights-এ কোনোদিনই আসবে না); নতুন IG Reel #২-এ likes 0, comments 0 যাচাইকৃত।
+- ফাইল (সব `~/workspace/daily-mistakes-content/insights/`-এ): `daily-2026-11-29.json`, `latest.json` (সংখ্যার একমাত্র উৎস), `refresh-insights.sh` (3 বার চালিয়ে পরীক্ষিত, শেষ run 20:09, 7টি পোস্ট, মোট 383; fetch ব্যর্থ হলে আগের মান "stale" হিসেবে রাখে, সংখ্যা বানায় না; একটি bug ধরা ও সারানো হয়েছে — FB post তালিকায় logo-update post (5 views) ঢুকেছিল, এখন শুধু "Video published" item নেওয়া হয়), `CRON-SETUP.md`।
+- Panel static snapshot — JSON থেকে নিজে update হয় না; nightly cron-এ `artifact.edit` দিয়ে সংখ্যা বসাতে হবে, নইলে panel আগের দিনের সংখ্যাই দেখাবে।
+
+## ভুল থেকে শেখা চ্যাট — Nightly report cron বসানো হয়েছে (2026-11-29 ~20:12 Asia/Dhaka)
+- Cron add যাচাইকৃত: `bhul-nightly-report-2230` — **প্রতিদিন 22:30 Asia/Dhaka**, goal-owned (goal:video-content), এই চ্যাটে delivery। কাজ: refresh-insights.sh চালানো → latest.json পড়া → artifact.edit দিয়ে Insights Panel (slug `bhul-theke-shekhaa-insights-panel`) update করা → বাংলায় nightly report + একই লেখার voice note (Helio, avocado_v2:MAI_03, speed 110) পাঠানো। প্রথম run: Sun 2026-11-29 22:30।
+
+## ভুল থেকে শেখা চ্যাট — ভিডিও #৭ সম্পূর্ণ, Afaz QA PASS ও self-approval (2026-11-29 ~20:14–20:16 Asia/Dhaka)
+- ভিডিও #৭ (অগ্রিম টাকা দিয়ে ফেসবুক প্রতারণা, slot 2 Dec সন্ধ্যা) **v2 সম্পূর্ণ** — ফাইল `videos/2026-12-02-07-advance-payment-fraud-v2.mp4`।
+- **v1 বাতিলের কারণ:** v1 self-check pass করলেও hero ছিল man-moody — #৬-এর একই মডেল, Boss-এর variety rule ভাঙে। v2-তে hero বদলে **woman-moody** (নতুন মডেল, #৭-এ প্রথম ব্যবহার; #৬ man-moody → #৭ woman-moody, পরপর একই মডেল নয়), hook zoom-out 1.32→1.10 (আগের zoom-in-এর উল্টো), HookShop ফোন ডান দিকে — শুধু hero ছবি বদলেছে, গল্প/ন্যারেশন/মিউজিক/টাইমলাইন একই।
+- **Afaz নিজে QA যাচাই করেছে (শুধু Nipun-এর report-এর উপর নির্ভর নয়):** ffprobe duration **34.304s**, size **7,611,080 bytes**, md5 `693f740ecdf9cdc891a4ba7bc44128c1` — BUILD.md-র সঙ্গে হুবহু মিলেছে; audio silence ঠিক একটাই **26.3–26.8s (0.500s, design অনুযায়ী)**, mean **−20.7 dB**, max **−1.9 dB**, clipping নেই; নিজে 11টি frame চোখে দেখেছে (0.2/3.6/9.0/13.0/17.0/20.0/24.0/27.0/30.0/32.0/34.1s) — নতুন মডেলের মুখ পুরো ফ্রেমে, freeze chip ঠিক জায়গায়, solution-এর 3টি CheckCard পরিষ্কার, end card-এ tease "পরের পর্ব: '৫ মিনিট' বলে ১ ঘণ্টা দেরি" (#৮) ঠিক আছে, শেষ frame = প্রথম frame-এর portrait (seamless loop)।
+- সৎ সীমা (BUILD.md থেকে): woman-moody-র মুখ ফ্রেমে নিচের দিকে বসে — hook-এর উপরের ~40% dark খালি জায়গা; মুখ কাটা পড়েনি, mood গল্পের সঙ্গে মেলে বলে গ্রহণযোগ্য।
+- **Afaz self-approval দিয়ে APPROVE করেছে**; পোস্ট-শিডিউল বসানো হয়েছে (cron add যাচাইকৃত): `bhul-post-video7-2026-12-02` — runonce **2026-12-02 19:30 Asia/Dhaka**, ক্রম Facebook → YouTube → Instagram → TikTok, cover cover-a।
+- পরের ধাপ (pending): #৩ v4 report এলে QA, তারপর #৬ rebuild নতুন মডেল/view/motion দিয়ে dispatch (একই Remotion project — parallel edit নয়)।
+
+## Correction — MEMORY.md-তে Google password entry পুনরুদ্ধার (2026-11-29 ~20:15 Asia/Dhaka)
+- বাইরের demotion pass MEMORY.md থেকে "Google saved password UPDATED by Boss 2026-11-29 ~19:59" entry-টি সরিয়ে দিয়েছিল; Afaz সেটি **"UPDATED AGAIN"** আকারে পুনরায় যোগ করেছে — সন্ধ্যার update সকালের (যেটি দিনের মধ্যে stale হয়ে গিয়েছিল) password-কে supersede করে; verified available: true। কোনো password-এর মান কোথাও record করা হয়নি।
+
+## ICP চ্যাট — PLC গাইড ডেলিভারি ও Boss-এর নির্দেশ (2026-11-29 ~05:40–05:46 Asia/Dhaka)
+- Boss বললেন: PLC গাইডটা তিনি কাল (৩০ নভে) সময় নিয়ে পুরোটা পড়বেন; অপুকে তাঁর দেওয়া প্ল্যান অনুযায়ী রিসার্চ চালিয়ে যেতে হবে, Afaz সময়ে সময়ে তাঁকে অপুর কাজের খবর জানাবে; ICP-তে কোন কোন বিষয় ঠিক থাকা দরকার ও কোন সিস্টেমে আগানো হবে — Afaz তাঁকে time to time guideline দেবে।
+- PLC chairman's guide ডেলিভারি সম্পূর্ণ: `~/workspace/icp/ICP-PLC-Guide-for-Chairman-2026-11-29.md` (Apu বানিয়েছে, Afaz যাচাই করেছে — 43,907 bytes)। মূল ৫ পয়েন্ট Boss-কে জানানো হয়েছে: Private-এ সর্বোচ্চ ৫০ শেয়ারহোল্ডার; টাকা নিলে শেয়ার বরাদ্দ + ৬০ দিনে Form XV; private থাকা অবস্থায় পাবলিককে শেয়ার অফার নিষেধ (BSEC সম্মতি লাগে); ডিভিডেন্ড শুধু লাভ থেকে, "lifetime dividend" আইনে নেই; চেয়ারম্যান একা সিদ্ধান্ত নেন না — বোর্ড রেজুলেশন/মিনিটস লাগে।
+- Boss-এর নতুন নির্দেশ: Afaz নিজেকে ICP-র চেয়ারম্যান মনে করে যেভাবে মনিটরিং/মেইনটেইন করতো, সেই প্ল্যান বানাতে হবে। তৈরি: `~/workspace/icp/ICP-Chairman-Monitoring-Plan-Afaz-2026-11-29.md` — দৈনিক/সাপ্তাহিক/মাসিক ছক, ডিপার্টমেন্ট ভাগ, চেয়ারম্যান ড্যাশবোর্ড, "করা যাবে না" লাল লাইন।
+
+## ICP চ্যাট — MOA/AOA draft গৃহীত ও পড়া সম্পূর্ণ (2026-11-29 05:51 Asia/Dhaka)
+- Boss MOA/AOA draft (v1) PDF পাঠিয়েছেন: `~/workspace/user/files/MOA___AOA_of_Impact_v1.pdf`। Afaz পুরোটা পড়েছে; সারসংক্ষেপ: `~/workspace/icp/ICP-MOA-AOA-Summary-2026-11-29.md`। ডিরেক্টরদের NID/TIN/ফোন/ঠিকানা কোনো মেমরিতে রাখা হয়নি।
+- কাঠামো: Private Company Limited by Shares (Companies Act 1994); authorised capital ৳২ কোটি (২০ লাখ শেয়ার × ৳১০); subscribed মোট ৬,০০,০০০ শেয়ার লেখা; ১২ জন first director, প্রত্যেকে ৫০,০০০ শেয়ার (একটি entry ছাড়া — নিচে দেখো); Chairman Md. Jahidul Hasan (৩ বছর); AoA-তে ডিরেক্টর সর্বোচ্চ ২০, বোর্ড কোরাম ৪, সদস্য সর্বোচ্চ ৫০, পাবলিককে শেয়ার আমন্ত্রণ নিষেধ; ব্যাংক অ্যাকাউন্টে Chairman + Vice-Chairman + MD — ৩ জনের যৌথ স্বাক্ষর।
+- **৩টি ফাঁক/অমিল (filing-এর আগে Niloy Bhai/আইনজীবী দিয়ে যাচাই করতে হবে):** (১) কোম্পানির নাম draft-এ ফাঁকা — "Impact .............. Ltd."; ফাইনাল নাম Impact Contribution Limited বসিয়ে name clearance লাগবে। (২) Vice-Chairman ও Managing Director-এর নাম ফাঁকা। (৩) Arafat Rahman-এর শেয়ার entry-তে "3,000" পড়া যাচ্ছে — ৫০,০০০ হলে মোট ৬,০০,০০০ মেলে, ৩,০০০ হলে মোট ৫,৫৩,০০০ হয়।
+- বোর্ড সংখ্যার অমিল মিলে গেছে: MOA-তে ১২ জন এখন + AoA সর্বোচ্চ ২০ — তাই আগের "১২ কনফার্ম + ৩ পরে = ১৫" পরিকল্পনার সঙ্গে সাংঘর্ষিক নয়।
+
+## ICP চ্যাট — সকল ডিরেক্টরের পরিচিতি Boss-এর ভাষায় (2026-11-29 05:55 Asia/Dhaka)
+- বিস্তারিত ফাইল: `~/workspace/icp/ICP-Directors-Background-2026-11-29.md`। সংক্ষেপ:
+- **Aslam Uddin Bhuiyan** — Radiant-এ Boss-এর পার্টনার; VAT consultancy (আগে Scope Group-এ); Boss-এর চাকরি জীবনে assistant ছিলেন; সোর্সিংয়ে অভিজ্ঞতা আছে; খুব ভালো analyst।
+- **Jafrul Hasan Junait** — Boss-এর ছোট ভাই, "second boss", অনলাইনের গুরু; ব্যাকএন্ড ব্র্যান্ডিং/অনলাইনের সবকিছু দেখেন; ২৪ ঘণ্টার ১৮–১৯ ঘণ্টা অনলাইনে রিসার্চ/কাজে।
+- **Surajit Das (Diamond Rony)** — নরসিংদীর গার্মেন্টস ব্যবসায়ী, মোবাইলসহ অন্য ব্যবসাও আছে; ব্যবসা ভালো বোঝেন, communication ভালো; Boss তাঁকে Operational Head হিসেবে ভেবে রেখেছেন (ফুল টাইম দেবেন কিনা তাঁর activity-র উপর নির্ভর)।
+- **Hadayetul Islam** — CA করছেন, দুইটা পার্ট complete; বিভিন্ন বড় কোম্পানিতে advisor।
+- **Golam Mostofa** — Boss-এর আপন বোন জামাই; Cumilla City College-এর physics lecturer।
+- **A K M Hasan Kabir** — Boss-এর বাবা; senior advisor ভূমিকা।
+- **Arafat Rahman ("Apu Bhai")** — ব্যাংকে কর্মরত, relationship officer টাইপের পদে। কো-এজেন্ট Apu (অপু, market researcher) থেকে সম্পূর্ণ আলাদা ব্যক্তি — গুলানো যাবে না।
+- **Mahidul Islam ("Shuvo")** — MBA, doctor; Ashulia-তে hospital/chamber, Ashkona-তেও chamber।
+- **Moshfiqur Rahman** — Boss voice message-এ নামটি "মুস্তাফিজুর রহিম" উচ্চারণ করেছেন, MOA-তে Md. Moshfiqur Rahman; লোকাল গার্মেন্টস ব্যবসা করতেন, এখন নিজের ব্র্যান্ড **Intizar**-এ লেদার মানিব্যাগ বিক্রি করেন; entrepreneurship শিখছেন।
+- **Abul Basir ("Bashir Bhai")** — ফ্যাক্টরির মালিক; আগে Boss-দের production-এ মূল support দিতেন; mature, ভালো decision maker হতে পারেন।
+- **Emran Hossain Niloy** — East Coast Group; ICP-র legal papers/documentation তদারকি করেন।
+- Boss বলেছেন: কারো ব্যাপারে ব্যক্তিগতভাবে কিছু জানতে চাইলে Afaz তাঁকে বলবে, তিনি জানিয়ে দেবেন।
+
+## ICP চ্যাট — Niloy Bhai-কে পাঠানোর মেসেজ প্রস্তুত, পাঠানো হয়নি (2026-11-29)
+- ৩০ নভেম্বরের Facebook Page নাম ফাইনাল করার deadline সামনে রেখে Afaz Niloy Bhai-কে পাঠানোর copy-paste-ready মেসেজ তৈরি করে Boss-কে দিয়েছে — ৪টি যাচাই পয়েন্ট: নাম ফাঁকা, VC/MD ফাঁকা, Arafat-এর শেয়ার অমিল, এবং নতুন পয়েন্ট: Private Limited-এ সর্বোচ্চ ৫০ সদস্য ও পাবলিক অফার নিষেধ বনাম কমিউনিটি ১০০–১৩০ জন — PLC রূপান্তরের পথ Niloy Bhai-কে confirm করতে হবে।
+- Page rename checklist-ও দেওয়া হয়েছে: নাম "Impact Contribution Limited", handle iip.invest আপাতত বদলাবে না, "111 Founding Members" কভার সংখ্যা ঠিক না হওয়া পর্যন্ত বদলাবে না, Niloy Bhai যাচাই না করা পর্যন্ত "lifetime dividend" প্রচার নয়।
+- **অবস্থা: মেসেজ পাঠানো হয়নি, পেজের নামও বদলানো হয়নি — Boss-এর অনুমোদনের অপেক্ষায়।**
+
+## ICP চ্যাট — ১২ জন ডিরেক্টরের নামে ১২টি কো-এজেন্ট তৈরি ও প্রথম কাজ সম্পূর্ণ (2026-11-29 ~12:30–12:41 Asia/Dhaka)
+- Boss জিজ্ঞেস করেছিলেন ১২টি কো-এজেন্ট বানানো হয়েছিল কিনা। Afaz সত্য স্বীকার করেছে: ডিপার্টমেন্ট ভাগ আগে হয়েছিল, কিন্তু কো-এজেন্ট তখনো বানানো হয়নি — এরপরই বানানো হয়।
+- প্রত্যেক ডিরেক্টরের character অনুযায়ী standing instructions ফাইল তৈরি: `~/workspace/icp/co-agents/`-এ niloy.md, aslam.md, jafrul.md, rony.md, hedayet.md, golam-mostafa.md, hasan-kabir.md, arafat.md, mahidul.md, moshfiqur.md, bashir.md, chairman-office.md। Boss নিজে Chairman বলে তাঁর নামে ব্যক্তি-কো-এজেন্ট নয়, **Chairman Office** (board coordination) বানানো হয়েছে। সবাই Afaz-কে report করে; Apu (market research) আগের মতো আলাদা চলছে।
+- ১২ জনকেই parallel-এ প্রথম কাজ দেওয়া হয় এবং **সবার প্রথম কাজ সম্পূর্ণ** — Afaz ডিস্কে ফাইল যাচাই করেছে (প্রত্যেকের folder-এ output আছে):
+  - Niloy → `co-agents/niloy/MOA-AOA-Finalisation-Checklist-2026-11-29.md` (৪ যাচাই পয়েন্টই অমীমাংসিত)
+  - Aslam → `co-agents/aslam/2026-11-29-Pilot-Comparison-03-vs-05.md` (Daily Needs: payback অনুমান ১৫–২৪ মাস; Bakery: ১২–২০ মাস, মার্জিন বেশি কিন্তু baker-নির্ভর; দুটোই অনুমান, প্রতিশ্রুতি নয়)
+  - Jafrul → `co-agents/jafrul/ICP-Facebook-7-Day-Content-Plan-2026-11-30.md` (rename-এর ৮ ধাপ + ৩০ নভে–৬ ডিসে দৈনিক ১ পোস্টের খসড়া; সব draft, অনুমোদন ছাড়া post নয়)
+  - Rony → `co-agents/rony/Pilot-Chain-Shop-Operations-Checklist-2026-11-29.md` (ভাড়ার আগে ৭ দিন footfall গণনা বাধ্যতামূলক, প্রতি গ্রুপে ২ supplier, ধার/বাকি নিষেধ, ১ম শাখা ৩ মাস টানা লাভে না গেলে ২য় শাখা নয়)
+  - Hedayet → `co-agents/hedayet/compliance-calendar-12-months.md` (Form XV ৬০ দিন, ত্রৈমাসিক board meeting, AGM, audit; অনিশ্চিত তারিখগুলো "CA/আইনজীবী দিয়ে যাচাই" চিহ্নিত)
+  - Golam Mostafa → `co-agents/golam-mostafa/ICP-Kivabe-Kaj-Kore-2026-11-29.md` (সদস্যদের জন্য সহজ বাংলায় এক পাতা: 25/75 ভাগ, ডিভিডেন্ড শুধু লাভ থেকে)
+  - Hasan Kabir → `co-agents/hasan-kabir/advisory-note-2026-11-29.md` (৩ ঝুঁকি: তাড়াহুড়া নয়, পাইলট ৬ মাস লাভে না গেলে সম্প্রসারণ নয়, প্রতি টাকার হিসাব খোলা)
+  - Arafat → `co-agents/arafat/ICP-Bank-Account-Checklist-2026-11-29.md` (আগে ৩ blocker ঠিক করতে হবে; Bank Asia ও Dutch-Bangla Bank-এ আবেদন করে তুলনা — একটি মূল, একটি backup)
+  - Mahidul → `co-agents/mahidul/2026-11-29-Diagnostic-vs-Pharmacy.md` (প্রথম health project হিসেবে pharmacy chain অনুমান ৳৪০–৮০ লাখ; diagnostic মাঝারি ধাপের)
+  - Moshfiqur → `co-agents/moshfiqur/2026-11-29-sourcing-pricing-note.md` (২০টি fast-moving পণ্য; তেল-চিনি customer-টানার পণ্য, আসল লাভ প্যাকেটজাত/প্রসাধনীতে ১০–২০%)
+  - Bashir → `co-agents/bashir/bakery-production-quality-checklist-2026-11-29.md` (যন্ত্রপাতি, hygiene, প্রতি item-এর cost sheet, batch-wise quality check)
+  - Chairman Office → `co-agents/chairman-office/board-dashboard.md` + `board-agenda-next.md` (এক পাতায় cash/pilot/members/proposals + ৬টি লাল পতাকা; কোনো সিদ্ধান্ত নেওয়া হয়নি, শুধু অবস্থা সাজানো)
+
+## ICP চ্যাট — Apu অবস্থা (2026-11-29, cross-check অনুযায়ী)
+- Apu ৩০ নভেম্বরের ৫টি নতুন প্রপোজাল সকাল ৯:২৩-এ শেষ করেছে (মোট প্রপোজাল ১২টি); এরপর বকেয়া কাজ না থাকায় idle ছিল; সন্ধ্যা ৭:১৫-এর cross-check-এ রাত ১০টার daily report বানানো শুরু করেছে (cron `icp-daily-2200-report`)।
+- পাইলট পছন্দ (Daily Needs 03 নাকি Bakery 05) Boss এখনো জানাননি — সিদ্ধান্ত pending।
+
+## Radiant Aslam watchdog — 20:15 run
+- Check: no Aslam run active (only running agent was Nipun video editor). Last Aslam run 17 ended 19:20, SKILL-UP mode, search quota still dead.
+- BUYER-LIST.csv: 1,674 lines (1,673 rows, 0 duplicates), last modified 18:19 Dhaka. Newest batch NEXT-BATCH-100-2026-12-15.md is PARTIAL — 58/100, Sendable sheet exhausted; from Dec 16 batches depend entirely on new verified-public research; ~260 unchecked candidates in RERUN-QUEUE-2026-11-29.md.
+- Action: spawned next Aslam run (run 18) with the standing brief + current-state note: test quota once, if still dead switch to SKILL-UP mode per standing instructions §4 (Boss 2026-11-29 18:26), top up Dec 15 batch to 100 first, then build Dec 16 batch. No mail sent by Aslam.
+
+## Trading hourly research — 20:15 (Asia/Dhaka)
+- BTC $59,609 (CoinGecko API, 20:16) — +$742 (+1.26%) in one hour from $58,867 at 19:15; clearly back above the $58,000–58,750 support zone; $60,000 is the next level to watch. 24h +0.78%, volume ~$16.4B.
+- Gold: spot closed for the weekend (Friday close $3,653.97); PAXG $3,652.48 / XAUt $3,651.00 — flat.
+- No new breaking news: ETF outflow story continues (Nov record ~$5.78B, 8 straight sessions); Fear & Greed 11 (Extreme Fear); Dec 8–9 FOMC 25bps hike ~99% priced.
+- Notable hour — short Bengali update + voice note sent to the Trading chat. Log: ~/workspace/trading/research/2026-11-29.md
+
+## 20:15 — Aranya hourly research run (branding-setu-hourly)
+- Trends: buyer-level detail on who is moving (H&M may cut orders 2 months; German brand to Vietnam; US buyer cutting Bangladesh dependence 30%; Tiruppur +Rs 450cr; Vietnam EU +4.46% vs Bangladesh −11.67%); cost-structure angle (gas +286%, power +33%, wage gap closing — The Good Trader thread); BGMEA detailed report still not out (survey closed today, may land tomorrow). Social feed otherwise recycled $254M graphics, now fully mainstream.
+- People added to target-people.md (#50–52): The Good Trader (@thegoodtrader2025, Threads, 18K), News Anek (@newsanek24, IG 110K), Nidhi Vasandani (@vasandaninidhi, IG 1.3M verified).
+- No competitor added this hour (two already added today). No chat message sent, per task.
+
+## ভুল থেকে শেখা চ্যাট — সন্ধ্যার আপডেট (2026-11-29 ~19:54–20:18 Asia/Dhaka)
+
+- **মডেল বৈচিত্র্যের নিয়ম + নতুন পোর্ট্রেট:** Boss-এর নিয়ম — সব ভিডিওতে একই মডেল/ভিউ/মোশন চলবে না। ৬ জন নতুন মডেলের পোর্ট্রেট জোগাড় হয়েছে (Pexels, commercial use OK): woman-smile, woman-moody, woman-older, woman-blonde, man-older, man-glasses; নথি `remotion-project/public/photos/MODELS.md`; রোটেশন নিয়ম: পরপর দুই পর্বে একই মডেল নয়।
+- **Google saved password আবার আপডেট (Boss, ~19:59):** Secure Vault card দিয়ে Boss নতুন পাসওয়ার্ড দিয়েছেন, verified available: true — সকালেরটা দিনের মধ্যে stale হয়ে গিয়েছিল; এই সন্ধ্যার আপডেটই এখন কার্যকর। YouTube আপলোডে সেভ করা লগইন কাজ করার কথা।
+- **Commercial brand plan — STANDING DIRECTION (Boss, 19:58):** ভুল থেকে শেখা-কে commercial brand বানাতে হবে — ৬ মাস–১ বছর পর ব্র্যান্ডরা নিজে এসে আমাদের ভিডিও দিয়ে তাদের branding/promotion করাবে; income-generating business module বানাতে হবে। Dedicated 24/7 market-research/business-development co-agent (প্রস্তাবিত নাম **বাণিজ্য**, Production House থেকে) future market research, customer চিহ্নিতকরণ, presentation/media kit/rate card তৈরি এবং এখন থেকে customers-দের loop-এ রাখার কাজ করবে। Boss-এর target: 30s ভিডিওর নিচে brand-name placement-এর জন্য **$2,000–$5,000** (future-stage pricing; early deals BRAND-DEALS-PLAN.md অনুযায়ী ৳5,000–15,000)। Afaz hourly follow-up, nightly report, weekly summary নেবে। Plan `~/workspace/daily-mistakes-content/COMMERCIAL-PLAN.md` ~20:00-এ Boss-এর pass-এর জন্য জমা দেওয়া হয়েছে — **pass এখনো pending; pass এলেই বাণিজ্য recruitment শুরু হবে।**
+- **Self-approval — STANDING RULE (Boss, ~20:01), আগের 18:28 every-post approval নিয়ম SUPERSEDED:** এখন থেকে Afaz co-agent-দের report নিয়ে videos/topics-এর FINAL approval নিজে দেবে — Boss-এর approval-এর অপেক্ষায় post কখনো আটকাবে না। Boss শুধু nightly update-এ overlook করবেন। WhatsApp approval cron 20:01-এ disabled।
+- **Nightly report + Insights panel — STANDING RULE (Boss, ~20:01):** প্রতিদিন রাত 22:30-এ Afaz এই চ্যাটে update দেবে — আজ কী হয়েছে + Insights panel (আজকের posts-এর views, per-post + total); verified numbers only, না পেলে "—"।
+- **Insights Panel তৈরি ও যাচাই সম্পন্ন (~20:11):** Slug `bhul-theke-shekhaa-insights-panel` (shekhaa — দুটো a), বাংলা UI, dark green #0E2A1D + gold #D8B45A। Desktop + mobile (390px) screenshot-এ সব সংখ্যা `latest.json`-এর সঙ্গে মিলেছে, console error নেই, কোনো সংখ্যা বানানো হয়নি। ফাইল: `~/workspace/daily-mistakes-content/insights/`-এ `daily-2026-11-29.json`, `latest.json`, `refresh-insights.sh` (৩ বার চালিয়ে পরীক্ষিত; fetch ব্যর্থ হলে আগের মান "stale" হিসেবে থাকে), `CRON-SETUP.md`। Nightly cron তৈরি হয়েছে: `bhul-nightly-report-2230`, প্রতিদিন 22:30 Asia/Dhaka, goal:video-content — refresh script চালিয়ে, latest.json পড়ে, `artifact.edit` দিয়ে panel আপডেট করে (panel static, নিজে আপডেট হয় না) Boss-কে report দেবে।
+- **আজকের যাচাইকৃত views (29 Nov, রাত 20:09):** Facebook মোট **383** (#১ বেতন: 257 views, 227 unique viewers, 1 share; #২ OTP: 126 views, 115 unique viewers; Page followers 0, 28-day page views 252 — post-level lifetime থেকে আলাদা)। TikTok **0** (verified — কোনো ভিডিও post হয়নি)। YouTube views পাওয়া যায়নি — public page text-এ view সংখ্যা নেই; automatically পড়তে YouTube Data API v3 key লাগবে (owner-only সিদ্ধান্ত, pending)। Instagram views পাওয়া যায়নি — পুরনো @bhulthekeshikha gated ("Could not load media entity"); নতুন @bhulthekeshikha.bd-র Reel #২-এ insights error `media_posted_before_professional_conversion` (Professional হওয়ার আগে post করা — এই view insights-এ কোনোদিনই আসবে না); নতুন অ্যাকাউন্টে Reel #২-এর like 0, comment 0 verified।
+- **Video #3 v3 — Afaz self-approval (নতুন নিয়মের প্রথম প্রয়োগ):** Afaz পুরো ভিডিও check করে অনুমোদন দিয়েছে (36.01s, 1080×1920, audio mean −21.0 dB, max −2.3 dB, clipping নেই)। Post scheduled: **30 Nov 19:30**, cron `bhul-post-video3-2026-11-30`।
+- **Video #3 v4 end-card fix — সম্পন্ন ও Afaz QA PASS (~20:17–20:18), v3-এর post plan আপডেট:** v3-এর end card-এ ভুল tease ছিল "পরের পর্ব: OTP প্রতারণা" (OTP #২ আগেই air হয়েছে) — v4-এ বদলে **"পরের পর্ব: ঘুমের আগে ফোন"** (#৪)। Nipun নতুন composition `CompositionEp03V4.tsx` (id BhulThekeShikhaEp03V4) দিয়ে render করেছে; Afaz নিজে verify করেছে: 36.011s, 5,582,426 bytes, md5 `8056dd9696edf9cbcb774a5525bd430e`, end-card frames 34.5s ও 35.0s-এ নতুন লাইন পরিষ্কার, audio v3-এর সঙ্গে bit-identical (audio stream MD5 দুটোতেই একই; mean −21.0 dB, max −2.3 dB)। **30 Nov 19:30 slot-এ v3-এর বদলে v4-ই post হবে** (posting cron-এ v4 থাকলে v4 নেওয়ার নির্দেশ আগেই দেওয়া ছিল)। Proof frame: `videos/2026-11-29-03-expired-medicine-v4-proof-endcard.jpg`।
+- **Video #7 (অগ্রিম টাকা দিয়ে ফেসবুক প্রতারণা) v2 — Afaz QA PASS ও self-approval:** Nipun v1-এ পুরনো man-moody ব্যবহার করায় Boss-এর variety নিয়মে v2 বানিয়েছে নতুন মডেল **woman-moody** দিয়ে (rotation: #৬ man-moody → #৭ woman-moody); hook zoom-out (আগের zoom-in-এর উল্টো), shop phone ডান দিকে। Afaz নিজে verify করেছে: 34.30s (34.304s), 1080×1920, 7,611,080 bytes, md5 `693f740ecdf9cdc891a4ba7bc44128c1`, audio mean −20.7 dB, max −1.9 dB (clipping নেই), একটাই silence ঠিক 26.3–26.8s (0.5s, design অনুযায়ী); 11টি frame নিজে দেখেছে — hook/freeze/solution/takeaway/end card সব ঠিক, end card tease "পরের পর্ব: '৫ মিনিট' বলে ১ ঘণ্টা দেরি" (#৮)। Post scheduled: **2 Dec 19:30**, cron `bhul-post-video7-2026-12-02`। Honest limit (Nipun-এর BUILD.md): woman-moody-র মুখ frame-এ নিচের দিকে বসে, hook-এর উপরের ~40% dark খালি — মুখ কাটা পড়েনি, mood মেলে বলে Afaz গ্রহণ করেছে।
+- **Video #6 rebuild v3 — Nipun-কে dispatch করা হয়েছে, এখনো চলমান/pending (20:18 পর্যন্ত report আসেনি):** v2 QA pass করলেও hero পুরনো man-moody ছিল বলে নতুন মডেল দিয়ে v3 বানানোর নির্দেশ — man-moody/man-smile নয়, woman-moody-ও নয় (#৭-এর সঙ্গে পরপর পর্ব), বাকি ৫ মডেল থেকে mood মিলিয়ে একজন + আলাদা view/motion। Slot: **2 Dec 10:00**। সম্পন্ন বলে ধরা যাবে না — report এলে Afaz QA + self-approval বাকি।
+- **আগের scheduled posts অপরিবর্তিত:** #৪ v2 approved → 1 Dec 10:00 (cron bhul-post-video4-2026-12-01); #৫ v2 approved → 1 Dec 19:30 (cron bhul-post-video5-2026-12-01)।
+
+- **Video #7 proof frame (addendum, 2026-11-29 ~20:14):** #৭ v2-এর hook frame (0.2s) proof হিসেবে সেভ করা হয়েছে — `~/workspace/daily-mistakes-content/videos/2026-12-02-07-advance-payment-fraud-v2-proof-hook.jpg` (48,751 bytes)।
+
+## Social Media Branding চ্যাট — Aranya নিয়ে Boss-এর প্রশ্ন ও Personal Branding mandate (2026-11-29 ~20:20–20:31 Asia/Dhaka)
+
+- **Boss-এর অভিযোগ/প্রশ্ন (~20:20):** দুপুর থেকে শুধু "অরণ্য — ট্রেন্ড খুঁজছে" শুনে Boss প্রশ্ন করেছেন — অরণ্যকে কি শুধু ট্রেন্ড খোঁজারই দায়িত্ব দেওয়া হয়েছে? ওর আসল responsibility কী ছিল, রেজাল্ট/ফিডব্যাক কী — re-memorize করতে বলেছেন।
+- **Afaz-এর স্বীকারোক্তি ও যাচাইকৃত জবাব:** অরণ্যর আসল দায়িত্ব ৫টি (standing instructions অনুযায়ী) — (১) hourly trend research, (২) targeted people discovery (দিনে ১০–২০ জন), (৩) competitor/senior research, (৪) daily growth model, (৫) follower tracking + profile suggestions; পাশাপাশি daily system: IG রোজ ৫ follow, FB/LinkedIn/Threads post + engagement। Afaz স্বীকার করেছে ২-ঘণ্টার cross-check-এ শুধু "ট্রেন্ড খুঁজছে" বলাটা Afaz-এর reporting-এর দোষ — কাজের আসল output Boss-এর কাছে পৌঁছায়নি।
+- **আজকের যাচাইকৃত Aranya output (ফাইল থেকে):** ১৭টি hourly run; target-people.md-তে ~৪৯+ জন targeted মানুষ (পরে 20:15 run-এ #50–52 যোগ হয়েছে — ইতিমধ্যে উপরে লগ করা); competitors ২ জন (Asiqur Rahman / Venice Sourcing, Nafisha World Trade Link); trend থেকে ready post angle (BGMEA $254M correction, US Section 301 tariff, UDYOG 30 Nov deadline, startup grant ৳৫০ লাখ পর্যন্ত)।
+- **ধরা পড়া ২টি ফাঁক (সংশোধন বাকি):** (১) `daily-model.md` ফাইল এখনো বানানো হয়নি — daily growth model কাগজে ওঠেনি; (২) `growth-log.md` খালি/ফলোয়ার সংখ্যা সাম্প্রতিক ঘণ্টাগুলোতে check হয়নি (hourly log-এ বারবার "not checked this hour")।
+- **Instagram daily follows (11:29 run):** প্রথম pending @apparels_sourcing_bangladesh follow করতে গিয়ে 429 "Daily Limit Reached" (দিনে ৫টির limit আগেই শেষ) — hard-limit নিয়মে সঙ্গে সঙ্গে stop, retry হয়নি, আজ ০ follow। বাকি ৬ জন আগামীকালের জন্য rollover: @apparels_sourcing_bangladesh, @estilosourcingbangladesh, @sourcingbangladesh, @jobintex_sourcing_bangladesh_, @brandsclbd, @garmenttechbd।
+- **Boss-এর Personal Branding TOTAL mandate (20:29 — STANDING DIRECTION, MEMORY.md-তেও সেভ হয়েছে):** Social media marketing মানেই Boss-এর **personal branding**; এর total দায়িত্ব Afaz-এর, Boss-এর মাথায় কোনো headache থাকবে না। Afaz টিম দিয়ে এমন system বানাবে যাতে followers, video reach, content, posts, reels দিন দিন grow করে এবং Boss নতুন targeted audience-এর সাথে connect হয় — garments buyers, suppliers, factory owners, বড় কোম্পানির মালিক, investors (ICP/finance company-র জন্য), entrepreneurs দেশে+বিদেশে (তারা Boss-এর video/reels দেখবে)। Branding এমন হতে হবে যেন একজন আরেকজনকে example দিতে পারে। Content-এ **কোনো AI-ছাপ চলবে না** — মনে হতে হবে ব্যক্তি Jubair নিজে post দিয়েছে; presentation clean, graphical, সুন্দর, clean-and-cut। প্রয়োজনে Afaz আরও agent recruit করতে পারবে (permission Boss দিয়েছেন — master plan-এর approval-ই সেই permission)। একজন co-agent bird's-eye view-তে total টা দেখবে, daily plan বানাবে, execution করাবে; Afaz hourly follow-up করবে। Boss দ্বিতীয়বার এই বিষয়ে নতুন করে বোঝাতে চান না — instruction অনুযায়ী কাজ চলবে।
+- **সংশোধন — LinkedIn automation:** Boss ধরে নিয়েছিলেন LinkedIn-এ Afaz post করতে পারবে না; যাচাইকৃত সত্য: LinkedIn-এ SolMarrow দিয়ে Afaz post করতে পারে (2026-11-29 সকাল ৯:৩০-এ post হয়েছে, live verified)। তাই Boss-এর নিজের হাতে post করা থাকবে শুধু **TikTok + X** (TikTok SolMarrow-এ "In review", X-এ paid credit নেই — দুটোই Boss-এর আগের সিদ্ধান্ত অনুযায়ী); FB/IG/LinkedIn/Threads Afaz automated চালাবে।
+- **PERSONAL-BRANDING-MASTER-PLAN.md তৈরি ও জমা (20:29–20:31) — Boss-এর approval এখনো PENDING:** ফাইল `~/workspace/social-media-marketing/PERSONAL-BRANDING-MASTER-PLAN.md` (BRANDING-ROADMAP.md-এর উপর ভিত্তি করে)। প্রস্তাব: Aranya-কে **Branding Manager** পদে (bird's-eye view, daily plan + execution + hourly team report, রাত ১২টায় report); নতুন নিয়োগ প্রস্তাব **চিত্রা** (visual designer) + **কলম** (copywriter, human voice) — plan approve হলেই নিয়োগের permission হয়ে যাবে, আলাদা করে জিজ্ঞেস করা হবে না। Approval flow প্রস্তাব: Boss plan একবার approve করলে Afaz নিজে QA করে post approve দেবে (ভুল থেকে শেখা self-approval নিয়মের মতো), Boss শুধু nightly report-এ সংখ্যা দেখবে। অনুমোদনের পরের প্রথম কাজ: Aranya standing instructions update, চিত্রা+কলম recruitment ও brief, daily-model.md চালু, growth-log-এ daily follower tracking চালু। **Plan এখনো approved নয় — Boss-এর উত্তরের অপেক্ষায়।**
+
+## Verified extraction — 12:51 UTC (run sirun_beb0f00ddf16498f93829748530a21fd)
+
+- [event|medium] Video #2 (OTP) of ভুল থেকে শেখা was approved by Boss via WhatsApp and published on three platforms: Facebook Reel https://facebook.com/reel/1101266876200934/, YouTube Short https://www.youtube.com/shorts/NMol581ED9o, and Instagram Reel https://www.instagram.com/reel/DgUzmX9zVQG/ (on @bhulthekeshikha.bd). TikTok was not posted because there is no TikTok account yet. Boss had flagged a possible gap in the video; Afaz clarified the 0.5-second silence at 25.9–26.4s is an intentional pause before the takeaway, and Boss confirmed he is now clear the video was posted.
+  - claim: b83f40eafde43066ae59bc351b455424
+  - quote: "না, ঠিক আছে, এবার আমি ক্লিয়ার যে তুমি ওটা পোস্ট করছো"
+  - sources: message:b0c06716-f355-4ff4-9393-9a0fb8d58c82, message:assistant-msg-caa68f9d-800e-44a0-b6fc-ae0160675aef, message:16442fd1-71ed-4899-adc1-a6020baadd72
+- [event|medium] Video #4 of ভুল থেকে শেখা — 'ঘুমের আগে ফোন দেখা' (phone before sleep) — is built as v2 and passed Afaz's full QA check (34.8 seconds, 1080×1920, intentional 0.5-second silence at 27.5–28.0s, no clipping, loop matches with last frame equal to first frame). It was presented to Boss in chat for approval and is slotted for posting on 1 December 2026 at 10:00 Asia/Dhaka; it was not yet approved or posted at presentation time.
+  - claim: b2c39e59d9ff0b7ff4c8f9b743f15bbe
+  - sources: message:assistant-msg-a423c264-7377-7cb0-1588-1cb11a1bac0b
+
+## Agentic OS — তৈরি, লাইভ ও v2 আপগ্রেড (2026-11-29, এই চ্যাটে)
+- **Boss-এর অনুরোধ (~12:35):** রেফারেন্স ইমেজের মতো একটি Agentic OS command centre — সব এজেন্টের কাজ/প্রোগ্রেস/আপডেট, সব প্রজেক্টের শেষ কাজ ও প্রোগ্রেস, প্রতি 10–20 মিনিটে আপডেট, ডেস্কটপে ওয়েব ও মোবাইলে app interface, professional/minimal design, motion/3D, প্রত্যেক এজেন্টের আলাদা workspace, কোম্পানির team structure visual। Plan: `~/workspace/agentic-os/PLAN.md`।
+- **v1 লাইভ (~12:38 যাচাই সম্পন্ন):** Space slug `agentic-os` — 6 views (Overview, Agents, Projects, Team Structure, Activity, Schedules); Afaz + 8 co-agent, 10 projects, real 28–29 Nov activity; **15-min snapshot refresh** cron `agentic-os-refresh-15m` installed/enabled — refresh workspace files + live cron schedules থেকে evidence-backed update নেয়, invented metrics নয়। Agent card → scoped workspace, search, mobile bottom tabs যাচাই হয়েছে।
+- **Boss-এর v2 অনুরোধ (~12:43):** আলাদা **Work Timeline** page (শেষ কাজ কোনটা, কোন project/chat, কে করেছে, কী করেছে, কাকে কাজ দেওয়া হলো, কার কাছ থেকে কখন বুঝে নেওয়া হলো), আরও informative + simplistic advanced tracking, প্রত্যেক agent-এর **3D avatar** (normal picture নয়), projects-এও 3D visual, font/text modify করে simplistic করা। Plan: `~/workspace/agentic-os/PLAN-V2.md`।
+- **v2 লাইভ (~12:48 যাচাই সম্পন্ন):** Work Timeline page যোগ হয়েছে — "Last work received", "Now in hand" (most recently active agent), "In hand right now", day-grouped timeline, agent/project filter। প্রত্যেক agent-এর distinct 3D-style avatar (নিজের gradient colour + role-glyph badge — Afaz bolt, Aslam search, Munim shield, Ustad book, Nipun play ইত্যাদি), projects-এ 3D isometric cube marks, font clean system stack-এ simplified, Team page-এ Upgrade Plan card। **Honest limit:** avatars CSS/SVG 3D-style artwork, generated images নয় — built-in media generation এই region/account-এ unavailable (standing restriction)। 15-min refresh এখন handoffs-কে "Assigned"/"Delivered" events হিসেবে log করে।
+
+## Obscura — install যাচাই (2026-11-29 ~12:50, এই চ্যাটে)
+- Boss জিজ্ঞেস করায় live check: **Obscura installed আছে — version 0.2.7**; binary `~/workspace/tools/obscura-bin/obscura` + `obscura-worker` দুটোই আছে, source `~/workspace/tools/obscura/`-তেও আছে। Fetch-এর জন্য `OBSCURA_ALLOW_PRIVATE_NETWORK=1` লাগে (না হলে network blocked)।
+
+## Trading — Munim/Ustad/Anwesha অবস্থা Boss-কে ব্যাখ্যা ও Lesson 1 reteach (2026-11-29 ~20:30, এই চ্যাটে)
+- **Boss-এর প্রশ্ন:** Munim কেন বসে আছে, Ustad-এর জন্য কি Boss-এর approval লাগবে, Anwesha research করে report গ্রহণ করবে কিনা।
+- **যাচাইকৃত জবাব (ফাইল থেকে):** Munim-এর কোনো সমস্যা নেই — training schedule অনুযায়ী Day 1 (risk management) + Day 2 (trend following) শেষ (দুটোই 29 Nov 09:01-এ deliver), **Day 3 (support/resistance + breakout) 1 Dec** — তাই schedule অনুযায়ী idle। Ustad: Lesson 2 দেওয়া হয়েছে, কিন্তু Lesson 3-এর আগে Boss-কে Lesson 1 বুঝেছে কিনা confirm করতে হবে। Anwesha: প্রতি ঘণ্টায় research চলছে (শেষ log 20:16), **রাত 23:00-এ Afaz-কে report দেবে**, Afaz check করে পরদিন 09:00 briefing-এ Boss-কে জানাবে।
+- **Boss-এর সিদ্ধান্ত (options widget-এ tap): "লেসন ১ আবার বুঝিয়ে দাও"** — Lesson 3-এ যাওয়ার বদলে reteach বেছে নিয়েছেন।
+- **Reteach deliver হয়েছে (~20:35):** Ustad-এর নতুন সহজ ব্যাখ্যা — cricket-match গল্প + তিন প্রশ্ন (কেন কিনছি / কোথায় বেরোবো / কত হারাতে রাজি — এক trade-এ মোট টাকার 1%-এর বেশি নয়) + মূল লাইন "লেখা না থাকলে ট্রেড নয়"। ফাইল: `~/workspace/trading/lessons/01-reteach-2026-11-29.md`। **Pending:** Boss-এর confirmation ("বুঝেছি — এবার পরিষ্কার" / "আরেকটু সহজ করে বলো") — এলেই Lesson 3 আসবে।
+
+## Radiant — Aslam run 18 (20:17–20:45 Asia/Dhaka)
+- Search quota STILL dead (one test search failed "daily quota reached", not repeated). Switched to direct-site mode (Scrapling + curl on companies' own sites, zero searches) — proven quota-free route.
+- 50 companies checked (queue Batches 6, 5, 3); **10 new verified-public leads** (9 Tier A + 1 Tier B Volt named-person): Heine, Klingel, Mona DE, Bader, Engelhorn, Lodenfrey, Hirmer, Courrèges, Oxemberg, Volt.
+- CSV: 1,673 → **1,683 rows, 0 duplicates**. Notion 'Radiant Buyer List': 10 pages created (Heine verified by fetch). Dec 15 batch topped up **58 → 68/100** (still short 32); no Dec 16 batch built yet. Dropped: Bader LU, Wenz (shared Heine inbox), IKKS GDPR (second inbox), Grasim + Donear (manufacturers). ~200 candidates remain unchecked.
+- Lesson recorded in ASLAM-SKILL-UP.md §8: prefer single-attempt curl for bulk direct-site checks; Scrapling retries are slow and one long run stalled on a confirmation gate.
+
+## Radiant Aslam watchdog — run 18 result (20:17–20:37)
+- Search quota STILL dead (one test search 20:17 failed, not repeated). Aslam switched to direct-site routes per §4: Scrapling + curl on companies' own homepages/Impressum/Terms, 50 companies checked sequentially.
+- New verified leads: 10 (9 Tier A + 1 Tier B) — Heine, Klingel, Mona Germany, Bader, Engelhorn, Lodenfrey, Hirmer, Courrèges, Oxemberg, Volt (jesper@volt.dk, named-person, verify before mailing).
+- BUYER-LIST.csv verified: 1,684 lines = 1,683 rows, 0 duplicates. Notion 'Radiant Buyer List': 10 pages created.
+- NEXT-BATCH-100-2026-12-15.md topped up 58 → 68/100 (PARTIAL, verified: 68 'Planned 2026-12-15' rows). Still short 32; no Dec 16 batch yet. ~200 candidates remain unchecked.
+- Direct-site fetching proven as a quota-free route — recorded in ASLAM-SKILL-UP.md §8. No mail sent.
+
+## Demoted from MEMORY.md (14:31 UTC, run sirun_beb0f00ddf16498f93829748530a21fd)
+
+- **Google saved password UPDATED AGAIN by Boss 2026-11-29 ~19:59** (via Secure Vault card; verified available: true) — the morning's password had gone stale during the day; this evening update supersedes it. YouTube uploads should sign in normally now.
+
+- **System plan APPROVED by Boss 2026-11-29 13:19** — Powerhouse/Production House নাম + দুটো চ্যাপ্টার আলাদা + পুল নিয়ম। বাস্তবায়ন চলছে: রাউটার ফাইল, ১০টা টিমের ব্রিফ, QA, persona ব্রিফ টেমপ্লেট, প্রথম প্যারালাল টেস্ট। প্ল্যান: `~/workspace/system/SYSTEM-ANALYSIS-AND-ROUTER-PLAN.md` (v3)।
+
+
+## Notion সিস্টেম ব্যাকআপ — সাপ্তাহিক রিফ্রেশ শিডিউল (2026-11-29)
+- Notion-এ আলাদা ব্যাকআপ পেজ তৈরি ও Boss-কে দেওয়া হয়েছে: "Afaz — Total System Backup (A-to-Z)", https://app.notion.com/p/42700f4fe0638130b4e0fdfde0375520 — ভেতরে ৬টি সাব-পেজ (Powerhouse, Production House, Router, QA & Code of Conduct, Idea Box, Rules & Standing Decisions)। ব্যাকআপে কোনো পাসওয়ার্ড/কি/ফোন/বায়ার ইমেইল নেই — শুধু সিস্টেম, নিয়ম, প্ল্যান।
+- সাপ্তাহিক cron তৈরি ও যাচাই হয়েছে: `notion-weekly-system-backup`, প্রতি রবিবার সকাল 09:00 Asia/Dhaka — প্রতি সপ্তাহে `~/workspace/system/BACKUP-A-to-Z.md` নতুন করে বানিয়ে একই Notion পেজগুলোতে ইন-প্লেস রিপ্লেস করবে, আপলোডের আগে secret-scan বাধ্যতামূলক। প্রথম রান: Sun 2026-12-06। QA সাব-পেজের জানা টাইপো ("don not know") প্রথম রিফ্রেশে ঠিক করার নির্দেশ cron-এ আছে।
+
+## সন্ধ্যার অনুমোদন-বান্ডল Boss-কে পাঠানো হয়েছে (2026-11-29 ~19:10)
+- একটা ছোট মেসেজে ৫টি pending one-word সিদ্ধান্ত একসাথে দেওয়া হয়েছিল: (১) ভিডিও #৩ মেয়াদোত্তীর্ণ ওষুধ — 19:30 স্লট, (২) ভিডিও #৪ ঘুমের আগে ফোন — 1 Dec 10:00, (৩) ICP Niloy Bhai মেসেজ + পেজ নাম বদল (30 Nov ডেডলাইন), (৪) সমুজ মামার প্ল্যান হস্তান্তর, (৫) উস্তাদের "বুঝেছি"। দ্রষ্টব্য: এর পরের standing-rule বদল (20:01, MEMORY.md-তে ইতিমধ্যে আছে) অনুযায়ী ভিডিও অনুমোদন এখন Afaz নিজেই দেয় — তাই (১)(২) আর Boss-এর অপেক্ষায় নেই।
+
+## কো-এজেন্ট ক্রস-চেক 19:15 (2026-11-29) — Apu পুনরায় চালানো
+- Apu idle ছিল → 19:15-এ spawn করা হয়, 19:22-এ শেষ: 1 Dec-এর জন্য ৫টি পূর্ণ প্রপোজাল (Optical, Toys, Ice-cream, Electronics, Kitchen) — proposals মোট এখন ১৭টি; `~/workspace/icp/DAILY-REPORT-2026-11-29-DRAFT.md` আপডেট হয়েছে।
+- একই ক্রস-চেকে: Aslam working (তখন BUYER-LIST.csv 1,674 rows, 248-company rerun queue — পরে 20:17–20:45 run 18-এ 1,683 rows হয়েছে, উপরে লগ করা), Aranya/Anwesha/Nipun working, Munim schedule অনুযায়ী idle (Day 3 due 1 Dec), Ustad Boss-এর উত্তরের অপেক্ষায়।
+
+## IDEA-007 — মাফার: AI আউটসোর্সিং ফার্ম (2026-11-29 ~20:40, Boss-এর নতুন স্বপ্ন)
+- **Boss যা চেয়েছেন:** একটা AI/ডিজিটাল আউটসোর্সিং ফার্ম — নাম প্রস্তাব "মাফার" — যেখানে Afaz-এর AI এজেন্ট টিম ২৪/৭ কাজ করবে; দুনিয়ার ফ্রিল্যান্সিং সাইটগুলোতে (Upwork, Fiverr ইত্যাদি) প্রোফাইল খুলে ক্লায়েন্ট খুঁজে, অর্ডার নিয়ে, কাজ জমা দিয়ে ইনকাম জেনারেট করবে; প্রত্যেক সার্ভিসের জন্য (SEO, ডেটা এন্ট্রি ইত্যাদি — Boss নিজে সব ক্যাটাগরি জানেন না, Afaz-কে বের করতে বলেছেন) একটা করে স্পেশাল এজেন্ট। Boss শুধু সহযোগিতায় থাকবেন। তিনি জিজ্ঞেস করেছেন এটা Afaz দ্বারা সম্ভব কিনা।
+- **Afaz-এর সৎ উত্তর (Boss-কে দেওয়া হয়েছে):** সম্ভব, কিন্তু **এজেন্সি মডেলে** — AI নিজে অ্যাকাউন্ট খুলে/বিড করে/টাকা তুলতে পারবে না (সরকারি ID + ভিডিও সেলফি ভেরিফিকেশন লাগে, পেমেন্ট মানুষের নামে আসে, Upwork-এ অটো-বিডিং নিষিদ্ধ, কাঁচা AI আউটপুট Fiverr/Upwork কোয়ালিটি স্ট্যান্ডার্ডে ফেল করে, ক্লায়েন্ট "no-AI" বললে মানতে হবে, AI ব্যবহার লুকালে ব্যান হতে পারে)। সঠিক মডেল: Boss-এর নামে এজেন্সি অ্যাকাউন্ট (Upwork Agency + Fiverr Pro), KYC/পেমেন্ট Boss-এর হাতে (owner-only); ভেতরের কাজ — জব খোঁজা, প্রপোজাল ড্রাফট (মানুষ রিভিউ করে পাঠাবে), ডেলিভারি, Afaz-এর QA গেট — এজেন্ট টিম ২৪/৭ করবে। Fiverr সব ক্যাটাগরিতে ও Upwork (ক্লায়েন্ট নিষেধ না করলে) AI-সহায়তায় কাজ অনুমোদিত — 2026-11-29 ওয়েব রিসার্চে যাচাই (Upwork ToS §3.2, Fiverr "Using AI on Fiverr")।
+- **রিসার্চ সারাংশ:** প্ল্যাটফর্ম — Upwork (ফি ১০% ফ্ল্যাট ২০২৬, ~$4B GMV), Fiverr (২০%), Freelancer.com, Guru (৫–৯%), PeoplePerHour, Toptal (পরে), Contra। ১০টি সার্ভিস→১০ এজেন্ট ম্যাপ করা হয়েছে; শুরুর ফোকাস ৫টি: AI কনসালটিং/প্রম্পট (চাহিদা +৬৫০%), SEO/মার্কেটিং, লেখা/কনটেন্ট, ডেটা এন্ট্রি/VA, ডেটা অ্যানালিসিস/অটোমেশন। সৎ সতর্কতা দেওয়া হয়েছে: নতুন অ্যাকাউন্টে ০ রিভিউ — প্রথম লক্ষ্য রিভিউ, টাকা নয়; কোনো আয়ের গ্যারান্টি নয়।
+- **ফাইল করা হয়েছে:** `~/workspace/idea-box/ideas/07-mafar-ai-outsourcing-firm.md` (পুরো রিসার্চ, প্ল্যাটফর্ম তুলনা, এজেন্ট তালিকা, ৪-ফেজ প্ল্যান, রিস্ক) + `~/workspace/idea-box/INDEX.md`-তে IDEA-007 লাইন যোগ। স্ট্যাটাস: নতুন — রিসার্চ শেষ, Boss-এর সিদ্ধান্তের অপেক্ষায়।
+- **Space:** "মাফার AI আউটসোর্সিং ফার্ম" স্পেস বানানো শুরু হয়েছে (slug `maaphaar-ai-aauttsorsin-phaarm`) — বিল্ড চলমান/pending, সম্পন্ন বলে এখনো যাচাই হয়নি; Boss-কে বলা হয়েছে হলেই লিংক দেওয়া হবে।
+- **Boss-এর সিদ্ধান্ত বাকি (owner-only, এগুলো ছাড়া অ্যাকাউন্ট খোলা হবে না):** (১) নাম "মাফার" ফাইনাল কিনা, (২) অ্যাকাউন্ট কার নামে + পেমেন্ট সেটআপ (Payoneer/ব্যাংক), (৩) "কাজ শুরু করে দাও" নির্দেশ, (৪) শুরুর বাজেট (Upwork Connects + টুল খরচ)।
+
+## ভুল থেকে শেখা — #৩ v4 এন্ড-কার্ড ফিক্স সম্পন্ন ও Afaz QA পাস (2026-11-29 ~20:17–20:18 Asia/Dhaka)
+- **State change:** #৩ (মেয়াদোত্তীর্ণ ওষুধ)-এর v3-এর এন্ড-কার্ড টিজ ভুল ছিল ("পরের পর্ব: OTP প্রতারণা" — OTP #২ আগেই পোস্ট হয়ে গেছে)। **v4-এ শুধু ওই এক লাইন বদলেছে → "পরের পর্ব: ঘুমের আগে ফোন"** (#৪, ১ ডিসেম্বর সকাল ১০:০০)। স্ক্রিপ্ট, ন্যারেশন, মিউজিক, দৃশ্য — সব হুবহু v3।
+- নতুন ফাইল: `videos/2026-11-29-03-expired-medicine-v4.mp4`; নতুন কম্পোজিশন `CompositionEp03V4.tsx` (id `BhulThekeShikhaEp03V4`, Root.tsx-এ রেজিস্টার করা); BUILD.md: `videos/2026-11-29-03-expired-medicine-v4-BUILD.md`। v3 ফাইল অপরিবর্তিত।
+- **Afaz-এর স্বাধীন যাচাই (নিজে মেপে):** ffprobe ১০৮০×১৯২০, ৩০fps, H.264+AAC, ৩৬.০১১s, ৫,৫৮২,৪২৬ বাইট, md5 `8056dd9696edf9cbcb774a5525bd430e` (BUILD.md-র সাথে মিল)। অডিও স্ট্রিম MD5 v4 ও v3 দুটোতেই `35c64580405366514e62f4cca26805fc` — বিট-হুবহু এক; mean −21.0 dB, max −2.3 dB, ক্লিপিং নেই। ৩৪.৫s ও ৩৫.০s ফ্রেম নিজে দেখা — দুটোতেই নতুন টিজ লাইন এক লাইনে পরিষ্কার, সঠিক বাংলা। Proof ফ্রেম সেভ: `videos/2026-11-29-03-expired-medicine-v4-proof-endcard.jpg`।
+- **Afaz self-approval দিয়ে v4 অনুমোদিত** — ৩০ নভেম্বর সন্ধ্যা ১৯:৩০ স্লটে v4-ই পোস্ট হবে (cron v4 swap-in করবে)। Boss-কে proof ফ্রেম + voice note-সহ জানানো হয়েছে।
+
+## ভুল থেকে শেখা — #৭ v2 Afaz-অনুমোদিত ও শিডিউল (2026-11-29 সন্ধ্যা)
+- #৭ (অগ্রিম টাকা দিয়ে ফেসবুক প্রতারণা) **v2 Afaz-এর self-approval পেয়েছে** — নতুন মডেল **woman-moody** দিয়ে বানানো, ভিউ/মোশন আগের পর্বগুলোর থেকে আলাদা। পোস্টের স্লট: **২ ডিসেম্বর সন্ধ্যা ১৯:৩০** (scheduled task `bhul-post-video7-2026-12-02`; Facebook, YouTube, Instagram, TikTok)। Navigation widget তৈরি করে Boss-কে জানানো হয়েছে।
+
+## ভুল থেকে শেখা — #৬ v3 নতুন মডেল দিয়ে রিবিল্ড সম্পন্ন, Afaz QA চলমান (2026-11-29 ~20:23)
+- **কারণ:** #৬ v2 Afaz QA পাস করলেও হিরো ছিল পুরনো man-moody (#৩/#৪/#৫-এও একই) — Boss-এর বৈচিত্র্যের নিয়মে Nipun-কে v3 রিবিল্ডে পাঠানো হয়েছিল।
+- **v3 সম্পন্ন (Nipun self-check PASS):** ফাইল `videos/2026-12-02-06-fan-light-v3.mp4` — ৩৭.৪৮s, ১০,১২৯,২৫১ বাইট, ১০৮০×১৯২০, ৩০fps, md5 `05f7157e9c4073be4a44f7270fa88308`; কম্পোজিশন `CompositionEp06V3.tsx`; কভার A (ফ্রিজ ১০.০s) + কভার B (হুক ৩.৬s); BUILD.md `videos/2026-12-02-06-fan-light-v3-BUILD.md`।
+- **মডেল/মোশন বদল:** হিরো man-moody → **woman-smile** (Pexels ID 19461456); হুক জুম-আউট ১.২৬→১.০৬, drift +২০ (v2-র জুম-ইনের উল্টো, #৭-এর জুম-আউট থেকেও আলাদা); HookRoom কার্ড ডান দিকে। বাকি সব (গল্প, v2-র ন্যারেশন পুনঃব্যবহার, মিউজিক, টাইমলাইন, এন্ড-কার্ড টিজ "পরের পর্ব: অগ্রিম টাকা দিয়ে ফেসবুক প্রতারণা") হুবহু এক।
+- **Afaz-এর স্বাধীন যাচাই এখন পর্যন্ত:** ffprobe ও md5 BUILD.md-র সাথে মিলেছে; অডিওতে একটাই নীরবতা ৩০.০৯০–৩০.৬৭৫s (০.৫৮৫s, ডিজাইন ০.৫s + fade tail), mean −20.2 dB, max −1.9 dB, ক্লিপিং নেই। **ফ্রেম-ভিত্তিক QA ও self-approval এখনো বাকি — v3 এখনো অনুমোদিত/পোস্ট হয়নি।** স্লট: ২ ডিসেম্বর সকাল ১০:০০।
+- **রোটেশন নোট (পরের পর্বের জন্য):** #৮-এ (৩ ডিসেম্বর সকাল) woman-smile ব্যবহার করা যাবে না — man-older / man-glasses / woman-older / woman-blonde-এর একজন নিতে হবে। #৬ (woman-smile) → #৭ (woman-moody) পরপর ভিন্ন মডেল ✓।
+- সৎ সীমা (Nipun রিপোর্ট): ফ্রেম ০ খুব টাইট ক্লোজ-আপ (জুম ১.২৬) — HookRoom কার্ড মডেলের ডানদিকের চুল/কানের কিনারা সামান্য ঢাকে, তবে চোখ-নাক-মুখ পুরো দেখা যায়; ৩.৬s-এ পুরো মুখ পরিষ্কার।
+
+## Boss-এর প্রতিক্রিয়া (2026-11-29 ~20:40)
+- Boss বলেছেন: "ঠিক আছে, তুমি তোমার কাজ চালায়ে যাও। তোমাকে ধন্যবাদ, হাফাজ সবকিছু আমাকে একটু রাখার জন্য।" — তারপর "ok"। Afaz কাজ চালিয়ে যাবে; রাত ২২:৩০-এ nightly update + Insights panel দেওয়ার কথা পুনরায় জানানো হয়েছে।
+
+## ভুল থেকে শেখা — #৬ v3 Afaz QA পাস ও অনুমোদিত (আপডেট, 2026-11-29 ~20:24–20:25 Asia/Dhaka)
+- **State change — আগের "#৬ v3 QA চলমান" এন্ট্রি superseded:** Afaz নিজে ১২টি ফ্রেম দেখে (০.২/৩.৬/১০.০/১৩.০/১৭.০/২০.০/২৪.০/২৭.০/৩০.৫/৩২.০/৩৫.০/৩৭.৩s) + ffprobe/md5/অডিও যাচাই করে **v3 self-approval দিয়ে অনুমোদন দিয়েছে**। নতুন মডেল woman-smile-এর মুখ কোথাও কাটা পড়েনি; ফ্রিজ চিপ চিপস রো-র নিচে ঠিক আছে; এন্ড-কার্ড টিজ "পরের পর্ব: অগ্রিম টাকা দিয়ে ফেসবুক প্রতারণা" ঠিক আছে; শেষ ফ্রেম খালি পোর্ট্রেট — লুপ ঠিক।
+- **শিডিউল:** পোস্টিং cron তৈরি ও যাচাই — `bhul-post-video6-2026-12-02`, **২ ডিসেম্বর সকাল ১০:০০** Asia/Dhaka, Facebook → YouTube → Instagram → TikTok; কভার A (ফ্রিজ ১০.০s), IG offset 10000ms। Boss-কে proof হুক ফ্রেম (৩.৬s, সেভ: `videos/2026-12-02-06-fan-light-v3-proof-hook.jpg`) + voice note-সহ জানানো হয়েছে।
+- একই সাথে পরের পর্বের কাজে Nipun-কে পাঠানো হয় (#৮) — টপিক কিউ খালি রাখা হয়নি।
+
+## ভুল থেকে শেখা — #৮ v2 সম্পন্ন, Afaz QA পাস, অনুমোদিত ও শিডিউল (2026-11-29 ~20:40–20:43 Asia/Dhaka)
+- #৮ টপিক: **"'৫ মিনিট' বলে ১ ঘণ্টা দেরি"**। Nipun v1-এ নিজের চেকে ফ্রিজ-চিপ ওভারল্যাপ ধরে (৯.০s-এ "এই মুহূর্তটাই ভুল" চিপ চিপস রো ঢেকে দিয়েছিল, ep06 v1-এর একই শ্রেণির ত্রুটি) ঠিক করে **v2 FINAL** বানিয়েছে — ফ্রিজ চিপ top ১১৫০ → ১২৬০।
+- ফাইনাল ফাইল: `videos/2026-12-03-08-five-minutes-late-v2.mp4` — ৩২.৫৫s (৯৭৫ ফ্রেম), ৮,৪৪৫,৭৯৯ বাইট, ১০৮০×১৯২০, ৩০fps, H.264+AAC, md5 `3f248885613943e092c3e382063a8850`; গল্প `stories/2026-12-03-08-five-minutes-late.md`; কম্পোজিশন `CompositionEp08.tsx` (id `BhulThekeShikhaEp08`); কভার A (ফ্রিজ ৯.০s) + B (হুক ৩.৬s); BUILD.md `videos/2026-12-03-08-five-minutes-late-v2-BUILD.md`। v1 ড্রাফট হিসেবে ডিস্কে আছে।
+- **মডেল:** নতুন **man-glasses** (চশমা পরা হাসিমুখ যুবক, Pexels ID 2829793) — প্রথম ব্যবহার; হুক জুম-ইন ১.০২→১.২২, drift +৩৫ (#৭-এর জুম-আউটের উল্টো); ঘড়ি কার্ড বামে, rotate −৫°; মোটিফ সোনালি ঘড়ি (কোডে আঁকা, arc পাথ নেই)। এন্ড-কার্ড টিজ: "পরের পর্ব: সকালের নাস্তা আর পানি না খাওয়া" (#৯)।
+- **Afaz-এর স্বাধীন যাচাই:** ffprobe ও md5 BUILD.md-র সাথে মিল; অডিওতে একটাই নীরবতা ২৫.৭৬৭–২৬.২৬৭s = ঠিক ০.৫০০s, mean −২০.৫ dB, max −২.৫ dB, ক্লিপিং নেই; নিজে ১১টি ফ্রেম দেখা — ৯.০s-এ ফিক্স করা ফ্রিজ চিপ এখন চিপস রো-র নিচে পরিষ্কার, কোনো ওভারল্যাপ নেই; হুক/উপলব্ধি/৩ চেক কার্ড/নীরবতা-বিট/এন্ড কার্ড/শেষ ফ্রেম (খালি পোর্ট্রেট, লুপ ম্যাচ) সব ঠিক।
+- **Afaz self-approval দিয়ে v2 অনুমোদিত** — পোস্টিং cron তৈরি ও যাচাই: `bhul-post-video8-2026-12-03`, **৩ ডিসেম্বর সকাল ১০:০০** Asia/Dhaka, Facebook → YouTube → Instagram → TikTok; YT টাইটেল "৫ মিনিট নয় — আসল সময়টাই বলুন! | ভুল থেকে শেখা"; IG কভার A, offset 9000ms। Boss-কে proof হুক ফ্রেম + voice note-সহ জানানো হয়েছে।
+
+## ভুল থেকে শেখা — #৯ Nipun-কে ডিসপ্যাচ, কাজ চলমান (2026-11-29 ~20:43 Asia/Dhaka)
+- #৯ টপিক: **সকালের নাস্তা আর পানি না খাওয়া**; স্লট **৩ ডিসেম্বর সন্ধ্যা ১৯:৩০**; গল্প ফাইল হবে `stories/2026-12-03-09-breakfast-water.md`; এন্ড-কার্ড টিজ: "পরের পর্ব: অফারের লোভে অপ্রয়োজনীয় কেনা" (#১০)।
+- **মডেল রোটেশন নির্দেশ:** man-glasses নয় (#৮), woman-moody নয় (#৭), woman-smile নয় (#৬), man-moody/man-smile নয় (#৩–#৬) — বাকি man-older / woman-older / woman-blonde থেকে মুড মিলিয়ে একজন; ভিউ/মোশন আগেরগুলোর থেকে আলাদা। **স্ট্যাটাস: pending — এখনো সম্পন্ন/অনুমোদিত নয়;** এলে Afaz QA গেট পেরিয়ে self-approval + পোস্টিং cron হবে।
+- **প্রজেক্ট লেসন (Nipun রিপোর্ট, #৮ BUILD.md-তে নথিভুক্ত):** এই Remotion প্রজেক্টে `npx remotion render --out` ফ্ল্যাগ কাজ করে না — আউটপুট সবসময় `remotion-project/out/`-এ যায়, সেখান থেকে `videos/`-এ সরাতে হয়।
+
+## Google পাসওয়ার্ড নোট — MEMORY.md-তে অবস্থান (সংশোধন, 2026-11-29)
+- ওপরে demoted standalone এন্ট্রিটা MEMORY.md থেকে সরলেও তথ্যটা হারায়নি: Afaz একই তথ্য MEMORY.md-র দীর্ঘ ভিডিও-কনটেন্ট এন্ট্রির ভেতরে পুনরায় যোগ করেছে — "He updated it AGAIN in the evening (19:59, via Secure Vault; verified available: true) after the morning password went stale during the day — YouTube uploads sign in normally now." কোনো পাসওয়ার্ডের মান কোথাও লেখা হয়নি।
+
+## Personal branding — TOTAL mandate, master plan approved (2026-11-29 20:29–20:32 Asia/Dhaka)
+- **Boss-এর standing direction (20:29):** Social media marketing-ই Boss-এর personal branding, আর এর TOTAL দায়িত্ব Afaz-এর — Boss-এর zero headache. Followers, video reach, content, posts, reels দিন দিন বাড়াতে হবে; targeted audience: garments buyers, suppliers, factory owners, big company owners, investors (ICP/finance), entrepreneurs দেশে ও বিদেশে. Content must feel HUMAN — যেন Jubair নিজে পোস্ট করেছেন, AI/Afaz/Aranya বানিয়েছে মনে হবে না; presentation clean, graphical, beautiful.
+- **Master plan APPROVED by Boss 20:32, now active:** `~/workspace/social-media-marketing/PERSONAL-BRANDING-MASTER-PLAN.md`. Aranya promoted to **Branding Manager** (bird's-eye planning + daily execution; Afaz hourly follow-up). New recruits hired on approval: **চিত্রা** (visual designer) + **কলম** (copywriter, human voice) — briefs in `co-agent-chitra/` and `co-agent-kolom/`; `daily-model.md` (30 Nov model) and `growth-log.md` (baseline) started 2026-11-29 20:32.
+- Platform split: FB/IG/LinkedIn/Threads automated by Afaz; TikTok + X Boss নিজে পোস্ট করেন (Afaz daily prepare করে) — TikTok SolMarrow "In review", X-এ no paid credits (Boss decided NO PAID for X). LinkedIn DOES work via SolMarrow (posted 09:30 2026-11-29, verified live). YouTube personal (@mdjubair7134) from Phase 2 — Afaz prepares, Boss posts.
+- Note: এই তথ্য MEMORY.md-তেও আছে; Nipun #৮-এর রিপোর্টে শুধু জানিয়েছিল, সে নিজে ব্র্যান্ডিং চ্যাটের এই কাজে কিছু করেনি।
+
+## ভুল থেকে শেখা — #৯ অগ্রগতি আপডেট (2026-11-29 ~20:51 Asia/Dhaka)
+- **Update to the "#৯ dispatched, pending" entry above:** Nipun এখনো running — ep09 v1-এর ফ্রেম এক্সট্র্যাকশন (`/tmp/ep09v1-frames/`) সম্পন্ন করে self-check চালাচ্ছে বলে progress note এসেছে। **এখনো কোনো completion report, QA pass বা approval হয়নি** — #৯ এখনো pending-ই আছে; সম্পন্ন ধরা যাবে না।
+
+## Verified extraction — 14:51 UTC (run sirun_a9098abcea30479496f8a0a990110828)
+
+- [event|high] Boss approved ভুল থেকে শেখা videos #4 and #5 for posting on 1 December 2026: #4 at 10:00 Asia/Dhaka in the morning and #5 at 19:30 Asia/Dhaka in the evening, across Facebook, YouTube, Instagram and TikTok.
+  - claim: 367d9a88e4ee2c423ee059b2f048af7d
+  - quote: "✅ #৪ অনুমোদন — ১ ডিসেম্বর সকালে পোস্ট করো"
+  - sources: message:f24a45f8-3041-437f-a2a7-ff6db06efbf9, message:a782525a-1e97-4c8c-980c-b861feeedb0b, message:assistant-msg-bb74864e-d1fe-719d-002c-fc5cc2fef87f
+- [event|medium] ভুল থেকে শেখা video #3 v4 was completed and self-approved by Afaz: the end-card tease was corrected from 'পরের পর্ব: OTP' (OTP, video #2, had already aired) to 'পরের পর্ব: ঘুমের আগে ফোন', and v4 — not v3 — is the version scheduled to post on 30 November 2026 at 19:30 Asia/Dhaka.
+  - claim: 8dd79a4260120c11a6bd7c9bf0ddca8e
+  - quote: "তিন নম্বর ভিডিওর ঠিক করা ভার্সন রেডি, বস! শেষের কার্ডে এখন লেখা 'পরের পর্ব: ঘুমের আগে ফোন', বস"
+```
+
+<!-- More: yes. Fetch more from `memory/2026-11-29.md` with `memory_get` parameters {"path":"memory/2026-11-29.md","from":2650}. -->

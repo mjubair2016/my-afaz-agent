@@ -1,0 +1,16 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 run61-importinfo.py > run61-importinfo.log 2>&1 & echo "importinfo started pid $!" && python3 -c "
+import json
+leads=json.load(open('"'"'run61-batchA-leads.json'"'"'))
+tiers={'"'"'ACE APPAREL COMPANY LIMITED'"'"':'"'"'A'"'"','"'"'OMNI APPAREL INC.'"'"':'"'"'A'"'"','"'"'TARAM TEXTILES LLC'"'"':'"'"'B'"'"','"'"'Haute Hijab'"'"':'"'"'A'"'"'}
+notes={'"'"'TARAM TEXTILES LLC'"'"':'"'"'textile importer — scope review at consolidation'"'"'}
+raw=[]
+for l in leads:
+    raw.append({'"'"'company'"'"':l['"'"'company'"'"'],'"'"'country'"'"':l['"'"'country'"'"'],'"'"'email'"'"':l['"'"'email'"'"'],'"'"'source'"'"':l['"'"'source'"'"'],'"'"'method'"'"':l['"'"'method'"'"'],'"'"'generic'"'"':l['"'"'generic'"'"'],'"'"'other'"'"':l.get('"'"'other'"'"',[]),'"'"'tier'"'"':tiers[l['"'"'company'"'"']],'"'"'status'"'"':'"'"'Planned 2026-12-30'"'"','"'"'note'"'"':notes.get(l['"'"'company'"'"'],'"'"''"'"')})
+json.dump(raw, open('"'"'run61-raw-leads.json'"'"','"'"'w'"'"'), indent=1)
+print('"'"'raw leads:'"'"', len(raw))
+" && python3 run61-verify.py'
+
+'python3' 'run61-importinfo.py'
+

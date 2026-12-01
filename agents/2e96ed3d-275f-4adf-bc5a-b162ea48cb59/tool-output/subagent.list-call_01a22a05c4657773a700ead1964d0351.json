@@ -1,0 +1,681 @@
+{
+  "active": [
+    {
+      "agent_id": "b9e5be60-94ad-4eb2-8df9-e9812be9a278",
+      "completed_at": null,
+      "created_at": 1795998649,
+      "depth": 1,
+      "final_response_preview": null,
+      "last_activity_age_seconds": 10,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "c6613be5-d38b-4757-a451-ba678df0a8f3",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "5ba44cd0-a16d-4470-b1e9-723f375e4305",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "running_for_seconds": 2701,
+      "seen_at": null,
+      "seen_status": null,
+      "status": "running",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "7543f5ab-807f-4771-afdf-8ed28c6a6c09",
+      "chat_id": "825a2031-6cc8-4295-8d06-abfd78c1876a",
+      "completed_at": null,
+      "created_at": 1795998645,
+      "depth": 1,
+      "final_response_preview": null,
+      "last_activity_age_seconds": 432,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "52671517-da00-437b-b7fe-a876356c071d",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "running_for_seconds": 2705,
+      "seen_at": null,
+      "seen_status": null,
+      "status": "running",
+      "status_source": "runtime"
+    }
+  ],
+  "recent": [
+    {
+      "agent_id": "133bb3fd-03b9-4d45-a52b-a84395167ef7",
+      "completed_at": 1795998582,
+      "created_at": 1795998284,
+      "depth": 1,
+      "final_response_preview": "**Run 29 progress update — interrupted by cron execution timeout; no work completed, no side effects committed.**\n\n**Last confirmed state (verified before the timeout):**\n- `BUYER-LIST.csv`: 2,158 rows (2,159 lines incl. header), 0 duplicates known; last rows are run-28 batch N l...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "15f03e6d-8974-427b-9b2f-0f796ca0dd27",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "7b5e9e4f-bbdd-4dfe-bad0-958120639a74",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "raw_status": "completed",
+      "seen_at": 1795998582,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "4e7d3ba4-4953-4894-8e4b-a1dd63b383f5",
+      "completed_at": 1795997969,
+      "created_at": 1795994991,
+      "depth": 1,
+      "final_response_preview": "# Run 28 (Aslam) — FINAL REPORT (complete: all batches done)\n\n## Run 28 total: 133 new verified-public leads\n\n| Part | Companies checked | Leads found | Kept | CSV | Notion |\n|---|---|---|---|---|---|\n| Run-27 consolidation (H/I/J/K/L) | 968 | 82 | **63** (S2/A54/B7) | +63 | +63 ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "15f03e6d-8974-427b-9b2f-0f796ca0dd27",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "7b5e9e4f-bbdd-4dfe-bad0-958120639a74",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "raw_status": "completed",
+      "seen_at": 1795998309,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "d5804bda-0224-47a2-a60e-ade249696cb0",
+      "completed_at": 1795994451,
+      "created_at": 1795994319,
+      "depth": 1,
+      "final_response_preview": "Done. Day 3 training module written.\n\n**File:** [03-support-resistance.md](sandbox://workspace/trading/agent-training/03-support-resistance.md) — `~/workspace/trading/agent-training/03-support-resistance.md`\n\n**Summary (মুনিমের দিন ৩ — সাপোর্ট / রেজিস্ট্যান্স + ব্রেকআউট, কনফার্মে...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "087f2923-6a5f-4bf7-bc03-e4ab54e59f20",
+        "schedule_id": "co-agent-crosscheck-2h"
+      },
+      "parent_agent_id": "43eea93e-6822-43e2-aaff-057e8a5e5b9a",
+      "prompt_preview": "You are Munim, the dedicated Trading Agent. First read ~/workspace/trading/AGENT-TRAINING.md and follow it exactly.\n\nYour next work: prepare the Day 3 training module (due 01 Dec, delivered in the 09:00 briefing) — Support / resistance + br...",
+      "raw_status": "completed",
+      "seen_at": 1795994517,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "8dca1d6e-5e06-462e-bb17-bc1793d7fcdf",
+      "completed_at": 1795994388,
+      "created_at": 1795994319,
+      "depth": 1,
+      "final_response_preview": "পাঠ ৪-এর ড্রাফট তৈরি।\n\n**ফাইল:** [04-candlestick-2026-12-01.md](sandbox://workspace/trading/lessons/04-candlestick-2026-12-01.md)\n\n**সারাংশ:**\n- **শিরোনাম:** ক্যান্ডেলস্টিক — বাজারের ভাষা (পর্ব ২ — চার্ট পড়া, পাঠ ৪), ০১ ডিসেম্বর ২০২৬ সকাল ০৯:০০ ব্রিফিংয়ের জন্য DRAFT হিসেবে চিহ্...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "087f2923-6a5f-4bf7-bc03-e4ab54e59f20",
+        "schedule_id": "co-agent-crosscheck-2h"
+      },
+      "parent_agent_id": "43eea93e-6822-43e2-aaff-057e8a5e5b9a",
+      "prompt_preview": "You are Ustad, the trading tutor. First read ~/workspace/trading/lessons/00-CURRICULUM.md and your earlier lessons in ~/workspace/trading/lessons/ (01-trading-ki, 02-gold-bitcoin-ki-dam-othe-name-keno, 03-bazar-kivabe-chole-2026-11-30, 01-r...",
+      "raw_status": "completed",
+      "seen_at": 1795994517,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "576bcea4-1ac2-444a-9cf7-6d5661e2a8d6",
+      "completed_at": 1795994533,
+      "created_at": 1795994319,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ। ২০২৬-১২-০২-এর জন্য ৫টি নতুন প্রপোজাল লেখা হয়েছে — সবগুলো ৳১৫–২০ লাখের পাইলট, শর্ট-টার্ম, কম ঝুঁকি, চেইন-রিটেইল দিকনির্দেশনা; গার্মেন্টস প্রথমে নয়। আগের ২৫টি প্রপোজালের সাথে কোনো পুনরাবৃত্তি নেই। প্রতিটি ফাইলে আইডিয়া, কেন এখন, সূত্রসহ বাজার (URL সহ), অনুমান হিসেবে চিহ্...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "087f2923-6a5f-4bf7-bc03-e4ab54e59f20",
+        "schedule_id": "co-agent-crosscheck-2h"
+      },
+      "parent_agent_id": "43eea93e-6822-43e2-aaff-057e8a5e5b9a",
+      "prompt_preview": "You are Apu, the ICP research co-agent. First read ~/workspace/icp/ICP-APU-STANDING-INSTRUCTIONS.md and follow it exactly.\n\nYour next work: research and write 5 new business proposals for 2026-12-02 (Dec 1's 5 proposals are already done). P...",
+      "raw_status": "completed",
+      "seen_at": 1795994561,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "23069e48-b441-48fa-810c-6e5ae801683c",
+      "completed_at": 1795994949,
+      "created_at": 1795991233,
+      "depth": 1,
+      "final_response_preview": "# Run 27 (Aslam) — FINAL PROGRESS UPDATE (cron timeout; consolidation NOT done)\n\n## What was completed — committed side effects\n\n1. **Dec 18 batch COMPLETED 100/100.** [NEXT-BATCH-100-2026-12-18.md](sandbox://workspace/radiant-sourcing/NEXT-BATCH-100-2026-12-18.md) — added the 5 ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "7c94662b-9d48-4b4f-a3a9-2da64ad633f4",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "6bebb2d8-05b6-4126-a6e0-cb84a3808128",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "raw_status": "completed",
+      "seen_at": 1795994950,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "1c5e7822-d590-4358-ac38-9a20f475ccde",
+      "completed_at": 1795991201,
+      "created_at": 1795987453,
+      "depth": 1,
+      "final_response_preview": "[This subagent was cancelled before it finished, so it has no result of its own. Treat this subtask as incomplete, not an empty or \"nothing found\" answer.]",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "a7b811c9-d890-46b0-8ecc-b81c55ee2e30",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "48d78b2c-dd50-480d-8af9-8da6a31db70c",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "raw_status": "completed",
+      "seen_at": null,
+      "seen_status": "unseen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "cff34e5a-8ac1-4844-a695-66d85fabf5b2",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795983822,
+      "created_at": 1795983739,
+      "depth": 1,
+      "final_response_preview": "কাজ সম্পন্ন — ইভেন্ট চেকলিস্টের স্ট্যান্ডঅ্যালোন ফাইল তৈরি হয়েছে।\n\n**ফাইল:** [CHECKLISTS.md](sandbox://workspace/radiant-events/strategy/CHECKLISTS.md)\n**পথ:** `~/workspace/radiant-events/strategy/CHECKLISTS.md` (১৬৯ লাইন, বাংলায়, ৫৪টি চেকবক্স আইটেম)\n\n**ভিত্তি:** `PROJECT-PLAN....",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর চেকলিস্ট এজেন্ট (Phase 1)। Boss প্রজেক্ট প্ল্যান APPROVED করেছেন — এখন ইভেন্ট চেকলিস্টের স্ট্যান্ডঅ্যালোন ফাইল বানাও।\n\nপ্রথমে পড়ো: ~/workspace/radiant-events/strategy/PROJECT-PLAN.md (§৪ ক্লায়েন্ট জার্নি ও §৫ চেকলিস...",
+      "raw_status": "completed",
+      "seen_at": 1795983928,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "b244d4ea-e5ba-404d-9452-ac6262463f1a",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795983827,
+      "created_at": 1795983739,
+      "depth": 1,
+      "final_response_preview": "কাজ সম্পন্ন — ভেন্ডর তালিকা তৈরি হয়েছে।\n\n**ফাইল:** [VENDOR-LIST.md](sandbox://workspace/radiant-events/strategy/VENDOR-LIST.md)\n**পথ:** `~/workspace/radiant-events/strategy/VENDOR-LIST.md` (১২১ লাইন, বাংলায়, টেবিল আকারে)\n\n## যা আছে — মোট ১৫ জন ভেন্ডর (প্রতি ক্যাটাগরিতে ৩ জন)\n\n|...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর ভেন্ডর তালিকা এজেন্ট (Phase 1)। Boss প্রজেক্ট প্ল্যান APPROVED করেছেন — এখন যাচাইকৃত ভেন্ডর তালিকা বানাও।\n\nপ্রথমে পড়ো: ~/workspace/radiant-events/leads/02-wedding-venues-leads.md, ~/workspace/radiant-events/research/...",
+      "raw_status": "completed",
+      "seen_at": 1795983928,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "8e72403a-ef3a-4c15-b9a7-34141202ba21",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795983831,
+      "created_at": 1795983739,
+      "depth": 1,
+      "final_response_preview": "কাজ সম্পন্ন — প্যাকেজ খসড়া ফাইল তৈরি হয়েছে।\n\n**ফাইল:** [PACKAGE-DRAFTS.md](sandbox://workspace/radiant-events/strategy/PACKAGE-DRAFTS.md) — `~/workspace/radiant-events/strategy/PACKAGE-DRAFTS.md` (২৩২ লাইন, বাংলায়)\n\n**যা যা আছে:**\n\n১. **কাঠামো — ৩টি প্যাকেজ-পরিবার × ৩টি স্তর =...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর প্যাকেজ ড্রাফট এজেন্ট (Phase 1)। Boss প্রজেক্ট প্ল্যান APPROVED করেছেন — এখন প্যাকেজের খসড়া বানাও, ফাইনাল নয়।\n\nপ্রথমে পড়ো: ~/workspace/radiant-events/strategy/PROJECT-PLAN.md, ~/workspace/radiant-events/research/MA...",
+      "raw_status": "completed",
+      "seen_at": 1795983928,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "131f2692-a3aa-4806-a68c-0404464107a8",
+      "completed_at": 1795987409,
+      "created_at": 1795983681,
+      "depth": 1,
+      "final_response_preview": "[This subagent was cancelled before it finished, so it has no result of its own. Treat this subtask as incomplete, not an empty or \"nothing found\" answer.]",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "00a4afc7-1c4d-4427-9d4e-597599737bdf",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "42946c4a-ea47-4dbe-8db5-736731ecbfeb",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "raw_status": "completed",
+      "seen_at": null,
+      "seen_status": "unseen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "0754dad8-a700-44de-8238-e0f82a910962",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:afa3d3f6-f8d5-5307-a673-0ddc528dec07",
+      "completed_at": 1795983716,
+      "completion_result": {
+        "context": "Read-only verification completed on Facebook, with no post, comment, reply, like, or other change made.\n\nPost verified: \"বায়ারই সব\" by Jahidul Hasan Jubair, posted 29 Nov 2026, at https://facebook.com/100002548825013/posts/pfbid0YN7rCTB1ZBbaeQpFRVVcZL8QCpBTPUYmpKcMV9xxTeWBDwfmNhZaFMTLwpxB8Xtml/\n\nAnswer to the key question: YES — the post author, Jahidul Hasan Jubair, replied directly to all 5 top-level comments. Each reply carries the \"Author\" badge. No other person replied directly to any of the 5 comments.\n\nDetails, in the assignment's order:\n\n1) M.G. Mohiuddin — \"সব দোষ মার্চেন্ডাইজার এর\" (Sun, Nov 29, 2026 at 8:33 AM)\n- 1 reply, from Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:25 AM:\n\"হা হা, মার্চেন্ডাইজারই তো সব সামলায় ভাই — দোষটাও তাই তারই ঘাড়ে আসে! 😄 তবে আস্থা আর ডেলিভারি ঠিক থাকলে সেই দোষটাই একদিন প্রশংসা হয়ে যায়। ধন্যবাদ ভাই।\"\n\n2) Jannati Juwel — \"First priority commitment\" (Sun, Nov 29, 2026 at 7:43 AM)\n- 2 replies in this thread:\n  a) From Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:26 AM:\n  \"একদম ঠিক বলেছেন — কমিটমেন্টই প্রথম। কথা দিয়ে কথা রাখতে পারলেই বায়ারের আস্থা আসে। ধন্যবাদ। 🙏\"\n  b) A nested reply to Jahidul's reply, from Jannati Juwel herself, Sun, Nov 29, 2026 at 7:01 PM:\n  \"thanks a million\" (addressed to Jahidul Hasan Jubair)\n\n3) Mohammad Abu Taher — \"অন টাইম শিপমেন্ট উইথ কোয়ালিটি\" (Sun, Nov 29, 2026 at 7:30 AM)\n- 1 reply, from Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:26 AM:\n\"জি, অন-টাইম শিপমেন্ট আর কোয়ালিটি — এই দুটোই আমাদের মূলমন্ত্র। আপনার মতামতের জন্য ধন্যবাদ। 🙏\"\n\n4) Joy Chakraborty — \"sir apni kmn achen salam niben\" (Sun, Nov 29, 2026 at 3:15 AM)\n- 1 reply, from Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:27 AM:\n\"ওয়ালাইকুম আসসালাম, ভালো আছি আলহামদুলিল্লাহ। আপনিও ভালো থাকবেন, দোয়া করবেন। ❤️\"\n\n5) MD Golap Khan — \"Quality fast & Ontime Delivery\" (Sun, Nov 29, 2026 at 2:28 AM)\n- 1 reply, from Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:29 AM:\n\"ঠিক বলেছেন — কোয়ালিটি, স্পিড আর অন-টাইম ডেলিভারি, এই তিনটিই একসাথে থাকতে হয়। ধন্যবাদ ভাই। 🙏\"\n\nCompleteness check: Facebook showed 11 comments in total on the post — 5 top-level comments plus 6 replies (1 + 2 + 1 + 1 + 1), matching all replies expanded above. No login was required; the post was already accessible.",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Read-only verification completed on Facebook, with no post, comment, reply, like, or other change made.\n\nPost verified: \"বায়ারই সব\" by Jahidul Hasan Jubair, posted 29 Nov 2026, at https://facebook.com/100002548825013/posts/pfbid0YN7rCTB1ZBbaeQpFRVVcZL8QCpBTPUYmpKcMV9xxTeWBDwfmNhZaFMTLwpxB8Xtml/\n\nAnswer to the key question: YES — the post author, Jahidul Hasan Jubair, replied directly to all 5 top-level comments. Each reply carries the \"Author\" badge. No other person replied directly to any of the 5 comments.\n\nDetails, in the assignment's order:\n\n1) M.G. Mohiuddin — \"সব দোষ মার্চেন্ডাইজার এর\" (Sun, Nov 29, 2026 at 8:33 AM)\n- 1 reply, from Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:25 AM:\n\"হা হা, মার্চেন্ডাইজারই তো সব সামলায় ভাই — দোষটাও তাই তারই ঘাড়ে আসে! 😄 তবে আস্থা আর ডেলিভারি ঠিক থাকলে সেই দোষটাই একদিন প্রশংসা হয়ে যায়। ধন্যবাদ ভাই।\"\n\n2) Jannati Juwel — \"First priority commitment\" (Sun, Nov 29, 2026 at 7:43 AM)\n- 2 replies in this thread:\n  a) From Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:26 AM:\n  \"একদম ঠিক বলেছেন — কমিটমেন্টই প্রথম। কথা দিয়ে কথা রাখতে পারলেই বায়ারের আস্থা আসে। ধন্যবাদ। 🙏\"\n  b) A nested reply to Jahidul's reply, from Jannati Juwel herself, Sun, Nov 29, 2026 at 7:01 PM:\n  \"thanks a million\" (addressed to Jahidul Hasan Jubair)\n\n3) Mohammad Abu Taher — \"অন টাইম শিপমেন্ট উইথ কোয়ালিটি\" (Sun, Nov 29, 2026 at 7:30 AM)\n- 1 reply, from Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:26 AM:\n\"জি, অন-টাইম শিপমেন্ট আর কোয়ালিটি — এই দুটোই আমাদের মূলমন্ত্র। আপনার মতামতের জন্য ধন্যবাদ। 🙏\"\n\n4) Joy Chakraborty — \"sir apni kmn achen salam niben\" (Sun, Nov 29, 2026 at 3:15 AM)\n- 1 reply, from Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:27 AM:\n\"ওয়ালাইকুম আসসালাম, ভালো আছি আলহামদুলিল্লাহ। আপনিও ভালো থাকবেন, দোয়া করবেন। ❤️\"\n\n5) MD Golap Khan — \"Quality fast & Ontime Delivery\" (Sun, Nov 29, 2026 at 2:28 AM)\n- 1 reply, from Jahidul Hasan Jubair (Author), Sun, Nov 29, 2026 at 10:29 AM:\n\"ঠিক বলেছেন — কোয়ালিটি, স্পিড আর অন-টাইম ডেলিভারি, এই তিনটিই একসাথে থাকতে হয়। ধন্যবাদ ভাই। 🙏\"\n\nCompleteness check: Facebook showed 11 comments in total on the post — 5 top-level comments plus 6 replies (1 + 2 + 1 + 1 + 1), matching all replies expanded above. No login was required; the post was already accessible."
+        },
+        "run_started_at_ms": 1795983598468,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1795983598,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "1b5bfd9f-6dcb-43a3-b7e6-a3eba634c47f",
+        "schedule_id": "branding-comments-instant"
+      },
+      "parent_agent_id": "0ad97afa-cd4f-4f1d-b9dc-ef7939cc3bbe",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nREAD-ONLY verification on Facebook. Open this post by Jahidul Hasan Jubair: https://facebook.com/100002548825013/posts/pfbid0YN7rCTB1ZBbaeQpFRVVcZL8QCpBTPUYmpKcMV9xxTeWBDwfmNhZa...",
+      "raw_status": "completed",
+      "seen_at": 1796000102,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "90a1dc38-5e7a-4ff7-8a5b-bce06412cbc7",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795983865,
+      "created_at": 1795983595,
+      "depth": 1,
+      "final_response_preview": "**প্রতিযোগী-কাজের অডিট সম্পূর্ণ হয়েছে, Afaz।** ফাইল: [06-competitor-work-audit.md](sandbox://workspace/radiant-events/research/06-competitor-work-audit.md) — ৪১১ লাইন, বাংলায়, ১৩টি কোম্পানি, প্রতিটিতে একই ৫-দফা ছক (কাজের ধরন ও নির্দিষ্ট ইভেন্ট-নাম/বছর, বড় ক্লায়েন্ট, শক্তি, দু...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর প্রতিযোগী-অডিট এজেন্ট। Boss-এর নির্দেশ: অন্য কোম্পানিগুলো কে কী কাজ করেছে — একটা একটা করে ধরে ধরে সর্ট আউট করতে হবে।\n\nপ্রথমে পড়ো (ভিত্তি হিসেবে, আবার লেখা নয়): ~/workspace/radiant-events/research/02-competitors.md, ...",
+      "raw_status": "completed",
+      "seen_at": 1795983928,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "b2af4098-dfbe-4c7d-9be2-9ae732a84451",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795983509,
+      "created_at": 1795983408,
+      "depth": 1,
+      "final_response_preview": "কাজ সম্পন্ন — কর্পোরেট লিড তালিকা তৈরি হয়েছে।\n\n**ফাইল:** [01-corporate-leads.md](sandbox://workspace/radiant-events/leads/01-corporate-leads.md)\n**পথ:** `~/workspace/radiant-events/leads/01-corporate-leads.md` (১০৪ লাইন, বাংলায়)\n\n## যা আছে — ৩০টি লিড (৬ ক্যাটাগরি)\n| ক্যাটাগরি |...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর লিড কালেকশন এজেন্ট (কর্পোরেট)। কাজ: ঢাকার সম্ভাব্য কর্পোরেট ক্লায়েন্টদের পাবলিক লিড তালিকা বানাও — যেসব কোম্পানি ইভেন্ট করে: প্রোডাক্ট লঞ্চ, বার্ষিক অনুষ্ঠান, কনফারেন্স, ব্র্যান্ড অ্যাক্টিভেশন। লক্ষ্য ৩০টি লিড। প্রতি...",
+      "raw_status": "completed",
+      "seen_at": 1795983580,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "187c7b93-a9b4-4ae4-b01f-5a45deba41f2",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795983521,
+      "created_at": 1795983408,
+      "depth": 1,
+      "final_response_preview": "কাজ সম্পন্ন — মার্কেট ও ট্রেন্ড আপডেট ফাইল তৈরি হয়েছে।\n\n**ফাইল:** [TREND-UPDATE-2026-11-30.md](sandbox://workspace/radiant-events/research/TREND-UPDATE-2026-11-30.md) — ১৯৩ লাইন, বাংলায়, ২৭টি সোর্সসহ, `~/workspace/radiant-events/research/` ফোল্ডারে। বেস ফাইল `MARKET-RESEARCH.md...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর মার্কেট ও ট্রেন্ড অ্যানালাইসিস এজেন্ট। কাজ: আগের রিসার্চ ফাইল ~/workspace/radiant-events/research/MARKET-RESEARCH.md পড়ে, তার ওপর এই সপ্তাহের আপডেট বানাও — ওয়েব সার্চ করে: (১) বাংলাদেশে ইভেন্ট মার্কেটে নতুন কী হচ্ছে...",
+      "raw_status": "completed",
+      "seen_at": 1795983580,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "053a6ab7-6d47-40a6-821a-37b98a4cfa54",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795983484,
+      "created_at": 1795983408,
+      "depth": 1,
+      "final_response_preview": "কাজ সম্পন্ন — বিয়ে ও সোশ্যাল ইভেন্ট লিড তালিকা তৈরি হয়েছে।\n\n**ফাইল:** [02-wedding-venues-leads.md](sandbox://workspace/radiant-events/leads/02-wedding-venues-leads.md) — `~/workspace/radiant-events/leads/02-wedding-venues-leads.md` (৭৫ লাইন, বাংলায়, টেবিল আকারে)\n\n**মোট ৩০টি এন...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর লিড কালেকশন এজেন্ট (বিয়ে/ভেন্যু/আয়োজক)। কাজ: ঢাকার সম্ভাব্য বিয়ে ও সোশ্যাল ইভেন্ট লিড তালিকা বানাও — (ক) বড় ভেন্যু/কনভেনশন হল (ICCB, RAOWA, Aloki, InterContinental, Police Plaza, গুলশান/বনানী/উত্তরা/ধানমন্ডির পরিচ...",
+      "raw_status": "completed",
+      "seen_at": 1795983580,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "9872b939-927e-411c-95db-31f4f0581697",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1795983274,
+      "created_at": 1795983197,
+      "depth": 1,
+      "final_response_preview": "# মুডি রোল v2 — ডেলিভারি (শুধু Afaz-কে)\n\n**ফাইল:** [bd-woman-moody-v2.jpg](sandbox://workspace/daily-mistakes-content/remotion-project/public/photos/bd-woman-moody-v2.jpg) — 1080×1920 JPEG, 216,143 bytes, md5 `70552f9b464884c120acd3581e3bee23`\n**Pexels:** https://www.pexels.com/p...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "তুমি ভুল থেকে শেখা-র মডেল সোর্সিং এজেন্ট। Boss \"ঠিক আছে\" বলেছেন — Pinterest-এর পিনের (লাল শাড়ি, টিপ, গম্ভীর তরুণী) ধাঁচের ফ্রি-লাইসেন্স ছবি Pexels থেকে খুঁজে আনতে হবে, মুডি রোলের জন্য।\n\n**কাজ:** Pexels থেকে **১টি** পোর্ট্রেট খুঁজে আনো — বর...",
+      "raw_status": "completed",
+      "seen_at": 1795983293,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "6447f2f7-e497-4a6a-aa36-eacdf93cde25",
+      "agent_type": "browser_bot_challenge",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1795983082,
+      "completion_result": {
+        "challenge": {
+          "cleared_by": "solved",
+          "kind": "sign-in-check",
+          "vendor": "site_own"
+        },
+        "effects": "none",
+        "journal": "Times are UTC.\n- 20:09:21 bot_challenge.recover returned recovery_attempted.\n- 20:08:55 to 20:10:28 Page work: 4 reads, 5 actions, 3 tab changes, 0 file transfers.\n- 20:11:22 Outcome: completed. No effect has an unknown outcome.\n",
+        "recovery": [],
+        "report": {
+          "summary": "The pin's content was recovered and viewed in full, without logging in, saving, liking or commenting.\n\nWhat happened on the pin page (tab t1): https://pin.it/3rSjCrFp7 redirects to https://www.pinterest.com/pin/484418503684415385/ — no other redirect. The page loads only the header and a \"Welcome to Pinterest\" log-in modal (email/password, \"Continue with Google\", \"Continue with QR code\"); the main area is empty and the modal has NO close button — clicking outside it and pressing Escape did nothing, and a reload returned the same modal. The \"Close Bottom Right Upsell\" control in the page is not visible/clickable. So the pin page itself remains login-gated on t1.\n\nWorkaround that worked: Pinterest's own public pin-info endpoint (tab t2, https://widgets.pinterest.com/v3/pidgets/pins/info/?pin_ids=484418503684415385) returned the pin's data, and its image URL (tab t3) loaded and was viewed directly: https://i.pinimg.com/564x/55/8c/ea/558ceafc77db0c2e652f306ed1d739a2.jpg (564×1002; the originals version viewed at 719×1278). No credentials were entered anywhere.\n\n1. What the pin shows: A vertical, head-and-shoulders / upper-torso portrait of a young woman, appearing mid-20s to early 30s, with medium-brown skin, dark brown eyes and long dark hair centre-parted and pulled back into a low bun/ponytail, a small red bindi on her forehead, and natural, minimal makeup. She wears a red saree with a thin pale stripe border draped over her shoulder, over a green elbow-sleeve blouse with a red/white ikat-style pattern. She looks directly into the camera with a serious, intense, soulful expression and a slight head tilt. Setting is a softly blurred, muted indoor interior (pale wall, hint of a wooden frame at upper right) in soft, moody, directional light with shallow depth of field — a cinematic, professional-looking portrait, face large in frame.\n\n2. Title/description: The API returns no separate pin title; the browser tab title is the board name in stylised characters. The pin description (written in stylised Unicode lettering) reads: \"Beauty lies in embracing your roots, Draped in tradition, laced with grace and Cultural heritage is the most beautiful outfit one can wear. The beauty of the world lies in the diversity of its people.\" (The words \"in embracing\" and \"in tradition\" run together in the source text.)\n\n3. Board: \"World ethnic & cultural Beauties\" by Marika Kate (@marika_kate), https://www.pinterest.com/marika_kate/ethnic-cultural-beauties/ — 240 pins, 25,312 followers. Pinner profile: https://www.pinterest.com/marika_kate/, 25,872 followers, 54,218 pins. The pin is a still image (not video), \"Uploaded by user\", with no external source link, 475 saves and 169 repins.\n\n4. Appearance / usability as a video model face: Yes — she reads as South Asian: brown skin, dark hair/eyes, red bindi and a red saree are all consistent with a Bangladeshi/Indian appearance. Bangladeshi nationality specifically cannot be determined from the photo alone (the styling is shared across Bengal and India). As a model face it is well suited: sharp, well-lit, front-facing, direct eye contact, neutral-serious expression, clean background and adequate resolution (719×1278 viewed). Caveat: it is a user-uploaded Pinterest pin with no photographer credit or source link, so rights/consent for reuse are not established by the pin.\n\n5. Redirect/load: pin.it redirected once to the pinterest.com pin URL above; the pin page itself never rendered its content — only the login modal — which is why the endpoint/image route was used. Tabs t1 (gated pin page), t2 (pin data) and t3 (pin image) are all left open for verification."
+        },
+        "service": {
+          "action": "reload_page",
+          "context_replaced": false,
+          "navigation": "completed",
+          "request": {
+            "action": "reload_page",
+            "evidence": "",
+            "reason": ""
+          },
+          "status": "recovery_attempted"
+        },
+        "specialist_reports": [],
+        "status": "completed"
+      },
+      "created_at": 1795982934,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "fe08e29b-0ba5-4ea5-8d2f-6cd0bd8029ff",
+      "prompt_preview": "## Task and updates\n\nThis history gives the user's goal, choices and constraints. It appears in order, with later updates refining earlier ones. Your assignment below defines your part of the work; the history also includes steps that belon...",
+      "raw_status": "completed",
+      "seen_at": 1795983082,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "fe08e29b-0ba5-4ea5-8d2f-6cd0bd8029ff",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:4ac49338-9a3e-573f-951f-dc9cfd104db0",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1795983096,
+      "completion_result": {
+        "browser": "cloud",
+        "context": "Read-only check of https://pin.it/3rSjCrFp7 — no log-in, save, like or comment was made.\n\nRedirect / loading: The short link redirected once to https://www.pinterest.com/pin/484418503684415385/ (pin ID 484418503684415385). The Pinterest pin page itself never rendered the pin: it showed only the header and a “Welcome to Pinterest” log-in modal (email/password, “Continue with Google”, “Continue with QR code”), with an empty main area. The modal had no close button; clicking outside it and pressing Escape did nothing, and reloading returned the same modal. The pin content was therefore verified instead through Pinterest’s own public pin-info data at https://widgets.pinterest.com/v3/pidgets/pins/info/?pin_ids=484418503684415385 and by viewing the pin image directly at https://i.pinimg.com/originals/55/8c/ea/558ceafc77db0c2e652f306ed1d739a2.jpg (719×1278; 564×1002 in the API data).\n\n1. What the pin shows: A vertical, head-and-shoulders / upper-torso portrait of a young woman, appearing mid-20s to early 30s, with medium-brown skin, dark brown eyes and long dark hair centre-parted and pulled back into a low bun/ponytail, a small red bindi on her forehead, and natural, minimal makeup. She wears a red saree with a thin pale stripe border draped over her shoulder, over a green elbow-sleeve blouse with a red/white ikat-style pattern. She looks directly into the camera with a serious, intense, soulful expression and a slight head tilt. The setting is a softly blurred, muted indoor interior (pale wall, hint of a wooden frame at upper right) in soft, moody, directional light with shallow depth of field — a cinematic, professional-looking portrait, with her face large in the frame. It is a still image, not a video.\n\n2. Title and description: There is no separate pin title in the pin data; the browser tab title is the board name. The pin’s description field, in stylised Unicode lettering, reads “World ethnic & cultural Beauties”. The board’s description (not the pin’s) contains the longer text: “Beauty lies in embracing your roots, Draped in tradition, laced with grace and Cultural heritage is the most beautiful outfit one can wear. The beauty of the world lies in the diversity of its people.” The pin has no external source link (“Uploaded by user”, link: null), 475 saves and 169 repins.\n\n3. Board: “World ethnic & cultural Beauties” by Marika Kate (@marika_kate), https://www.pinterest.com/marika_kate/ethnic-cultural-beauties/ — 240 pins, 25,312 followers. Pinner profile: https://www.pinterest.com/marika_kate/, 25,872 followers, 54,218 pins.\n\n4. Appearance / usability as a video model face: Yes, she reads as South Asian — brown skin, dark hair/eyes, red bindi and a red saree are consistent with a Bangladeshi/Indian appearance — but Bangladeshi nationality specifically cannot be determined from the photo alone, as this styling is shared across Bengal and India. As a model face it looks well suited: sharp, well-lit, front-facing, direct eye contact, neutral-serious expression, clean blurred background and adequate resolution (719×1278 viewed). Caveat: it is a user-uploaded Pinterest pin with no photographer credit or source link, so rights/consent for reuse are not established by the pin.\n\n5. Redirect/load outcome: As above — one redirect to the Pinterest pin URL, then a login-gated blank pin page; the image and metadata were verified via Pinterest’s own pin-info endpoint and the direct pin image URL.",
+        "declared_sites": [
+          "https://pin.it/3rSjCrFp7"
+        ],
+        "environment": "Environment 1, the cloud browser environment this run used",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Read-only check of https://pin.it/3rSjCrFp7 — no log-in, save, like or comment was made.\n\nRedirect / loading: The short link redirected once to https://www.pinterest.com/pin/484418503684415385/ (pin ID 484418503684415385). The Pinterest pin page itself never rendered the pin: it showed only the header and a “Welcome to Pinterest” log-in modal (email/password, “Continue with Google”, “Continue with QR code”), with an empty main area. The modal had no close button; clicking outside it and pressing Escape did nothing, and reloading returned the same modal. The pin content was therefore verified instead through Pinterest’s own public pin-info data at https://widgets.pinterest.com/v3/pidgets/pins/info/?pin_ids=484418503684415385 and by viewing the pin image directly at https://i.pinimg.com/originals/55/8c/ea/558ceafc77db0c2e652f306ed1d739a2.jpg (719×1278; 564×1002 in the API data).\n\n1. What the pin shows: A vertical, head-and-shoulders / upper-torso portrait of a young woman, appearing mid-20s to early 30s, with medium-brown skin, dark brown eyes and long dark hair centre-parted and pulled back into a low bun/ponytail, a small red bindi on her forehead, and natural, minimal makeup. She wears a red saree with a thin pale stripe border draped over her shoulder, over a green elbow-sleeve blouse with a red/white ikat-style pattern. She looks directly into the camera with a serious, intense, soulful expression and a slight head tilt. The setting is a softly blurred, muted indoor interior (pale wall, hint of a wooden frame at upper right) in soft, moody, directional light with shallow depth of field — a cinematic, professional-looking portrait, with her face large in the frame. It is a still image, not a video.\n\n2. Title and description: There is no separate pin title in the pin data; the browser tab title is the board name. The pin’s description field, in stylised Unicode lettering, reads “World ethnic & cultural Beauties”. The board’s description (not the pin’s) contains the longer text: “Beauty lies in embracing your roots, Draped in tradition, laced with grace and Cultural heritage is the most beautiful outfit one can wear. The beauty of the world lies in the diversity of its people.” The pin has no external source link (“Uploaded by user”, link: null), 475 saves and 169 repins.\n\n3. Board: “World ethnic & cultural Beauties” by Marika Kate (@marika_kate), https://www.pinterest.com/marika_kate/ethnic-cultural-beauties/ — 240 pins, 25,312 followers. Pinner profile: https://www.pinterest.com/marika_kate/, 25,872 followers, 54,218 pins.\n\n4. Appearance / usability as a video model face: Yes, she reads as South Asian — brown skin, dark hair/eyes, red bindi and a red saree are consistent with a Bangladeshi/Indian appearance — but Bangladeshi nationality specifically cannot be determined from the photo alone, as this styling is shared across Bengal and India. As a model face it looks well suited: sharp, well-lit, front-facing, direct eye contact, neutral-serious expression, clean blurred background and adequate resolution (719×1278 viewed). Caveat: it is a user-uploaded Pinterest pin with no photographer credit or source link, so rights/consent for reuse are not established by the pin.\n\n5. Redirect/load outcome: As above — one redirect to the Pinterest pin URL, then a login-gated blank pin page; the image and metadata were verified via Pinterest’s own pin-info endpoint and the direct pin image URL."
+        },
+        "run_started_at_ms": 1795982875416,
+        "run_timezone": "Asia/Dhaka",
+        "specialist_reports": [
+          {
+            "called_by": null,
+            "effects": "none",
+            "journal": "Times are UTC.\n- 20:09:21 bot_challenge.recover returned recovery_attempted.\n- 20:08:55 to 20:10:28 Page work: 4 reads, 5 actions, 3 tab changes, 0 file transfers.\n- 20:11:22 Outcome: completed. No effect has an unknown outcome.\n",
+            "kind": "challenge",
+            "recovery": [],
+            "report": {
+              "summary": "The pin's content was recovered and viewed in full, without logging in, saving, liking or commenting.\n\nWhat happened on the pin page (tab t1): https://pin.it/3rSjCrFp7 redirects to https://www.pinterest.com/pin/484418503684415385/ — no other redirect. The page loads only the header and a \"Welcome to Pinterest\" log-in modal (email/password, \"Continue with Google\", \"Continue with QR code\"); the main area is empty and the modal has NO close button — clicking outside it and pressing Escape did nothing, and a reload returned the same modal. The \"Close Bottom Right Upsell\" control in the page is not visible/clickable. So the pin page itself remains login-gated on t1.\n\nWorkaround that worked: Pinterest's own public pin-info endpoint (tab t2, https://widgets.pinterest.com/v3/pidgets/pins/info/?pin_ids=484418503684415385) returned the pin's data, and its image URL (tab t3) loaded and was viewed directly: https://i.pinimg.com/564x/55/8c/ea/558ceafc77db0c2e652f306ed1d739a2.jpg (564×1002; the originals version viewed at 719×1278). No credentials were entered anywhere.\n\n1. What the pin shows: A vertical, head-and-shoulders / upper-torso portrait of a young woman, appearing mid-20s to early 30s, with medium-brown skin, dark brown eyes and long dark hair centre-parted and pulled back into a low bun/ponytail, a small red bindi on her forehead, and natural, minimal makeup. She wears a red saree with a thin pale stripe border draped over her shoulder, over a green elbow-sleeve blouse with a red/white ikat-style pattern. She looks directly into the camera with a serious, intense, soulful expression and a slight head tilt. Setting is a softly blurred, muted indoor interior (pale wall, hint of a wooden frame at upper right) in soft, moody, directional light with shallow depth of field — a cinematic, professional-looking portrait, face large in frame.\n\n2. Title/description: The API returns no separate pin title; the browser tab title is the board name in stylised characters. The pin description (written in stylised Unicode lettering) reads: \"Beauty lies in embracing your roots, Draped in tradition, laced with grace and Cultural heritage is the most beautiful outfit one can wear. The beauty of the world lies in the diversity of its people.\" (The words \"in embracing\" and \"in tradition\" run together in the source text.)\n\n3. Board: \"World ethnic & cultural Beauties\" by Marika Kate (@marika_kate), https://www.pinterest.com/marika_kate/ethnic-cultural-beauties/ — 240 pins, 25,312 followers. Pinner profile: https://www.pinterest.com/marika_kate/, 25,872 followers, 54,218 pins. The pin is a still image (not video), \"Uploaded by user\", with no external source link, 475 saves and 169 repins.\n\n4. Appearance / usability as a video model face: Yes — she reads as South Asian: brown skin, dark hair/eyes, red bindi and a red saree are all consistent with a Bangladeshi/Indian appearance. Bangladeshi nationality specifically cannot be determined from the photo alone (the styling is shared across Bengal and India). As a model face it is well suited: sharp, well-lit, front-facing, direct eye contact, neutral-serious expression, clean background and adequate resolution (719×1278 viewed). Caveat: it is a user-uploaded Pinterest pin with no photographer credit or source link, so rights/consent for reuse are not established by the pin.\n\n5. Redirect/load: pin.it redirected once to the pinterest.com pin URL above; the pin page itself never rendered its content — only the login modal — which is why the endpoint/image route was used. Tabs t1 (gated pin page), t2 (pin data) and t3 (pin image) are all left open for verification."
+            },
+            "service": {
+              "action": "reload_page",
+              "context_replaced": false,
+              "navigation": "completed",
+              "request": {
+                "action": "reload_page",
+                "evidence": "",
+                "reason": ""
+              },
+              "status": "recovery_attempted"
+            },
+            "specialist": "s1",
+            "status": "completed"
+          }
+        ]
+      },
+      "created_at": 1795982875,
+      "depth": 1,
+      "final_response_preview": "Waiting for the bot-challenge agent's result on the Pinterest pin page.",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nOpen this exact Pinterest pin link: https://pin.it/3rSjCrFp7\n\nRead-only task — do not log in, do not save, like, or comment on anything.\n\nReport back:\n1. What the pin shows — de...",
+      "raw_status": "completed",
+      "seen_at": 1795983119,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "24474344-e5c5-47bd-acaf-904372f3dbbe",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1795982677,
+      "created_at": 1795982465,
+      "depth": 1,
+      "final_response_preview": "বাংলাদেশি মডেল সেট সম্পূর্ণ — ৬টি পোর্ট্রেট ডাউনলোড, নিজে চোখে দেখে যাচাই ও `MODELS.md` আপডেট করা হয়েছে। কিছু পাবলিশ করিনি, কোনো ভিডিও বানাইনি, Boss-কে সরাসরি কিছু দেখাইনি — Afaz আগে নিজে দেখে যাচাই করবেন।\n\n## ডেলিভারি — ৬টি ফাইল (সব 1080×1920 JPEG, যাচাই করা)\n\n| ফাইল | বর্ণনা |...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "তুমি ভুল থেকে শেখা-র মডেল সোর্সিং এজেন্ট। Boss আগের ৬টি এশিয়ান মডেলের একটাও পছন্দ করেননি — ওগুলো আর ব্যবহার করা যাবে না। এখন তিনি চান **বাংলাদেশের মানুষের ছবি**।\n\n**কাজ:** Pexels থেকে ৬টি নতুন পোর্ট্রেট খুঁজে আনো — এবার সত্যিকারের **বাংলাদ...",
+      "raw_status": "completed",
+      "seen_at": 1795982705,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "65afb729-3818-48c9-aa2b-e8e596b92909",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1795982221,
+      "created_at": 1795982033,
+      "depth": 1,
+      "final_response_preview": "নতুন এশিয়ান মডেল সেট সম্পূর্ণ — ৬টি পোর্ট্রেট ডাউনলোড, যাচাই ও MODELS.md আপডেট করা হয়েছে। কিছু পাবলিশ করিনি, কোনো ভিডিও বানাইনি।\n\n## ডেলিভারি — ৬টি ফাইল (সব ১০৮০×১৯২০ JPEG, যাচাই করা)\n\n| ফাইল | বর্ণনা | Pexels পেজ |\n|---|---|---|\n| [asian-woman-smile.jpg](sandbox://workspace/da...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "তুমি ভুল থেকে শেখা-র মডেল সোর্সিং এজেন্ট। Boss-এর নির্দেশ: ভিডিওর মডেলগুলো এখন foreigner-looking লাগছে — এখন থেকে **এশিয়ান / দক্ষিণ এশিয়ান / বাংলাদেশি চেহারার** মডেল ব্যবহার করতে হবে, যাতে বাংলাদেশের দর্শকের কাছে ভিডিও নিজের মনে হয়।\n\n**ক...",
+      "raw_status": "completed",
+      "seen_at": 1795982262,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "19d1dbde-02d6-4683-ba02-7f6bec63daf7",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1795983120,
+      "created_at": 1795981721,
+      "depth": 1,
+      "final_response_preview": "# পর্ব #২৯ — রিপোর্ট (শুধু Afaz-কে)\n\n**স্ট্যাটাস: v1 FINAL — প্রথম রেন্ডারেই সব চেক পাস, v2 নেই। কিছু পাবলিশ করিনি।**\n\n## ফাইল\n- ভিডিও: [2026-12-09-29-shoes-left-scattered-v1.mp4](sandbox://workspace/daily-mistakes-content/videos/2026-12-09-29-shoes-left-scattered-v1.mp4) — md5 `...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "তুমি নিপুণ — ভুল থেকে শেখা-র ভিডিও এডিটর। পর্ব #২৯ বানাও।\n\n**পর্ব:** #২৯ — \"বাসায় ফিরে জুতা খুলে এলোমেলো রাখা\" (দৈনন্দিন ভুল)\n**স্লট:** ৯ ডিসেম্বর ২০২৬, দুপুর ১৩:০০ — **TikTok + YouTube ONLY** (১৩:০০ স্লটের নিয়ম)\n**স্টোরি ফাইল:** `~/works...",
+      "raw_status": "completed",
+      "seen_at": 1795983246,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "f21e9418-a801-4400-8b4f-5ddcbd1b43cb",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795980908,
+      "created_at": 1795980829,
+      "depth": 1,
+      "final_response_preview": "কাজ সম্পন্ন — প্রজেক্ট প্ল্যান ফাইল তৈরি হয়েছে।\n\n**ফাইল:** [PROJECT-PLAN.md](sandbox://workspace/radiant-events/strategy/PROJECT-PLAN.md) — ২২৯ লাইন, `~/workspace/radiant-events/strategy/PROJECT-PLAN.md`\n\n**যা যা আছে (বাংলায়, ড্রাফট v1 — Boss-এর অনুমোদনের অপেক্ষায়):**\n\n1. **মূ...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর প্রজেক্ট প্ল্যান / অপারেশন এজেন্ট। কোম্পানি: Radiant Events, বাংলাদেশের ইভেন্ট ম্যানেজমেন্ট কোম্পানি। পার্টনার ৫ জন: Boss, জুনায়েদ, রনি (Surajit Das), আসলাম ভাই, নাঈম ভাই (ইভেন্টে সিনিয়র, ২-৩ বছরের অভিজ্ঞতা — অপারেশ...",
+      "raw_status": "completed",
+      "seen_at": 1795980945,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "9449a9e8-60f6-45ed-a8d8-9ffbffe2eba7",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795980951,
+      "created_at": 1795980829,
+      "depth": 1,
+      "final_response_preview": "## রিপোর্ট — Radiant Events মার্কেট রিসার্চ সম্পন্ন\n\n**ডেলিভারেবল:** [MARKET-RESEARCH.md](sandbox://workspace/radiant-events/research/MARKET-RESEARCH.md) — ২৬০ লাইন, বাংলায়, ২২টি সোর্সসহ, `~/workspace/radiant-events/research/` ফোল্ডারে সংরক্ষিত। কোনো পার্টনার/ক্লায়েন্টের সঙ্গে ...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর লিড স্ট্র্যাটেজিস্ট এজেন্ট। কোম্পানি: Radiant Events, বাংলাদেশের ইভেন্ট ম্যানেজমেন্ট কোম্পানি। পার্টনার ৫ জন: Boss (Jahidul Hasan Jubayer), জুনায়েদ, রনি (Surajit Das), আসলাম ভাই, নাঈম ভাই (ইভেন্টে সিনিয়র, ২-৩ বছরের ...",
+      "raw_status": "completed",
+      "seen_at": 1795980990,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "0ba4c1f0-c788-4546-9b52-fddfbb28eadc",
+      "chat_id": "8bcf8ad7-6c04-44fd-9cbc-9d267da6010b",
+      "completed_at": 1795980879,
+      "created_at": 1795980829,
+      "depth": 1,
+      "final_response_preview": "কাজ সম্পন্ন — ব্র্যান্ডিং ফাইল তৈরি হয়েছে।\n\n**ফাইল:** [TAGLINES-AND-BRAND.md](sandbox://workspace/radiant-events/branding/TAGLINES-AND-BRAND.md)\n**পথ:** `~/workspace/radiant-events/branding/TAGLINES-AND-BRAND.md`\n\n**লোগো যাচাই (নিজে দেখেছি):** গাঢ় ডার্ক গ্রিন ব্যাকগ্রাউন্ড, সোন...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "ff2ce074-98ec-4d38-981c-29370fc3145a",
+      "prompt_preview": "তুমি Radiant Events-এর ব্র্যান্ডিং এজেন্ট। কোম্পানি: Radiant Events, বাংলাদেশের ইভেন্ট ম্যানেজমেন্ট কোম্পানি। পার্টনার ৫ জন: Boss, জুনায়েদ, রনি, আসলাম ভাই, নাঈম ভাই (সিনিয়র, ২-৩ বছর)। লোগো: ডার্ক গ্রিন ব্যাকগ্রাউন্ড, গোল্ড RE মনোগ্রাম, ফ্...",
+      "raw_status": "completed",
+      "seen_at": 1795980945,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "00efb9f5-d9a4-4e02-9360-61eeae09bd44",
+      "chat_id": "f4445930-89f7-43b0-8320-df35485f0da3",
+      "completed_at": 1795980976,
+      "created_at": 1795980769,
+      "depth": 1,
+      "final_response_preview": "Radiant Events project foundation is complete and self-checked. All deliverables are in Bengali (taglines EN/BN), nothing published, no accounts, no contact with partners or anyone, no money spent.\n\n## File list\n\n**Base folder `~/workspace/radiant-events/` — 16 files, 1,120 lines...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "e0cc71ac-706c-4025-86fb-e3ccb33cffc4",
+      "prompt_preview": "Build the Radiant Events project foundation for Boss (Jahidul Hasan Jubayer). Radiant Events is a NEW event management company run by 5 partners: Boss himself, Junaid (জুনায়েদ), Rony (Surajit Das), Aslam Bhai (Aslam Uddin Bhuiyan), and Nai...",
+      "raw_status": "completed",
+      "seen_at": 1795981014,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "c03dbb9f-6a25-44f1-b3cc-180a79484030",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1795981629,
+      "created_at": 1795980717,
+      "depth": 1,
+      "final_response_preview": "পর্ব #২৮ সম্পূর্ণ — v1 FINAL, প্রথম রেন্ডারেই সব চেক পাস।\n\n## ডেলিভারি (Afaz-কে, শুধু রিপোর্ট — কিছু পাবলিশ করিনি)\n\n**ভিডিও:** [2026-12-09-28-bed-not-made-v1.mp4](sandbox://workspace/daily-mistakes-content/videos/2026-12-09-28-bed-not-made-v1.mp4) — md5 `865cde1254c32977d42d6c26a...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "তুমি নিপুণ — ভুল থেকে শেখা-র ভিডিও এডিটর। পর্ব #২৮ বানাও।\n\n**পর্ব:** #২৮ — \"সকালে ঘুম থেকে উঠে বিছানা না গোছানো\" (দৈনন্দিন ভুল)\n**স্লট:** ৯ ডিসেম্বর ২০২৬, সকাল ১০:০০ — নিয়মিত স্লট (সব প্ল্যাটফর্ম)\n**স্টোরি ফাইল:** `~/workspace/daily-mistak...",
+      "raw_status": "completed",
+      "seen_at": 1795981723,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "27741d63-d2d1-475f-992e-c5fec99d0b42",
+      "completed_at": 1795983583,
+      "created_at": 1795980554,
+      "depth": 1,
+      "final_response_preview": "**Run 25 complete — 103 new verified-public leads; Dec 16 batch COMPLETE at 100/100.**\n\n## What was done\nWave-2 research across 5 parallel batches (research-only, single consolidation pass to avoid write races): Japan + Korea (127 companies, 25 leads), China/HK/Taiwan/Singapore (...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "c47dc3a8-351b-4e73-a20a-1a7f402f980c",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "3cfd13e8-c7b1-4a15-b41f-6109a92aa8d2",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. First read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELINE.md and the newe...",
+      "raw_status": "completed",
+      "seen_at": 1795983622,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "ea8ab3c1-c7b5-4775-aae8-c9f944d5a4fb",
+      "completed_at": 1795980157,
+      "created_at": 1795979863,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ, Afaz। ৩০ নভেম্বরের জন্য ৩টি নতুন প্রপোজাল বানিয়েছি — আগের ২২টির সাথে কোনো ডুপ্লিকেট নেই, প্রতিটিতে বাজার-তথ্য সূত্রসহ (URL), বিনিয়োগ/রিটার্ন/ঝুঁকি আগের গঠনেই লেখা। কিছু পাবলিশ/পাঠানো হয়নি, Boss-কে দেখানো হয়নি — শুধু ফাইলেই আছে।\n\n**নতুন প্রপোজাল (প্রপোজাল ২৩–২৫):**\n1....",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "b9576d07-d9d9-4f01-975c-eaa34234efed",
+        "schedule_id": "co-agent-crosscheck-2h"
+      },
+      "parent_agent_id": "8d59236e-08a5-447b-bdde-f9e391a6a485",
+      "prompt_preview": "তুমি অপু — ICP (Impact Contribution Limited)-এর রিসার্চ কো-এজেন্ট। Boss-এর নির্দেশে তুমি ২৪ ঘণ্টা রিসার্চ করো। তোমার গতকালের (২৯ নভেম্বর) ডেইলি রিপোর্ট শেষ হয়েছে (~/workspace/icp/ICP-Daily-Report-2026-11-29.md, ২২:৪৪ ঢাকা), কিন্তু আজকের (৩...",
+      "raw_status": "completed",
+      "seen_at": 1795980175,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "c7a7d04d-e35c-47e1-afff-acdfb4c13b78",
+      "completed_at": 1795979972,
+      "created_at": 1795979863,
+      "depth": 1,
+      "final_response_preview": "পাঠ ৩ তৈরি সম্পূর্ণ।\n\n**পাঠের বিষয়:** বাজার কীভাবে চলে — ক্রেতা, বিক্রেতা আর দাম (চাহিদা-জোগান, দাম নাড়ানোর ৫ কারণ — খবর, ডলার, সুদের হার, ভয়, লোভ — আর তিনটে মার্কেট সেশন: এশিয়া, লন্ডন, নিউইয়র্ক)।\n\n**ফাইল:** [03-bazar-kivabe-chole-2026-11-30.md](sandbox://workspace/trading/l...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "b9576d07-d9d9-4f01-975c-eaa34234efed",
+        "schedule_id": "co-agent-crosscheck-2h"
+      },
+      "parent_agent_id": "8d59236e-08a5-447b-bdde-f9e391a6a485",
+      "prompt_preview": "তুমি উস্তাদ — Boss-এর ট্রেডিং টিউটর। তুমি প্রতিদিন সকাল ০৯:০০-এ গল্পের ছলে একটা করে ট্রেডিং পাঠ দাও। তোমার গত পাঠ (01-reteach-2026-11-29.md) গতকাল ২০:৩৫-এ শেষ হয়েছে, কিন্তু আজকের (৩০ নভেম্বর, সকাল ০৯:০০) পাঠ এখনো তৈরি হয়নি — তাই Afaz তোমা...",
+      "raw_status": "completed",
+      "seen_at": 1795980028,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    }
+  ],
+  "scope": "direct"
+}

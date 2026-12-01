@@ -1,0 +1,488 @@
+{
+  "active": [
+    {
+      "agent_id": "17a2d69a-caf6-44c1-b642-827c53b53c56",
+      "completed_at": null,
+      "created_at": 1796142175,
+      "depth": 1,
+      "final_response_preview": null,
+      "last_activity_age_seconds": 3,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "c475bf27-6dae-4364-9a91-4fc4c012bb57",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "25490df3-0e2c-4172-8089-ea2dd707f648",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is Run 69. (Run 68 was cancelled before it finished, so resume its work — the NEXT-BATCH-100-2027-01-01.md file is only PARTIAL 3/100 and needs completing.)\n\nFirst rea...",
+      "running_for_seconds": 281,
+      "seen_at": null,
+      "seen_status": null,
+      "status": "running",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "4aeca8d3-6324-4e15-ba11-a8dbd0f6544e",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:fec52c0d-6bea-5e14-8993-4ba4d1178edd",
+      "completed_at": null,
+      "created_at": 1796141048,
+      "depth": 1,
+      "final_response_preview": null,
+      "last_activity_age_seconds": 182,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "fb88d379-a6a2-4007-bf5e-16b01b16d897",
+        "schedule_id": "bhul-post-video10-2026-12-01"
+      },
+      "parent_agent_id": "c85369d0-67e3-4bd9-98b9-ba26ef6898b8",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nTikTok-এ ভুল থেকে শেখা পর্ব #১০-এর ভিডিও আপলোড ও পোস্ট করো। অ্যাকাউন্ট: @bhulthekeshikha (ব্রাউজার প্রোফাইলে ইতিমধ্যে সাইন-ইন থাকার কথা — সেই সাইন-ইন সেশনই ব্যবহার করো, নতুন করে...",
+      "running_for_seconds": 1408,
+      "seen_at": null,
+      "seen_status": null,
+      "status": "running",
+      "status_source": "runtime"
+    }
+  ],
+  "recent": [
+    {
+      "agent_id": "9eade4a5-6217-4ab2-b3e2-d66db8730c6b",
+      "completed_at": 1796142313,
+      "created_at": 1796142113,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — তিনটাই হয়েছে।\n\n## সংক্ষিপ্ত রিপোর্ট (মুনিম)\n\n**১. Day 7 ম্যাপ v1 — DONE**\n- ফাইল: [day-7-market-map-v1-2026-12-01-2215.md](sandbox://workspace/trading/agent-training/munim-super-trader/day-7-market-map-v1-2026-12-01-2215.md)\n- ভিত্তি: FIRST-TASK.md অনুযায়ী Day 7 = ম্য...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "cac040a9-45ab-4f13-a6cb-1bab8245671b",
+        "schedule_id": "co-agent-crosscheck-2h"
+      },
+      "prompt_preview": "তুমি মুনিম — সুপার-ট্রেডার টিমের হেড (ট্রেডিং এজেন্ট)। হক্কা (ওয়াচডগ) তোমাকে চালু করছে কারণ ২০:২৪-এর পর তোমার নতুন আউটপুট নেই — ২০:০০ রিপোর্ট সংগ্রহ + QA সম্পূর্ণ হয়েছে (১০/১০, COLLECTION-2026-12-01-2000.md), কিন্তু পরের কাজ বাকি।\n\nকাজ (এ...",
+      "raw_status": "completed",
+      "seen_at": null,
+      "seen_status": "unseen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "b11538f2-d6b9-422d-8fed-d593ccc13ba3",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:5587df34-d0dc-5fb5-82da-f0ccf016b791",
+      "completed_at": 1796142197,
+      "completion_result": {
+        "context": "Hourly Fiverr check for Mafars (account mdjubair604), carried out at about 22:16–22:23 on Tue 1 Dec 2026 (Asia/Dhaka). Nothing was published, posted, messaged, replied to, bought or accepted; nothing was changed.\n\nSign-in status: Still signed in as mdjubair604. The header on the inbox, public profile and seller dashboard all showed the mdjubair604 account, with no sign-in prompt at any point.\n\nInbox (https://www.fiverr.com/inbox): Unread count 0 — the Unread filter showed \"No unread conversations yet\" and the dashboard also showed \"Unread (0)\". Only one conversation exists: Nadia Smith (nadia_79645), listed as last active \"2 days\" ago in the inbox (the dashboard's \"Respond to clients\" panel shows the same conversation as \"1 day ago\"). No new messages: the thread is unchanged from the last verified state — no message history, the banner \"Nadia Smith is no longer available\", \"Messaging unavailable. Nadia Smith isn't accepting new messages right now.\", and \"Nadia Smith • Offline • 5:18 PM local time\". No new buyer message and no Mira message.\n\nNotifications (2, both already known, none new since ~21:15 Dhaka today): (1) \"Kickstart your first month as a seller\" — \"Unlock pro perks designed to help you get your first orders. Try Seller Plus free for 30 days\", shown as 2 hours ago (~20:2x Dhaka); (2) \"W-9 form due before Dec 31, 2026\" — \"You may need to submit a W-9 form to keep your account active…\", shown as 1 day ago (30 Nov). As already established, the W-9 is NOT required.\n\nPublic profile (https://www.fiverr.com/mdjubair604?public_mode=true): Contact-card badge reads exactly \"Offline • 10:20 PM local time\" with a grey dot (not \"Online\"). The floating message widget at the bottom left reads \"Message Md Jubair / Away\" with a grey dot.\n\nSeller dashboard (https://www.fiverr.com/users/mdjubair604/seller_dashboard): Profile strength 8/12; Active orders: none (\"No active orders\", Active orders total $0); Earned in December $0; Success score 0; seller level \"New seller\"; availability toggle shows \"Available\". Note: the guessed URL https://www.fiverr.com/users/mdjubair604/dashboard returned \"Page not found\"; the dashboard was instead reached via the Dashboard link in the site navigation.",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Hourly Fiverr check for Mafars (account mdjubair604), carried out at about 22:16–22:23 on Tue 1 Dec 2026 (Asia/Dhaka). Nothing was published, posted, messaged, replied to, bought or accepted; nothing was changed.\n\nSign-in status: Still signed in as mdjubair604. The header on the inbox, public profile and seller dashboard all showed the mdjubair604 account, with no sign-in prompt at any point.\n\nInbox (https://www.fiverr.com/inbox): Unread count 0 — the Unread filter showed \"No unread conversations yet\" and the dashboard also showed \"Unread (0)\". Only one conversation exists: Nadia Smith (nadia_79645), listed as last active \"2 days\" ago in the inbox (the dashboard's \"Respond to clients\" panel shows the same conversation as \"1 day ago\"). No new messages: the thread is unchanged from the last verified state — no message history, the banner \"Nadia Smith is no longer available\", \"Messaging unavailable. Nadia Smith isn't accepting new messages right now.\", and \"Nadia Smith • Offline • 5:18 PM local time\". No new buyer message and no Mira message.\n\nNotifications (2, both already known, none new since ~21:15 Dhaka today): (1) \"Kickstart your first month as a seller\" — \"Unlock pro perks designed to help you get your first orders. Try Seller Plus free for 30 days\", shown as 2 hours ago (~20:2x Dhaka); (2) \"W-9 form due before Dec 31, 2026\" — \"You may need to submit a W-9 form to keep your account active…\", shown as 1 day ago (30 Nov). As already established, the W-9 is NOT required.\n\nPublic profile (https://www.fiverr.com/mdjubair604?public_mode=true): Contact-card badge reads exactly \"Offline • 10:20 PM local time\" with a grey dot (not \"Online\"). The floating message widget at the bottom left reads \"Message Md Jubair / Away\" with a grey dot.\n\nSeller dashboard (https://www.fiverr.com/users/mdjubair604/seller_dashboard): Profile strength 8/12; Active orders: none (\"No active orders\", Active orders total $0); Earned in December $0; Success score 0; seller level \"New seller\"; availability toggle shows \"Available\". Note: the guessed URL https://www.fiverr.com/users/mdjubair604/dashboard returned \"Page not found\"; the dashboard was instead reached via the Dashboard link in the site navigation."
+        },
+        "run_started_at_ms": 1796141776867,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1796141776,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "99c1b8fb-b5a6-4bd7-8b8f-f87f40552905",
+        "schedule_id": "mafar-agents-hourly-check"
+      },
+      "parent_agent_id": "412aac38-9bbd-4738-b140-f71378b01dc2",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nHourly Fiverr seller inbox + online badge check (Mafars, account mdjubair604) on the cloud browser (Environment 1), which should already be signed in as mdjubair604. Do NOT publ...",
+      "raw_status": "completed",
+      "seen_at": 1796142245,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "2a029712-0ef1-49a5-9d27-4c3aa9bbf19d",
+      "agent_type": "browser_bot_challenge",
+      "completed_at": 1796142233,
+      "completion_result": {
+        "challenge": {
+          "cleared_by": "solved",
+          "kind": "slider-puzzle",
+          "vendor": "site_own"
+        },
+        "effects": "none",
+        "journal": "Times are UTC.\n- 16:06:03 to 16:23:26 Page work: 11 reads, 47 actions, 0 tab changes, 0 file transfers.\n- 16:23:53 Outcome: completed. No effect has an unknown outcome.\n",
+        "recovery": [],
+        "report": {
+          "receipts": [
+            {
+              "actions": [
+                {
+                  "index": 0,
+                  "outcome": {
+                    "program": {
+                      "actions": 0,
+                      "error": "Error: unexpected token in expression: ''\n    at eval_script:46:2\n",
+                      "feedback": {
+                        "evidence_unavailable": null,
+                        "images": [],
+                        "inputs": [
+                          {
+                            "acknowledged_events": 1,
+                            "button_events": [
+                              {
+                                "acknowledged_ms": 16.804197,
+                                "held_ms": null,
+                                "position": {
+                                  "x": 902.4,
+                                  "y": 622.4
+                                },
+                                "pressed": false
+                              }
+                            ],
+                            "finished_ms": 16.805457,
+                            "frame": null,
+                            "kind": "cleanup_release",
+                            "pointer_buttons": 0,
+                            "pointer_position": {
+                              "x": 902.4,
+                              "y": 622.4
+                            },
+                            "requested_points": [],
+                            "started_ms": 6.458221999999999
+                          }
+                        ],
+                        "measurements": []
+                      },
+                      "frames": 0,
+                      "result_json": "null"
+                    }
+                  },
+                  "reason": "target_blocked",
+                  "state": "unknown"
+                }
+              ],
+              "next_action": 0,
+              "receipt": "r6",
+              "status": "unknown"
+            }
+          ],
+          "summary": "স্লাইডার CAPTCHA পার হয়ে TikTok প্রোফাইল পেজটি এখন সম্পূর্ণ লোড হয়েছে — https://www.tiktok.com/@bhulthekeshikha-তে \"Videos\" ট্যাবে ৬টি ভিডিও দেখা যাচ্ছে।\n\nযেভাবে পার হলো: একাধিক ঘূর্ণন-পাজল চেষ্টা করেছি (ফুল, কুকুর, গোলাপ, গাছপালা ইত্যাদি)। প্রথম কয়েকটি চেষ্টায় অনুমানভিত্তিক টান (১০, ৩০, ৫০, ৭০, ৮৪, ১০০, ২৭০ পিক্সেল) এবং অডিও চ্যালেঞ্জ (ট্রান্সক্রিপ্ট প্রতিবার আলাদা আসায় DMTTI কোডটি গ্রহণ হয়নি) ব্যর্থ হয়। শেষে পিক্সেল-প্রোগ্রাম দিয়ে স্লাইডারটি ১৫ পিক্সেল ধাপে পুরো ট্র্যাক ঘুরিয়ে ভেতরের বৃত্তের সীমানায় রঙের ধারাবাহিকতা মেপেছি — ৯০৮ পিক্সেলে স্কোর স্পষ্ট সর্বনিম্ন (৭২৮,৫৯২; পাশের অবস্থানে ৮৭১,৬৪৪ ও ৯২৭,১৭০) পাওয়া যায়, সেখানেই ছেড়ে দেওয়ার পর যাচাই সফল হয় এবং CAPTCHA ডায়ালগ উধাও হয়ে প্রোফাইলের ভিডিও গ্রিড দেখা যায়।\n\nপ্রোফাইলে এখন দৃশ্যমান (Latest ক্রমে) ৬টি ভিডিও — ডুপ্লিকেট যাচাইয়ের জন্য কলারকে এগুলো দেখতে হবে:\n১. \"সকালে ঘুম থেকে উঠলাম — নাস্তা খেলাম না, পানিও খেলাম না!...\" — ১ ভিউ\n২. \"ঘর থেকে বেরিয়ে গেলাম — ফ্যান ঘুরছে, লাইট জ্বলছে, টিভি চলছে!...\" — ১ ভিউ\n৩. \"এই জামাটা দেখুন — ছবি সুন্দর, দাম অনেক কম! অর্ডার দেবেন? একটু দাঁড়ান। সস্তা দেখে অগ্রিম দেবেন না — ... অগ্রিম টাকা পাঠিয়ে দিলাম, তারপর মেসেজের...\" — ০ ভিউ\n৪. \"সস্তা চার্জার। দাম দুইশো টাকা। রাতে ঘুমানোর সময় ফোন চার্জে বসিয়ে দিলাম...\" — ১ ভিউ\n৫. \"রাত বারোটা। চোখে ঘুম — হাতে ফোন। 'শেষ একটা ভিডিও, তারপর ঘুমাবো!'...\" — ১ ভিউ\n৬. \"ওষুধের মেয়াদ দেখেছেন তো? 💊 ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা #ভুলথেকেশেখা #ওষুধ #স্বাস্থ্য\" — ০ ভিউ\n\nলক্ষণীয়: ৩ নম্বর ভিডিওটি জামা/অফার/অগ্রিম-টাকা বিষয়ক, তাই #১০-এর সঙ্গে মিল আছে কি না তা কলারকে যাচাই করতে হবে — আমি ডুপ্লিকেট সিদ্ধান্ত নিইনি, শুধু প্রোফাইলটি খুলে দিয়েছি। কোনো ফর্ম, সাইন-ইন বা আপলোডে হাত দিইনি; প্রোফাইলের সাইন-ইন সেশন অক্ষত আছে।"
+        },
+        "specialist_reports": [],
+        "status": "completed"
+      },
+      "created_at": 1796141159,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "fb88d379-a6a2-4007-bf5e-16b01b16d897",
+        "schedule_id": "bhul-post-video10-2026-12-01"
+      },
+      "parent_agent_id": "4aeca8d3-6324-4e15-ba11-a8dbd0f6544e",
+      "prompt_preview": "## Task and updates\n\nThis history gives the user's goal, choices and constraints. It appears in order, with later updates refining earlier ones. Your assignment below defines your part of the work; the history also includes steps that belon...",
+      "raw_status": "completed",
+      "seen_at": 1796142233,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "1fb8a7ad-d095-476d-86f4-21bdde82f319",
+      "agent_type": "browser_bot_challenge",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796140812,
+      "completion_result": {
+        "challenge": {
+          "kind": "slider-puzzle",
+          "vendor": "site_own"
+        },
+        "effects": "none",
+        "journal": "Times are UTC.\n- 15:54:38 to 16:00:00 Page work: 10 reads, 20 actions, 0 tab changes, 0 file transfers.\n- 16:00:12 Outcome: blocked. No effect has an unknown outcome.\n",
+        "recovery": [],
+        "report": {
+          "reason": "captcha",
+          "summary": "Could not clear TikTok's \"Verify it's really you\" challenge on the public profile https://www.tiktok.com/@bhulthekeshikha (tab t6), so the video grid never loaded and episode #9 could not be verified.\n\nWhat I tried in this attempt:\n- Audio challenge: switched the widget to its audio form. Repeated plays gave inconsistent transcripts (\"A, M, A, V, P\" / \"A, M, N, V, P\"); I entered the most frequent reading, AMAVP, and it was rejected. The next audio round then showed \"Verification timed out. Please close this window.\" I closed that dialog.\n- Rotation slider, goat/pipes puzzle: dragged the handle in small held steps, checking enlarged crops, and released with the yellow block upright and the white pipes continuous across the disc boundary. It reset to a new puzzle with no error shown.\n- Rotation slider, succulent puzzle: again dragged in small held steps with enlarged-crop checks, and released with the pot rim level and the pot edges and leaves aligned with the outer ring. On release it showed \"Verifying...\" then \"Unable to verify. Please try again.\"\n\nThis continues the previous agent's four failed slider rounds, so the challenge has now been rejected across six rounds, several images, and both the audio and slider formats, despite visually aligned answers — the verification appears to reject the attempts regardless of the visible alignment. The profile page itself still loads (header, bio and empty video grid are visible) but the videos are withheld behind the dialog, so I could not confirm whether the profile shows 6 videos or find episode #9's link. No move to a fresh browser was available for this tab, and no code was entered and no Phone row was clicked. The user will need to clear this check in person in this browser (or the profile will need to be checked from a session TikTok does not challenge)."
+        },
+        "specialist_reports": [],
+        "status": "blocked"
+      },
+      "created_at": 1796140476,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "55019021-15cc-4b1a-9cba-a4ff45ad251d",
+      "prompt_preview": "## Task and updates\n\nThis history gives the user's goal, choices and constraints. It appears in order, with later updates refining earlier ones. Your assignment below defines your part of the work; the history also includes steps that belon...",
+      "raw_status": "completed",
+      "seen_at": 1796140812,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "c34cc390-9a59-44f8-9a5e-48cee1d28501",
+      "agent_type": "browser_bot_challenge",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796140473,
+      "completion_result": {
+        "challenge": {
+          "kind": "slider-puzzle",
+          "vendor": "site_own"
+        },
+        "effects": "none",
+        "journal": "Times are UTC.\n- 15:47:17 to 15:54:19 Page work: 8 reads, 27 actions, 0 tab changes, 0 file transfers.\n- 15:54:33 Outcome: blocked. No effect has an unknown outcome.\n",
+        "recovery": [],
+        "report": {
+          "reason": "captcha",
+          "summary": "The TikTok slider CAPTCHA on https://www.tiktok.com/@bhulthekeshikha (tab t6) could not be cleared, so the public profile's videos never loaded and episode #9 could not be verified there. The profile header itself loads (bhulthekeshikha, 0 Following / 0 Followers / 0 Likes, bio in Bengali), but the video grid stays blank with 'Something went wrong. Please try again later.' and the 'Drag the puzzle piece into place' / 'Drag the slider to fit the puzzle' dialog blocks it.\n\nI attempted the puzzle in four rounds, each time aligning the inner disc with the outer ring as judged from enlarged crops: (1) a flower vase rotated to upright (~130px right), (2) a dog rotated 180° to upright (~250px right, inner disc blending into the outer ring), (3) a bouquet rotated ~140px so the blue vase in the inner disc continued into the outer vase, and (4) a deer rotated in many small 6–10px steps to a natural standing pose (~144px total, a deliberately slow, human-like drag). Every release showed 'Verifying...' then 'Unable to verify. Please try again.' and reset to a fresh puzzle image. I also tried the Audio alternative: two plays produced unusable, inconsistent transcripts ('Денис, Денис, Ирл, Денис, Женис' then 'Хи-и-и… Хи-и…'), so I did not type anything from them. A pixel-sweep program to measure edge continuity timed out the challenge ('Verification timed out. Please close this window.'), after which I closed the dialog and refreshed the profile, which presented a new puzzle. A fresh challenge is still showing on the tab (new ID 202612012354189A10D9FCF5A1A9090C74, a goat image). The repeated verification-then-rejection across different images, alignments and drag styles, including a slow small-step drag, indicates this browser/session is being rejected by the check rather than a single wrong angle; the assignment notes this tab cannot be moved to a fresh browser/environment. No code was entered and no form was submitted. The caller will need another route or the user to clear the check in this browser before the profile's 6 videos, including episode #9, can be verified."
+        },
+        "specialist_reports": [],
+        "status": "blocked"
+      },
+      "created_at": 1796140035,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "55019021-15cc-4b1a-9cba-a4ff45ad251d",
+      "prompt_preview": "## Task and updates\n\nThis history gives the user's goal, choices and constraints. It appears in order, with later updates refining earlier ones. Your assignment below defines your part of the work; the history also includes steps that belon...",
+      "raw_status": "completed",
+      "seen_at": 1796140473,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "55019021-15cc-4b1a-9cba-a4ff45ad251d",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:96fd0f35-9a3e-54de-8580-11031ed3a5ba",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796140825,
+      "completion_result": {
+        "browser": "cloud",
+        "browser_moved": "its first browser was lost, so the run moved to this one",
+        "context": "Episode #9 of 'ভুল থেকে শেখা' posted successfully and is live and public on TikTok.\n\nExact link: https://www.tiktok.com/@bhulthekeshikha/video/7714360710586797319\n\nPrivacy: Public — TikTok Studio (Posts list, tab t4) shows the video as 'Public', created 1 Dec, 9:39 pm, 00:33 long, and the video page itself loads and plays in a fresh tab without sign-in.\n\nCaption as shown on the public video page (expanded, 167/4000 characters as set):\n'সকালে ঘুম থেকে উঠলাম — নাস্তা খেলাম না, পানিও খেলাম না!'\n'নাস্তা খান, পানি খান — দিনটা ভালো যাবে।'\n'ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা'\n'#ভুলথেকেশেখা #নাস্তা #পানি'\nwith blank lines between the paragraphs. The cover frame is the 00:07 frame, as set. The video was posted by @bhulthekeshikha ('7m ago' when first opened), with 0 likes, 0 comments, 0 favourites and 0 shares at the time of checking.\n\nHow it got there: the fresh upload in this window was made from 2026-12-03-09-breakfast-water-v3.mp4 in TikTok Studio, signed in as @bhulthekeshikha. After I clicked Post, TikTok asked the user to verify it was really him; he clicked the Phone row (+880****6449), entered the SMS code himself and clicked Post, and the video then appeared at the top of the Studio Posts list. No code was entered by any agent.\n\nOne check I could not complete: the public profile grid at https://www.tiktok.com/@bhulthekeshikha itself would not load its videos in this browser — TikTok put a 'Drag the slider to fit the puzzle' CAPTCHA over it, and the bot-challenge specialist failed to clear it in two attempts (six-plus rounds across slider and audio formats, with visually aligned answers rejected each time). So I could not visually confirm the profile grid showing 6 videos. However, the episode's own public page above — the live public surface for the video — confirms it is posted and public, and Studio's Posts list shows it as the newest of the six videos (the other five being the fan/light/TV, dress advance-payment, cheap charger, late-night phone and expired-medicine episodes).",
+        "declared_sites": [
+          "tiktok.com"
+        ],
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Episode #9 of 'ভুল থেকে শেখা' posted successfully and is live and public on TikTok.\n\nExact link: https://www.tiktok.com/@bhulthekeshikha/video/7714360710586797319\n\nPrivacy: Public — TikTok Studio (Posts list, tab t4) shows the video as 'Public', created 1 Dec, 9:39 pm, 00:33 long, and the video page itself loads and plays in a fresh tab without sign-in.\n\nCaption as shown on the public video page (expanded, 167/4000 characters as set):\n'সকালে ঘুম থেকে উঠলাম — নাস্তা খেলাম না, পানিও খেলাম না!'\n'নাস্তা খান, পানি খান — দিনটা ভালো যাবে।'\n'ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা'\n'#ভুলথেকেশেখা #নাস্তা #পানি'\nwith blank lines between the paragraphs. The cover frame is the 00:07 frame, as set. The video was posted by @bhulthekeshikha ('7m ago' when first opened), with 0 likes, 0 comments, 0 favourites and 0 shares at the time of checking.\n\nHow it got there: the fresh upload in this window was made from 2026-12-03-09-breakfast-water-v3.mp4 in TikTok Studio, signed in as @bhulthekeshikha. After I clicked Post, TikTok asked the user to verify it was really him; he clicked the Phone row (+880****6449), entered the SMS code himself and clicked Post, and the video then appeared at the top of the Studio Posts list. No code was entered by any agent.\n\nOne check I could not complete: the public profile grid at https://www.tiktok.com/@bhulthekeshikha itself would not load its videos in this browser — TikTok put a 'Drag the slider to fit the puzzle' CAPTCHA over it, and the bot-challenge specialist failed to clear it in two attempts (six-plus rounds across slider and audio formats, with visually aligned answers rejected each time). So I could not visually confirm the profile grid showing 6 videos. However, the episode's own public page above — the live public surface for the video — confirms it is posted and public, and Studio's Posts list shows it as the newest of the six videos (the other five being the fan/light/TV, dress advance-payment, cheap charger, late-night phone and expired-medicine episodes)."
+        },
+        "run_started_at_ms": 1796137548770,
+        "run_timezone": "Asia/Dhaka",
+        "specialist_reports": [
+          {
+            "called_by": null,
+            "effects": "none",
+            "journal": "Times are UTC.\n- 15:47:17 to 15:54:19 Page work: 8 reads, 27 actions, 0 tab changes, 0 file transfers.\n- 15:54:33 Outcome: blocked. No effect has an unknown outcome.\n",
+            "kind": "challenge",
+            "recovery": [],
+            "report": {
+              "reason": "captcha",
+              "summary": "The TikTok slider CAPTCHA on https://www.tiktok.com/@bhulthekeshikha (tab t6) could not be cleared, so the public profile's videos never loaded and episode #9 could not be verified there. The profile header itself loads (bhulthekeshikha, 0 Following / 0 Followers / 0 Likes, bio in Bengali), but the video grid stays blank with 'Something went wrong. Please try again later.' and the 'Drag the puzzle piece into place' / 'Drag the slider to fit the puzzle' dialog blocks it.\n\nI attempted the puzzle in four rounds, each time aligning the inner disc with the outer ring as judged from enlarged crops: (1) a flower vase rotated to upright (~130px right), (2) a dog rotated 180° to upright (~250px right, inner disc blending into the outer ring), (3) a bouquet rotated ~140px so the blue vase in the inner disc continued into the outer vase, and (4) a deer rotated in many small 6–10px steps to a natural standing pose (~144px total, a deliberately slow, human-like drag). Every release showed 'Verifying...' then 'Unable to verify. Please try again.' and reset to a fresh puzzle image. I also tried the Audio alternative: two plays produced unusable, inconsistent transcripts ('Денис, Денис, Ирл, Денис, Женис' then 'Хи-и-и… Хи-и…'), so I did not type anything from them. A pixel-sweep program to measure edge continuity timed out the challenge ('Verification timed out. Please close this window.'), after which I closed the dialog and refreshed the profile, which presented a new puzzle. A fresh challenge is still showing on the tab (new ID 202612012354189A10D9FCF5A1A9090C74, a goat image). The repeated verification-then-rejection across different images, alignments and drag styles, including a slow small-step drag, indicates this browser/session is being rejected by the check rather than a single wrong angle; the assignment notes this tab cannot be moved to a fresh browser/environment. No code was entered and no form was submitted. The caller will need another route or the user to clear the check in this browser before the profile's 6 videos, including episode #9, can be verified."
+            },
+            "specialist": "s2",
+            "status": "blocked"
+          },
+          {
+            "called_by": null,
+            "effects": "none",
+            "journal": "Times are UTC.\n- 15:54:38 to 16:00:00 Page work: 10 reads, 20 actions, 0 tab changes, 0 file transfers.\n- 16:00:12 Outcome: blocked. No effect has an unknown outcome.\n",
+            "kind": "challenge",
+            "recovery": [],
+            "report": {
+              "reason": "captcha",
+              "summary": "Could not clear TikTok's \"Verify it's really you\" challenge on the public profile https://www.tiktok.com/@bhulthekeshikha (tab t6), so the video grid never loaded and episode #9 could not be verified.\n\nWhat I tried in this attempt:\n- Audio challenge: switched the widget to its audio form. Repeated plays gave inconsistent transcripts (\"A, M, A, V, P\" / \"A, M, N, V, P\"); I entered the most frequent reading, AMAVP, and it was rejected. The next audio round then showed \"Verification timed out. Please close this window.\" I closed that dialog.\n- Rotation slider, goat/pipes puzzle: dragged the handle in small held steps, checking enlarged crops, and released with the yellow block upright and the white pipes continuous across the disc boundary. It reset to a new puzzle with no error shown.\n- Rotation slider, succulent puzzle: again dragged in small held steps with enlarged-crop checks, and released with the pot rim level and the pot edges and leaves aligned with the outer ring. On release it showed \"Verifying...\" then \"Unable to verify. Please try again.\"\n\nThis continues the previous agent's four failed slider rounds, so the challenge has now been rejected across six rounds, several images, and both the audio and slider formats, despite visually aligned answers — the verification appears to reject the attempts regardless of the visible alignment. The profile page itself still loads (header, bio and empty video grid are visible) but the videos are withheld behind the dialog, so I could not confirm whether the profile shows 6 videos or find episode #9's link. No move to a fresh browser was available for this tab, and no code was entered and no Phone row was clicked. The user will need to clear this check in person in this browser (or the profile will need to be checked from a session TikTok does not challenge)."
+            },
+            "specialist": "s3",
+            "status": "blocked"
+          }
+        ]
+      },
+      "created_at": 1796139991,
+      "depth": 1,
+      "final_response_preview": "Second CAPTCHA attempt is now running on the profile tab. I'll report once its result comes back.",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "The user has finished controlling the browser and says done. Re-observe the current page first — the browser state may have changed. Check whether episode #9 posted successfully after his verification. Then verify on the public profile http...",
+      "raw_status": "completed",
+      "seen_at": 1796140885,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "bbf4caa0-a02d-4445-8197-b8b4d7120905",
+      "agent_type": "browser_bot_challenge",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796139062,
+      "created_at": 1796138387,
+      "depth": 1,
+      "final_response_preview": "[This subagent was cancelled before it finished, so it has no result of its own. Treat this subtask as incomplete, not an empty or \"nothing found\" answer.]",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "91bb9550-7226-43f9-aa11-abb98b4db562",
+      "prompt_preview": "## Task and updates\n\nThis history gives the user's goal, choices and constraints. It appears in order, with later updates refining earlier ones. Your assignment below defines your part of the work; the history also includes steps that belon...",
+      "raw_status": "completed",
+      "seen_at": 1796139062,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "441c66d5-a02b-4d13-ab0f-8b8a9612271b",
+      "completed_at": 1796142103,
+      "created_at": 1796138383,
+      "depth": 1,
+      "final_response_preview": "[This subagent was cancelled before it finished, so it has no result of its own. Treat this subtask as incomplete, not an empty or \"nothing found\" answer.]",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "6aab1800-82ac-4c36-82f4-88ad3dc6c2ee",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "25729d63-5eb2-411e-a245-7394d833e4aa",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is Run 68. (Run 67 was cancelled before it finished, so resume its work.)\n\nFirst read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-...",
+      "raw_status": "completed",
+      "seen_at": null,
+      "seen_status": "unseen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "91bb9550-7226-43f9-aa11-abb98b4db562",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:96fd0f35-9a3e-54de-8580-11031ed3a5ba",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796139068,
+      "completion_result": {
+        "browser": "cloud",
+        "browser_moved": "its first browser was lost, so the run moved to this one",
+        "context": "STOPPED AT THE VERIFICATION STEP, as instructed — the live browser is ready for the user to take over.\n\nWhat is ready: In TikTok Studio (tab t4, signed in as @bhulthekeshikha), episode #9 has been freshly uploaded from 2026-12-03-09-breakfast-water-v3.mp4 (1080p, 7.49 MB, 33 seconds). The caption is set exactly as requested, at 167/4000 characters: 'সকালে ঘুম থেকে উঠলাম — নাস্তা খেলাম না, পানিও খেলাম না!' / 'নাস্তা খান, পানি খান — দিনটা ভালো যাবে।' / 'ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা' / '#ভুলথেকেশেখা #নাস্তা #পানি', with blank lines between the paragraphs. The cover frame is set to 00:07 and saved. Settings are Post Now and Who can see this post = Everyone, and both content checks show 'No issues found'. I clicked Post.\n\nWhat the user must do now: TikTok is showing the 'Verify it's really you' dialog on tab t4, offering Phone +880****6449. The user should click the Phone row himself, enter the SMS code himself, and click Post. I have not clicked the Phone row and have not entered, requested or fetched any code.\n\nDuplicate check: in the earlier browser window, the public profile https://www.tiktok.com/@bhulthekeshikha showed 5 videos, none of them episode #9 about skipping breakfast and water (the five were about leaving appliances on, advance payment for a dress, a cheap charger, late-night phone use, and expired medicine). No episode #9 post was made before this upload — earlier drafts in this task were discarded, not posted. In this cloud browser the profile tab (t5) was blocked by a slider CAPTCHA before its videos loaded, so that re-check could not finish here; the CAPTCHA specialist was stopped because it was no longer needed for the upload. After the user hands control back, I will verify on the public profile that episode #9 is live and report its link.",
+        "declared_sites": [
+          "tiktok.com"
+        ],
+        "needs_user_reason": "verification",
+        "outcome": "ask_for_information",
+        "receipts": [],
+        "report": {
+          "reason": "verification",
+          "status": "needs_input",
+          "summary": "STOPPED AT THE VERIFICATION STEP, as instructed — the live browser is ready for the user to take over.\n\nWhat is ready: In TikTok Studio (tab t4, signed in as @bhulthekeshikha), episode #9 has been freshly uploaded from 2026-12-03-09-breakfast-water-v3.mp4 (1080p, 7.49 MB, 33 seconds). The caption is set exactly as requested, at 167/4000 characters: 'সকালে ঘুম থেকে উঠলাম — নাস্তা খেলাম না, পানিও খেলাম না!' / 'নাস্তা খান, পানি খান — দিনটা ভালো যাবে।' / 'ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা' / '#ভুলথেকেশেখা #নাস্তা #পানি', with blank lines between the paragraphs. The cover frame is set to 00:07 and saved. Settings are Post Now and Who can see this post = Everyone, and both content checks show 'No issues found'. I clicked Post.\n\nWhat the user must do now: TikTok is showing the 'Verify it's really you' dialog on tab t4, offering Phone +880****6449. The user should click the Phone row himself, enter the SMS code himself, and click Post. I have not clicked the Phone row and have not entered, requested or fetched any code.\n\nDuplicate check: in the earlier browser window, the public profile https://www.tiktok.com/@bhulthekeshikha showed 5 videos, none of them episode #9 about skipping breakfast and water (the five were about leaving appliances on, advance payment for a dress, a cheap charger, late-night phone use, and expired medicine). No episode #9 post was made before this upload — earlier drafts in this task were discarded, not posted. In this cloud browser the profile tab (t5) was blocked by a slider CAPTCHA before its videos loaded, so that re-check could not finish here; the CAPTCHA specialist was stopped because it was no longer needed for the upload. After the user hands control back, I will verify on the public profile that episode #9 is live and report its link."
+        },
+        "run_started_at_ms": 1796137548770,
+        "run_timezone": "Asia/Dhaka",
+        "specialist_reports": [
+          {
+            "called_by": null,
+            "effects": "none",
+            "journal": "Times are UTC.\n- 15:24:55 bot_challenge.recover returned recovery_attempted. (2 times)\n- 15:31:02 The browser planner asked the specialist to stop.\n- 15:31:02 The specialist settled what it had underway, then stopped.\n- 15:19:48 to 15:30:58 Page work: 18 reads, 38 actions, 0 tab changes, 0 file transfers.\n- 15:31:02 Outcome: stopped. No effect has an unknown outcome.\n",
+            "kind": "challenge",
+            "recovery": [],
+            "service": {
+              "action": "reload_page",
+              "context_replaced": false,
+              "navigation": "completed",
+              "request": {
+                "action": "reload_page",
+                "evidence": "",
+                "reason": ""
+              },
+              "status": "recovery_attempted"
+            },
+            "specialist": "s1",
+            "status": "stopped"
+          }
+        ]
+      },
+      "created_at": 1796138357,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "Continue this task from the history above with Muse's new instruction below, then report the result.\n\nYour browser moved to a cloud browser because the user's device could no longer run it, or a site blocked it. What a site showed the user'...",
+      "raw_status": "completed",
+      "seen_at": 1796139106,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "f1caa6c9-75b4-4e7c-92fb-4f1bf87504bf",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:db76c513-f62c-5f38-b335-9844d6d209bb",
+      "completed_at": 1796138265,
+      "completion_result": {
+        "context": "Hourly Fiverr check for the Mafars seller account (mdjubair604) — completed at 21:17 Dhaka on Tue 2026-12-01 (15:17 UTC). The session was still signed in; no sign-out or password entry was needed.\n\nInbox (https://www.fiverr.com/inbox):\n- Unread count: 0 — confirmed both by the inbox \"Unread\" filter, which showed \"No unread conversations yet\", and by the dashboard \"Unread (0)\".\n- Conversations: only one — Nadia Smith (nadia_79645), shown as \"2 days\" ago in the inbox list, with no last-message preview text visible in the list.\n- New buyer or Mira message since the last verified check (2026-12-01 20:15 Dhaka, Unread 0): No. Nothing new has arrived.\n\nNadia Smith thread (https://www.fiverr.com/inbox/nadia_79645):\n- Still shows \"Nadia Smith is no longer available\" and \"This will not affect your response rate.\"\n- No message history is visible in the thread — the message area is empty.\n- The composer area shows \"Messaging unavailable\".\n- Her status in the thread header reads \"Offline • 4:16 PM local time\".\n- No reply was sent and no order was started or accepted.\n\nNotifications (bell, which carries a pink dot):\n- Only the two already-known notifications are listed, and neither is new since 20:15 Dhaka:\n  1. \"Fiverr Kickstart is here\" — \"Give your gig a boost with smart, free visibility tools.\" — 1h ago (the ~20:09 promo from the previous check).\n  2. \"Please complete your W-9\" — \"Get ready to receive your earnings without interruptions.\" — 1d ago (~18:15, 30 Nov). As instructed, this is NOT treated as an action item — a W-9 is not required.\n- No other notifications appeared.\n\nPublic profile (https://www.fiverr.com/mdjubair604?public_mode=true):\n- Exact contact-card badge text: \"Offline • 09:17 PM local time\" (grey dot, next to \"Md Jubair\").\n- Floating message widget (bottom left): \"Message Md Jubair\" / \"Away\" (grey dot).\n- The badge was only observed, not forced online.\n\nSeller dashboard (https://www.fiverr.com/users/mdjubair604/seller_dashboard):\n- Availability: \"Available\"; level: \"New seller\".\n- Orders: \"No active orders\"; Active orders total $0.\n- Profile strength: 8/12.\n- Earned in December: $0; Success score: 0.\n- \"Respond to clients\" shows Nadia Smith, \"1 day ago\" (the dashboard's relative time; the inbox list showed \"2 days\"), with an empty (\"...\") preview and Unread (0); Briefs (0).\n\nConclusion: no change since the 20:15 Dhaka check — no new messages, no new notifications, still Unread 0, and the profile remains Offline/Away.",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Hourly Fiverr check for the Mafars seller account (mdjubair604) — completed at 21:17 Dhaka on Tue 2026-12-01 (15:17 UTC). The session was still signed in; no sign-out or password entry was needed.\n\nInbox (https://www.fiverr.com/inbox):\n- Unread count: 0 — confirmed both by the inbox \"Unread\" filter, which showed \"No unread conversations yet\", and by the dashboard \"Unread (0)\".\n- Conversations: only one — Nadia Smith (nadia_79645), shown as \"2 days\" ago in the inbox list, with no last-message preview text visible in the list.\n- New buyer or Mira message since the last verified check (2026-12-01 20:15 Dhaka, Unread 0): No. Nothing new has arrived.\n\nNadia Smith thread (https://www.fiverr.com/inbox/nadia_79645):\n- Still shows \"Nadia Smith is no longer available\" and \"This will not affect your response rate.\"\n- No message history is visible in the thread — the message area is empty.\n- The composer area shows \"Messaging unavailable\".\n- Her status in the thread header reads \"Offline • 4:16 PM local time\".\n- No reply was sent and no order was started or accepted.\n\nNotifications (bell, which carries a pink dot):\n- Only the two already-known notifications are listed, and neither is new since 20:15 Dhaka:\n  1. \"Fiverr Kickstart is here\" — \"Give your gig a boost with smart, free visibility tools.\" — 1h ago (the ~20:09 promo from the previous check).\n  2. \"Please complete your W-9\" — \"Get ready to receive your earnings without interruptions.\" — 1d ago (~18:15, 30 Nov). As instructed, this is NOT treated as an action item — a W-9 is not required.\n- No other notifications appeared.\n\nPublic profile (https://www.fiverr.com/mdjubair604?public_mode=true):\n- Exact contact-card badge text: \"Offline • 09:17 PM local time\" (grey dot, next to \"Md Jubair\").\n- Floating message widget (bottom left): \"Message Md Jubair\" / \"Away\" (grey dot).\n- The badge was only observed, not forced online.\n\nSeller dashboard (https://www.fiverr.com/users/mdjubair604/seller_dashboard):\n- Availability: \"Available\"; level: \"New seller\".\n- Orders: \"No active orders\"; Active orders total $0.\n- Profile strength: 8/12.\n- Earned in December: $0; Success score: 0.\n- \"Respond to clients\" shows Nadia Smith, \"1 day ago\" (the dashboard's relative time; the inbox list showed \"2 days\"), with an empty (\"...\") preview and Unread (0); Briefs (0).\n\nConclusion: no change since the 20:15 Dhaka check — no new messages, no new notifications, still Unread 0, and the profile remains Offline/Away."
+        },
+        "run_started_at_ms": 1796138180539,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1796138180,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "88680b08-b3c8-4422-90fb-39ac22c68839",
+        "schedule_id": "mafar-agents-hourly-check"
+      },
+      "parent_agent_id": "38931f46-e420-4406-995b-deca0589e2aa",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nHourly Fiverr check for the Mafars seller account (Environment 1 cloud browser, already signed in as mdjubair604 — do NOT sign out, do NOT re-enter any password; if the session ...",
+      "raw_status": "completed",
+      "seen_at": 1796138326,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "e3ffaba5-f0dd-4941-ac83-392ab61e36da",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:96fd0f35-9a3e-54de-8580-11031ed3a5ba",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796138357,
+      "created_at": 1796137548,
+      "depth": 1,
+      "final_response_preview": "restart drain timed out before agent bootstrap completed from status interrupted",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nUpload episode #9 of the Bengali daily-mistakes series 'ভুল থেকে শেখা' to TikTok account @bhulthekeshikha via TikTok Studio, in this same window from upload through verification...",
+      "raw_status": "errored",
+      "seen_at": 1796138357,
+      "seen_status": "seen",
+      "status": "failed",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "9bea0162-b87f-4190-9dac-a89cd460940f",
+      "completed_at": 1796135118,
+      "created_at": 1796134635,
+      "depth": 1,
+      "final_response_preview": "২০:১৫ ডিসপ্যাচ সম্পূর্ণ — ১০/১০ রিপোর্ট জমা হয়েছে, মুনিমের সংগ্রহ + QA শেষ। ডিস্কে ১০টা ফাইলই নিজে যাচাই করেছি (সবগুলো `REPORT-2026-12-01.md`, ২০:১৯–২০:২০ UTC-তে লেখা) এবং সংগ্রহ-ফাইলও আছে।\n\n**প্রত্যেকের জন্য এক লাইন (দাম + সময় + উৎস যাচাই করা):**\n1. **স্বর্ণ (XAU/USD)** — জমা ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "6d199618-e72c-4c74-9adb-6d723870ec35",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "6b05dcee-ff7e-4793-a3e6-1f35c4b49a95",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের ২০:১৫ ডিসপ্যাচ কো-অর্ডিনেটর। আজ ১ ডিসেম্বর ২০২৬, ঢাকা সময় এখন ~২০:১৫। ১০ জন মার্কেট-স্পেশালিস্ট + হেড মুনিম — সবাই বসে আছে: শেষ আসল আউটপুট ১৭:১৬–১৭:১৭ ঢাকা (MARKET-MAP-এ Day 6 ক্লাসিক ভুল), প্রায় ৩ ঘণ্টা নতুন আউটপ...",
+      "raw_status": "completed",
+      "seen_at": 1796135195,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    }
+  ],
+  "scope": "direct"
+}

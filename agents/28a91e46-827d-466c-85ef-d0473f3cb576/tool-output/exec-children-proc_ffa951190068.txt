@@ -1,0 +1,8 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && sed '"'"'s/run60-batchJC/run61-batchNF/g; s/run60-domain-discovery/run61-domain-discovery/g; s/run60-importinfo-report/run61-importinfo-report/g; s/Run 55/Run 61/'"'"' run60-domain-discovery.py > run61-domain-discovery.py && python3 -m py_compile run61-domain-discovery.py && nohup python3 -u run61-domain-discovery.py > run61-domain-discovery.log 2>&1 & echo "domain discovery started pid $!"'
+
+'python3' '-u' 'run61-domain-discovery.py'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://acmemerchandiseandapparel.com/'
+
