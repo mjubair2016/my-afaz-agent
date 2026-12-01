@@ -1,0 +1,12 @@
+Child commands observed after the shell exited:
+
+'timeout' '900' 'python3' 'run68-fetch.py' 'run68-batchGF.json'
+
+'python3' 'run68-fetch.py' 'run68-batchGF.json'
+
+'/home/hatch/workspace/tools/scrapling-venv/bin/python' '-c' 'from scrapling.fetchers import Fetcher
+f = Fetcher.get('"'"'https://scrubpro.com/'"'"', stealthy_headers=True)
+print(f.status)
+print(f.html_content or '"'"''"'"')
+'
+
