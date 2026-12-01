@@ -1,0 +1,41 @@
+{
+  "market": "gold",
+  "variant": "T2c",
+  "tf": 5,
+  "daily_loss_pct": 3.0,
+  "balance": 9036.02,
+  "start_balance": 10000.0,
+  "trades": 23,
+  "signals": 29,
+  "pending_expired": 6,
+  "entries": 23,
+  "win_rate": 0.217,
+  "avg_R": -0.432,
+  "expectancy_R": -0.432,
+  "profit_factor": 0.486,
+  "max_drawdown_pct": 11.36,
+  "max_losing_streak": 5,
+  "oos_trades": 7,
+  "oos_expectancy_R": -0.483,
+  "oos_win_rate": 0.143,
+  "checks": {
+    "trades>=100": false,
+    "expectancy>0": false,
+    "win>=40%": false,
+    "avgR>=1.5": false,
+    "maxDD<=10%": false,
+    "PF>=1.5": false,
+    "maxStreak<=8": true,
+    "OOS expectancy>0": false
+  },
+  "pass_fail": "FAIL",
+  "failed": [
+    "trades>=100",
+    "expectancy>0",
+    "win>=40%",
+    "avgR>=1.5",
+    "maxDD<=10%",
+    "PF>=1.5",
+    "OOS expectancy>0"
+  ]
+}

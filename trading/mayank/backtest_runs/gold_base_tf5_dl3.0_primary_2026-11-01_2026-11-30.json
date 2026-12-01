@@ -1,0 +1,41 @@
+{
+  "market": "gold",
+  "variant": "base",
+  "tf": 5,
+  "daily_loss_pct": 3.0,
+  "balance": 9061.48,
+  "start_balance": 10000.0,
+  "trades": 24,
+  "signals": 32,
+  "pending_expired": 8,
+  "entries": 24,
+  "win_rate": 0.25,
+  "avg_R": -0.402,
+  "expectancy_R": -0.402,
+  "profit_factor": 0.521,
+  "max_drawdown_pct": 11.14,
+  "max_losing_streak": 5,
+  "oos_trades": 8,
+  "oos_expectancy_R": -0.65,
+  "oos_win_rate": 0.125,
+  "checks": {
+    "trades>=100": false,
+    "expectancy>0": false,
+    "win>=40%": false,
+    "avgR>=1.5": false,
+    "maxDD<=10%": false,
+    "PF>=1.5": false,
+    "maxStreak<=8": true,
+    "OOS expectancy>0": false
+  },
+  "pass_fail": "FAIL",
+  "failed": [
+    "trades>=100",
+    "expectancy>0",
+    "win>=40%",
+    "avgR>=1.5",
+    "maxDD<=10%",
+    "PF>=1.5",
+    "OOS expectancy>0"
+  ]
+}

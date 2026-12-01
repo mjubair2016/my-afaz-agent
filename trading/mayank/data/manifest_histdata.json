@@ -1,0 +1,92 @@
+{
+  "202512": {
+    "ym": "202512",
+    "ok": true,
+    "rows": 29401,
+    "first": "20251201 000000",
+    "last": "20251231 165700",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202512.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202512.csv"
+  },
+  "202601": {
+    "ym": "202601",
+    "ok": true,
+    "rows": 28827,
+    "first": "20260101 180000",
+    "last": "20260130 165800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202601.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202601.csv"
+  },
+  "202602": {
+    "ym": "202602",
+    "ok": true,
+    "rows": 27429,
+    "first": "20260201 180600",
+    "last": "20260227 165800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202602.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202602.csv"
+  },
+  "202603": {
+    "ym": "202603",
+    "ok": true,
+    "rows": 30595,
+    "first": "20260301 180000",
+    "last": "20260331 235800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202603.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202603.csv"
+  },
+  "202604": {
+    "ym": "202604",
+    "ok": true,
+    "rows": 28976,
+    "first": "20260401 000000",
+    "last": "20260430 235800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202604.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202604.csv"
+  },
+  "202605": {
+    "ym": "202605",
+    "ok": true,
+    "rows": 28822,
+    "first": "20260501 000000",
+    "last": "20260531 235800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202605.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202605.csv"
+  },
+  "202606": {
+    "ym": "202606",
+    "ok": true,
+    "rows": 30144,
+    "first": "20260601 000000",
+    "last": "20260630 235800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202606.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202606.csv"
+  },
+  "202607": {
+    "ym": "202607",
+    "ok": true,
+    "rows": 31414,
+    "first": "20260701 000000",
+    "last": "20260731 165800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202607.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202607.csv"
+  },
+  "202608": {
+    "ym": "202608",
+    "ok": true,
+    "rows": 29437,
+    "first": "20260802 180000",
+    "last": "20260831 235800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202608.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202608.csv"
+  },
+  "202609": {
+    "ym": "202609",
+    "ok": true,
+    "rows": 30582,
+    "first": "20260901 000000",
+    "last": "20260930 235800",
+    "file": "/home/hatch/workspace/trading/mayank/data/raw_histdata/XAUUSD_M1_202609.csv",
+    "zip_member": "DAT_ASCII_XAUUSD_M1_202609.csv"
+  }
+}

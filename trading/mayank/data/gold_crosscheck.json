@@ -1,0 +1,48 @@
+{
+  "overlap_n": 2755,
+  "shifts": {
+    "0": {
+      "n": 2755,
+      "mean_abs_diff": 8.347,
+      "median_abs_diff": 9.112,
+      "max_abs_diff": 15.876
+    },
+    "1": {
+      "n": 2636,
+      "mean_abs_diff": 12.016,
+      "median_abs_diff": 10.235,
+      "max_abs_diff": 56.515
+    },
+    "-1": {
+      "n": 2640,
+      "mean_abs_diff": 11.371,
+      "median_abs_diff": 9.074,
+      "max_abs_diff": 71.285
+    },
+    "4": {
+      "n": 2564,
+      "mean_abs_diff": 22.046,
+      "median_abs_diff": 17.817,
+      "max_abs_diff": 100.005
+    },
+    "-4": {
+      "n": 2568,
+      "mean_abs_diff": 20.595,
+      "median_abs_diff": 14.835,
+      "max_abs_diff": 109.325
+    },
+    "5": {
+      "n": 2540,
+      "mean_abs_diff": 24.827,
+      "median_abs_diff": 20.276,
+      "max_abs_diff": 100.245
+    },
+    "-5": {
+      "n": 2544,
+      "mean_abs_diff": 23.376,
+      "median_abs_diff": 16.8,
+      "max_abs_diff": 116.685
+    }
+  },
+  "best_shift_h": 0
+}

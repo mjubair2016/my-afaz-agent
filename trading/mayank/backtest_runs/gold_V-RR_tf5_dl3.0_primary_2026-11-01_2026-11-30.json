@@ -1,0 +1,41 @@
+{
+  "market": "gold",
+  "variant": "V-RR",
+  "tf": 5,
+  "daily_loss_pct": 3.0,
+  "balance": 9136.53,
+  "start_balance": 10000.0,
+  "trades": 24,
+  "signals": 33,
+  "pending_expired": 9,
+  "entries": 24,
+  "win_rate": 0.25,
+  "avg_R": -0.367,
+  "expectancy_R": -0.367,
+  "profit_factor": 0.563,
+  "max_drawdown_pct": 10.38,
+  "max_losing_streak": 5,
+  "oos_trades": 8,
+  "oos_expectancy_R": -0.744,
+  "oos_win_rate": 0.125,
+  "checks": {
+    "trades>=100": false,
+    "expectancy>0": false,
+    "win>=40%": false,
+    "avgR>=1.5": false,
+    "maxDD<=10%": false,
+    "PF>=1.5": false,
+    "maxStreak<=8": true,
+    "OOS expectancy>0": false
+  },
+  "pass_fail": "FAIL",
+  "failed": [
+    "trades>=100",
+    "expectancy>0",
+    "win>=40%",
+    "avgR>=1.5",
+    "maxDD<=10%",
+    "PF>=1.5",
+    "OOS expectancy>0"
+  ]
+}

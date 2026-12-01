@@ -1,0 +1,41 @@
+{
+  "market": "btc",
+  "variant": "base",
+  "tf": 5,
+  "daily_loss_pct": 3.0,
+  "balance": 6987.62,
+  "start_balance": 10000.0,
+  "trades": 108,
+  "signals": 157,
+  "pending_expired": 49,
+  "entries": 108,
+  "win_rate": 0.37,
+  "avg_R": -0.314,
+  "expectancy_R": -0.314,
+  "profit_factor": 0.624,
+  "max_drawdown_pct": 35.96,
+  "max_losing_streak": 9,
+  "oos_trades": 33,
+  "oos_expectancy_R": -0.15,
+  "oos_win_rate": 0.364,
+  "checks": {
+    "trades>=100": true,
+    "expectancy>0": false,
+    "win>=40%": false,
+    "avgR>=1.5": false,
+    "maxDD<=10%": false,
+    "PF>=1.5": false,
+    "maxStreak<=8": false,
+    "OOS expectancy>0": false
+  },
+  "pass_fail": "FAIL",
+  "failed": [
+    "expectancy>0",
+    "win>=40%",
+    "avgR>=1.5",
+    "maxDD<=10%",
+    "PF>=1.5",
+    "maxStreak<=8",
+    "OOS expectancy>0"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "market": "btc",
+  "variant": "V-T1",
+  "tf": 5,
+  "daily_loss_pct": 3.0,
+  "balance": 10000.0,
+  "start_balance": 10000.0,
+  "trades": 0,
+  "signals": 1,
+  "pending_expired": 1,
+  "entries": 0,
+  "pass_fail": "FAIL (no trades)",
+  "reason": "0 trades"
+}

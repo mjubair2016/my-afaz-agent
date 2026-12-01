@@ -1,0 +1,40 @@
+{
+  "market": "gold",
+  "variant": "V-T4",
+  "tf": 5,
+  "daily_loss_pct": 3.0,
+  "balance": 9695.16,
+  "start_balance": 10000.0,
+  "trades": 41,
+  "signals": 55,
+  "pending_expired": 14,
+  "entries": 41,
+  "win_rate": 0.317,
+  "avg_R": -0.064,
+  "expectancy_R": -0.064,
+  "profit_factor": 0.9,
+  "max_drawdown_pct": 6.28,
+  "max_losing_streak": 6,
+  "oos_trades": 13,
+  "oos_expectancy_R": -0.234,
+  "oos_win_rate": 0.231,
+  "checks": {
+    "trades>=100": false,
+    "expectancy>0": false,
+    "win>=40%": false,
+    "avgR>=1.5": false,
+    "maxDD<=10%": true,
+    "PF>=1.5": false,
+    "maxStreak<=8": true,
+    "OOS expectancy>0": false
+  },
+  "pass_fail": "FAIL",
+  "failed": [
+    "trades>=100",
+    "expectancy>0",
+    "win>=40%",
+    "avgR>=1.5",
+    "PF>=1.5",
+    "OOS expectancy>0"
+  ]
+}

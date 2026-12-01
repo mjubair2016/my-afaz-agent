@@ -1,0 +1,40 @@
+{
+  "market": "gold",
+  "variant": "V-EMA",
+  "tf": 5,
+  "daily_loss_pct": 3.0,
+  "balance": 9595.14,
+  "start_balance": 10000.0,
+  "trades": 8,
+  "signals": 10,
+  "pending_expired": 2,
+  "entries": 8,
+  "win_rate": 0.25,
+  "avg_R": -0.51,
+  "expectancy_R": -0.51,
+  "profit_factor": 0.349,
+  "max_drawdown_pct": 4.05,
+  "max_losing_streak": 3,
+  "oos_trades": 3,
+  "oos_expectancy_R": -1.038,
+  "oos_win_rate": 0.0,
+  "checks": {
+    "trades>=100": false,
+    "expectancy>0": false,
+    "win>=40%": false,
+    "avgR>=1.5": false,
+    "maxDD<=10%": true,
+    "PF>=1.5": false,
+    "maxStreak<=8": true,
+    "OOS expectancy>0": false
+  },
+  "pass_fail": "FAIL",
+  "failed": [
+    "trades>=100",
+    "expectancy>0",
+    "win>=40%",
+    "avgR>=1.5",
+    "PF>=1.5",
+    "OOS expectancy>0"
+  ]
+}
