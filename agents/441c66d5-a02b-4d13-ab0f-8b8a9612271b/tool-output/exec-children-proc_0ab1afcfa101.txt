@@ -1,0 +1,30 @@
+Child commands observed after the shell exited:
+
+'timeout' '600' 'python3' 'run67-fetch.py' 'run67-batchDE.json'
+
+'python3' 'run67-fetch.py' 'run67-batchDE.json'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://jellybean.com.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://moosegear.com.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://mint.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://cocoon.com.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://human.com.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://onesimus.com.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://blacksheep.com.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://teammanila.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://sassa.com.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://proudrace.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://wagw.ph/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://randolf.com.ph/contact'
+

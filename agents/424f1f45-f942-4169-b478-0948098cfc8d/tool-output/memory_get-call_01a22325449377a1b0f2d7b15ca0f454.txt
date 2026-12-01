@@ -1,0 +1,213 @@
+# Memory file `memory/2026-11-28.md`
+
+```markdown
+# 2026-11-28
+
+## EximTool garments buyer collection — status update (work from 2026-11-27 evening, ~21:35–21:40 Asia/Dhaka)
+- Jafrul asked Muse to open https://eximtool.com/ in the browser, said he would log in himself, then instructed: collect as many garments buyer leads as possible **with email IDs** and all other available lead data, compile them into a document file, and notify him when finished.
+- Site opened successfully and he logged in, but the signed-in session was then lost when the browser moved to a cloud browser; reopening https://eximtool.com/app/buyers redirected to https://eximtool.com/login. A retry in his own device/Chrome browser was attempted and that browser was not available at that moment. Re-login is still needed. No document file has been created yet — collection and document steps remain blocked/pending, not completed.
+- Findings verified in the logged-in session before it was lost: Buyer Directory shows 4,292 verified buyers across 108 countries, 4,271 with direct contact, 53 product categories, 593 shipment-proof buyers. The "পোশাক / RMG" category filter gives **485 garments buyers, 25 pages at 20 per page**.
+- Partial page-1 garments buyers observed (names/company only, no contacts): 5.11 Inc (5.11 Tactical), Dansons Trading USA Corp, Cascade Glove Company LLC, TKO-Evolution Apparel Inc, Roochi Traders Inc (Cotton Heritage), Brewery Branding Co, American Needle and Novelty Inc, Pakam Trading LLC, Smartex Apparel Inc (Smart Blanks), Sprinter Megacentros del Deporte SL (Spain — the only non-US one on page 1), Fashion Concern LLC, Tecovas Inc, Ouray Sportswear LLC, The Funktion Wear Inc (D S Sales Company), Brixton LLC, Mitchell & Ness LLC, Capco International Inc (Cobra Caps), CCM Hockey US Inc, Studio Ray LLC (Gerry Outdoors / ZeroXposur), Twice Qune Trading Inc. Cards showed country, garments category, verified/shipment-proof status, last shipment date, shipment count, supplier count, and product tags.
+- Key blocker confirmed: Jafrul's EximTool account is on the **Free plan**; every buyer card showed contacts locked behind Pro ("সব কন্টাক্ট প্রো-তে আনলক" / "Unlock contact — Full contact in Pro") and exporter names masked. **No email IDs, phone numbers, websites, addresses, or full contact names were visible for any buyer**, and clicking a buyer card opened no detail view. Email collection appears to require the Pro upgrade at ৳999/month. No purchase or upgrade was attempted.
+- Presented to Jafrul as a pending choice (no answer recorded in this conversation): (1) take Pro and collect with emails, or (2) build a name/company-only list without emails. His re-login is also still needed before collection can resume.
+
+## Setup replication — completion and blockers (work from 2026-11-27)
+- Update to the earlier inventory note: setup replication was completed and live-verified by Muse on 2026-11-27 evening. Custom skills 749 (751 entries in ~/workspace/custom-skills including 2 reports), system skills 57, system connector docs 208. Runtimes installed/verified: Go 1.22.12, Rust/Cargo 1.75.0, PHP 8.3.6, Java/OpenJDK 21.0.13.1, Docker 29.1.3, pnpm 9.6.0, alongside Node v24.22.1, npm 10.9.4, Python 3.12.3, Git 2.43.0, FFmpeg 8.1.2, Bun 1.4.4.
+- 4 custom connectors built (custom.cloudflare, custom.hostinger, custom.n8n, custom.vercel-deploy) with no credentials stored. Cobalt 11.7.1 and CLI-Anything hub 0.4.1 installed. Live checks verified: solixoo.ecomex.cloud returned 200 and os.ecomex.cloud/api/state returned 200.
+- Still blocked on owner-only access, no projects cloned yet: GitHub access, VPS SSH host-key confirmation + adding this VM's key, Cloudflare/Hostinger/n8n/Vercel credentials, and re-authorization of 10 platform connectors. Second Brain graph (1,256 notes) and n8n's 66 tools remain unverified. Solixoo owner-gated items also remain open: Ollama Cloud API key, SMTP credentials, Slack incoming-webhook URL, ADR-0024 signature, paid Hostinger Mail order decision, ADR-0025 human pilot choice.
+
+## VPS IP correction (2026-11-27 evening)
+- Correction to the earlier setup note that flagged a DNS/IP mismatch: verified via dns.google, srv1340130.hstgr.cloud really is 72.62.228.196 as in the blueprint. The 198.18.44.232 seen locally is the VM egress proxy's synthetic address, not a VPS IP change — do not chase a DNS/IP change.
+- Direct SSH from this VM still resets via the egress proxy (198.19.0.1:3128), so adding the SSH key alone may not unblock VPS SSH. GitHub first was presented as the faster path; Jafrul had not answered the GitHub-vs-VPS choice in this conversation.
+
+## Chat isolation — set as standing rule (2026-11-27)
+- Jafrul supplied `workspace/user/files/chat-isolation.md` and asked Muse to set it for itself. It was added to AGENTS.md and MEMORY.md and verified present in both.
+- Rule: every chat is separate; work, results, decisions and approvals stay in the chat that started them and are never carried to another chat unless Jafrul explicitly asks. Never mention another chat's work in a chat unless he brings it up first or explicitly asks to share it.
+
+## Rosui Ghor reel — delivered, plus 1:1 version (2026-11-27)
+- Rosui Ghor reel delivered: 14.5-second, 1080×1920 vertical reel built from Jafrul's four photos with FFmpeg (not built-in AI video generation, which is unavailable for this account in its country/region — 403, lasting). Silent, no music, and no price/weight/phone/order text (none was legible/supplied, none invented). Caption draft: 'রসুই ঘর — ঘরোয়া চিড়া ভাজা 🌿 / প্রকৃতির উপহার, ঘরের স্বাদ।'
+- A 1:1 feed version was also delivered the same day: `Rosui-Ghor-Chira-Bhaja-Reel-2026-11-27-1x1.mp4`, 1080×1080, 14.5 s, 1.7 MB, silent, no price/weight/phone/order text.
+- Pending Jafrul's choice: keep as-is, add music, or add exact price/weight/phone/order text if he supplies them.
+
+## WhatsApp connection (2026-11-27)
+- Jafrul reported WhatsApp is now connected; Muse acknowledged it in chat.
+
+## Facebook mutual-friends list — partial result only (2026-11-27 evening, ~21:32–21:46 Asia/Dhaka)
+- Jafrul asked for a list, with Facebook profile links, of friends on Jahidul Hasan Jubair's Facebook friends page (facebook.com/jahidul.jubair/friends) who have more than 20 mutual friends.
+- Result is partial/incomplete: the browser stopped responding after about 272 friends had loaded/checked (about 272–277). Of those, 123 had more than 20 mutual friends. Top counts seen: Shaiful Islam Gazi 210, Mahedi Hasan 204, Mazharul Anwar 171.
+- Profile links were NOT collected — the browser failed before links could be inspected — and the end of the friends list was never reached. Several names appear more than once as separate cards and cannot be told apart without links. No friend requests, messages or other Facebook changes were made.
+- Partial list saved to `workspace/user/files/Jahidul-Hasan-Jubair-Mutual-Friends-Over-20-Partial.md`. A retry to finish it with links was offered; Jafrul's answer was pending at the end of this conversation. The Facebook connector route was also checked: no Facebook account is connected there, so that route cannot supply the list.
+
+## Verified extraction — 11:51 UTC (run sirun_8a474aec595d495a833658800f5ac760)
+
+- [fact|high] The user stated on 2026-11-28 that his full name is Jahidul Hasan Jubayer (Bengali: জাহিদুল হাসান জুবায়ের). This is his self-stated full name; MEMORY.md previously recorded only 'Jafrul' with no full name, and whether 'Jafrul' is a nickname/short form or should be replaced was still unresolved in the window — the assistant asked for clarification and no answer to that question appears in the window.
+  - claim: dd467894368c1a2aa964412b71741b2d
+  - quote: "আমার নাম হচ্ছে জাহিদুল হাসান জুবায়ের।"
+  - sources: message:ee2b4310-0453-48b3-b779-fa6bb66a9b88
+- [fact|medium] Observed on a LinkedIn check on 2026-11-28: the user's LinkedIn profile is linkedin.com/in/jahidul-hasan-jubair/, displaying the name 'Engr. Md. Jahidul Hasan', with headline 'Founder at Impact Investment PLC | Entrepreneur & Business Leader...', location Uttara, Dhaka, 500+ connections, and website radiantsourcing.net.
+  - claim: cbd1f7f716838f8e3b7ab956cb991643
+  - quote: "প্রোফাইলটা তোমারই: [linkedin.com/in/jahidul-hasan-jubair](https://www.linkedin.com/in/jahidul-hasan-jubair/), নাম দেখাচ্ছে Engr. Md. Jahidul Hasan।"
+  - sources: message:assistant-msg-ed24b629-7932-5440-2cd6-3e3d643f05c7, message:eea5d703-28e6-4f7b-b8d6-082dcedd2748
+- [fact|medium] Observed on the user's LinkedIn profile on 2026-11-28: education includes an M.Sc from BUFT and a BSc in Textile from Northern University, and work experience runs continuously from 2015; the current roles listed are at Radiant Sourcing, Radiant Fabrics, and Safi Trading, with no Impact Investment PLC role listed in Experience despite the Founder headline.
+  - claim: 8d7978f859c2360e7caf75ab62c923ed
+  - quote: "Education পুরো আছে — BUFT থেকে M.Sc, Northern University থেকে BSc Textile, আর Experience ২০১৫ থেকে টানা আছে"
+  - sources: message:assistant-msg-ed24b629-7932-5440-2cd6-3e3d643f05c7
+- [event|medium] On 2026-11-28 the user asked Muse to analyse him from his social media and check whether his Facebook, Instagram, and LinkedIn profiles are okay; he supplied his LinkedIn link ('use this') and it was reviewed that day, while his Facebook and Instagram links had not yet been sent in the window, so those checks were still pending.
+  - claim: 0076acdb6559559cc55210fbcafc9335
+  - quote: "তুমি আমাকে নিয়ে একটু অ্যানালাইজ করো। করে আমার সোশ্যাল মিডিয়াগুলো ঠিক আছে কিনা একটু চেক করে আমাকে জানাও তো।"
+  - sources: message:ee2b4310-0453-48b3-b779-fa6bb66a9b88, message:eea5d703-28e6-4f7b-b8d6-082dcedd2748, message:assistant-msg-ed24b629-7932-5440-2cd6-3e3d643f05c7
+- [fact|medium] Observed on the user's LinkedIn profile check on 2026-11-28: no About section was visible, and the senior roles (Executive Director, Director, Managing Director) had no descriptions, even though the 2015–2020 junior merchandiser roles had detailed bullets.
+  - claim: e927943b71b5d5eedc3ed942975fe13c
+  - quote: "About লেখা দেখা যায়নি — ফাউন্ডার প্রোফাইলে এটাই সবচেয়ে বড় গ্যাপ।"
+  - sources: message:assistant-msg-ed24b629-7932-5440-2cd6-3e3d643f05c7
+- [fact|medium] Observed on the user's LinkedIn profile check on 2026-11-28: spelling errors 'Merchendiser' (twice) and 'Dicovery Troyee Plaza', and 'Open to work' was on with locations Germany plus four other countries even though he is in Dhaka — flagged as something to check whether intentional.
+  - claim: 9bb2765f0af06768d44f865fac69562b
+  - quote: "বানান ভুল আছে — "Merchendiser" (দুইবার), "Dicovery Troyee Plaza"।"
+  - sources: message:assistant-msg-ed24b629-7932-5440-2cd6-3e3d643f05c7
+
+## LinkedIn audit — completed, detailed (2026-11-28, ~17:04–17:31 Asia/Dhaka)
+- Update to the earlier pending note: Jafrul shared his LinkedIn tab ("use this") and Muse completed a read-only audit in that browser task. Nothing was posted, commented, messaged, or edited on LinkedIn.
+- Logged-in account shown as "Engr. Md. Jahidul Hasan"; profile: linkedin.com/in/jahidul-hasan-jubair/. Header: professional photo present, branded "IMPACT INVESTMENT PLC" banner present, headline "Founder at Impact Investment PLC | Entrepreneur & Business Leader | Building Business & Investment Communities | Building Connections. Creating Impact.", location Uttara, Dhaka, Bangladesh, website www.radiantsourcing.net, 500+ connections, "Open to work · Recruiters only Germany +4 more | On-site · Hybrid".
+- Experience (8 entries seen): Executive Director, Radiant Sourcing Ltd. (Jul 2025–Present, no description); Director, Radiant Fabrics (Jan 2024–Present, no description); Managing Director, Safi Trading International (Jul 2020–Present, no description); Marketing Director, TEX STITCH CONCEPT LIMITED (Jun 2024–Dec 2025, only a skill tag, no description); Sr. Merchandiser, Knitwear Creator Ltd. (Jun 2019–Jul 2020, detailed bullets); Merchandiser (Woven), Knitwear Creator Ltd. (Mar 2018–Jun 2019, detailed bullets); Merchandiser (Woven), Style Creator Ltd (Jan 2016–Feb 2018, detailed bullets); Asst. Merchendiser, Mahmud Group (Apr 2015–Dec 2015, bullets). Key gap: the four most senior/current roles have no descriptions, while the 2015–2020 junior roles do.
+- Education (4 entries): BGMEA University of Fashion & Technology — M.Sc in Textile Engineering, May 2017–Dec 2018; Northern University Bangladesh — BSC, Textile Engineering, 2011–2015; Comilla Victoria Govt. College — Higher Secondary, 2009–2011; Comilla Residential School & College — Secondary School Certificate, Science, 2000–2009 (the 9-year SSC span looks like a data-entry error, flagged to check).
+- Not verified in this run (browser became unavailable after Education): Skills, Languages, full About confirmation, Contact info details, and individual Activity posts. About was not seen before Activity in the main profile read, so it was reported as "no About text observed", not proven empty. Contact info was partial — only the website was visible in the header.
+
+## LinkedIn About + senior-role draft — prepared and delivered (2026-11-28)
+- Completing Muse's offer in the audit message, a copy-paste draft was prepared, verified by reading it back, and delivered to Jafrul in the main chat. File: `~/workspace/user/files/LinkedIn-About-and-Senior-Roles-Draft-2026-11-28.md`. Nothing was changed on LinkedIn itself — draft only.
+- Contents: an ~150-word About (Founder at Impact Investment PLC; garments/textile work since 2015; Radiant Sourcing / Radiant Fabrics / Safi Trading alongside IIP; M.Sc. BUFT and BSc Textile Northern University; based in Uttara, Dhaka); a new Founder, Impact Investment PLC Experience entry; separate 3–4 bullet descriptions for Managing Director, Director, and Executive Director.
+- Not invented / left as [brackets] for Jafrul to fill: IIP founding month/year, IIP focus line, which company each senior title belongs to (the audit did not record the company-to-title mapping — he was explicitly warned not to paste a description under the wrong company), and any revenue/buyer/shipment numbers.
+- Quick fixes included in the draft: "Merchendiser" → "Merchandiser" (twice), check "Dicovery Troyee Plaza" (likely "Discovery Troyee Plaza", correct only if true), and confirm whether "Open to work" with Germany + 4 other countries is intentional.
+
+## Facebook + Instagram audit — completed via public search (2026-11-28)
+- Update superseding the earlier pending state ("Facebook and Instagram links had not yet been sent, so those checks were still pending"): both profiles were found from public search (name + IIP + Radiant Sourcing) without him sending the links, and a post-level audit was completed and delivered. Nothing was changed on Facebook or Instagram — read-only. Audit file: `~/workspace/user/files/Facebook-Instagram-Audit-2026-11-28.md`.
+- Profiles found (he was asked to confirm they are his; no confirmation recorded yet): Facebook facebook.com/jahidul.jubair, 3K followers; Instagram @jahidul_hasan_jubair, 220–230 followers; Threads same handle, 25 followers, 1 post (2026-11-14). Identity consistent across platforms: Founder, Impact Investment PLC, tagline "Building Connections. Creating Impact.", dark green + gold branding.
+- Findings: Instagram is much weaker — 1–8 likes/post, almost no comments, vs 12–65 likes for the same graphics on Facebook. Best recent content was real, not graphics: the 2026-10-21 Radiant Sourcing office tour got 190 likes / 43 comments on Facebook. Almost no garments/sourcing side is shown on FB/IG despite his career since 2015, except that office tour.
+- Gaps flagged: (1) spelling "Jubair" everywhere public vs "Jubayer" as he stated his name — now confirmed on FB/IG as well as LinkedIn; (2) a second brand name "IIP INVEST — Invest • Learn • Grow" in a 2026-11-22 Facebook post vs the main "Impact Investment PLC"; (3) a public offer flagged only for his own verification (not a legal opinion): a 2026-11-13 Instagram reel "Become a Founding Member — Contribute Only ৳30,000 and Become a Permanent Shareholder", and a same-day Facebook reel about pooling capital into solar/retail/real estate for passive dividends.
+- Limits stated plainly: post-based audit only — bio, About, contact info and profile links were NOT verified; IIP founding year and founding-member offer terms were not found and not invented; radiantsourcing.net lists no leadership names, so the LinkedIn company-to-title bracket still needs him. Deliberately not conflated: "Md Jahid Hasan, AJ Textile Ltd" and "MD Jubair / DXN" are different people.
+
+## Backend partner request and naming offer (2026-11-28 evening)
+- Jafrul said he wants Muse as a backend partner/assistant who oversees him and supports him continuously, and offered to name Muse. He described himself as a multitasker running multiple businesses / thinking in parallel, with a lot of work, but struggling to organise it and bring work to a finished result — he wants organised, finishing-focused support. This fact was also added to MEMORY.md.
+- He asked how / what to tell Muse about his total life history and data so Muse can take it in and support him easily, and said he could tell it verbally.
+- Muse replied: he may name Muse (asked whether "Nus" — as he had addressed Muse earlier — is to be the name, or a new name; no answer recorded yet, so the name is not settled), and asked for, in voice notes in small parts if easiest: (1) status of each business (IIP, Radiant Sourcing, Radiant Fabrics, Safi Trading, Solixoo) and what is stuck, (2) main goals for the next 3–6 months / what to finish first, (3) daily routine, (4) team / close people and who owns what, (5) currently unfinished tasks on his mind. Muse also reminded him not to put passwords, bank, or very sensitive financial details in plain chat — those would be taken via a secure route if needed.
+
+## Verified extraction — 15:51 UTC (run sirun_04859af6cff944c8b4099e7d59d47d4e)
+
+- [fact|high] On 2026-11-28 Afaz reported completing a post-based public-search Facebook/Instagram audit, finding profiles Facebook facebook.com/jahidul.jubair with 3K followers and Instagram @jahidul_hasan_jubair with 220–230 followers, with identity consistent across platforms as Founder, Impact Investment PLC, 'Building Connections. Creating Impact.', dark green + gold. Ownership was not confirmed: Afaz asked Jubayer to confirm the two profiles are his, bio/About/contact info was not verified, and no confirmation was recorded in the window.
+  - claim: 06a15c4fbed02be99483fac56f8d4a24
+  - quote: "পাওয়া প্রোফাইল: Facebook — facebook.com/jahidul.jubair, 3K followers; Instagram — @jahidul_hasan_jubair, ২২০–২৩০ followers।"
+  - sources: message:assistant-msg-fbffc8ce-4717-2538-e34e-45def99d5124, message:assistant-msg-9a03914f-cec4-4a5f-8f6f-b7d236d59487, message:assistant-msg-e1f08ae9-220e-479e-9f4e-bfef08ca8642
+- [fact|medium] In Afaz's 2026-11-28 post-based audit of the two found profiles (ownership unconfirmed), Afaz reported Instagram was much weaker than Facebook for the same graphics — 1–8 likes per post and almost no comments, versus 12–65 likes on Facebook — while the best-performing recent content reported was real content, not graphics: the 21 October Radiant Sourcing office tour got 190 likes and 43 comments on Facebook.
+  - claim: d09069594988a89c19ac106f9f2eb42a
+  - quote: "Instagram অনেক দুর্বল: পোস্টে ১–৮ লাইক, প্রায় কমেন্ট নেই। একই গ্রাফিক্স Facebook-এ ১২–৬৫ লাইক পাচ্ছে।"
+  - sources: message:assistant-msg-4cfa2e74-7dfc-4838-9fae-5c820a6fe609, message:assistant-msg-e1f08ae9-220e-479e-9f4e-bfef08ca8642
+- [fact|high] Afaz reported that in the found profiles the name is spelled 'Jubair', not 'Jubayer' as Jubayer stated his name — Afaz reported the same spelling on all platforms in the audit, and separately noted LinkedIn has 'Jubair' while Jubayer said 'Jubayer' — and that a 22 November post on a found profile used a second brand name, 'IIP INVEST — Invest • Learn • Grow', which does not match the main 'Impact Investment PLC' name. Ownership of the found Facebook/Instagram profiles was unconfirmed in the window.
+  - claim: de51e224204a95d4072c80b813c847db
+  - quote: "নামের বানান আবারও Jubair — সব প্ল্যাটফর্মে তাই। আর ২২ নভেম্বরের একটা পোস্টে ব্র্যান্ড নাম "IIP INVEST — Invest • Learn • Grow" লেখা, মূল নামের সঙ্গে মিলছে না।"
+  - sources: message:assistant-msg-4cfa2e74-7dfc-4838-9fae-5c820a6fe609, message:assistant-msg-a4cef022-e935-486d-8a21-a671ca1b347d, message:assistant-msg-e1f08ae9-220e-479e-9f4e-bfef08ca8642
+- [fact|medium] Afaz reported that a 13 November reel said 'Become a Founding Member — Contribute Only ৳30,000 and Become a Permanent Shareholder', and a same-day Facebook reel described pooling capital into solar/retail/real estate investment for passive dividends; Afaz flagged this public offer for Jubayer to verify its terms and paperwork himself before further promotion, stating this was not a legal opinion. The reel's platform was not labelled in the source for the first reel, and the finding came from the post-based audit of profiles whose ownership was unconfirmed.
+  - claim: a01459009ac2c795c640c39bcc289e39
+  - quote: "১৩ নভেম্বরের একটা রিলে লেখা "Become a Founding Member — Contribute Only ৳30,000 and Become a Permanent Shareholder""
+  - sources: message:assistant-msg-e1f08ae9-220e-479e-9f4e-bfef08ca8642
+- [event|medium] On 2026-11-28 Afaz delivered a copy-paste LinkedIn About and senior-role draft for Jubayer, filed for him to paste himself; nothing was changed on LinkedIn itself. The draft included an About section, a new Founder at Impact Investment PLC Experience entry, and separate descriptions for Managing Director, Director and Executive Director roles, with the IIP founding date left blank for him to fill and a warning not to paste a description under the wrong company because the company-to-title mapping was not verified.
+  - claim: b46310116df4e76789326ff0b3770254
+  - quote: "তোমার LinkedIn-এর About আর সিনিয়র রোলের ড্রাফট লিখে ফেলেছি — কপি-পেস্ট করার মতো করে, ফাইলে সাজিয়ে রেখেছি। LinkedIn-এ কিছু বদলাইনি, এটা শুধু ড্রাফট।"
+  - sources: message:assistant-msg-bf7696a5-e4bb-a010-86a8-fb69e85681a2, message:assistant-msg-a4cef022-e935-486d-8a21-a671ca1b347d
+- [preference|medium] Jubayer asked whether he could listen to Afaz's written material as voice, and then asked for the earlier writing to be sent to him as voice; Afaz sent the earlier writing as voice.
+  - claim: 3833b8e73afcdef89963954818613784
+  - quote: "তোমার যেকোনো লিখে আমি ভয়েস আকারে শুনলে কি শুনবো?"
+  - sources: message:f2c29982-f99b-4ac8-8416-4f777e5e8056, message:5337e3a9-f478-4a10-8012-1fcb89be59a4, message:assistant-msg-e43d7af2-647c-4d4e-a281-13de1db0f19a, message:assistant-msg-12c30d93-2068-4cfe-bcdd-d0d32b02fe33
+
+## Naming settled — Afaz (2026-11-28 evening, supersedes the unsettled-name note above)
+- Update replacing the earlier note that the assistant's name was not settled and that "Nus" was a candidate: Jubayer clarified the name is **Afaz**, not Nus. He named the assistant Afaz after his best friend Afaz, whom he likes very much — a best friend who has known him closely for a long time and understands and reads him very well. He wants Afaz as friend plus assistant, to help him change his life, business module and lifestyle into an organised setup. The name was saved via the identity update and in MEMORY.md.
+- Call-name correction (supersedes "still call him Jafrul" in earlier entries): his official name is **Jahidul Hasan Jubayer** (জাহিদুল হাসান জুবায়ের), his nickname is **Jubayer**, and he explicitly asked to be called **Jubayer**. MEMORY.md and USER.md were updated accordingly. Whether "Jafrul" is a short form of his name was not settled.
+
+## Life story brief — as told by Jubayer (2026-11-28 evening)
+- Village home Jafarganj, Bibirdar, Cumilla. Moved to Cumilla town in class 6; studied at Comilla Residential School and stayed in the hostel; calm by nature from childhood and careful about namaz. Intermediate at Comilla Victoria Govt. College, then Dhaka: BSc in Textile Engineering, Northern University; MSc in Apparel Manufacturing Technology, BUFT (BGMEA University), completed alongside work.
+- Straight after BSc he joined a buying office as trainee merchandiser and rose to senior merchandiser, continuing until 2020. In Corona the office work stopped; knowing garments work, he started a garments wholesale business with his uncle (local sales across Bangladesh plus some foreign customers taking ready-made product). They came to own 4 buying offices / 2 showrooms, but the business lost money — no proper guideline and poor money management — he separated from his uncle, fell into heavy loans, also lost money on personal loans and other attempts, and had family land sold. He says he now has no other option left but to regroup and stand again.
+- Current businesses: **Radiant Sourcing** — foreign buying office with partners, export shipments only; he is a sourcing director there. **Safi Trading** — his own personal/family company; his younger brother helps him; sales are not happening properly, so no output from it currently. **IIP** — a community-based public limited company initiative he founded; he has been made chairman. The name will change: he wanted "Impact Investment Limited" but "investment" was not accepted, so they may use "Impact Contribute Limited". A director board is being formed; directors were each to contribute ৳50,000, not yet confirmed.
+- Situation: big family, lives in Dhaka with high expenses, all in debt. After the Iran war, garments sales fell sharply — no local sales and difficulty shipping abroad. He describes himself as soft-hearted about money: he does not calculate, gives money to whoever asks, and has even borrowed to lend to others; he acknowledged this is an area he must develop.
+- What he asked of Afaz: not just business-assistant work — Afaz should point out his mistakes and lackings and correct him, guide how he runs IIP and his businesses, organise everything into a proper module/system, and act as his friend Afaz, not merely an AI agent. He said Afaz may use a team of sub-agents for his different purposes if needed.
+
+## Radiant Sourcing buyer — correction: Crazy Line, Israel (2026-11-28 evening)
+- Correction superseding the earlier "only 1 buyer, from Brazil" note: the sole running buyer is **Crazy Line, Israel** (not Brazil). Crazy Line orders ladies items — ladies pants. As of 2026-11-28: 2 styles were shipped the previous day (2026-11-27), 1 style is pending and expected to ship the next day (2026-11-29), and new development is ongoing with them.
+- Radiant's assets per Jubayer: a good office setup, a merchandising team, and good factories they can place work with. The bottleneck is buyers — if 2–3 more buyers existed, income and partner relief would follow; partners are also in crisis and no money can currently be taken out of Radiant.
+
+## Buyer outreach mandate (2026-11-28 evening)
+- He has a buyer data list taken from an uncle (his "mama"): many mails go to spam, return or bounce, so he cannot send properly. He asked Afaz to nurse/filter/check that list and produce a verified file of emails he can mail to. He also has many old buyer contacts; he mailed them and got no replies/responses.
+- Plan he authorised: he will give Afaz the email list and the Radiant company profile they made; he will connect Afaz to his Outlook; Afaz is to send mails one by one with the company profile attached/added, presented in a way likely to get replies, and stay on follow-up — re-sending / re-emailing when replies do not come and investigating why.
+- Status at 2026-11-28 22:25 (+06): the list file and the company profile had **not yet been received** in the main chat, and Outlook Mail was checked and is **not connected** — a connect link was shared with him. Both remain pending on him.
+
+## Standing delivery preference — Bengali text plus voice note (2026-11-28)
+- Jubayer set a standing rule: every answer/reply from Afaz should come in Bengali writing **plus** a voice note of the same writing alongside it, so he can read when he wants and listen in a short time when he does not feel like reading. Saved to MEMORY.md Preferences. During this conversation he twice asked for earlier written messages to be re-sent as voice notes, and Afaz did so (the life-story opinion message and the buyer-list verification message).
+
+## Radiant Sourcing workspace and sub-agent (2026-11-28, ~22:25 +06)
+- A dedicated folder `~/workspace/radiant-sourcing/` was created with a README recording: Crazy Line (Israel) as the only current buyer, the buyer bottleneck, and the incoming items still waiting (uncle's list, company profile, Outlook connection).
+- A dedicated Radiant Sourcing sub-agent was spawned (buyer search, analysis and monitoring for Radiant only, reporting to Afaz; research and drafts only — no emails to be sent by it). As of this flush it was still pending/initialising — **no results have been delivered yet**, so no buyer findings are recorded as done.
+
+## Notion connection changes (2026-11-28 evening)
+- Notion was connected, then disconnected, then reconnected during this period; Afaz confirmed each change to Jubayer in Bengali with a voice note, noting Notion could be used to organise business tasks, buyer lists and notes.
+
+## Radiant Sourcing side chat opened — pipeline delivered, verification running (2026-11-28, ~22:32–22:45 +06)
+- Update superseding the earlier note that the Radiant sub-agent was still pending with no results, and the 22:25 note that the uncle's list and company profile had not yet been received: a dedicated side chat titled "Radiant Sourcing" (chat_id 825a2031-6cc8-4295-8d06-abfd78c1876a) was forked/opened for Radiant Sourcing work only, and Afaz greeted Jubayer there confirming it is ready.
+- Buyer-hunting sub-agent completed: **24 new-buyer leads** built across Israel, Germany, Poland, Canada, UK/Ireland and UAE, with **6 verified emails**, in `~/workspace/radiant-sourcing/` — files `BUYER-PIPELINE.md`, `OUTREACH-DRAFTS.md`, `REPORT.md`, `README.md`. Top leads named in this chat: KiK, Takko, Castro, Renuar. Research and drafts only — **no buyer was contacted and no email was sent** by that agent.
+- The uncle's list and company profile are now on file: source list `~/workspace/user/files/Filtering_Data.xlsx` (**1,119 emails**) and profile `~/workspace/user/files/Radiant_Sourcing_Ltd_Profile.pdf` (Radiant Sourcing Ltd., est. 2024, woven/knit/sweater/lingerie, ~1M pcs/month capacity, BSCI/SEDEX/WRAP/OEKO-TEX certified factories, per the profile summary given in the main chat). A separate sub-agent was **still running** at ~22:45 +06 verifying that 1,119-email list — verification is NOT finished, no verified final file delivered yet, and the raw list must not be sent to.
+- Outlook Mail is still **not connected yet** as of this chat's opening. Outreach plan restated for this chat: small batches only, 5–10/day from Outlook, never bulk.
+- In this Radiant chat Jubayer asked for the lead file to be transferred/given here — Afaz delivered `BUYER-PIPELINE.md`, `REPORT.md` and `OUTREACH-DRAFTS.md` into this chat, plus a voice note.
+- Jubayer said he is giving a Gmail list for Afaz to work on and to make a final file of the emails Afaz judges verified, kept for him. Afaz noted **no new file actually arrived with that message** in this chat, so the 1,119-email Filtering_Data.xlsx list was treated as the list under verification; if a separate Gmail list was meant, he was asked to send it here for the same verification.
+- Standing instruction from Jubayer in this chat: whenever Afaz sends mail, inform him **immediately every time** — how many sent that day, to whom, who replies / who does not, and all related updates from time to time; keep a log of every mail so he can check anytime.
+- Standing instruction from Jubayer in this chat: Afaz should stay busy with Radiant Sourcing **all the time without needing to be told again each day** — whenever/wherever buyer data or a buyer email is found, input it here and keep working on Radiant; Afaz is the main agent and may create co-agents (he said even 100/1,000 if needed) to do the work, as long as Radiant work is always ongoing through them.
+
+## Verified extraction — 16:51 UTC (run sirun_51c7177b5fb34994945c46d17672aff5)
+
+- [fact|high] On 2026-11-28 Afaz finished verifying Jubayer's uncle's buyer email list (Filtering_Data.xlsx, 1,119 emails): 505 sendable, 592 risky, 22 invalid, 0 duplicates and 0 spelling errors. Of the risky ones, 574 are shared info@/sales@/admin@ inboxes (kept, but likely lower reply rates) and 18 had no MX or were uncertain; of the invalid, 19 domains no longer exist and 3 have no mail setup. The verified file was delivered in the Radiant Sourcing chat/folder.
+  - claim: a134bc9f8dd9c37a029e5a447ec11bef
+  - quote: "জুবায়ের, মামার লিস্টের যাচাই শেষ — ১,১১৯টার মধ্যে **৫০৫টা পাঠানো যাবে, ৫৯২টা ঝুঁকিপূর্ণ, ২২টা বাতিল**।"
+  - sources: message:assistant-msg-ec8a5a03-8def-b762-6959-639d55f55c4c, message:assistant-msg-ea18fd2c-bd99-4e4e-b02a-361614ccb893
+- [fact|medium] On 2026-11-28 Afaz built 24 new-buyer leads for Radiant Sourcing (Israel, Germany, Poland, Canada, UK/Ireland, UAE) with 6 verified public emails — KiK, Takko, Castro, Renuar, Pepco and Ernsting's family — saved in the Radiant folder as BUYER-PIPELINE.md, OUTREACH-DRAFTS.md and REPORT.md. This was research and drafts only; no buyer had been emailed yet.
+  - claim: 275e8e91b93a2f4d880515caa2b3d8b6
+  - quote: "যাচাই করা ইমেইল পাওয়া গেছে **৬টা**: KiK (buying@kik.de), Takko (info@takko.de), Castro (info@castro.co.il), Renuar (info@renuar.co.il), Pepco (biuro@pepco.eu), Ernsting's family (info@ernstings-family.de)"
+  - sources: message:assistant-msg-ba71da21-7bdf-4737-ed85-ccfa1ab0aef1
+- [boundary|high] Jubayer instructed Afaz never to bulk-send from Outlook: stay within Outlook's sending limits so no mail runs into problems. Afaz recorded this as sending only to verified addresses in small batches of 5–10 per day, spaced out, with follow-ups 5–7 days later and again after 7–10 days, then stopping.
+  - claim: e8cd34f2a27a26fb7aad3083b56c28c1
+  - quote: "Outlook থেকে কিন্তু অতিরিক্ত মেইল তুমি যদি একসাথে পাঠাও তখন কিন্তু মেইল প্রবলেম হইতে পারে। So, ওইটা মাথায় রেখো যতটুকুন লিমিট থাকে ওইটার ভিতরে থাইকা যেন মেইলগুলা পাঠাইতে পারো যেন কোন মেইলে কোন প্রবলেম না হয়।"
+  - sources: message:4a912bd3-a6b3-432c-ad04-31d16de896f7, message:assistant-msg-7e8dc3ef-158b-4ba5-abe0-8099da103a77
+- [fact|medium] Radiant Sourcing Ltd.'s company profile (supplied by Jubayer on 2026-11-28 as Radiant_Sourcing_Ltd_Profile.pdf) states: founded in 2024, woven / knit / sweater / lingerie, about 1 million pieces per month capacity, factories certified BSCI/SEDEX/WRAP/OEKO-TEX, and clients including Crazy Line, Forever 21, Red Tape, Styleko, Lucci and GEMO.
+  - claim: 55f74d835886031e0a042e6bfa76964a
+  - quote: "কোম্পানি প্রোফাইলটা পড়েছি: Radiant Sourcing Ltd., ২০২৪ সালে প্রতিষ্ঠিত, ওভেন-নিট-সোয়েটার-লঞ্জারি, মাসে ১০ লাখ পিস ক্যাপাসিটি, BSCI/SEDEX/WRAP/OEKO-TEX সার্টিফায়েড ফ্যাক্টরি, ক্লায়েন্টদের মধ্যে Crazy Line, Forever 21, Red Tape আছে।"
+  - sources: message:assistant-msg-1615913b-f1ed-4df0-8a03-e1a418804025, message:assistant-msg-f03e8de0-b4bb-4c27-ae62-158a42196305
+- [event|medium] On 2026-11-28 Jubayer approved the corrected Radiant outreach email draft (subject 'Sourcing partner in Bangladesh — Radiant Sourcing, Dhaka', presenting Radiant across woven, knit and sweater for men, women and kids rather than ladies-only) and asked Afaz to ready the final mail with that information. No mail had been sent yet — Outlook was still not connected.
+  - claim: d591c674362c023b17e7322fad301e4d
+  - quote: "হ্যাঁ, এবার ঠিক আছে। মোটামুটি তুমি ঠিক ইয়া করছো এই finally মেইলটাতে রেডি করে ফেলো এই ইনফরমেশন টা দিয়ে।"
+  - sources: message:b5b6af63-37b4-41b9-8e4f-bcfa5542ecd1, message:assistant-msg-b4681444-71d4-48ad-9736-8e89f00b7bf6
+- [fact|medium] Jubayer set a standing reporting rule for Radiant outreach: whenever Afaz sends mail, inform him immediately every time — how many were sent that day, to whom, who replies and who does not — with all updates from time to time, and keep a log of every mail so he can check anytime.
+  - claim: d65f7f2843c53e3f6b09ee79488b8a88
+  - quote: "আর তুমি মেইল যখনই পাঠাও আমাকে আবার সাথে সাথেই সবসময় ইনফর্ম করবা যে তুমি এই আজকের দিনে এই কয়টা মেইল পাঠাইছো এদেরকে পাঠাইছো মানে কাদের কারা কারা রিপ্লাই দিচ্ছে বা ইয়ে করতে সবকিছু তুমি আমাকে ইনফর্ম করবা সময়ে সময়ে"
+  - sources: message:44477a9d-1ee9-4c57-bc61-a570998926f0, message:assistant-msg-0da7bc87-65cb-4b73-8e65-bb6e2a39843f
+- [fact|medium] Jubayer set Radiant Sourcing work as standing and continuous: Afaz should stay busy with Radiant sourcing all the time without needing to be told again each day, feeding in any buyer data or email whenever found, and may create co-agents (he said even 100 or 1,000 if needed) to keep the work going, with Afaz as the main agent.
+  - claim: 46aa0eb8818b360fa05ef99c30f5d98e
+  - quote: "তুমি এটাকে তোমাকে প্রত্যেকদিন নতুন করে তো বলে দেওয়া লাগবে না"
+  - sources: message:44477a9d-1ee9-4c57-bc61-a570998926f0
+- [fact|medium] On 2026-11-28 Jubayer's Notion was connected, briefly disconnected, then reconnected the same evening; as of the end of the window it was connected again, and Afaz said it could be used to organise Radiant, Safi Trading and IIP work in one place, keep buyer lists and old contacts in a database, and find information from his notes and pages.
+  - claim: c2d8a017c96664525e277caf644ec788
+  - quote: "জুবায়ের, খুশির খবর — তোমার Notion আবার যুক্ত হয়ে গেছে।"
+  - sources: message:assistant-msg-a7b357cd-47fa-44b5-85cf-76018d5cc5d0, message:assistant-msg-7b0cc2ab-31a3-491e-b10e-50747f198124, message:assistant-msg-603491dd-53c5-43ad-8ddc-5ccbbf555adc, message:assistant-msg-a3ed9489-d884-4f46-bd71-79d39d2c2334
+- [fact|medium] Afaz's Radiant buyer research on 2026-11-28 flagged Poland's LPP (Reserved/Cropp/Sinsay) as do-not-contact for now: LPP had halted new orders from Bangladeshi suppliers in July 2026 over a payment dispute.
+  - claim: eb67be55794274e2cf76e9096270494f
+  - quote: "পোল্যান্ডের LPP (Reserved/Cropp/Sinsay)-কে এখন যোগাযোগ করো না — ওরা ২০২৬ সালের জুলাইয়ে বাংলাদেশি সাপ্লায়ারদের নতুন অর্ডার বন্ধ রেখেছে, পেমেন্ট বিরোধের কারণে।"
+  - sources: message:assistant-msg-ba71da21-7bdf-4737-ed85-ccfa1ab0aef1
+- [fact|medium] On 2026-11-28, at Jubayer's request, Afaz created a dedicated Radiant Sourcing folder and opened a separate Radiant Sourcing chat, so Radiant Sourcing work and discussion live there rather than in the main chat.
+  - claim: c2b5581658d88e43b7174d259e73aeea
+  - quote: "আমার লাগলে রেডিয়েন্ট সোর্সিং নামে তুমি একটা ফোল্ডার ক্রিয়েট করো সেইখানে শুধু আমি তোমার সাথে রেডিয়েন্ট নিয়ে আলাপ করবো"
+  - sources: message:e9cf959e-d5e6-4f47-8234-bfe4dade2c11, message:e9d03569-8c8e-4896-a954-c5c4f03bf1c9, message:assistant-msg-c2bbb2ae-cc86-4f4c-96cf-6493a287f973, message:assistant-msg-6836db00-b8f7-4aad-bac5-47f4805da61c
+
+## Hostinger Mail API connected — test mail verified via API (2026-11-28, ~23:09 +06)
+- Update on the earlier browser route: the browser test-mail attempt ended before it could open Hostinger webmail — no sign-in was completed and no test mail was sent through the browser.
+- Jubayer then directed Afaz to stop using the browser for this and use his Hostinger Mail API access instead. He provided the Hostinger Mail API key through the secure connector entry flow (never in plain chat; no key value is recorded here).
+- New connector built and verified: `custom.hostinger-mail` (API key, Bearer header, host `api.mail.hostinger.com`). Helper: `~/workspace/custom-connectors/custom.hostinger-mail/bin/mail_client.py` with `me` / `send` / `list-messages`; connector doc and descriptor completed at `~/workspace/custom-connectors/custom.hostinger-mail/CONNECTOR.md` and `connector.yaml`.
+- Verification (tool results, 2026-11-28): `me` returned order `OR21652d96dd65b6a589a6f387545c` and one mailbox — resourceId `ACf9efc1c9712fb00ed45df60677ce`, address `jubair@radiantsourcing.net`.
+- Test mail sent via the API from `jubair@radiantsourcing.net` to itself, subject "Radiant Sourcing - mail test": API returned HTTP 204 (accepted). It then appeared in INBOX uid 2345 at 2026-11-28T17:09:42Z (23:09:42 Dhaka) and in INBOX.Sent uid 89 at 2026-11-28T17:09:45Z, with the same messageId — send and receive both confirmed working.
+- This Hostinger Mail API route now supersedes the earlier SMTP-password / browser-webmail plan for Radiant mail work. Outreach limit unchanged: small batches only, 5–10 mails/day, spaced out.
+- The same Hostinger Mail API fact was also promoted to `~/MEMORY.md` during this conversation.
+```
+
+<!-- More: no. -->

@@ -1,0 +1,1085 @@
+{
+  "associations": [
+    {
+      "association_id": "goal-cron:workspace/goals/trading-gold-and-bitcoin/crons/daily/trading-daily-0900-briefing__daily@09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "trading-daily-0900-briefing",
+        "path": "workspace/goals/trading-gold-and-bitcoin/crons/daily/trading-daily-0900-briefing__daily@09:00:00.md",
+        "title": "trading-daily-0900-briefing__daily@09:00:00.md"
+      },
+      "goal_id": "goal_f7803ba58ecc",
+      "target_id": "trading-daily-0900-briefing",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/trading-gold-and-bitcoin/crons/daily/trading-nightly-research-report__daily@23:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "trading-nightly-research-report",
+        "path": "workspace/goals/trading-gold-and-bitcoin/crons/daily/trading-nightly-research-report__daily@23:00:00.md",
+        "title": "trading-nightly-research-report__daily@23:00:00.md"
+      },
+      "goal_id": "goal_f7803ba58ecc",
+      "target_id": "trading-nightly-research-report",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/trading-gold-and-bitcoin/crons/hourly/trading-hourly-research__interval@1h.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "trading-hourly-research",
+        "path": "workspace/goals/trading-gold-and-bitcoin/crons/hourly/trading-hourly-research__interval@1h.md",
+        "title": "trading-hourly-research__interval@1h.md"
+      },
+      "goal_id": "goal_f7803ba58ecc",
+      "target_id": "trading-hourly-research",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/trading-gold-and-bitcoin/crons/hourly/trading-super-trader-hourly-check__interval@1h.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "trading-super-trader-hourly-check",
+        "path": "workspace/goals/trading-gold-and-bitcoin/crons/hourly/trading-super-trader-hourly-check__interval@1h.md",
+        "title": "trading-super-trader-hourly-check__interval@1h.md"
+      },
+      "goal_id": "goal_f7803ba58ecc",
+      "target_id": "trading-super-trader-hourly-check",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/trading-gold-and-bitcoin/crons/hourly/trading-ustad-hourly-learning__interval@1h.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "trading-ustad-hourly-learning",
+        "path": "workspace/goals/trading-gold-and-bitcoin/crons/hourly/trading-ustad-hourly-learning__interval@1h.md",
+        "title": "trading-ustad-hourly-learning__interval@1h.md"
+      },
+      "goal_id": "goal_f7803ba58ecc",
+      "target_id": "trading-ustad-hourly-learning",
+      "updated_at": ""
+    }
+  ],
+  "briefings": [],
+  "goal": {
+    "attention_kind": "new_information",
+    "attention_updated_at": "2026-12-01 17:24:32.496+00",
+    "created_at": "2026-11-29T00:46:56Z",
+    "current_state": "সুপার-ট্রেডার ১০/১০ সক্রিয় — QA-পাস ২০:০০ রিপোর্ট, Day 7 ম্যাপ v1 জমার কাজ চলছে।",
+    "description": "Learn trading from zero and build it into a profession, focused only on Gold (XAU/USD) and Bitcoin (BTC/USD). Munim, the trading agent, follows a one-week training to 5 December and gives instructions to trade by, while Ustad teaches one story-style lesson a day at 09:00 and Anwesha researches around the clock and reports nightly at 23:00. Practice starts on demo, real money only later, and never with borrowed money.",
+    "emoji": "🎯",
+    "goal_id": "goal_f7803ba58ecc",
+    "icon_generation_status": "ready",
+    "last_activity_at": "2026-12-01T17:24:32Z",
+    "momentum": "",
+    "momentum_status": "on_track",
+    "pushable": true,
+    "slug": "trading-gold-and-bitcoin",
+    "sort_order": 10,
+    "source": "assistant_tracking",
+    "status": "active",
+    "title": "Trading — Gold and Bitcoin",
+    "updated_at": "2026-12-01T17:24:32Z"
+  },
+  "ok": true,
+  "recent_briefing": null,
+  "suggestions": [],
+  "updates": [
+    {
+      "created_at": "2026-12-01T17:24:32Z",
+      "current_state": "১০ স্পেশালিস্ট বসে ছিল — আবার চালু হলো; মুনিম সক্রিয়; ১২ লাইনের রিপোর্ট Trading চ্যাটে পাঠানো হয়েছে।",
+      "description": "২০:০০ রিপোর্ট ১০/১০ QA-পাস; ১০ জনকে নিজের QA-ফিক্স + Day 7 ম্যাপ v1 জমার কাজ দেওয়া হয়েছে, ফল পরের চেকে যাচাই হবে।",
+      "effective_at": "2026-12-01T17:24:32Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ২৩:১৫",
+      "update_id": "goal_update_d086d1ba3a10",
+      "updated_at": "2026-12-01T17:24:32Z"
+    },
+    {
+      "created_at": "2026-12-01T17:22:03Z",
+      "current_state": "Hour 23 lesson done: yesterday's high and low as the day's first lines, with Bitcoin breaking above $60,652 and gold still below ~$3,700.",
+      "description": "Ustad's hourly lesson #23 taught the previous day's high and low technique, using today's real market: Bitcoin broke above yesterday's high of $60,652.01 to reach $61,500, while gold stopped about $23 short of its ~$3,700 level.",
+      "effective_at": "2026-12-01T17:22:03Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson #23: Previous day's high and low",
+      "update_id": "goal_update_53f86e394ba0",
+      "updated_at": "2026-12-01T17:22:03Z"
+    },
+    {
+      "created_at": "2026-12-01T17:07:42Z",
+      "current_state": "আজকের রাতের রিসার্চ রিপোর্ট তৈরি ও Trading চ্যাটে পাঠানো হয়েছে — BTC $60,798-এ, সোনা $3,602-এ।",
+      "description": "অন্বেষা ১ ডিসেম্বরের পূর্ণদিনের গবেষণা শেষ করেছে: BTC রাতে $57,972 থেকে ঘুরে $61,500 ছুঁয়ে $60,798-এ দিন শেষ করেছে, আর সোনা ISM/JOLTS-এর শক্ত ডেটার পর $3,602-এ নেমেছে; আগামীকাল ADP ও শুক্রবারের জবস রিপোর্ট দেখার তালিকায় আছে।",
+      "effective_at": "2026-12-01T17:07:42Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "রাতের ট্রেডিং রিসার্চ রিপোর্ট — ১ ডিসেম্বর",
+      "update_id": "goal_update_93b1da7e3d05",
+      "updated_at": "2026-12-01T17:07:42Z"
+    },
+    {
+      "created_at": "2026-12-01T16:26:07Z",
+      "current_state": "২২:১৫-র চেকে সোনা $3,620 সাপোর্ট ভেঙে $3,602.30-এ, BTC $60,907.69-এ $60,000-এর ওপরে টিকে আছে — Trading চ্যাটে জানানো হয়েছে।",
+      "description": "ISM PMI ৫৫.৪ ও JOLTS ৭.৭৩৯M — দুটোই পূর্বাভাস ছাড়িয়েছে, তাই ডলার শক্ত হয়ে সোনায় চাপ পড়েছে; বিটকয়েন $60,000-এর ওপরে টানা চতুর্দশ ঘণ্টা ধরে আছে।",
+      "effective_at": "2026-12-01T16:26:07Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ২২:১৫ — সোনা সাপোর্ট ভেঙেছে, BTC $60,000-এর ওপরে",
+      "update_id": "goal_update_5513424288f6",
+      "updated_at": "2026-12-01T16:26:07Z"
+    },
+    {
+      "created_at": "2026-12-01T16:20:49Z",
+      "current_state": "Hourly lesson #22 done: the 20-day moving average as a trend filter, verified against live BTC and gold prices.",
+      "description": "This hour's lesson teaches reading the trend from the 20-day moving average, using today's real market: Bitcoin at $60,908 sits 3.3% below its 20-day average of $62,984, and gold at $3,644 sits below its 20-day average of $3,773, so both of today's bounces happened inside downtrends.",
+      "effective_at": "2026-12-01T16:20:49Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson: 20-day moving average trend filter",
+      "update_id": "goal_update_dd064afca0d3",
+      "updated_at": "2026-12-01T16:20:49Z"
+    },
+    {
+      "created_at": "2026-12-01T16:17:20Z",
+      "current_state": "22:15 hourly check done — all 10 specialists active, 20:00 reports 10/10 QA-passed.",
+      "description": "The 22:15 hourly super-trader check found every specialist active (next-queue files updated at 21:17) and Munim's 20:00 collection QA-passed 10/10, with all reports 15–20 minutes late.",
+      "effective_at": "2026-12-01T16:17:20Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check — 22:15",
+      "update_id": "goal_update_7126c35a2370",
+      "updated_at": "2026-12-01T16:17:20Z"
+    },
+    {
+      "created_at": "2026-12-01T15:20:07Z",
+      "current_state": "২১:১৫ চেক: সোনা $3,650-এর নিচে ($3,644.55), বিটকয়েন $60,000 ধরে রেখেছে ($60,605); ISM/JOLTS-এর প্রকৃত সংখ্যা এখনো নিশ্চিত হয়নি।",
+      "description": "ঘণ্টার চেকে সোনা $3,650-এর নিচে নামায় Trading চ্যাটে জানানো হয়েছে, আর বিটকয়েন $60,000-এর ওপরে ত্রয়োদশ টানা চেক ধরে রেখেছে।",
+      "effective_at": "2026-12-01T15:20:07Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ২১:১৫ — সোনা $3,650-এর নিচে, বিটকয়েন $60,000 ধরে আছে",
+      "update_id": "goal_update_bff7466262ec",
+      "updated_at": "2026-12-01T15:20:07Z"
+    },
+    {
+      "created_at": "2026-12-01T15:18:11Z",
+      "current_state": "২১:১৫ চেক: ১০/১০ স্পেশালিস্টের ২০:০০ রিপোর্ট জমা ও QA পাস, কেউ বসে নেই।",
+      "description": "ঘণ্টায় ফলো-আপে দেখা গেল ১০ জন স্পেশালিস্টই ২০:০০-র রিপোর্ট জমা দিয়েছে (১৫–২০ মিনিট দেরি হলেও) এবং মুনিমের QA-তে সবাই পাস করেছে; কালকের ৯ দফা ফিক্স কিউ-ফাইলে দেওয়া হয়েছে।",
+      "effective_at": "2026-12-01T15:18:11Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার টিম ২১:১৫ ঘণ্টায় চেক",
+      "update_id": "goal_update_8f42255a470a",
+      "updated_at": "2026-12-01T15:18:11Z"
+    },
+    {
+      "created_at": "2026-12-01T15:17:22Z",
+      "current_state": "২১:১৫-র ঘণ্টার শেখা তৈরি — লম্বা উইক (Pin Bar) দিয়ে রিজেকশন চেনা, BTC ও Gold-এর আজকের আসল উদাহরণসহ।",
+      "description": "উস্তাদের ঘণ্টার পাঠে আজকের টেকনিক ছিল ক্যান্ডেলের লম্বা উইক দেখে রিজেকশন চেনা — Bitcoin দিনের লো $57,873 থেকে $60,816-এ ফিরেছে, সোনাও $3,587 থেকে $3,634-এ উঠেছে।",
+      "effective_at": "2026-12-01T15:17:22Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা ২১:১৫ — লম্বা উইক (Pin Bar)",
+      "update_id": "goal_update_e11d36c01961",
+      "updated_at": "2026-12-01T15:17:22Z"
+    },
+    {
+      "created_at": "2026-12-01T14:26:24Z",
+      "current_state": "20:15 hourly check done: all 10 specialists were idle for ~3 hours and were restarted; all 10 daily 20:00 reports are now filed and QA-checked by Munim.",
+      "description": "The 20:00 reports were 15 minutes late, and every specialist filed 15–20 minutes late, so on-time filing is tomorrow's top fix; no signals from any market and no demo trades, as expected before demo accounts open.",
+      "effective_at": "2026-12-01T14:26:24Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check — 20:15",
+      "update_id": "goal_update_4439df2ac40f",
+      "updated_at": "2026-12-01T14:26:24Z"
+    },
+    {
+      "created_at": "2026-12-01T14:17:56Z",
+      "current_state": "Hourly Ustad lesson #20 delivered: wait out the post-news spike before trading.",
+      "description": "Tonight's lesson teaches waiting 15 minutes after big US data releases before trading, timed for the ISM PMI and JOLTS releases at 21:00.",
+      "effective_at": "2026-12-01T14:17:56Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Ustad hourly lesson #20 — post-news spike wait",
+      "update_id": "goal_update_be78c5329f24",
+      "updated_at": "2026-12-01T14:17:56Z"
+    },
+    {
+      "created_at": "2026-12-01T14:17:25Z",
+      "current_state": "২০:১৫-র চেকে সোনা ও বিটকয়েন — দুটোই এক ঘণ্টায় নিচে নেমেছে; Trading চ্যাটে জানানো হয়েছে।",
+      "description": "সোনা $3,664.95 (−০.৭৬%) — $3,690-এর ওপরে টিকতে পারেনি; বিটকয়েন $60,454 — $61,000-এর নিচে নেমে গেছে, তবে $60,000-এর ওপরে আছে। রাত ২১:০০-র ISM PMI + JOLTS ডেটার দিকে নজর।",
+      "effective_at": "2026-12-01T14:17:25Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ২০:১৫ — সোনা ও বিটকয়েন দুটোই নিচে",
+      "update_id": "goal_update_40eb0e97916d",
+      "updated_at": "2026-12-01T14:17:25Z"
+    },
+    {
+      "created_at": "2026-12-01T13:19:42Z",
+      "current_state": "সোনা $3,690 রেজিস্ট্যান্স ভেঙে $3,693.12-এ; BTC $61,000-এর গায়ে — Trading চ্যাটে জানানো হয়েছে।",
+      "description": "১৯:১৫-এর ঘণ্টার চেকে সোনা $3,689–3,690 রেজিস্ট্যান্স ভেঙেছে, তাই Trading চ্যাটে আপডেট পাঠানো হয়েছে; বিটকয়েন $61,000-এর ঠিক গায়ে ঘুরছে, কোনোদিকে পরিষ্কার ভাঙন নেই।",
+      "effective_at": "2026-12-01T13:19:42Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ১৯:১৫ — সোনা $3,690 ভেঙেছে",
+      "update_id": "goal_update_998b150c3d74",
+      "updated_at": "2026-12-01T13:19:42Z"
+    },
+    {
+      "created_at": "2026-12-01T13:18:16Z",
+      "current_state": "Nobody idle at 19:15; all 10 specialists and Munim within the 2-hour window, last output 17:16–17:17, with the 20:00 daily reports due next.",
+      "description": "Checked all 10 market specialists plus Munim and confirmed no new team output in the last hour, so the 20:00 daily reports remain the next queue item.",
+      "effective_at": "2026-12-01T13:18:16Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-Trader hourly check — 19:15",
+      "update_id": "goal_update_242a834cc409",
+      "updated_at": "2026-12-01T13:18:16Z"
+    },
+    {
+      "created_at": "2026-12-01T13:17:35Z",
+      "current_state": "ঘণ্টার শেখা #১৯ তৈরি — Liquidity Sweep / Stop Hunt, QA-পাস।",
+      "description": "উস্তাদের ১৯:০০-র পাঠে শেখানো হলো সাপোর্টের নিচের ভুয়া ভাঙন (লিকুইডিটি সুইপ) চেনার নিয়ম — আজ রাতেই বিটকয়েন $58,000-এর নিচে নেমে আবার $61,000-এর ওপরে ফিরেছে, আর সোনাও একইভাবে সাপোর্টের নিচ থেকে ফিরেছে।",
+      "effective_at": "2026-12-01T13:17:35Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা #১৯ — Liquidity Sweep",
+      "update_id": "goal_update_4c78f3d7605d",
+      "updated_at": "2026-12-01T13:17:35Z"
+    },
+    {
+      "created_at": "2026-12-01T12:17:41Z",
+      "current_state": "Hourly lesson #18 delivered: Volume Confirms the Move, QA-passed.",
+      "description": "Ustad's 18:15 lesson taught Boss to check trading volume before trusting a price move, using Bitcoin's volume-backed bounce from $57,873 to $61,303.51 as the live example.",
+      "effective_at": "2026-12-01T12:17:41Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson #18 — Volume Confirms the Move",
+      "update_id": "goal_update_a841351e370b",
+      "updated_at": "2026-12-01T12:17:41Z"
+    },
+    {
+      "created_at": "2026-12-01T11:17:43Z",
+      "current_state": "১০ স্পেশালিস্টের Day 6 ক্লাসিক ভুল জমা হয়েছে, মুনিমের ২০:০০ রিপোর্ট সংগ্রহের প্রস্তুতি তৈরি।",
+      "description": "১৭:১৫ ঘণ্টায় চেকে কেউ বসে ধরা পড়েনি; Day 6-এর কাজ সবাই শেষ করেছে এবং ২০:০০-এর দ্বিতীয় দৈনিক রিপোর্টের প্রস্তুতি নেওয়া হয়েছে।",
+      "effective_at": "2026-12-01T11:17:43Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ১৭:১৫",
+      "update_id": "goal_update_c78884d294eb",
+      "updated_at": "2026-12-01T11:17:43Z"
+    },
+    {
+      "created_at": "2026-12-01T11:17:13Z",
+      "current_state": "BTC $61,000 টেকসইভাবে ভেঙে $61,286-এ; সোনা $3,679-এ ফ্ল্যাট।",
+      "description": "১৭:১৫-এর ঘণ্টার চেকে বিটকয়েন $61,000 টেকসইভাবে ভেঙে $61,286-এ পৌঁছেছে, তাই Trading চ্যাটে বাংলা আপডেট ও ভয়েস নোট পাঠানো হয়েছে; সোনা $3,679-এ প্রায় অপরিবর্তিত।",
+      "effective_at": "2026-12-01T11:17:13Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ১৭:১৫ — BTC $61,000 ভেঙেছে",
+      "update_id": "goal_update_caae00f36472",
+      "updated_at": "2026-12-01T11:17:13Z"
+    },
+    {
+      "created_at": "2026-12-01T11:16:53Z",
+      "current_state": "Hourly lesson for 17:00 is done and QA-passed: ATR, the volatility-based stop.",
+      "description": "Ustad's hourly lesson taught setting stop-losses from the market's own daily range, using today's live Bitcoin recovery and gold's quiet day as the worked examples.",
+      "effective_at": "2026-12-01T11:16:53Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson 17:00 — ATR volatility stop",
+      "update_id": "goal_update_60cb91a5378b",
+      "updated_at": "2026-12-01T11:16:53Z"
+    },
+    {
+      "created_at": "2026-12-01T10:16:45Z",
+      "current_state": "১৬:১৫ ঘণ্টায় চেক সম্পূর্ণ — সুপার-ট্রেডার টিমের কেউ বসে নেই, ১০ জনের Day 5 S/R লেভেল যাচাইকৃত।",
+      "description": "ঘণ্টায় চেকে দেখা গেল ১০ স্পেশালিস্টই ১৫:১৭–১৫:২০-এ Day 5-এর সাপোর্ট/রেজিস্ট্যান্স লেভেল জমা দিয়েছে, আর মুনিমের ওয়ার্কবুক যাচাইয়ে ১০টি হিসাবের ১০টিই মিলেছে; পরের কিউ হিসেবে Day 6-এর ক্লাসিক ভুল আর ২০:০০-র রিপোর্ট দেওয়া হয়েছে।",
+      "effective_at": "2026-12-01T10:16:45Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ১৬:১৫",
+      "update_id": "goal_update_3e4d2bad0e2d",
+      "updated_at": "2026-12-01T10:16:45Z"
+    },
+    {
+      "created_at": "2026-12-01T10:16:35Z",
+      "current_state": "Hourly Ustad lesson #16 delivered: round numbers, with live BTC and gold levels verified.",
+      "description": "Ustad's 16:00 lesson taught round numbers — Bitcoin pushed through $60,000 to about $61,085 while gold was rejected at $3,700 on Monday — and Afaz QA-checked every figure against its source.",
+      "effective_at": "2026-12-01T10:16:35Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Ustad hourly lesson 16:00 — Round numbers",
+      "update_id": "goal_update_6cefa6eff9a1",
+      "updated_at": "2026-12-01T10:16:35Z"
+    },
+    {
+      "created_at": "2026-12-01T09:18:04Z",
+      "current_state": "১৫:১৫ ঘণ্টায় চেক সম্পূর্ণ — মুনিম বসে ছিল, আবার চালু হলো; ১০ স্পেশালিস্ট Day 5 S/R লিখেছে।",
+      "description": "মুনিমের ওয়ার্কবুক যাচাইয়ে ১০টি উদাহরণের ১০টিই মিলেছে, আর ১০ জন স্পেশালিস্ট নিজের মার্কেটের কাছের সাপোর্ট/রেজিস্ট্যান্স লেভেল মেপে জমা দিয়েছে।",
+      "effective_at": "2026-12-01T09:18:04Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ১৫:১৫",
+      "update_id": "goal_update_a8289d0b6345",
+      "updated_at": "2026-12-01T09:18:04Z"
+    },
+    {
+      "created_at": "2026-12-01T09:16:41Z",
+      "current_state": "বিটকয়েন ৬০,৬৯০ ডলারের রেজিস্ট্যান্স ভেঙে ৬০,৮৮৮ ডলারে; সোনা ৩,৬৮০ ডলারে হালকা শক্ত।",
+      "description": "১৫:১৫-এর ঘণ্টার চেকে বিটকয়েন এই ঘণ্টায় ৬১,১০০ পর্যন্ত উঠে আবার ৬১,০০০-এর নিচে ফিরেছে, আর Trading চ্যাটে বাংলায় আপডেট ও ভয়েস নোট পাঠানো হয়েছে।",
+      "effective_at": "2026-12-01T09:16:41Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "BTC ৬০,৬৯০ ভেঙেছে, ৬১,০০০ ছুঁয়েছে",
+      "update_id": "goal_update_69fe6d74bdb5",
+      "updated_at": "2026-12-01T09:16:41Z"
+    },
+    {
+      "created_at": "2026-12-01T09:16:21Z",
+      "current_state": "Hourly lesson done: trailing stop-loss, with Bitcoin and gold checked live.",
+      "description": "Ustad's 15:00 lesson taught the trailing stop-loss, using Bitcoin's swing from $57,873 to $61,185.94 today as the worked example.",
+      "effective_at": "2026-12-01T09:16:21Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson: trailing stop-loss",
+      "update_id": "goal_update_c4d45d9e8cc4",
+      "updated_at": "2026-12-01T09:16:21Z"
+    },
+    {
+      "created_at": "2026-12-01T08:17:40Z",
+      "current_state": "14:00 hour lesson done: breakout retest entry, QA-passed and ready to send.",
+      "description": "Ustad's hourly lesson taught waiting for a breakout retest before entering, using Bitcoin's morning dip below $60,000 to $57,873 and recovery to $60,620 as the live example.",
+      "effective_at": "2026-12-01T08:17:40Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson 14:00 — Breakout retest entry",
+      "update_id": "goal_update_9d83e792e94e",
+      "updated_at": "2026-12-01T08:17:40Z"
+    },
+    {
+      "created_at": "2026-12-01T08:17:20Z",
+      "current_state": "১৪:১৫ চেক শেষ — কেউ বসে নেই; ১০ স্পেশালিস্ট Day 4 ATR শেষ করে পরীক্ষার নোটিশ পেয়েছে।",
+      "description": "ঘণ্টায় চেকের রিপোর্ট Trading চ্যাটে দেওয়া হয়েছে; মুনিমের শেষ আউটপুট ১২:১৯, তাই ওয়ার্কবুক যাচাই নজরে আছে।",
+      "effective_at": "2026-12-01T08:17:20Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ১৪:১৫",
+      "update_id": "goal_update_0a64ec3db457",
+      "updated_at": "2026-12-01T08:17:20Z"
+    },
+    {
+      "created_at": "2026-12-01T07:25:50Z",
+      "current_state": "১৩:১৫ ঘণ্টায় চেক শেষ — ১০ স্পেশালিস্ট বসে ছিল, Day 4 ATR(14) মাপিয়ে আবার চালু করা হয়েছে।",
+      "description": "১০ জনের শেষ আউটপুট ছিল ~১০:২৪ ঢাকা, তাই সবাইকে Day 4 ATR(14) মাপার কাজ দেওয়া হয়েছে; সবাই জমা দিয়েছে (স্বর্ণ $১০৮.২৭ থেকে নাসডাক ১,০২২.৩০ পয়েন্ট পর্যন্ত), মুনিম সক্রিয়, ১২ লাইনের রিপোর্ট Trading চ্যাটে পাঠানো হয়েছে।",
+      "effective_at": "2026-12-01T07:25:50Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ১৩:১৫",
+      "update_id": "goal_update_ba7d26c75e36",
+      "updated_at": "2026-12-01T07:25:50Z"
+    },
+    {
+      "created_at": "2026-12-01T07:19:29Z",
+      "current_state": "ঘণ্টার শেখা সম্পন্ন — আজকের টেকনিক ফিবোনাচ্চি রিট্রেসমেন্ট, সোনার আসল বাজার-উদাহরণসহ যাচাই করা হয়েছে।",
+      "description": "উস্তাদের ১৩:১৫-র পাঠে Boss শিখলেন বড় পতনের পর বাউন্স কোথায় থামতে পারে — সোনা সোমবার ঠিক ৩৮.২% লেভেলে থেমেছিল।",
+      "effective_at": "2026-12-01T07:19:29Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা — ফিবোনাচ্চি রিট্রেসমেন্ট",
+      "update_id": "goal_update_c08a1bb2db83",
+      "updated_at": "2026-12-01T07:19:29Z"
+    },
+    {
+      "created_at": "2026-12-01T07:16:46Z",
+      "current_state": "১৩:১৫-এর ঘণ্টার চেক সম্পন্ন — BTC $60,628-এ $60,000-এর ওপরে পঞ্চম টানা চেক, সোনা $3,674.17; রুটিন ঘণ্টা, কোনো বার্তা পাঠানো হয়নি।",
+      "description": "ঘণ্টার গবেষণা চেক সম্পন্ন হয়েছে: BTC $60,628 (+০.৪৯%) ও সোনা $3,674.17 (+০.৫২%) — দুটোই $60,690 / $3,689 রেজিস্ট্যান্সের নিচে, নতুন কোনো ব্রেকিং নেই, তাই লগ-মাত্র রাখা হয়েছে।",
+      "effective_at": "2026-12-01T07:16:46Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক — ১৩:১৫, ১ ডিসে",
+      "update_id": "goal_update_be630fc9004c",
+      "updated_at": "2026-12-01T07:16:46Z"
+    },
+    {
+      "created_at": "2026-12-01T06:19:48Z",
+      "current_state": "১০ স্পেশালিস্ট সক্রিয়; মুনিম বসে ছিল — পাঠ ৬-এর সারসংক্ষেপ জমা হয়েছে, আবার চালু হলো।",
+      "description": "দুপুর ১২:১৫-র চেকে ১০ জনের শেষ আউটপুট ~১০:২৩–১০:২৬ পাওয়া গেছে, আর মুনিমের ১২:০০-এর সময়সীমা পেরিয়ে যাওয়া সারসংক্ষেপ এখন জমা হয়েছে।",
+      "effective_at": "2026-12-01T06:19:48Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ১২:১৫",
+      "update_id": "goal_update_5cfedc087dc8",
+      "updated_at": "2026-12-01T06:19:48Z"
+    },
+    {
+      "created_at": "2026-12-01T06:18:13Z",
+      "current_state": "১২:১৫-এর শেখা তৈরি — ডলার ২০ মাসের সর্বোচ্চের কাছে থাকায় সোনায় চাপ, এই সম্পর্কটাই আজকের টেকনিক।",
+      "description": "উস্তাদের ঘণ্টার শেখায় আজ ডলার ইনডেক্স (DXY) দেখে সোনা বোঝার নিয়ম শেখানো হয়েছে, আজকের বাজারের আসল সংখ্যা দিয়ে।",
+      "effective_at": "2026-12-01T06:18:13Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা: ডলার দেখে সোনা বোঝা",
+      "update_id": "goal_update_a231b6382880",
+      "updated_at": "2026-12-01T06:18:13Z"
+    },
+    {
+      "created_at": "2026-12-01T05:19:24Z",
+      "current_state": "১১:০০ ঘণ্টার শেখা শেষ — টেকনিক: রিস্ক-টু-রিওয়ার্ড ১:২, Afaz QA-পাস।",
+      "description": "আজকের লাইভ বাজার (BTC $60,537.75, Gold $3,622.11) দিয়ে দেখানো হলো — দুটো বাজারেই হিসাব মেলেনি, তাই নিয়ম বলে ট্রেড নয়।",
+      "effective_at": "2026-12-01T05:19:24Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা ১১:০০ — রিস্ক-টু-রিওয়ার্ড ১:২",
+      "update_id": "goal_update_690189c88b86",
+      "updated_at": "2026-12-01T05:19:24Z"
+    },
+    {
+      "created_at": "2026-12-01T05:18:43Z",
+      "current_state": "১১:১৫-এর ঘণ্টায় চেক শেষ — ১০ স্পেশালিস্ট সক্রিয়, মুনিমকে আবার চালু করা হয়েছে।",
+      "description": "১০ জন স্পেশালিস্টই গত ঘণ্টায় কাজ করেছে (DXY কম্পাস MAP-এ যোগ + Day 4 প্রস্তুতি), আর মুনিম প্রায় ৩ ঘণ্টা নতুন আউটপুট না দেওয়ায় তাকে পাঠ ৬-এর সারসংক্ষেপ ১২:০০-এর মধ্যে জমা দিতে বলা হয়েছে।",
+      "effective_at": "2026-12-01T05:18:43Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ১১:১৫",
+      "update_id": "goal_update_111a658806ad",
+      "updated_at": "2026-12-01T05:18:43Z"
+    },
+    {
+      "created_at": "2026-12-01T04:23:40Z",
+      "current_state": "Nine of ten specialists were idle since ~06:25 and have been restarted; Munim's DXY compass is done and the 12-line hourly report is out.",
+      "description": "The 10:15 check found nine specialists with no new output for over three hours, so all ten were re-dispatched as agents to add the morning DXY compass to their market maps, and the hourly status report went to the Trading chat.",
+      "effective_at": "2026-12-01T04:23:40Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-Trader hourly check — 10:15",
+      "update_id": "goal_update_3ad96a1645d0",
+      "updated_at": "2026-12-01T04:23:40Z"
+    },
+    {
+      "created_at": "2026-12-01T04:21:07Z",
+      "current_state": "Ustad's 10:15 lesson on higher lows is done and QA-passed.",
+      "description": "Today's lesson teaches reading the staircase of daily lows, using gold's three rising lows and Bitcoin's broken structure as live examples.",
+      "effective_at": "2026-12-01T04:21:07Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson: Higher Lows",
+      "update_id": "goal_update_ffb121522244",
+      "updated_at": "2026-12-01T04:21:07Z"
+    },
+    {
+      "created_at": "2026-12-01T03:18:38Z",
+      "current_state": "০৯:১৫ ঘণ্টায় চেক সম্পূর্ণ — ১০ স্পেশালিস্টের কেউ বসে নেই, DXY কম্পাস হয়েছে।",
+      "description": "সুপার-ট্রেডার টিমের ঘণ্টায় ফলো-আপে যাচাই হলো ১০ স্পেশালিস্ট ও মুনিম সবাই সক্রিয় আছে; মুনিমের DXY কম্পাস (১০৪.৪৫) জমা হয়েছে, তবে ১০ জনের MAP-এ কম্পাস যোগ করা এখনো বাকি — ০৯:১৫ চেকে তা আবার কিউয়ে লেখা হয়েছে।",
+      "effective_at": "2026-12-01T03:18:38Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ০৯:১৫",
+      "update_id": "goal_update_6235e0604c82",
+      "updated_at": "2026-12-01T03:18:38Z"
+    },
+    {
+      "created_at": "2026-12-01T03:18:07Z",
+      "current_state": "09:00 hourly lesson done: partial profit booking, with live BTC $60,355 and gold $3,622.",
+      "description": "Ustad's 09:00 lesson taught partial profit booking — close half at the first target and let the rest run with the stop at breakeven — using today's real Bitcoin bounce off $57,873 and gold near $3,622 as the worked example.",
+      "effective_at": "2026-12-01T03:18:07Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson 09:00 — Partial profit booking",
+      "update_id": "goal_update_3d0a3f076d9e",
+      "updated_at": "2026-12-01T03:18:07Z"
+    },
+    {
+      "created_at": "2026-12-01T03:17:08Z",
+      "current_state": "BTC $60,000 ভেঙে $60,290-এ; সোনা $3,644.40-এ ঘুরে দাঁড়িয়েছে — Trading চ্যাটে জানানো হয়েছে।",
+      "description": "সকাল ০৯:১৫-এর ঘণ্টার চেকে বিটকয়েন $60,000-এর ওপরে উঠেছে (২০ টানা চেকের পর প্রথমবার) আর সোনা $3,600-এর নিচ থেকে ফিরে এসেছে; নজর এখন আজকের ISM PMI + JOLTS ডেটা আর ৪ ডিসের জবস রিপোর্টের দিকে।",
+      "effective_at": "2026-12-01T03:17:08Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ০৯:১৫ — BTC $60,000 ভেঙেছে",
+      "update_id": "goal_update_fda7bdf26d75",
+      "updated_at": "2026-12-01T03:17:08Z"
+    },
+    {
+      "created_at": "2026-12-01T03:03:58Z",
+      "current_state": "১ ডিসের সকাল ৯টার ব্রিফিং Trading চ্যাটে দেওয়া হয়েছে — পাঠ ৪ ক্যান্ডেলস্টিক ও মুনিমের Day 3 ট্রেনিংসহ।",
+      "description": "রাতের সারসংক্ষেপে বিটকয়েনের নভেম্বর বন্ধ (~$৫৯,৩০০–৫৯,৫০০) আর এইমাত্র $৬০,০০০-এর ওপরে ওঠা জানানো হয়েছে, তবে ডেইলি ক্লোজ নয় বলে ব্রেকআউট বলা হয়নি।",
+      "effective_at": "2026-12-01T03:03:58Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সকাল ৯টার ট্রেডিং ব্রিফিং — ১ ডিসেম্বর",
+      "update_id": "goal_update_181c971137c7",
+      "updated_at": "2026-12-01T03:03:58Z"
+    },
+    {
+      "created_at": "2026-12-01T02:21:21Z",
+      "current_state": "Hourly check done at 08:15: all 10 specialists active, Munim's 08:00 DXY compass 15 minutes late and being produced now.",
+      "description": "The 08:15 hourly check found no one idle over 2 hours, with the last outputs at about 06:24–06:28, and the 12-line status report was sent to the Trading chat.",
+      "effective_at": "2026-12-01T02:21:21Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-Trader hourly check — 08:15",
+      "update_id": "goal_update_5d61f25ea4b6",
+      "updated_at": "2026-12-01T02:21:21Z"
+    },
+    {
+      "created_at": "2026-12-01T02:20:52Z",
+      "current_state": "08:15 hourly lesson done — \"Don't add to a losing trade\" (never average down), QA-passed and filed.",
+      "description": "Ustad's hourly lesson taught Boss never to average down, using today's real Bitcoin prices to show how adding to a loser turns a $27.79 loss into a $44.92 one.",
+      "effective_at": "2026-12-01T02:20:52Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson 08:15 — Never average down",
+      "update_id": "goal_update_9d04f46d94cd",
+      "updated_at": "2026-12-01T02:20:52Z"
+    },
+    {
+      "created_at": "2026-12-01T02:17:24Z",
+      "current_state": "সকাল ০৮:১৫ চেক: সোনা $3,620 সাপোর্ট ভেঙে $3,618.25-এ; বিটকয়েন $59,551-এ $60,000-এর ঠিক নিচে — Trading চ্যাটে জানানো হয়েছে।",
+      "description": "ঘণ্টার গবেষণায় সোনা এক ঘণ্টায় ০.৮১% পড়ে $3,620 সাপোর্ট ভেঙেছে (ডলার শক্ত + ফেড hike-এর বাজি), আর বিটকয়েন $60,000-এর দিকে চাপ দিচ্ছে কিন্তু এখনো ভাঙেনি।",
+      "effective_at": "2026-12-01T02:17:24Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "০৮:১৫ ঘণ্টার চেক — সোনার সাপোর্ট ভাঙল, বিটকয়েন $60,000-এর নিচে",
+      "update_id": "goal_update_b789c0065dca",
+      "updated_at": "2026-12-01T02:17:24Z"
+    },
+    {
+      "created_at": "2026-12-01T01:18:15Z",
+      "current_state": "07:15 hourly check done: all 10 specialists and Munim active; BTC's sub-$58,000 dip on 30 Nov confirmed.",
+      "description": "The hourly check found every specialist active (last output 06:24–06:28 Dhaka, QA applied plus Market Map Day 3), so nobody needed re-tasking, and verified that Bitcoin did dip below $58,000 on 30 November (Coinbase low about $57,777) without changing the monthly-close verdict.",
+      "effective_at": "2026-12-01T01:18:15Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-Trader hourly check — 07:15",
+      "update_id": "goal_update_a01cc6bc6952",
+      "updated_at": "2026-12-01T01:18:15Z"
+    },
+    {
+      "created_at": "2026-12-01T01:18:14Z",
+      "current_state": "07:15 hourly lesson done: trade the edges, never the middle of the range — QA-passed.",
+      "description": "Ustad's 07:15 lesson taught range thirds using live prices (Bitcoin $59,467 in the middle third, so wait; gold $3,637 near its lower edge), and Afaz verified every number and checked it against Boss's 10 mistakes.",
+      "effective_at": "2026-12-01T01:18:14Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson 07:15 — trade the edges, never the middle",
+      "update_id": "goal_update_668b255a2dd1",
+      "updated_at": "2026-12-01T01:18:14Z"
+    },
+    {
+      "created_at": "2026-12-01T00:32:54Z",
+      "current_state": "০৬:১৫ চেক: ১০ স্পেশালিস্ট বসে ছিল, আবার চালু করে QA-মন্তব্য + Day 3 জমা করানো হয়েছে; মুনিম মাসিক বন্ধের রায় দিয়েছে।",
+      "description": "ঘণ্টায় চেকে দেখা যায় ১০ স্পেশালিস্ট ~৩ ঘণ্টা বসে ছিল, তাই সবাইকে আবার চালু করে মুনিমের QA-মন্তব্য ও মার্কেট ম্যাপের Day 3 জমা করানো হয়েছে; মুনিম জানিয়েছে নভেম্বরের বন্ধ $59,430 — ব্রেকডাউন ফেল।",
+      "effective_at": "2026-12-01T00:32:54Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ০৬:১৫",
+      "update_id": "goal_update_6c93b2cdab90",
+      "updated_at": "2026-12-01T00:32:54Z"
+    },
+    {
+      "created_at": "2026-12-01T00:20:05Z",
+      "current_state": "Hourly lesson done: position sizing — risk 1% per trade, let the stop decide the size.",
+      "description": "Ustad's 06:15 lesson taught fixed 1% risk per trade with size worked out from the stop distance, using live Bitcoin and gold prices from this morning as the example.",
+      "effective_at": "2026-12-01T00:20:05Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson: position sizing — risk 1% per trade",
+      "update_id": "goal_update_fa730aa68e2c",
+      "updated_at": "2026-12-01T00:20:05Z"
+    },
+    {
+      "created_at": "2026-12-01T00:20:04Z",
+      "current_state": "মাসিক বন্ধ হয়েছে — বিটকয়েন নভেম্বরে ~−২৪%, সোনা −৬.৪%; Trading চ্যাটে জানানো হয়েছে।",
+      "description": "ভোর ০৬:১৫-এর ঘণ্টার চেকে মাসিক বন্ধ নিশ্চিত হয়েছে: বিটকয়েন নভেম্বর বন্ধ করেছে ~$59,500-এ, ২০২২-এর জুনের পর সবচেয়ে খারাপ মাস, আর সোনা এই ঘণ্টায় আরও $15.80 নরম হয়ে $3,643.35-এ নেমেছে।",
+      "effective_at": "2026-12-01T00:20:04Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "মাসিক বন্ধের চেক — নভেম্বরের হিসাব জানানো হয়েছে",
+      "update_id": "goal_update_f2ac0d99b55f",
+      "updated_at": "2026-12-01T00:20:04Z"
+    },
+    {
+      "created_at": "2026-11-30T23:19:02Z",
+      "current_state": "BTC $59,073 রেজিস্ট্যান্স ভেঙে $59,541-এ; মাসিক বন্ধের আগে $60,000-এর দিকে চাপ বাড়ছে।",
+      "description": "ভোর ০৫:১৫-এর ঘণ্টার চেকে বিটকয়েন $59,073 রেজিস্ট্যান্স ভেঙে $59,541-এ উঠেছে, সোনা $3,659.15-এ হালকা শক্ত; মাসিক বন্ধ ভোর ০৬:০০-এ।",
+      "effective_at": "2026-11-30T23:19:02Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ০৫:১৫ — BTC রেজিস্ট্যান্স ভেঙেছে",
+      "update_id": "goal_update_3dfd97f807a1",
+      "updated_at": "2026-11-30T23:19:02Z"
+    },
+    {
+      "created_at": "2026-11-30T23:18:42Z",
+      "current_state": "০৫:১৫-র ঘণ্টার শেখা তৈরি — বড় খবরের আগে ট্রেড নয়, QA-পাস।",
+      "description": "উস্তাদের ঘণ্টায় শেখায় আজকের টেকনিক: লাল ফোল্ডার খবরের ৩০ মিনিট আগে-পরে নতুন ট্রেড নয়; BTC প্রায় $59,600 আর Gold প্রায় $3,631, সামনে ISM, ADP আর শুক্রবার NFP।",
+      "effective_at": "2026-11-30T23:18:42Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা ০৫:১৫ — বড় খবরের আগে ট্রেড নয়",
+      "update_id": "goal_update_446b2e98bf9c",
+      "updated_at": "2026-11-30T23:18:42Z"
+    },
+    {
+      "created_at": "2026-11-30T23:18:29Z",
+      "current_state": "Super-trader hourly check at 05:15 Dhaka: no new output in the last hour, team in the 04:00–06:00 queue slot, next milestone the 06:00 BTC monthly close.",
+      "description": "Checked all 12 members — the 10 specialists plus Munim and Afaz — and sent the 12-line Bengali status report to the Trading chat; last outputs were at 03:21–03:23 Dhaka, just under the 2-hour idle limit, so no restart was needed.",
+      "effective_at": "2026-11-30T23:18:29Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check — 05:15",
+      "update_id": "goal_update_2378d46ac8ed",
+      "updated_at": "2026-11-30T23:18:29Z"
+    },
+    {
+      "created_at": "2026-11-30T22:20:56Z",
+      "current_state": "All 12 on queue and none idle — last output 03:21–03:23, next item the 06:00 monthly close.",
+      "description": "The hourly check verified every specialist and Munim on disk, sent the 12-line report to the Trading chat, and nobody needed restarting.",
+      "effective_at": "2026-11-30T22:20:56Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check — 04:15",
+      "update_id": "goal_update_9a31ff54e907",
+      "updated_at": "2026-11-30T22:20:56Z"
+    },
+    {
+      "created_at": "2026-11-30T22:18:53Z",
+      "current_state": "Hourly lesson delivered: the multi-timeframe check — an hourly bounce is not a trend change.",
+      "description": "Ustad's 04:00 lesson used tonight's live market: Bitcoin bounced $1,251 off its low but stays below $60,000 and 18.8% under its 50-day average, so the daily trend still rules and there is no trade until the daily chart confirms one.",
+      "effective_at": "2026-11-30T22:18:53Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson — multi-timeframe check",
+      "update_id": "goal_update_bfb1112e16e1",
+      "updated_at": "2026-11-30T22:18:53Z"
+    },
+    {
+      "created_at": "2026-11-30T21:24:37Z",
+      "current_state": "০৩:১৫ ঘণ্টায় চেক শেষ — বসে থাকা ১১ জনকে আবার চালু করা হয়েছে, সবাই কাজ জমা দিয়েছে।",
+      "description": "১০ স্পেশালিস্ট মার্কেট ম্যাপ দিন ২ ও সিস্টেম v1 ঝালাই জমা দিয়েছে; মুনিম মাইক্রোস্ট্রাকচার v1 FINAL করেছে এবং ১০ সিস্টেমের প্রথম QA-পাসে ২টি পাস, ৭টি আংশিক পাস ও ১টি (পাউন্ড) সংশোধন-প্রয়োজন বলে জানিয়েছে।",
+      "effective_at": "2026-11-30T21:24:37Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ০৩:১৫",
+      "update_id": "goal_update_59c73a3879ce",
+      "updated_at": "2026-11-30T21:24:37Z"
+    },
+    {
+      "created_at": "2026-11-30T21:19:39Z",
+      "current_state": "Hourly lesson done: oversold RSI is not a buy signal, shown with tonight's live Bitcoin data.",
+      "description": "Ustad's 03:15 hourly lesson taught that an RSI below 30 only means price fell fast, using Bitcoin at $58,813.91 with RSI at 27.9–28.2 after 19 straight oversold days, and gold at $3,626.93.",
+      "effective_at": "2026-11-30T21:19:39Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson: Oversold Does Not Mean Buy (RSI)",
+      "update_id": "goal_update_6abbeb0f4ef3",
+      "updated_at": "2026-11-30T21:19:39Z"
+    },
+    {
+      "created_at": "2026-11-30T21:17:42Z",
+      "current_state": "BTC $58,000 ফিরে পেয়েছে — এক ঘণ্টায় +১.৩৫% বাউন্স করে $58,753; সোনা ফ্ল্যাট $3,653।",
+      "description": "০৩:১৫-এর ঘণ্টার চেকে বিটকয়েন ০২:১৫-এ $58,000 ভাঙার এক ঘণ্টার মধ্যেই তা ফিরে পেয়েছে, আর সোনা কার্যত অপরিবর্তিত — এই উল্লেখযোগ্য মুভটি Trading চ্যাটে জানানো হয়েছে।",
+      "effective_at": "2026-11-30T21:17:42Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "০৩:১৫ চেক — BTC $58,000 ফিরে পেল",
+      "update_id": "goal_update_1d3e38e5bbad",
+      "updated_at": "2026-11-30T21:17:42Z"
+    },
+    {
+      "created_at": "2026-11-30T20:19:03Z",
+      "current_state": "ঘণ্টার শেখা (০২:১৫): ভাঙা সাপোর্ট এখন রেজিস্ট্যান্স — BTC $58,027, $60,000-এর নিচে।",
+      "description": "উস্তাদের এই ঘণ্টার পাঠে শেখানো হলো ভাঙা সাপোর্ট কীভাবে রেজিস্ট্যান্স হয়ে যায় — বিটকয়েন $60,000 ভেঙে $58,027-এ নেমেছে, আর সোনা $3,630-এর কাছাকাছি।",
+      "effective_at": "2026-11-30T20:19:03Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা — ভাঙা সাপোর্ট এখন রেজিস্ট্যান্স",
+      "update_id": "goal_update_eb2d42a4f612",
+      "updated_at": "2026-11-30T20:19:03Z"
+    },
+    {
+      "created_at": "2026-11-30T20:18:48Z",
+      "current_state": "All 10 specialists' first reports finally delivered (about 4.5 hours late); nobody idle at the 02:15 check.",
+      "description": "The hourly check found all ten specialists had submitted their first 20:00 reports plus system v1 drafts around 00:25–00:30 Dhaka, after the 00:15 check dispatched them, and Munim had finished his Day-1 breakout case study and S/R chart note.",
+      "effective_at": "2026-11-30T20:18:48Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check 02:15 — all 10 first reports in",
+      "update_id": "goal_update_534d03ae0883",
+      "updated_at": "2026-11-30T20:18:48Z"
+    },
+    {
+      "created_at": "2026-11-30T20:17:48Z",
+      "current_state": "বিটকয়েন $58,000 ভেঙে $57,972-এ নেমেছে — Trading চ্যাটে জানানো হয়েছে।",
+      "description": "০২:১৫-এর ঘণ্টার চেকে বিটকয়েন $58,000-এর নিচে নেমে $57,972 হয়েছে, তিনটি উৎসে নিশ্চিত; সোনা $3,656-এ হালকা নরম।",
+      "effective_at": "2026-11-30T20:17:48Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "বিটকয়েন $58,000 ভেঙেছে — ০২:১৫ চেক",
+      "update_id": "goal_update_b76f76e78a26",
+      "updated_at": "2026-11-30T20:17:48Z"
+    },
+    {
+      "created_at": "2026-11-30T19:20:02Z",
+      "current_state": "Hourly lesson delivered: wait for the candle to close — BTC $58,323, Gold $3,632.",
+      "description": "Ustad's 01:15 lesson taught one technique — never decide on an open candle, only after it closes — using tonight's live Bitcoin slide as the example.",
+      "effective_at": "2026-11-30T19:20:02Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson: wait for the candle to close",
+      "update_id": "goal_update_b2c24b4034e5",
+      "updated_at": "2026-11-30T19:20:02Z"
+    },
+    {
+      "created_at": "2026-11-30T19:19:26Z",
+      "current_state": "Hourly check 01:15 done — all 10 specialists' late first reports are now in, with system v1 drafts; nobody idle.",
+      "description": "All 10 specialists delivered their first daily reports (about 4.5 hours late) plus system v1 drafts between 00:25 and 00:32, and Munim finished his Day 1 sprint files, so no one needed re-tasking this hour.",
+      "effective_at": "2026-11-30T19:19:26Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-Trader hourly check 01:15 — all 10 reports in",
+      "update_id": "goal_update_36e496770048",
+      "updated_at": "2026-11-30T19:19:26Z"
+    },
+    {
+      "created_at": "2026-11-30T18:34:37Z",
+      "current_state": "১০ জন স্পেশালিস্টের প্রথম রিপোর্ট সব জমা হয়েছে; মুনিমের দিন-১ S/R চার্ট-নোটও জমা হয়েছে।",
+      "description": "০০:১৫-র চেকে ১১ জনকে এজেন্ট হিসেবে পাঠানোর পর ১০ জনের প্রথম রিপোর্ট ও সিস্টেম v1-এর খসড়া সব ডিস্কে যাচাই করা হয়েছে, আর মুনিম দিন-১-এর S/R চার্ট-নোট জমা দিয়েছে।",
+      "effective_at": "2026-11-30T18:34:37Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার — ১০ জনের প্রথম রিপোর্ট সব জমা হয়েছে",
+      "update_id": "goal_update_9f5e85bab663",
+      "updated_at": "2026-11-30T18:34:37Z"
+    },
+    {
+      "created_at": "2026-11-30T18:22:34Z",
+      "current_state": "১০ স্পেশালিস্টের প্রথম রিপোর্ট ৪ ঘণ্টা ১৫ মিনিট দেরি; ১১ জনকে এজেন্ট হিসেবে আবার পাঠানো হয়েছে, যাচাই ০১:১৫-র চেকে।",
+      "description": "ঘণ্টায় চেকে দেখা গেছে ১০ জন স্পেশালিস্টের কেউই প্রথম রিপোর্ট জমা দেয়নি, আর আগের দুই চেকে শুধু ফাইলে কিউ লেখা হয়েছিল — এবার ১০ স্পেশালিস্ট ও মুনিমকে সত্যিই এজেন্ট হিসেবে পাঠানো হয়েছে।",
+      "effective_at": "2026-11-30T18:22:34Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সুপার-ট্রেডার ঘণ্টায় চেক — ১ ডিসে ০০:১৫",
+      "update_id": "goal_update_edea2e7fce8b",
+      "updated_at": "2026-11-30T18:22:34Z"
+    },
+    {
+      "created_at": "2026-11-30T18:17:24Z",
+      "current_state": "ঘণ্টার শেখা (০০:১৫): খাড়া মুভের পেছনে ছুটো না — সোনার +6.58% উল্লম্ফনের উদাহরণসহ লেসন তৈরি ও QA-পাস।",
+      "description": "উস্তাদ এই ঘণ্টায় শেখালেন খাড়া মুভ দেখে ছুটে না যাওয়া — সোনা ২৫ নভেম্বর $3,426.81 থেকে দুই দিনে $3,652.33-এ উঠেছিল, আর ৩০ নভেম্বর $3,704.49-এ চেজ করলে এখন $69.22 লসে পড়তে হতো।",
+      "effective_at": "2026-11-30T18:17:24Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা — খাড়া মুভের পেছনে ছুটো না",
+      "update_id": "goal_update_8cdf9734e47d",
+      "updated_at": "2026-11-30T18:17:24Z"
+    },
+    {
+      "created_at": "2026-11-30T17:19:48Z",
+      "current_state": "২৩:০০-র ঘণ্টার শেখা তৈরি — সকালের মুভে সিদ্ধান্ত নয়, আসল দিক দেখায় লন্ডন-নিউইয়র্ক।",
+      "description": "আজকের বাজারের আসল উদাহরণ দিয়ে সেশন-ফেড টেকনিকের পাঠ তৈরি হয়েছে — সোনা এশিয়ায় $৩,৭০৪ ছুঁয়ে লন্ডন-নিউইয়র্কে $৩,৬১০-এ ফিরেছে, আর বিটকয়েন $৬১,০০০ থেকে $৫৯,০৪৩-এ নেমেছে।",
+      "effective_at": "2026-11-30T17:19:48Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা — সেশন ফেড",
+      "update_id": "goal_update_f45039575107",
+      "updated_at": "2026-11-30T17:19:48Z"
+    },
+    {
+      "created_at": "2026-11-30T17:19:10Z",
+      "current_state": "All 10 specialists' first reports are 3h 15m late; Munim finished Day 0 and prepared Day 1.",
+      "description": "Hourly check found no first reports filed by any of the 10 market specialists despite the 22:15 re-queue, so their queue tasks were re-issued with an escalation warning for the 00:15 check; Munim delivered his Day-0 summary and Day-1 readiness files.",
+      "effective_at": "2026-11-30T17:19:10Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-Trader hourly check — 23:15",
+      "update_id": "goal_update_a749290267f9",
+      "updated_at": "2026-11-30T17:19:10Z"
+    },
+    {
+      "created_at": "2026-11-30T17:07:04Z",
+      "current_state": "৩০ নভেম্বরের রাতের রিসার্চ রিপোর্ট Trading চ্যাটে পাঠানো হয়েছে — BTC $58,904, সোনা $3,658.25।",
+      "description": "অন্বেষার ৩০ নভেম্বরের পূর্ণদিনের রিপোর্ট তৈরি হয়েছে: নভেম্বরে BTC −২৩.৫% (জুন ২০২২-এর পর সবচেয়ে খারাপ মাস) আর সোনা ~−৫.৫% (টানা তৃতীয় মাসিক পতন), আগামীকালের মাসিক বন্ধ ও ISM/JOLTS-এর নজরসহ।",
+      "effective_at": "2026-11-30T17:07:04Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "রাতের ট্রেডিং রিসার্চ রিপোর্ট — ৩০ নভেম্বর ২০২৬",
+      "update_id": "goal_update_f16b71204420",
+      "updated_at": "2026-11-30T17:07:04Z"
+    },
+    {
+      "created_at": "2026-11-30T16:20:36Z",
+      "current_state": "22:00-র ঘণ্টার শেখা তৈরি — দিনের রেঞ্জ দিয়ে স্টপ-লসের দূরত্ব মাপার টেকনিক।",
+      "description": "আজকের বাজারের আসল সংখ্যা দিয়ে শেখানো হয়েছে — বিটকয়েনের দিনের রেঞ্জ $২,৫৩৬.৯০ আর গোল্ডের $৯৫.৮৬ — আর সন্ধ্যায় গোল্ড $৩,৬০৮.৬৩-এ নেমে $২৭.৭৮ উঠে আসার উদাহরণে দেখানো হয়েছে, স্বাভাবিক দোলের ভেতরে স্টপ রাখলে নয়েজেই ট্রেড শেষ হয়ে যায়।",
+      "effective_at": "2026-11-30T16:20:36Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার শেখা: দিনের রেঞ্জ দিয়ে স্টপ-লস মাপা",
+      "update_id": "goal_update_417a605e297d",
+      "updated_at": "2026-11-30T16:20:36Z"
+    },
+    {
+      "created_at": "2026-11-30T16:20:08Z",
+      "current_state": "Super-trader hourly check at 22:15: all 10 specialists still late on their first 20:00 report; Munim's day-1 prep is done.",
+      "description": "The 22:15 hourly check found all 10 market specialists still idle on their first daily report to Munim (2h 15m late), so each got a third queue task, while Munim finished day-1 preparation and the 12-line report went to the Trading chat.",
+      "effective_at": "2026-11-30T16:20:08Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check 22:15 — 10 specialists idle, queue re-issued",
+      "update_id": "goal_update_47e89af4bca8",
+      "updated_at": "2026-11-30T16:20:08Z"
+    },
+    {
+      "created_at": "2026-11-30T16:18:44Z",
+      "current_state": "২২:১৫-র ঘণ্টার চেক শেষ — রুটিন ঘণ্টা, Trading চ্যাটে বার্তা পাঠানো হয়নি।",
+      "description": "সোনা $3,663.72-এ কার্যত অপরিবর্তিত, বিটকয়েন $59,070-এ $59,068 সাপোর্টের ঠিক গায়ে — নতুন কোনো ব্রেকিং নেই, তাই শুধু লগে রেকর্ড করা হয়েছে।",
+      "effective_at": "2026-11-30T16:18:44Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক — রাত ২২:১৫",
+      "update_id": "goal_update_9c86c952e75e",
+      "updated_at": "2026-11-30T16:18:44Z"
+    },
+    {
+      "created_at": "2026-11-30T15:19:27Z",
+      "current_state": "Hourly lesson #21 delivered: Support Becomes Resistance, with live BTC and gold prices verified against sources.",
+      "description": "Ustad's 21:00 lesson taught the polarity principle — a broken support level flips into resistance — using today's real market: Bitcoin at $59,061.63 below the $60,000 level it closed above yesterday, and gold at $3,637.03 below Friday's close of $3,652.33.",
+      "effective_at": "2026-11-30T15:19:27Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson — Support Becomes Resistance",
+      "update_id": "goal_update_3da00238bff5",
+      "updated_at": "2026-11-30T15:19:27Z"
+    },
+    {
+      "created_at": "2026-11-30T15:18:26Z",
+      "current_state": "All 10 super-trader specialists still idle at the 21:15 check; their first reports are 1h 15m overdue and the queue was re-issued a second time.",
+      "description": "Munim is active with his microstructure draft and day-0 summary, but none of the 10 specialists has filed a report yet, so each one was given the queue task again with the report due first.",
+      "effective_at": "2026-11-30T15:18:26Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check 21:15 — specialists still idle, queue re-issued",
+      "update_id": "goal_update_5d72cabc18f2",
+      "updated_at": "2026-11-30T15:18:26Z"
+    },
+    {
+      "created_at": "2026-11-30T14:20:53Z",
+      "current_state": "Ustad's 20:00 hourly lesson is ready: how to spot a failed breakout, taught with today's gold and Bitcoin moves.",
+      "description": "Gold broke above $3,700 and Bitcoin above $60,000 today, then both fell straight back below — the lesson shows why a breakout only counts once the day closes above the level.",
+      "effective_at": "2026-11-30T14:20:53Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson #20 — The Failed Breakout",
+      "update_id": "goal_update_9d82521ea220",
+      "updated_at": "2026-11-30T14:20:53Z"
+    },
+    {
+      "created_at": "2026-11-30T14:19:31Z",
+      "current_state": "২০:১৫ চেক: BTC $59,068 সাপোর্ট ভেঙে $58,938; সোনা শুক্রবারের ক্লোজের নিচে $3,640.67 — Trading চ্যাটে জানানো হয়েছে।",
+      "description": "ঘণ্টার চেকে বিটকয়েন $59,068 সাপোর্ট ভেঙে $58,938-এ নেমেছে আর সোনা শুক্রবারের ক্লোজের নিচে গেছে, তাই Trading চ্যাটে বাংলা বার্তা ও ভয়েস নোট পাঠানো হয়েছে।",
+      "effective_at": "2026-11-30T14:19:31Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "২০:১৫ চেক — সাপোর্ট ভাঙায় Trading চ্যাটে আপডেট",
+      "update_id": "goal_update_30bbc36f9a36",
+      "updated_at": "2026-11-30T14:19:31Z"
+    },
+    {
+      "created_at": "2026-11-30T14:19:15Z",
+      "current_state": "20:15 hourly check: all 10 specialists' first reports overdue (due 20:00, none filed); queue tasks issued; Munim on track.",
+      "description": "The 20:15 check found no output files from any of the 10 specialists, whose first reports to Munim were due at 20:00, so each received a queue task to file the report now and continue the system v1 draft, while Munim's Day 0 sprint stays on track with the microstructure draft complete.",
+      "effective_at": "2026-11-30T14:19:15Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check 20:15 — first reports overdue, queue tasks issued",
+      "update_id": "goal_update_203da483afa6",
+      "updated_at": "2026-11-30T14:19:15Z"
+    },
+    {
+      "created_at": "2026-11-30T13:19:22Z",
+      "current_state": "Hourly lesson done: the long upper wick — how to read a rejection on the chart.",
+      "description": "Ustad's 19:00 lesson used today's live market — Bitcoin rejected at $60,652 and gold at $3,704 — to teach reading a long upper wick as a rejection, not a breakout.",
+      "effective_at": "2026-11-30T13:19:22Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson: the long upper wick",
+      "update_id": "goal_update_2c913ff3082c",
+      "updated_at": "2026-11-30T13:19:22Z"
+    },
+    {
+      "created_at": "2026-11-30T13:18:17Z",
+      "current_state": "All 10 specialists are on their first task; first reports to Munim due 20:00, no one idle.",
+      "description": "Hourly check completed: the 10 specialists hired at 18:03 are still working on deep research and system v1 drafts with no new output files yet, and Munim is on Day 0 of the sprint.",
+      "effective_at": "2026-11-30T13:18:17Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check — 19:15",
+      "update_id": "goal_update_04881738ce58",
+      "updated_at": "2026-11-30T13:18:17Z"
+    },
+    {
+      "created_at": "2026-11-30T12:29:28Z",
+      "current_state": "Hourly lesson delivered: Round-Number Levels, using today's Bitcoin and Gold moves as the live example.",
+      "description": "Ustad researched the live market — Bitcoin near $59,315 and Gold fading from $3,703 — and turned it into one small technique: wait for the daily close at round-number levels instead of trading the first touch.",
+      "effective_at": "2026-11-30T12:29:28Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly lesson: Round-Number Levels",
+      "update_id": "goal_update_beea7b59df91",
+      "updated_at": "2026-11-30T12:29:28Z"
+    },
+    {
+      "created_at": "2026-11-30T12:16:51Z",
+      "current_state": "Hourly super-trader check done at 18:15 — all 10 specialists started their first task tonight, Munim is active on Day 0 sprint, nobody idle.",
+      "description": "The 18:15 hourly check found all 10 market specialists hired this evening and working on their first task, with first reports due to Munim at 20:00, and Munim active on the Day 0 sprint; the 12-line Bengali status report was sent to the Trading chat.",
+      "effective_at": "2026-11-30T12:16:51Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Super-trader hourly check — 18:15",
+      "update_id": "goal_update_51f539fa3fb6",
+      "updated_at": "2026-11-30T12:16:51Z"
+    },
+    {
+      "created_at": "2026-11-30T12:16:30Z",
+      "current_state": "18:15 check done: BTC $59,233, only ~$165 above the $59,068 support; gold $3,670.85 — routine hour, log-only.",
+      "description": "Hourly check completed and logged: Bitcoin slipped to $59,233, still below $60,000 for a seventh straight hour and closing in on the $59,068 support, while gold eased to $3,670.85. No new breaking news, so no message was sent to the Trading chat.",
+      "effective_at": "2026-11-30T12:16:30Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly research check — 18:15",
+      "update_id": "goal_update_f384e18b47d3",
+      "updated_at": "2026-11-30T12:16:30Z"
+    },
+    {
+      "created_at": "2026-11-30T11:16:27Z",
+      "current_state": "১৭:১৫ চেক সম্পন্ন — BTC $59,675, সোনা $3,690.37; দুটোই $60,000/$3,700-এর নিচে, রুটিন ঘণ্টা।",
+      "description": "ঘণ্টার গবেষণা চেক সম্পন্ন: বিটকয়েন $59,675 (গত চেকের তুলনায় +০.৩৩%) আর সোনা $3,690.37 (+০.২৭%) — দুটোই গুরুত্বপূর্ণ লেভেলের নিচে, নতুন কোনো ব্রেকিং খবর নেই, তাই Trading চ্যাটে কোনো বার্তা পাঠানো হয়নি, শুধু গবেষণা লগে লেখা হয়েছে।",
+      "effective_at": "2026-11-30T11:16:27Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার গবেষণা চেক — ১৭:১৫",
+      "update_id": "goal_update_f0a3f7320080",
+      "updated_at": "2026-11-30T11:16:27Z"
+    },
+    {
+      "created_at": "2026-11-30T08:18:32Z",
+      "current_state": "BTC $60,000-এর স্পষ্ট নিচে নেমেছে ($59,621) — Trading চ্যাটে জানানো হয়েছে।",
+      "description": "দুপুর ২:১৫-র ঘণ্টার চেকে বিটকয়েন $59,621-এ নেমেছে, $60,000 লেভেলের $379 নিচে; সোনা স্পট $3,685-এ কার্যত ফ্ল্যাট। লেভেল ভাঙার শর্ত পূরণ হওয়ায় বাংলায় আপডেট ও ভয়েস নোট পাঠানো হয়েছে।",
+      "effective_at": "2026-11-30T08:18:32Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ১৪:১৫ — BTC $60,000-এর নিচে",
+      "update_id": "goal_update_bee33fa0303f",
+      "updated_at": "2026-11-30T08:18:32Z"
+    },
+    {
+      "created_at": "2026-11-30T06:17:01Z",
+      "current_state": "দুপুর ১২:১৫ চেক: সোনা $3,699.82, BTC ঠিক $60,000 — দুটোই কার্যত ফ্ল্যাট, নতুন ব্রেকিং নেই; লগ-মাত্র।",
+      "description": "ঘণ্টার গবেষণা চেক সম্পন্ন — সোনা $3,700-এর ঠিক নিচে, বিটকয়েন $60,000 লেভেলের গায়ে; উল্লেখযোগ্য কিছু না থাকায় Trading চ্যাটে কোনো বার্তা পাঠানো হয়নি।",
+      "effective_at": "2026-11-30T06:17:01Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক — ১২:১৫ (রুটিন, লগ-মাত্র)",
+      "update_id": "goal_update_71c50430fcff",
+      "updated_at": "2026-11-30T06:17:01Z"
+    },
+    {
+      "created_at": "2026-11-30T03:17:29Z",
+      "current_state": "০৯:১৫ চেক: সোনা স্পট $3,700 (+১.২৭%) আর BTC $60,452 — দুটোই উল্লেখযোগ্য মুভ, Trading চ্যাটে জানানো হয়েছে।",
+      "description": "সকাল ০৯:১৫-র ঘণ্টার চেকে সোনার স্পট $3,700.20 (শুক্রবারের ক্লোজের চেয়ে +১.২৭%) আর বিটকয়েন $60,452 ($60,000 লেভেল আবার ফিরে পেল) পাওয়া গেছে, তাই Trading চ্যাটে বাংলায় জানানো হয়েছে।",
+      "effective_at": "2026-11-30T03:17:29Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ০৯:১৫ — সোনা +১.২৭%, BTC $60,000 ফিরে পেল",
+      "update_id": "goal_update_3565f801279a",
+      "updated_at": "2026-11-30T03:17:29Z"
+    },
+    {
+      "created_at": "2026-11-30T03:04:47Z",
+      "current_state": "৩০ নভেম্বরের সকাল ০৯:০০ ব্রিফিং Trading চ্যাটে দেওয়া হয়েছে — পাঠ ৩, ফরেক্স ফাউন্ডেশন ট্রেনিং ও রাতের সারসংক্ষেপসহ।",
+      "description": "Bitcoin রাতে $58,237 পর্যন্ত নেমে আবার $60,434-এ ফিরেছে; অষ্টম টানা লাল সপ্তাহ নিশ্চিত হয়েছে, আর আজকের ব্রিফিংয়ে উস্তাদের পাঠ ৩ ও মুনিমের ফরেক্স মার্কেট ফাউন্ডেশন মডিউল দেওয়া হয়েছে।",
+      "effective_at": "2026-11-30T03:04:47Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "সকাল ০৯:০০ ব্রিফিং — ৩০ নভেম্বর",
+      "update_id": "goal_update_df1b5a9e9a25",
+      "updated_at": "2026-11-30T03:04:47Z"
+    },
+    {
+      "created_at": "2026-11-30T00:20:26Z",
+      "current_state": "Bitcoin reclaimed $60,000 after an hourly +1.96% bounce; 8th straight losing week confirmed at the weekly close.",
+      "description": "The 06:15 check found Bitcoin at $60,050, up from $58,897 an hour earlier after dipping to $58,237, and gold slightly higher at the week's open; the move was notable enough to report to the Trading chat in Bengali with a voice note.",
+      "effective_at": "2026-11-30T00:20:26Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "06:15 hourly check — BTC reclaims $60,000",
+      "update_id": "goal_update_0c8d3015ce49",
+      "updated_at": "2026-11-30T00:20:26Z"
+    },
+    {
+      "created_at": "2026-11-29T23:17:15Z",
+      "current_state": "Bitcoin broke below the $58,949–59,000 support at $58,897; gold mildly up at the week's open.",
+      "description": "The 05:15 Dhaka check found Bitcoin at $58,897, down 0.74% in the hour and below $60,000 for a third straight hour, with the near support broken; gold's tokenized price sat near $3,661, just above Friday's close. The level break was reported to the Trading chat in Bengali.",
+      "effective_at": "2026-11-29T23:17:15Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly check 05:15 — BTC support broken, reported",
+      "update_id": "goal_update_df873ae7d7e8",
+      "updated_at": "2026-11-29T23:17:15Z"
+    },
+    {
+      "created_at": "2026-11-29T22:17:54Z",
+      "current_state": "০৪:১৫ চেক: বিটকয়েন $60,000-এর নিচে দ্বিতীয় টানা ঘণ্টা — $59,338, Trading চ্যাটে জানানো হয়েছে।",
+      "description": "ঘণ্টার গবেষণায় বিটকয়েন $59,952 থেকে $59,338-এ নেমেছে (−১.০২%), $60,000-এর নিচে দ্বিতীয় টানা চেক, তাই Trading চ্যাটে বাংলায় সংক্ষিপ্ত আপডেট ও ভয়েস নোট পাঠানো হয়েছে।",
+      "effective_at": "2026-11-29T22:17:54Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "ঘণ্টার চেক ০৪:১৫ — BTC $60,000-এর নিচে, Trading চ্যাটে আপডেট",
+      "update_id": "goal_update_ea03945b1f2d",
+      "updated_at": "2026-11-29T22:17:54Z"
+    },
+    {
+      "created_at": "2026-11-29T21:17:38Z",
+      "current_state": "Bitcoin slipped back below $60,000 ($59,952) overnight; gold spot market still closed.",
+      "description": "The 03:15 Dhaka check found Bitcoin just $48 below the $60,000 level it had held for three hours, with no new breaking news, so it was logged only and no message was sent to the Trading chat.",
+      "effective_at": "2026-11-29T21:17:38Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly check 03:15 — BTC back below $60,000",
+      "update_id": "goal_update_6b50e535e559",
+      "updated_at": "2026-11-29T21:17:38Z"
+    },
+    {
+      "created_at": "2026-11-29T17:17:35Z",
+      "current_state": "Bitcoin $60,000 ভেঙেছে — এখন $60,092; Trading চ্যাটে জানানো হয়েছে।",
+      "description": "রাত ২৩:১৫-এর ঘণ্টার চেকে Bitcoin $60,000-এর ওপরে উঠেছে (দিনের হাই $60,241), শর্ট লিকুইডেশনের ধাক্কায়; সোনা সপ্তাহান্তে বন্ধ, শুক্রবারের ক্লোজের কাছেই আছে।",
+      "effective_at": "2026-11-29T17:17:35Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Bitcoin $60,000 ভেঙেছে — ২৩:১৫ চেক",
+      "update_id": "goal_update_c6a6ad311319",
+      "updated_at": "2026-11-29T17:17:35Z"
+    },
+    {
+      "created_at": "2026-11-29T17:06:44Z",
+      "current_state": "রাতের রিসার্চ রিপোর্ট (২৯ নভে) Trading চ্যাটে পাঠানো হয়েছে — BTC $60,000 ভেঙেছে, সোনা সোমবার ভোরে খুলবে।",
+      "description": "অন্বেষার পূর্ণদিনের রাতের রিপোর্ট তৈরি ও Trading চ্যাটে বাংলা ভয়েস নোটসহ পাঠানো হয়েছে; দিনের বড় ঘটনা ছিল বিটকয়েনের $58,585 থেকে ঘুরে $60,096-এ ওঠা।",
+      "effective_at": "2026-11-29T17:06:44Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "রাতের ট্রেডিং রিসার্চ রিপোর্ট — ২৯ নভেম্বর ২০২৬",
+      "update_id": "goal_update_93dda0a8aae1",
+      "updated_at": "2026-11-29T17:06:44Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:31Z",
+      "current_state": "Boss confirmed he understood Lesson 1 — now clear.",
+      "description": "Boss said he understood Lesson 1 and that it is now clear after the re-teach.",
+      "effective_at": "2026-11-29T16:56:13Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Boss confirmed he understood Lesson 1",
+      "update_id": "goal_update_e60c39673482",
+      "updated_at": "2026-11-29T20:44:31Z"
+    },
+    {
+      "created_at": "2026-11-29T16:17:04Z",
+      "current_state": "22:15 hourly check logged: BTC $59,873 (flat), gold closed at $3,653.97; no new breaking news, no message sent.",
+      "description": "The 22:15 check found Bitcoin essentially unchanged at $59,873, still above its $58,000–58,750 support zone and below $60,000, with gold's spot market closed for the weekend; nothing notable happened, so this was a log-only hour.",
+      "effective_at": "2026-11-29T16:17:04Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly research check — 22:15",
+      "update_id": "goal_update_93b84afb1578",
+      "updated_at": "2026-11-29T16:17:04Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:31Z",
+      "current_state": "Lesson 1 re-taught with a cricket story; three questions are the whole lesson.",
+      "description": "Boss asked for Lesson 1 to be explained again, and it was re-taught with a cricket story covering why to buy, where to exit, and risking no more than 1% per trade.",
+      "effective_at": "2026-11-29T14:36:27Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Trading Lesson 1 re-taught",
+      "update_id": "goal_update_e81a6e215070",
+      "updated_at": "2026-11-29T20:44:31Z"
+    },
+    {
+      "created_at": "2026-11-29T14:18:29Z",
+      "current_state": "BTC bounced to $59,609 (+1.26% in the hour) and held above the $58,000–58,750 support zone; gold closed flat for the weekend.",
+      "description": "The 20:15 hourly check found Bitcoin up sharply from $58,867 to $59,609, with the support zone holding after a day of testing, and a short Bengali update was sent to the Trading chat.",
+      "effective_at": "2026-11-29T14:18:29Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly check 20:15 — BTC bounced above support",
+      "update_id": "goal_update_4ca34be187e2",
+      "updated_at": "2026-11-29T14:18:29Z"
+    },
+    {
+      "created_at": "2026-11-29T12:17:01Z",
+      "current_state": "Bitcoin recovered above the $58,000–58,750 support zone at $59,056; the zone held after the afternoon test.",
+      "description": "The 18:15 check found Bitcoin up about 0.7% to $59,056, back above its support zone after the afternoon's sharp $800 one-minute drop, and a short Bengali update with a voice note was sent to the Trading chat. Gold stayed closed at Friday's $3,653.97.",
+      "effective_at": "2026-11-29T12:17:01Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly check 18:15 — support zone held, update sent",
+      "update_id": "goal_update_a7c74a519b7a",
+      "updated_at": "2026-11-29T12:17:01Z"
+    },
+    {
+      "created_at": "2026-11-29T09:36:39Z",
+      "current_state": "Bitcoin slipped to ~$58,740 and is testing the $58,000–58,750 support zone; a short alert went to the Trading chat.",
+      "description": "The 15:15 hourly check found Bitcoin down about 1% in the hour to ~$58,740, its lowest of the day, now inside the $58,000–58,750 support zone, while gold stayed closed for the weekend near $3,654.",
+      "effective_at": "2026-11-29T09:36:39Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly check 15:15 — Bitcoin testing $58,000 support",
+      "update_id": "goal_update_2c0a02086453",
+      "updated_at": "2026-11-29T09:36:39Z"
+    },
+    {
+      "created_at": "2026-11-29T03:16:50Z",
+      "current_state": "09:15 hourly check done — quiet hour, no alert needed.",
+      "description": "Gold spot closed for the weekend (Friday close ~$3,652) and Bitcoin held around $59,300–59,400, still below $60,000 — no big move or broken level, so this hour was logged only.",
+      "effective_at": "2026-11-29T03:16:50Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Hourly check 09:15 — quiet, log-only",
+      "update_id": "goal_update_514e4f25f7d8",
+      "updated_at": "2026-11-29T03:16:50Z"
+    },
+    {
+      "created_at": "2026-11-29T03:04:00Z",
+      "current_state": "29 Nov 09:00 briefing delivered to the Trading chat: overnight recap, Lesson 2 (Gold), and Munim Day 2 (trend following).",
+      "description": "Gold closed Friday near $3,652–3,654 and Bitcoin held around $59,300 below $60,000, with no level broken overnight; the briefing also asked Boss to confirm he understood Lesson 1 before moving to Lesson 3.",
+      "effective_at": "2026-11-29T03:04:00Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Daily 09:00 briefing — 29 Nov",
+      "update_id": "goal_update_897d94cab651",
+      "updated_at": "2026-11-29T03:04:00Z"
+    },
+    {
+      "created_at": "2026-11-29T00:46:56Z",
+      "current_state": "Anwesha is researching around the clock — Bitcoin about $59,180–59,417 with Extreme Fear at 10–12; next nightly report tonight at 23:00, and Lesson 2 on Gold and Munim Day 2 due tomorrow at 09:00.",
+      "description": "Learn trading from zero and build it into a profession, focused only on Gold (XAU/USD) and Bitcoin (BTC/USD). Munim, the trading agent, follows a one-week training to 5 December and gives instructions to trade by, while Ustad teaches one story-style lesson a day at 09:00 and Anwesha researches around the clock and reports nightly at 23:00. Practice starts on demo, real money only later, and never with borrowed money.",
+      "effective_at": "2026-11-29T00:46:56Z",
+      "goal_id": "goal_f7803ba58ecc",
+      "title": "Added Trading — Gold and Bitcoin",
+      "update_id": "goal_update_ae8d0cb59933",
+      "updated_at": "2026-11-29T00:46:56Z"
+    }
+  ]
+}

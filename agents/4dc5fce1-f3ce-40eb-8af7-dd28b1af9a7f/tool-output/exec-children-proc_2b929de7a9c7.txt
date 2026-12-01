@@ -1,0 +1,37 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cat > ~/workspace/radiant-sourcing/run34-fetch-chain.sh <<'"'"'EOF'"'"'
+#!/bin/bash
+# Run 34 — wave 1 fetch chain: non-empty batches DH..EE, one at a time.
+cd /home/hatch/workspace/radiant-sourcing
+LOG=run34-fetch-chain.log
+: > $LOG
+for B in DH DI DJ DK DL DN DU DV DW DX DY DZ EA EB EE; do
+  echo "=== $B $(date -u +%H:%M:%S) ===" | tee -a $LOG
+  python3 run34-fetch.py run34-batch$B.json >> $LOG 2>&1
+  echo "--- $B done rc=$? $(date -u +%H:%M:%S) ---" | tee -a $LOG
+done
+echo "WAVE1 FETCH DONE $(date -u +%H:%M:%S)" | tee -a $LOG
+EOF
+chmod +x ~/workspace/radiant-sourcing/run34-fetch-chain.sh
+cd ~/workspace/radiant-sourcing && nohup bash run34-fetch-chain.sh > run34-fetch-chain.out 2>&1 &
+echo "started pid $!"'
+
+'bash' 'run34-fetch-chain.sh'
+
+'python3' 'run34-fetch.py' 'run34-batchDH.json'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://wlane.com.au'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://tableeight.com.au'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://prouds.com.fj'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://jacksoffiji.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://mh.com.fj'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://brianbell.com.pg'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://cpl.com.pg'
+

@@ -1,0 +1,1710 @@
+{
+  "associations": [
+    {
+      "association_id": "goal-space:bhiddio-phrikoy-ensi-bishlessnn",
+      "association_type": "web_artifact",
+      "created_at": "",
+      "details": {
+        "slug": "bhiddio-phrikoy-ensi-bishlessnn"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhiddio-phrikoy-ensi-bishlessnn",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-space:bhul-theke-shekhaa-insights-panel",
+      "association_type": "web_artifact",
+      "created_at": "",
+      "details": {
+        "slug": "bhul-theke-shekhaa-insights-panel"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-theke-shekhaa-insights-panel",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/daily/bhul-nightly-report-2230__daily@22:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-nightly-report-2230",
+        "path": "workspace/goals/video-content/crons/daily/bhul-nightly-report-2230__daily@22:30:00.md",
+        "title": "bhul-nightly-report-2230__daily@22:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-nightly-report-2230",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/hourly/bhul-team-hourly-check__interval@1h.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-team-hourly-check",
+        "path": "workspace/goals/video-content/crons/hourly/bhul-team-hourly-check__interval@1h.md",
+        "title": "bhul-team-hourly-check__interval@1h.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-team-hourly-check",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/minutely/bhul-whatsapp-approval__interval@30m.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-whatsapp-approval",
+        "path": "workspace/goals/video-content/crons/minutely/bhul-whatsapp-approval__interval@30m.md",
+        "title": "bhul-whatsapp-approval__interval@30m.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-whatsapp-approval",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video10-2026-12-01__runonce@2026-12-01T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video10-2026-12-01",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video10-2026-12-01__runonce@2026-12-01T22:00:00.md",
+        "title": "bhul-post-video10-2026-12-01__runonce@2026-12-01T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video10-2026-12-01",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video11-2026-12-02__runonce@2026-12-02T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video11-2026-12-02",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video11-2026-12-02__runonce@2026-12-02T09:00:00.md",
+        "title": "bhul-post-video11-2026-12-02__runonce@2026-12-02T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video11-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video12-2026-12-02__runonce@2026-12-02T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video12-2026-12-02",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video12-2026-12-02__runonce@2026-12-02T13:00:00.md",
+        "title": "bhul-post-video12-2026-12-02__runonce@2026-12-02T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video12-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video13-2026-12-02__runonce@2026-12-02T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video13-2026-12-02",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video13-2026-12-02__runonce@2026-12-02T16:00:00.md",
+        "title": "bhul-post-video13-2026-12-02__runonce@2026-12-02T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video13-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video14-2026-12-02__runonce@2026-12-02T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video14-2026-12-02",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video14-2026-12-02__runonce@2026-12-02T19:30:00.md",
+        "title": "bhul-post-video14-2026-12-02__runonce@2026-12-02T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video14-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video15-2026-12-02__runonce@2026-12-02T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video15-2026-12-02",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video15-2026-12-02__runonce@2026-12-02T22:00:00.md",
+        "title": "bhul-post-video15-2026-12-02__runonce@2026-12-02T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video15-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video16-2026-12-03__runonce@2026-12-03T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video16-2026-12-03",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video16-2026-12-03__runonce@2026-12-03T09:00:00.md",
+        "title": "bhul-post-video16-2026-12-03__runonce@2026-12-03T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video16-2026-12-03",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video17-2026-12-03__runonce@2026-12-03T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video17-2026-12-03",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video17-2026-12-03__runonce@2026-12-03T13:00:00.md",
+        "title": "bhul-post-video17-2026-12-03__runonce@2026-12-03T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video17-2026-12-03",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video18-2026-12-03__runonce@2026-12-03T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video18-2026-12-03",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video18-2026-12-03__runonce@2026-12-03T16:00:00.md",
+        "title": "bhul-post-video18-2026-12-03__runonce@2026-12-03T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video18-2026-12-03",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video19-2026-12-03__runonce@2026-12-03T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video19-2026-12-03",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video19-2026-12-03__runonce@2026-12-03T19:30:00.md",
+        "title": "bhul-post-video19-2026-12-03__runonce@2026-12-03T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video19-2026-12-03",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video20-2026-12-03__runonce@2026-12-03T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video20-2026-12-03",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video20-2026-12-03__runonce@2026-12-03T22:00:00.md",
+        "title": "bhul-post-video20-2026-12-03__runonce@2026-12-03T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video20-2026-12-03",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video21-2026-12-04__runonce@2026-12-04T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video21-2026-12-04",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video21-2026-12-04__runonce@2026-12-04T09:00:00.md",
+        "title": "bhul-post-video21-2026-12-04__runonce@2026-12-04T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video21-2026-12-04",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video22-2026-12-04__runonce@2026-12-04T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video22-2026-12-04",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video22-2026-12-04__runonce@2026-12-04T13:00:00.md",
+        "title": "bhul-post-video22-2026-12-04__runonce@2026-12-04T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video22-2026-12-04",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video23-2026-12-04__runonce@2026-12-04T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video23-2026-12-04",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video23-2026-12-04__runonce@2026-12-04T16:00:00.md",
+        "title": "bhul-post-video23-2026-12-04__runonce@2026-12-04T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video23-2026-12-04",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video24-2026-12-04__runonce@2026-12-04T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video24-2026-12-04",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video24-2026-12-04__runonce@2026-12-04T19:30:00.md",
+        "title": "bhul-post-video24-2026-12-04__runonce@2026-12-04T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video24-2026-12-04",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video25-2026-12-04__runonce@2026-12-04T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video25-2026-12-04",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video25-2026-12-04__runonce@2026-12-04T22:00:00.md",
+        "title": "bhul-post-video25-2026-12-04__runonce@2026-12-04T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video25-2026-12-04",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video26-2026-12-05__runonce@2026-12-05T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video26-2026-12-05",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video26-2026-12-05__runonce@2026-12-05T09:00:00.md",
+        "title": "bhul-post-video26-2026-12-05__runonce@2026-12-05T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video26-2026-12-05",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video27-2026-12-05__runonce@2026-12-05T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video27-2026-12-05",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video27-2026-12-05__runonce@2026-12-05T13:00:00.md",
+        "title": "bhul-post-video27-2026-12-05__runonce@2026-12-05T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video27-2026-12-05",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video28-2026-12-05__runonce@2026-12-05T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video28-2026-12-05",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video28-2026-12-05__runonce@2026-12-05T16:00:00.md",
+        "title": "bhul-post-video28-2026-12-05__runonce@2026-12-05T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video28-2026-12-05",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video29-2026-12-05__runonce@2026-12-05T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video29-2026-12-05",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video29-2026-12-05__runonce@2026-12-05T19:30:00.md",
+        "title": "bhul-post-video29-2026-12-05__runonce@2026-12-05T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video29-2026-12-05",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video3-2026-11-30__runonce@2026-11-30T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video3-2026-11-30",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video3-2026-11-30__runonce@2026-11-30T16:00:00.md",
+        "title": "bhul-post-video3-2026-11-30__runonce@2026-11-30T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video3-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video30-2026-12-05__runonce@2026-12-05T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video30-2026-12-05",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video30-2026-12-05__runonce@2026-12-05T22:00:00.md",
+        "title": "bhul-post-video30-2026-12-05__runonce@2026-12-05T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video30-2026-12-05",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video31-2026-12-06__runonce@2026-12-06T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video31-2026-12-06",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video31-2026-12-06__runonce@2026-12-06T09:00:00.md",
+        "title": "bhul-post-video31-2026-12-06__runonce@2026-12-06T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video31-2026-12-06",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video32-2026-12-06__runonce@2026-12-06T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video32-2026-12-06",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video32-2026-12-06__runonce@2026-12-06T13:00:00.md",
+        "title": "bhul-post-video32-2026-12-06__runonce@2026-12-06T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video32-2026-12-06",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video33-2026-12-06__runonce@2026-12-06T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video33-2026-12-06",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video33-2026-12-06__runonce@2026-12-06T16:00:00.md",
+        "title": "bhul-post-video33-2026-12-06__runonce@2026-12-06T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video33-2026-12-06",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video34-2026-12-06__runonce@2026-12-06T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video34-2026-12-06",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video34-2026-12-06__runonce@2026-12-06T19:30:00.md",
+        "title": "bhul-post-video34-2026-12-06__runonce@2026-12-06T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video34-2026-12-06",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video35-2026-12-06__runonce@2026-12-06T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video35-2026-12-06",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video35-2026-12-06__runonce@2026-12-06T22:00:00.md",
+        "title": "bhul-post-video35-2026-12-06__runonce@2026-12-06T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video35-2026-12-06",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video36-2026-12-07__runonce@2026-12-07T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video36-2026-12-07",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video36-2026-12-07__runonce@2026-12-07T09:00:00.md",
+        "title": "bhul-post-video36-2026-12-07__runonce@2026-12-07T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video36-2026-12-07",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video37-2026-12-07__runonce@2026-12-07T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video37-2026-12-07",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video37-2026-12-07__runonce@2026-12-07T13:00:00.md",
+        "title": "bhul-post-video37-2026-12-07__runonce@2026-12-07T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video37-2026-12-07",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video38-2026-12-07__runonce@2026-12-07T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video38-2026-12-07",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video38-2026-12-07__runonce@2026-12-07T16:00:00.md",
+        "title": "bhul-post-video38-2026-12-07__runonce@2026-12-07T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video38-2026-12-07",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video39-2026-12-07__runonce@2026-12-07T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video39-2026-12-07",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video39-2026-12-07__runonce@2026-12-07T19:30:00.md",
+        "title": "bhul-post-video39-2026-12-07__runonce@2026-12-07T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video39-2026-12-07",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video4-2026-11-30__runonce@2026-11-30T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video4-2026-11-30",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video4-2026-11-30__runonce@2026-11-30T19:30:00.md",
+        "title": "bhul-post-video4-2026-11-30__runonce@2026-11-30T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video4-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video40-2026-12-07__runonce@2026-12-07T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video40-2026-12-07",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video40-2026-12-07__runonce@2026-12-07T22:00:00.md",
+        "title": "bhul-post-video40-2026-12-07__runonce@2026-12-07T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video40-2026-12-07",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video41-2026-12-08__runonce@2026-12-08T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video41-2026-12-08",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video41-2026-12-08__runonce@2026-12-08T09:00:00.md",
+        "title": "bhul-post-video41-2026-12-08__runonce@2026-12-08T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video41-2026-12-08",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video42-2026-12-08__runonce@2026-12-08T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video42-2026-12-08",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video42-2026-12-08__runonce@2026-12-08T13:00:00.md",
+        "title": "bhul-post-video42-2026-12-08__runonce@2026-12-08T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video42-2026-12-08",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video43-2026-12-08__runonce@2026-12-08T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video43-2026-12-08",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video43-2026-12-08__runonce@2026-12-08T16:00:00.md",
+        "title": "bhul-post-video43-2026-12-08__runonce@2026-12-08T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video43-2026-12-08",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video44-2026-12-08__runonce@2026-12-08T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video44-2026-12-08",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video44-2026-12-08__runonce@2026-12-08T19:30:00.md",
+        "title": "bhul-post-video44-2026-12-08__runonce@2026-12-08T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video44-2026-12-08",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video45-2026-12-08__runonce@2026-12-08T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video45-2026-12-08",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video45-2026-12-08__runonce@2026-12-08T22:00:00.md",
+        "title": "bhul-post-video45-2026-12-08__runonce@2026-12-08T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video45-2026-12-08",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video46-2026-12-09__runonce@2026-12-09T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video46-2026-12-09",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video46-2026-12-09__runonce@2026-12-09T09:00:00.md",
+        "title": "bhul-post-video46-2026-12-09__runonce@2026-12-09T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video46-2026-12-09",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video47-2026-12-09__runonce@2026-12-09T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video47-2026-12-09",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video47-2026-12-09__runonce@2026-12-09T13:00:00.md",
+        "title": "bhul-post-video47-2026-12-09__runonce@2026-12-09T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video47-2026-12-09",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video48-2026-12-09__runonce@2026-12-09T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video48-2026-12-09",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video48-2026-12-09__runonce@2026-12-09T16:00:00.md",
+        "title": "bhul-post-video48-2026-12-09__runonce@2026-12-09T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video48-2026-12-09",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video49-2026-12-09__runonce@2026-12-09T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video49-2026-12-09",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video49-2026-12-09__runonce@2026-12-09T19:30:00.md",
+        "title": "bhul-post-video49-2026-12-09__runonce@2026-12-09T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video49-2026-12-09",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video5-2026-11-30__runonce@2026-11-30T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video5-2026-11-30",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video5-2026-11-30__runonce@2026-11-30T22:00:00.md",
+        "title": "bhul-post-video5-2026-11-30__runonce@2026-11-30T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video5-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video50-2026-12-09__runonce@2026-12-09T22:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video50-2026-12-09",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video50-2026-12-09__runonce@2026-12-09T22:00:00.md",
+        "title": "bhul-post-video50-2026-12-09__runonce@2026-12-09T22:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video50-2026-12-09",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video51-2026-12-10__runonce@2026-12-10T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video51-2026-12-10",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video51-2026-12-10__runonce@2026-12-10T09:00:00.md",
+        "title": "bhul-post-video51-2026-12-10__runonce@2026-12-10T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video51-2026-12-10",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video52-2026-12-10__runonce@2026-12-10T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video52-2026-12-10",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video52-2026-12-10__runonce@2026-12-10T13:00:00.md",
+        "title": "bhul-post-video52-2026-12-10__runonce@2026-12-10T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video52-2026-12-10",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video53-2026-12-10__runonce@2026-12-10T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video53-2026-12-10",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video53-2026-12-10__runonce@2026-12-10T16:00:00.md",
+        "title": "bhul-post-video53-2026-12-10__runonce@2026-12-10T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video53-2026-12-10",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video54-2026-12-10__runonce@2026-12-10T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video54-2026-12-10",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video54-2026-12-10__runonce@2026-12-10T19:30:00.md",
+        "title": "bhul-post-video54-2026-12-10__runonce@2026-12-10T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video54-2026-12-10",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video6-2026-12-01__runonce@2026-12-01T09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video6-2026-12-01",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video6-2026-12-01__runonce@2026-12-01T09:00:00.md",
+        "title": "bhul-post-video6-2026-12-01__runonce@2026-12-01T09:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video6-2026-12-01",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video7-2026-12-01__runonce@2026-12-01T13:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video7-2026-12-01",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video7-2026-12-01__runonce@2026-12-01T13:00:00.md",
+        "title": "bhul-post-video7-2026-12-01__runonce@2026-12-01T13:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video7-2026-12-01",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video8-2026-12-01__runonce@2026-12-01T16:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video8-2026-12-01",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video8-2026-12-01__runonce@2026-12-01T16:00:00.md",
+        "title": "bhul-post-video8-2026-12-01__runonce@2026-12-01T16:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video8-2026-12-01",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/runonce/bhul-post-video9-2026-12-01__runonce@2026-12-01T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-post-video9-2026-12-01",
+        "path": "workspace/goals/video-content/crons/runonce/bhul-post-video9-2026-12-01__runonce@2026-12-01T19:30:00.md",
+        "title": "bhul-post-video9-2026-12-01__runonce@2026-12-01T19:30:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-post-video9-2026-12-01",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/video-content/crons/weekly/bhul-prochar-weekly-report__weekly@Sun-20:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "bhul-prochar-weekly-report",
+        "path": "workspace/goals/video-content/crons/weekly/bhul-prochar-weekly-report__weekly@Sun-20:00:00.md",
+        "title": "bhul-prochar-weekly-report__weekly@Sun-20:00:00.md"
+      },
+      "goal_id": "goal_b3729ca03318",
+      "target_id": "bhul-prochar-weekly-report",
+      "updated_at": ""
+    }
+  ],
+  "briefings": [],
+  "goal": {
+    "attention_kind": "user_action_required",
+    "attention_updated_at": "2026-12-01 16:55:42.414+00",
+    "created_at": "2026-11-29T00:46:55Z",
+    "current_state": "Episode #10 is live on Instagram; TikTok posting is blocked until Boss provides the phone verification code.",
+    "description": "Create daily short videos about everyday mistakes people make, showing each mistake and its solution in a short story. A researcher finds daily mistakes, a storyteller turns each into a story, and a video editor makes a presentable short video, starting with two videos a day. The page launches on Facebook, YouTube, Instagram and TikTok under the name ভুল থেকে শেখা.",
+    "emoji": "🎯",
+    "goal_id": "goal_b3729ca03318",
+    "icon_generation_status": "ready",
+    "last_activity_at": "2026-12-01T17:17:11Z",
+    "momentum": "",
+    "momentum_status": "on_track",
+    "pushable": true,
+    "slug": "video-content",
+    "sort_order": 7,
+    "source": "assistant_tracking",
+    "status": "active",
+    "title": "ভুল থেকে শেখা video content",
+    "updated_at": "2026-12-01T17:17:11Z"
+  },
+  "ok": true,
+  "recent_briefing": null,
+  "suggestions": [],
+  "updates": [
+    {
+      "created_at": "2026-12-01T17:17:11Z",
+      "current_state": "২৩:১৫ ঘণ্টার যাচাই: #১০ IG-তে পোস্ট হয়েছে, TikTok ফোন ভেরিফিকেশনে আটকে; নিপুণ ও বাণিজ্য এই ঘণ্টায় বসে আছে।",
+      "description": "ঘণ্টায় ফলো-আপে দেখা গেছে #১০ Instagram-এ পোস্ট হয়ে যাচাইকৃত হয়েছে, কিন্তু TikTok-এ ফোন ভেরিফিকেশনের জন্য আটকে আছে — Boss-এর ফোন কোড লাগবে; নিপুণ ও বাণিজ্য গত ১ ঘণ্টায় কোনো নতুন ফাইল করেনি।",
+      "effective_at": "2026-12-01T17:17:11Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "ঘণ্টায় ফলো-আপ — ২৩:১৫",
+      "update_id": "goal_update_20cc0fb355d2",
+      "updated_at": "2026-12-01T17:17:11Z"
+    },
+    {
+      "created_at": "2026-12-01T16:55:42Z",
+      "current_state": "Episode #10 posted and verified on Instagram; TikTok blocked at phone verification with the draft intact.",
+      "description": "Instagram Reel is live and verified, but TikTok stopped at the \"Verify it's really you\" phone check, so Boss's phone code is needed to finish the post.",
+      "effective_at": "2026-12-01T16:55:42Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Episode #10 posted on Instagram; TikTok awaiting phone verification",
+      "update_id": "goal_update_e30d2a00d829",
+      "updated_at": "2026-12-01T16:55:42Z"
+    },
+    {
+      "created_at": "2026-12-01T16:32:06Z",
+      "current_state": "১ ডিসেম্বরের নাইটলি রিপোর্ট পাঠানো হয়েছে — যাচাইকৃত মোট ভিউ ১,৩৪৬ (Facebook)।",
+      "description": "আজ ৪ পর্ব পোস্ট হয়েছে (#৬, #৭, #৯ চার প্ল্যাটফর্মে; #৮-এর TikTok ফোন-যাচাইয়ে আটকে আছে) এবং Insights Panel আজকের সংখ্যা দিয়ে আপডেট করা হয়েছে।",
+      "effective_at": "2026-12-01T16:32:06Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "১ ডিসেম্বরের নাইটলি রিপোর্ট",
+      "update_id": "goal_update_5baca7035924",
+      "updated_at": "2026-12-01T16:32:06Z"
+    },
+    {
+      "created_at": "2026-12-01T16:17:48Z",
+      "current_state": "Hourly check 22:15 — #9 now live on all four platforms; Nipun and Banijjo idle, #55 still waiting on Boss's photo pick.",
+      "description": "The 22:15 hourly check found the #9 posting log updated at 22:00 recording TikTok live at 21:39 after Boss's own phone verification, while Nipun has been idle since about 11:30 and Banijjo since about 13:30.",
+      "effective_at": "2026-12-01T16:17:48Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check 22:15 — #9 live everywhere, two agents idle",
+      "update_id": "goal_update_4a74c7b64818",
+      "updated_at": "2026-12-01T16:17:48Z"
+    },
+    {
+      "created_at": "2026-12-01T15:16:31Z",
+      "current_state": "21:15 hourly check: all three agents idle — no new files in the last hour (or last 3 hours).",
+      "description": "Nipun, Prochar and Banijya produced no new or modified files in the last hour; Nipun's last work was #55 at 11:27–11:30, Prochar's tracker last updated 30 Nov 21:00, and Banijya's v2 files last updated 13:11–13:13 UTC.",
+      "effective_at": "2026-12-01T15:16:31Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check 21:15 — all three agents idle",
+      "update_id": "goal_update_e690077da910",
+      "updated_at": "2026-12-01T15:16:31Z"
+    },
+    {
+      "created_at": "2026-12-01T14:16:26Z",
+      "current_state": "ঘণ্টায় যাচাই ২০:১৫ — পর্ব #৯ FB/YT/IG-তে প্রকাশিত, TikTok আটকে আছে; নিপুণ ও বাণিজ্য গত ১ ঘণ্টায় বসে আছে।",
+      "description": "পর্ব #৯ ১৯:৩০ স্লটে Facebook, YouTube ও Instagram-এ প্রকাশিত ও যাচাইকৃত হয়েছে, কিন্তু TikTok-এ \"Verify it's really you\" ডায়ালগে আটকে আছে; নিপুণ (#৫৫ রেন্ডার Boss-এর ছবি-বাছাইয়ের অপেক্ষায়) ও বাণিজ্য গত ১ ঘণ্টায় নতুন কোনো ফাইল করেনি।",
+      "effective_at": "2026-12-01T14:16:26Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "ঘণ্টায় যাচাই ২০:১৫ — #৯ তিন প্ল্যাটফর্মে প্রকাশিত, TikTok আটকে",
+      "update_id": "goal_update_5c5bab814b20",
+      "updated_at": "2026-12-01T14:16:26Z"
+    },
+    {
+      "created_at": "2026-12-01T14:01:18Z",
+      "current_state": "Episode #9 published on Facebook, YouTube and Instagram; TikTok blocked at phone verification with the draft saved.",
+      "description": "Episode #9 (breakfast and water) went live on three platforms, all verified, while TikTok stopped at its phone-verification step and Boss needs to finish it himself or post from the app.",
+      "effective_at": "2026-12-01T14:01:18Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Episode #9 posted on 3 of 4 platforms",
+      "update_id": "goal_update_02f99f52b743",
+      "updated_at": "2026-12-01T14:01:18Z"
+    },
+    {
+      "created_at": "2026-12-01T13:16:09Z",
+      "current_state": "১৯:১৫ ঘণ্টায় ফলো-আপ: তিন এজেন্টই গত ১ ঘণ্টায় নিষ্ক্রিয় — নিপুণের #৫৫ রেন্ডার Boss-এর ছবি বাছাইয়ের অপেক্ষায় আটকে আছে।",
+      "description": "ঘণ্টায় যাচাইয়ে দেখা গেল গত ১ ঘণ্টায় (১৮:১৫–১৯:১৫) কোনো এজেন্টের ফাইল-অ্যাক্টিভিটি নেই; নিপুণের #৫৫ প্রস্তুত কিন্তু রেন্ডার শুরু হয়নি কারণ Boss এখনো ছবি বাছেননি।",
+      "effective_at": "2026-12-01T13:16:09Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "১৯:১৫ ঘণ্টায় ফলো-আপ — তিন এজেন্টই নিষ্ক্রিয়",
+      "update_id": "goal_update_f0c3829531ee",
+      "updated_at": "2026-12-01T13:16:09Z"
+    },
+    {
+      "created_at": "2026-12-01T12:15:55Z",
+      "current_state": "Episode #55 build spec finished this hour; render still waits for Boss's photo pick, while promotion and commercial were idle.",
+      "description": "Hourly check at 18:15 found Nipun active on episode #55 (composition and build file updated around 17:30), with the render blocked on Boss's photo selection; Prochar and Banijya had no new files in the last hour.",
+      "effective_at": "2026-12-01T12:15:55Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 18:15",
+      "update_id": "goal_update_a4effc985898",
+      "updated_at": "2026-12-01T12:15:55Z"
+    },
+    {
+      "created_at": "2026-12-01T11:15:55Z",
+      "current_state": "17:15 hourly check: Nipun is building episode #55, Prochar logged posts and is researching TikTok reach, Banijya idle; TikTok #8 post blocked on verification.",
+      "description": "Nipun is working on episode #55 (story, narration transcript and transform script done in the last hour); Prochar logged episodes #6 and #8 and is investigating why TikTok videos #3–#5 still have zero plays; Banijya did nothing in the last hour. TikTok post #8 is blocked on a \"Verify it's really you\" dialog.",
+      "effective_at": "2026-12-01T11:15:55Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 17:15",
+      "update_id": "goal_update_63fd008f217e",
+      "updated_at": "2026-12-01T11:15:55Z"
+    },
+    {
+      "created_at": "2026-12-01T10:20:46Z",
+      "current_state": "Episode #8 is live on Instagram; TikTok is blocked at identity verification with the draft saved.",
+      "description": "The Instagram Reel published and was verified live, while TikTok stopped at its phone-verification step, so the episode still needs the Boss to finish it from the saved draft or the app.",
+      "effective_at": "2026-12-01T10:20:46Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Episode #8 posted to Instagram; TikTok awaiting verification",
+      "update_id": "goal_update_37eae837fc76",
+      "updated_at": "2026-12-01T10:20:46Z"
+    },
+    {
+      "created_at": "2026-12-01T10:15:53Z",
+      "current_state": "Hourly check 16:15 Dhaka: all three agents idle in the last hour; Nipun blocked on the photo-batch selection.",
+      "description": "Verified by file timestamps: no new or modified files from Nipun, Prochar or Banijjo between 15:15 and 16:15 Dhaka. Nipun's last work was 12:02 Dhaka and episode 55 is halted pending Boss's selection from the new 20-photo batch.",
+      "effective_at": "2026-12-01T10:15:53Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 16:15 Dhaka",
+      "update_id": "goal_update_594cabb182bd",
+      "updated_at": "2026-12-01T10:15:53Z"
+    },
+    {
+      "created_at": "2026-12-01T09:15:54Z",
+      "current_state": "Episodes #6 and #7 are now live on all four platforms; Nipun and Banijjo idle in the last hour, with one TikTok privacy check still open.",
+      "description": "The 15:15 hourly check found no new video, story or commercial files in the last hour, but the posting logs show episodes #6 and #7 went live on Facebook, YouTube, Instagram and TikTok after the TikTok sign-in was unblocked.",
+      "effective_at": "2026-12-01T09:15:54Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 15:15",
+      "update_id": "goal_update_97022dac0b3f",
+      "updated_at": "2026-12-01T09:15:54Z"
+    },
+    {
+      "created_at": "2026-12-01T08:16:14Z",
+      "current_state": "Episode #7 posted on Facebook, YouTube and Instagram; TikTok blocked at phone verification — Boss to post it from the app.",
+      "description": "Episode #7 (advance-payment Facebook fraud) went live on Facebook, YouTube and Instagram at the 13:00 slot, all verified; TikTok stopped at identity verification, so the video file needs to go to Boss for him to post from the app.",
+      "effective_at": "2026-12-01T08:16:14Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Episode #7 posted on 3 platforms; TikTok needs Boss",
+      "update_id": "goal_update_449b747b367a",
+      "updated_at": "2026-12-01T08:16:14Z"
+    },
+    {
+      "created_at": "2026-12-01T08:16:13Z",
+      "current_state": "Hourly check 14:15 — all three agents idle in the last hour; no new files since 13:13.",
+      "description": "The 14:15 hourly check found no new or modified files in the last hour: Nipun's last work was at 12:02, Prochar has had no files today, and Banijjo's last files were at 13:11–13:13, just before the window.",
+      "effective_at": "2026-12-01T08:16:13Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check 14:15 — all three agents idle",
+      "update_id": "goal_update_68a3fbff3046",
+      "updated_at": "2026-12-01T08:16:13Z"
+    },
+    {
+      "created_at": "2026-12-01T07:16:33Z",
+      "current_state": "Hourly check 13:15 — Banijya active on v2 commercial files; Nipun and Prochar idle in the last hour.",
+      "description": "Banijya updated the four v2 commercial files just before 13:15, while Nipun and Prochar produced no new files in the past hour; no blocker found.",
+      "effective_at": "2026-12-01T07:16:33Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 13:15",
+      "update_id": "goal_update_66c4559f33b4",
+      "updated_at": "2026-12-01T07:16:33Z"
+    },
+    {
+      "created_at": "2026-12-01T06:16:40Z",
+      "current_state": "Hourly check 12:15: Nipun active (#54 final, #55 story, #31–#40 blank-gap fixes); Prochar and Banijya idle in the last hour; #55 reuses a photo already used before, so a decision is needed before it is built.",
+      "description": "The 12:15 hourly check found Nipun working (episode #54 finalised with covers, episode #55 story written, blank-gap fixes noted across episodes #31–#40), while Prochar and Banijya had no new files in the last hour, and episode #55's story reuses a model photo already used in earlier episodes.",
+      "effective_at": "2026-12-01T06:16:40Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check 12:15",
+      "update_id": "goal_update_b4bac915bd85",
+      "updated_at": "2026-12-01T06:16:40Z"
+    },
+    {
+      "created_at": "2026-12-01T05:16:45Z",
+      "current_state": "Nipun finished episode #53 (QA-approved) and rendered episode #54; Prochar and Banijya idle in the last hour.",
+      "description": "The 11:15 hourly check found Nipun active — episode #53 approved and episode #54 rendered and in QA — while Prochar and Banijya had no new files in the past hour.",
+      "effective_at": "2026-12-01T05:16:45Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 11:15",
+      "update_id": "goal_update_38f81a77848f",
+      "updated_at": "2026-12-01T05:16:45Z"
+    },
+    {
+      "created_at": "2026-12-01T04:17:16Z",
+      "current_state": "Hourly check at 10:15: Nipun rendered episode 51 and is composing episode 52; Prochar posted episode 6 to Facebook, YouTube and Instagram; Banijya idle; TikTok post still blocked on identity verification.",
+      "description": "The hourly file check found episode 51 rendered and episode 52 in composition, the 09:00 episode posted to three platforms, and no new commercial work in the last hour.",
+      "effective_at": "2026-12-01T04:17:16Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 10:15",
+      "update_id": "goal_update_cab6e7795609",
+      "updated_at": "2026-12-01T04:17:16Z"
+    },
+    {
+      "created_at": "2026-12-01T03:47:44Z",
+      "current_state": "Episode #6 posted live on Facebook, YouTube and Instagram; TikTok blocked at phone verification — Boss needs to post it from the app.",
+      "description": "Episode #6 (fan-light) went live on three platforms, but TikTok stopped at identity verification, so Boss will need to post that one from the app himself.",
+      "effective_at": "2026-12-01T03:47:44Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Episode #6 posted — 3 of 4 platforms live",
+      "update_id": "goal_update_11fabeb6ac2c",
+      "updated_at": "2026-12-01T03:47:44Z"
+    },
+    {
+      "created_at": "2026-12-01T03:16:27Z",
+      "current_state": "Hourly check 09:15: no new files in the last hour; Nipun finished episodes #49 and #50 just before, প্রচার and বাণিজ্য idle since last night.",
+      "description": "The 09:15 hourly check found no new files in the last hour, though Nipun completed episodes #49 and #50 (both v1 FINAL, QA-passed) just before the hour, while প্রচার and বাণিজ্য have not touched a file since 30 November 21:00.",
+      "effective_at": "2026-12-01T03:16:27Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 09:15",
+      "update_id": "goal_update_6f2b82193531",
+      "updated_at": "2026-12-01T03:16:27Z"
+    },
+    {
+      "created_at": "2026-12-01T02:16:31Z",
+      "current_state": "Nipun finished episode #50 in the last hour; Prochar and Banijya have been idle since 03:00 Dhaka.",
+      "description": "Hourly check at 08:15 Dhaka verified from file activity that Nipun completed episode #50 (story, narration, composition, render, covers and build notes), while Prochar and Banijya produced no new files in the past hour.",
+      "effective_at": "2026-12-01T02:16:31Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 08:15",
+      "update_id": "goal_update_f205b14c355b",
+      "updated_at": "2026-12-01T02:16:31Z"
+    },
+    {
+      "created_at": "2026-12-01T01:16:12Z",
+      "current_state": "Hourly check 07:15 — Nipun finished #48 v1 and is building #49; প্রচার and বাণিজ্য idle in the last hour.",
+      "description": "Nipun completed episode #48 (v1 final, QA-passed) and has started episode #49's composition, while প্রচার and বাণিজ্য produced no new files in the last hour.",
+      "effective_at": "2026-12-01T01:16:12Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 07:15",
+      "update_id": "goal_update_3e4a42eafced",
+      "updated_at": "2026-12-01T01:16:12Z"
+    },
+    {
+      "created_at": "2026-12-01T00:16:37Z",
+      "current_state": "Hourly check 06:15 — Nipun finished rendering episode #48; Prochar and Banijya idle in the last hour.",
+      "description": "Nipun rendered episode #48 (water bottle not taken) in the last hour, with the story, composition and video files all updated; Prochar and Banijya produced no new files in the last hour, and no blocker needing a decision was found.",
+      "effective_at": "2026-12-01T00:16:37Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 06:15",
+      "update_id": "goal_update_577cdda029ab",
+      "updated_at": "2026-12-01T00:16:37Z"
+    },
+    {
+      "created_at": "2026-11-30T23:17:21Z",
+      "current_state": "Episode #47 finished and QA-approved in the last hour; প্রচার and বাণিজ্য idle for about 2 hours.",
+      "description": "Nipun finished episode #47 (bargaining at the market) — v1 final, QA-passed and self-approved, slotted for 9 December 13:00. প্রচার and বাণিজ্য made no new files in the last hour; their last activity was around 03:00.",
+      "effective_at": "2026-11-30T23:17:21Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly check 05:15 — #47 done, two agents idle",
+      "update_id": "goal_update_f216d5e5b51d",
+      "updated_at": "2026-11-30T23:17:21Z"
+    },
+    {
+      "created_at": "2026-11-30T22:16:28Z",
+      "current_state": "Hourly check 04:15 — Nipun finished episode #46 v1; Prochar and Banijya idle in the last hour.",
+      "description": "Nipun completed episode #46 (rickshaw fare) v1 with render and frame-by-frame QA passed; Prochar and Banijya produced no new files in the last hour, their last work being at 03:00.",
+      "effective_at": "2026-11-30T22:16:28Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 04:15",
+      "update_id": "goal_update_5896813b2276",
+      "updated_at": "2026-11-30T22:16:28Z"
+    },
+    {
+      "created_at": "2026-11-30T21:16:49Z",
+      "current_state": "Hourly check 03:15: all three agents active in the last hour; episode #45 v1 rendered and QA-passed, awaiting Afaz approval.",
+      "description": "Nipun finished episode #44 and built episode #45 end to end (story, composition, render, covers, frame QA all passed); Prochar prepared the 1 December checklist for 5 slots and 16 posts; Banijya drafted the market-research v2 update. One flag needs Afaz before today's posts: the follow-CTA line is missing from the end cards of episodes #6–#10.",
+      "effective_at": "2026-11-30T21:16:49Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check 03:15 — all three agents active",
+      "update_id": "goal_update_d30d5829069c",
+      "updated_at": "2026-11-30T21:16:49Z"
+    },
+    {
+      "created_at": "2026-11-30T20:17:31Z",
+      "current_state": "নিপুণ গত ১ ঘণ্টায় #২৯–#৪৩ ব্যাচ রি-রেন্ডার করেছে ও #৪৪-এর কম্পোজিশন লিখেছে; প্রচার ও বাণিজ্য বসে আছে।",
+      "description": "02:15 hourly check verified by file timestamps: Nipun re-rendered episodes #29–#43 with an audio fix and started episode #44, while Prochar and Banijya had no new files in the last hour.",
+      "effective_at": "2026-11-30T20:17:31Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 02:15 Dhaka",
+      "update_id": "goal_update_15c98353ecf8",
+      "updated_at": "2026-11-30T20:17:31Z"
+    },
+    {
+      "created_at": "2026-11-30T19:17:39Z",
+      "current_state": "Nipun worked through the last hour fixing and rendering episodes; Prachar and Banijya were idle, and the first TikTok videos went live at 00:53.",
+      "description": "Nipun re-rendered episode 36 after fixing a blank-frame gap and worked on episodes 33, 40 and 42 plus story 43, while Prachar and Banijya added no new files in the last hour.",
+      "effective_at": "2026-11-30T19:17:39Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 01:15",
+      "update_id": "goal_update_f050a1016fa4",
+      "updated_at": "2026-11-30T19:17:39Z"
+    },
+    {
+      "created_at": "2026-11-30T18:17:05Z",
+      "current_state": "নিপুণ #42 রেন্ডার শেষ করেছে (QA বাকি); প্রচার ও বাণিজ্য গত ১ ঘণ্টায় বসে আছে।",
+      "description": "ঘণ্টার যাচাইয়ে দেখা গেছে নিপুণ #42 (দরজা লক না করা) রেন্ডার শেষ করেছে আর ফাঁকা-ফ্রেম অডিট চলছে, আর প্রচার ও বাণিজ্য গত ১ ঘণ্টায় কিছু করেনি।",
+      "effective_at": "2026-11-30T18:17:05Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "ঘণ্টার ফলো-আপ — ১ ডিসে ০০:১৫",
+      "update_id": "goal_update_6012a14307a3",
+      "updated_at": "2026-11-30T18:17:05Z"
+    },
+    {
+      "created_at": "2026-11-30T17:17:07Z",
+      "current_state": "Hourly check 23:15: Nipun rendered episode #41; Prochar and Banijya idle since the afternoon.",
+      "description": "Nipun finished rendering episode #41 (waking up with phone) at 23:10, while Prochar and Banijya have not produced any new files since the afternoon.",
+      "effective_at": "2026-11-30T17:17:07Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 23:15",
+      "update_id": "goal_update_683568ab991a",
+      "updated_at": "2026-11-30T17:17:07Z"
+    },
+    {
+      "created_at": "2026-11-30T16:35:14Z",
+      "current_state": "৩০ নভেম্বরের নাইটলি রিপোর্ট দেওয়া হয়েছে — যাচাইকৃত মোট ভিউ ৮১৩ (Facebook), প্যানেল আজকের সংখ্যায় আপডেট।",
+      "description": "আজ ৩টি পর্ব পোস্ট হয়েছে (TikTok SMS ভেরিফিকেশনে আটকে আছে), নিপুণ ৬টি ভিডিও বানিয়েছে, আর বাণিজ্যের Phase 0 শেষ হয়েছে — রিসার্চ, ২০ ব্র্যান্ডের তালিকা, মিডিয়া কিট ও রেট কার্ড তৈরি।",
+      "effective_at": "2026-11-30T16:35:14Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "নাইটলি রিপোর্ট — ৩০ নভেম্বর ২০২৬",
+      "update_id": "goal_update_97fa08ff1ec3",
+      "updated_at": "2026-11-30T16:35:14Z"
+    },
+    {
+      "created_at": "2026-11-30T16:18:40Z",
+      "current_state": "Hourly check at 22:15: Nipun finished story #41, Prochar posted episode #5 to Instagram, Banijya idle; TikTok still blocked on SMS verification.",
+      "description": "The 22:15 hourly check found story #41 written just now, episode #5 live on Instagram at the 22:00 slot, and no new commercial work in the last hour, with TikTok still awaiting SMS verification.",
+      "effective_at": "2026-11-30T16:18:40Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 22:15",
+      "update_id": "goal_update_3a8a1309e87f",
+      "updated_at": "2026-11-30T16:18:40Z"
+    },
+    {
+      "created_at": "2026-11-30T16:08:42Z",
+      "current_state": "Episode #5 posted to Instagram and verified live; TikTok blocked again at SMS verification.",
+      "description": "The cheap-charger episode went live on Instagram, but TikTok still needs the SMS code sent to Boss's phone, so Boss will post it from the TikTok app instead.",
+      "effective_at": "2026-11-30T16:08:42Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Episode #5 posted — Instagram live, TikTok blocked",
+      "update_id": "goal_update_e50cff2bc600",
+      "updated_at": "2026-11-30T16:08:42Z"
+    },
+    {
+      "created_at": "2026-11-30T15:16:45Z",
+      "current_state": "Episode #40 finished and QA-approved; promotion and commercial idle this hour.",
+      "description": "Nipun completed episode #40 (data left on overnight) as v1 FINAL, QA-passed and self-approved around 21:05, slotted for 7 December at 22:00; promotion and commercial had no new files in the past hour.",
+      "effective_at": "2026-11-30T15:16:45Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly check 21:15 — #40 done, two agents idle",
+      "update_id": "goal_update_90e0dca6ce6a",
+      "updated_at": "2026-11-30T15:16:45Z"
+    },
+    {
+      "created_at": "2026-11-30T14:17:12Z",
+      "current_state": "নিপুণ #৩৯ v1 শেষ করে QA-র অপেক্ষায়; প্রচার ও বাণিজ্য গত ১ ঘণ্টায় নিষ্ক্রিয়; TikTok SMS ব্লকার এখনো চলমান।",
+      "description": "Hourly check at 20:15 found Nipun finished episode #39 (v1 render and self-check done, awaiting Afaz QA), while Prochar and Banijya made no file updates in the last hour, and TikTok posting remains blocked on SMS verification for episodes #3 and #4.",
+      "effective_at": "2026-11-30T14:17:12Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 20:15",
+      "update_id": "goal_update_ca09869c212a",
+      "updated_at": "2026-11-30T14:17:12Z"
+    },
+    {
+      "created_at": "2026-11-30T14:15:21Z",
+      "current_state": "Episode #4 published on Facebook, YouTube and Instagram; TikTok blocked at SMS verification.",
+      "description": "Episode #4 (sleeping with the phone before bed) went live on Facebook, YouTube and Instagram, all verified, but TikTok needs the SMS code to +880****6449 or posting from the app.",
+      "effective_at": "2026-11-30T14:15:21Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Episode #4 posted — 3 of 4 platforms live",
+      "update_id": "goal_update_98f86688ef47",
+      "updated_at": "2026-11-30T14:15:21Z"
+    },
+    {
+      "created_at": "2026-11-30T13:17:35Z",
+      "current_state": "#38 v1 final and self-approved; প্রচার and বাণিজ্য idle for ~4 hours; #39 topic still undecided.",
+      "description": "Nipun finished episode #38 (phone under pillow charging) in the last hour and it passed QA, while প্রচার and বাণিজ্য produced no new files and the topic for episode #39 is still undecided.",
+      "effective_at": "2026-11-30T13:17:35Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check 19:15 — #38 final, two agents idle",
+      "update_id": "goal_update_c53d8f27ff72",
+      "updated_at": "2026-11-30T13:17:35Z"
+    },
+    {
+      "created_at": "2026-11-30T12:16:26Z",
+      "current_state": "Episode #37 finished and approved this hour; Promotion and Commercial idle with no new files in the last hour.",
+      "description": "Hourly check at 18:15: Nipun finished episode #37 (v1, QA-passed and self-approved, scheduled 7 Dec 13:00), while Promotion and Commercial produced no new files in the last hour.",
+      "effective_at": "2026-11-30T12:16:26Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 18:15",
+      "update_id": "goal_update_ec5bcc768acb",
+      "updated_at": "2026-11-30T12:16:26Z"
+    },
+    {
+      "created_at": "2026-11-30T11:16:17Z",
+      "current_state": "#৩৭ v1 রেন্ডার শেষ, QA চলছে; #৩৬ FINAL অনুমোদিত; প্রচার ও বাণিজ্য গত ১ ঘণ্টায় বসে আছে।",
+      "description": "Hourly check at 17:15 found Nipun active — episode #37 rendered and in QA, while episode #36 was approved as final; promotion and commercial had no new files in the last hour.",
+      "effective_at": "2026-11-30T11:16:17Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check 17:15 — Nipun active on #37, others idle",
+      "update_id": "goal_update_4d425508dd89",
+      "updated_at": "2026-11-30T11:16:17Z"
+    },
+    {
+      "created_at": "2026-11-30T10:16:02Z",
+      "current_state": "Nipun finished episodes #33, #34 and #35 in the last hour; Prochar and Banijjo idle in the last hour, last active 14:42 and 14:58 Dhaka.",
+      "description": "The 16:15 hourly check found Nipun highly active with three finished episodes, while Prochar and Banijjo had no new files in the last hour.",
+      "effective_at": "2026-11-30T10:16:02Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 16:15 Dhaka",
+      "update_id": "goal_update_5d95dba3fde5",
+      "updated_at": "2026-11-30T10:16:02Z"
+    },
+    {
+      "created_at": "2026-11-30T10:09:51Z",
+      "current_state": "Episode #3 published on Facebook, YouTube and Instagram; TikTok blocked on an SMS sign-in code.",
+      "description": "Episode #3 (expired medicine) went live on Facebook, YouTube and Instagram with verified links, but TikTok web sign-in needs an SMS code sent to your phone, so that first TikTok video still needs posting from the app.",
+      "effective_at": "2026-11-30T10:09:51Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Episode #3 posted — 3 of 4 platforms live",
+      "update_id": "goal_update_098cbc3b0208",
+      "updated_at": "2026-11-30T10:09:51Z"
+    },
+    {
+      "created_at": "2026-11-30T09:17:07Z",
+      "current_state": "All three agents were active this hour: Nipun finished #32 and started #33, Prochar updated trackers, Banijjo completed the Phase 1 commercial pack.",
+      "description": "Hourly check at 15:15 verified by file activity that Nipun rendered and QA'd episode #32 and started episode #33's story, Prochar updated the growth tracker and audience leads, and Banijjo finished the market research, 20-brand list, media kit and rate card. One item remains: the posting schedule for #32 on 6 December still needs to be created.",
+      "effective_at": "2026-11-30T09:17:07Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Hourly team check — 15:15",
+      "update_id": "goal_update_301c581b618e",
+      "updated_at": "2026-11-30T09:17:07Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:31Z",
+      "current_state": "Video #19 ready, QA-checked, to post 6 Dec at 13:00 on TikTok and YouTube.",
+      "description": "Video #19, about looking at the phone while eating, was checked across eleven frames with clear eyes and no blank frames.",
+      "effective_at": "2026-11-29T18:00:46Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #19 ready for 6 Dec 13:00",
+      "update_id": "goal_update_fc4b3b079051",
+      "updated_at": "2026-11-29T20:44:31Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:31Z",
+      "current_state": "Video #22 started for 6 Dec 19:30.",
+      "description": "Video #22, about not changing clothes after getting wet in the rain, is the next video for 6 December evening.",
+      "effective_at": "2026-11-29T18:00:46Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #22 started for 6 Dec 19:30",
+      "update_id": "goal_update_d1d5bc18c841",
+      "updated_at": "2026-11-29T20:44:31Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:31Z",
+      "current_state": "Comparison video ready, QA-checked, to post 6 Dec at 10:00.",
+      "description": "The comparison video was checked across eleven frames with clear eyes and no blank frames, ready for 6 December morning.",
+      "effective_at": "2026-11-29T17:47:58Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Comparison video ready for 6 Dec morning",
+      "update_id": "goal_update_b1ca52d6be8c",
+      "updated_at": "2026-11-29T20:44:31Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:31Z",
+      "current_state": "Video #19 started for 6 Dec 13:00 on TikTok and YouTube.",
+      "description": "Video #19, about looking at the phone while eating, is the next extra 13:00 video for the 3/day test.",
+      "effective_at": "2026-11-29T17:47:58Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #19 started for 6 Dec 13:00",
+      "update_id": "goal_update_155d314c3930",
+      "updated_at": "2026-11-29T20:44:31Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #12 started for 5 Dec at 10:00.",
+      "description": "Video #12, about harsh words spoken in anger, is the next video for 5 December morning.",
+      "effective_at": "2026-11-29T16:46:25Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #12 started for 5 Dec 10:00",
+      "update_id": "goal_update_89094dd13b91",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #17 ready, QA-checked, to post 4 Dec at 13:00 on TikTok and YouTube.",
+      "description": "Video #17, about not wearing a seatbelt, was checked across ten frames with clear eyes and no blank frames.",
+      "effective_at": "2026-11-29T16:46:25Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #17 ready for 4 Dec 13:00",
+      "update_id": "goal_update_2ee317865b60",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T16:34:04Z",
+      "current_state": "যাচাইকৃত মোট ভিউ ৪০০ — ২৯ নভেম্বরের নাইটলি রিপোর্ট পাঠানো হয়েছে, Insights Panel আপডেট করা হয়েছে।",
+      "description": "আজ ২টি ভিডিও পোস্ট হয়েছে আর যাচাইকৃত মোট ভিউ ৪০০-এ পৌঁছেছে; YouTube ও Instagram-এর ভিউ আগের মতোই পাওয়া যায়নি।",
+      "effective_at": "2026-11-29T16:34:04Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "২৯ নভেম্বরের নাইটলি রিপোর্ট",
+      "update_id": "goal_update_129ace9248dc",
+      "updated_at": "2026-11-29T16:34:04Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #17 started for 4 Dec 13:00 on TikTok and YouTube.",
+      "description": "Video #17, about not wearing a seatbelt in a car, is the next extra 13:00 video for the 3/day test.",
+      "effective_at": "2026-11-29T16:27:35Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #17 started for 4 Dec 13:00",
+      "update_id": "goal_update_60188401d105",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #16 ready, QA-checked, to post 3 Dec at 13:00 on TikTok and YouTube.",
+      "description": "Video #16, about eating too much sugar in tea, was checked across ten frames with clear eyes and no blank frames.",
+      "effective_at": "2026-11-29T16:27:35Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #16 ready for 3 Dec 13:00",
+      "update_id": "goal_update_387db26422f9",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #16 started for 3 Dec 13:00 on TikTok and YouTube.",
+      "description": "Video #16, about eating too much sugar in tea, is the next extra 13:00 video for the 3/day test.",
+      "effective_at": "2026-11-29T16:13:12Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #16 started for 3 Dec 13:00",
+      "update_id": "goal_update_e021a7555c02",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #15 ready, QA-checked, to post 2 Dec at 13:00 on TikTok and YouTube.",
+      "description": "The second extra test video, about lending money to a friend, was checked across ten frames with clear eyes and no blank frames.",
+      "effective_at": "2026-11-29T16:13:12Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #15 ready for 2 Dec 13:00",
+      "update_id": "goal_update_7f57d51e5b40",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #14 ready, QA-checked, to post 1 Dec at 13:00 on TikTok and YouTube.",
+      "description": "The first extra test video, about buying without asking the price, was checked across ten frames with clear eyes and no blank frames.",
+      "effective_at": "2026-11-29T16:02:14Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #14 ready for 1 Dec 13:00",
+      "update_id": "goal_update_e81c44dbcc69",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #14 started for 1 Dec 13:00 on TikTok and YouTube.",
+      "description": "Video #14, about buying without asking the price in a shop, is the first extra 13:00 video for the 3/day test.",
+      "effective_at": "2026-11-29T15:43:57Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #14 started — first extra test video",
+      "update_id": "goal_update_dcc504740ff4",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #11 ready, to post 4 Dec evening.",
+      "description": "Video #11 is ready with the new older-woman model and clear eyes, checked across nine frames with no blank frames.",
+      "effective_at": "2026-11-29T15:43:57Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #11 ready for 4 Dec evening",
+      "update_id": "goal_update_6e15f595102e",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Frequency analysis page ready with evidence, charts and test rules.",
+      "description": "The full frequency analysis page was completed with proof, charts and the test rules in one place.",
+      "effective_at": "2026-11-29T15:38:34Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Frequency analysis page ready",
+      "update_id": "goal_update_9655475d047c",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #10 QA-approved, to post 4 Dec at 10:00.",
+      "description": "Video #10 passed Afaz's check with the new older-man model and clear eyes, scheduled for 4 December morning.",
+      "effective_at": "2026-11-29T15:37:13Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #10 QA-approved for 4 Dec morning",
+      "update_id": "goal_update_9489d8b57d46",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "3/day test approved; TikTok and YouTube get 3/day from 1 Dec, Facebook and Instagram stay at 2/day.",
+      "description": "After Boss asked for analysis of 5-6 videos/day, the 3/day test on TikTok and YouTube only was approved to start 1 December at 08:00, 13:00 and 19:30, with Facebook and Instagram staying at 2/day.",
+      "effective_at": "2026-11-29T15:37:12Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "3/day test approved after frequency research",
+      "update_id": "goal_update_dfd88e6c00b4",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Videos #8 and #9 ready; #8 v3 and #9 v3 fixed blank frames; #10 started.",
+      "description": "Videos #8 and #9 are ready for 3 Dec after v3 fixes removed #8's 0.8-second blank frame and #9's three blank gaps, with #10 started for 4 Dec morning and #3-#7 checked and fixed.",
+      "effective_at": "2026-11-29T15:27:10Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Videos #8/#9 ready and v3 fixed; #10 started",
+      "update_id": "goal_update_3045ea4d9079",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Video #6 ready, QA-approved, to post 2 Dec morning.",
+      "description": "Video #6 is ready with a new smiling young-woman model, reversed view and motion, and Afaz QA approval.",
+      "effective_at": "2026-11-29T14:24:37Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #6 ready for 2 Dec morning",
+      "update_id": "goal_update_64c34fb37eea",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "Boss will make a new Instagram profile himself with username bhulthekeshikha.bd and a fresh Gmail.",
+      "description": "The selfie route is not working, so Boss decided to open a new profile himself; Afaz will set up the logo, bio and Professional switch and post video #2 there once Boss shares the link and Gmail used.",
+      "effective_at": "2026-11-29T12:03:12Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Boss to create new Instagram profile himself",
+      "update_id": "goal_update_0950ae110c37",
+      "updated_at": "2026-11-29T13:37:40Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "Selfie page reopened but the browser Upload button still does nothing, so Boss was given the link to try from the phone app.",
+      "description": "Boss asked to reopen the Instagram project, the selfie page opened again, and after two failed tries Boss asked for the link, which Afaz gave with instructions to open it signed in as @bhulthekeshikha on his phone.",
+      "effective_at": "2026-11-29T11:48:09Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Instagram selfie page reopened; upload still fails, link given for phone app",
+      "update_id": "goal_update_c2bd7f722894",
+      "updated_at": "2026-11-29T13:37:40Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "Video #2 (OTP) is live on YouTube Shorts and Facebook Reel; Instagram still selfie-gated and TikTok still not created.",
+      "description": "Boss approved the upload with the new password, and video #2 published as a YouTube Short and Facebook Reel, while video #3 still awaits approval and the saved Google password is still the old one.",
+      "effective_at": "2026-11-29T09:07:51Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #2 live on YouTube Shorts and Facebook",
+      "update_id": "goal_update_466363162e3f",
+      "updated_at": "2026-11-29T13:37:40Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "Boss is considering opening a new Instagram account himself, with bhulthekeshikha.bd as the first username to try.",
+      "description": "Boss asked how to open a new Instagram account with a fresh Gmail, and Afaz advised keeping the Bengali name ভুল থেকে শেখা and trying bhulthekeshikha.bd first, since the old username stays with the gated account.",
+      "effective_at": "2026-11-29T08:30:05Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "New Instagram account planned as a fallback",
+      "update_id": "goal_update_e1a2fd594b6d",
+      "updated_at": "2026-11-29T13:37:40Z"
+    },
+    {
+      "created_at": "2026-11-29T08:08:04Z",
+      "current_state": "ভিডিও #2 v5 (OTP শেয়ার করা) Boss-এর WhatsApp অনুমোদনের জন্য পাঠানো হয়েছে।",
+      "description": "Video #2 v5 passed QA and was sent to Boss on WhatsApp for approval, with approve and rebuild options.",
+      "effective_at": "2026-11-29T08:08:04Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "ভিডিও #2 v5 অনুমোদনের জন্য পাঠানো হয়েছে",
+      "update_id": "goal_update_c3a5c596706b",
+      "updated_at": "2026-11-29T08:08:04Z"
+    },
+    {
+      "created_at": "2026-11-29T07:47:51Z",
+      "current_state": "Video #3 re-sent to Boss on WhatsApp for approval after he reported it never arrived.",
+      "description": "Video #3 (মেয়াদোত্তীর্ণ ওষুধ, 36s, v3) was re-sent for approval because Boss reported it did not arrive on his WhatsApp; it now awaits his approve or remake decision.",
+      "effective_at": "2026-11-29T07:47:51Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #3 re-sent for WhatsApp approval",
+      "update_id": "goal_update_186072aa1fc9",
+      "updated_at": "2026-11-29T07:47:51Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "Video creation plan v2 and v3 delivered; v2+v3 being implemented to remake video #2 (OTP) in the new system, first video in that system.",
+      "description": "Boss asked for luxurious premium fonts (Bengali+English, max 3/video), best motion graphics, 3D, B-roll and a human voice, then for advanced engagement in v3; both plans were delivered and Boss ordered v2+v3 implemented together to remake video #2 on the same storyline.",
+      "effective_at": "2026-11-29T07:44:13Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video creation plans v2 and v3 delivered; #2 remake in progress",
+      "update_id": "goal_update_0f2dc2c0ed48",
+      "updated_at": "2026-11-29T13:37:40Z"
+    },
+    {
+      "created_at": "2026-11-29T07:32:13Z",
+      "current_state": "Video #3 sent to Boss on WhatsApp for approval; awaiting his decision.",
+      "description": "Video #3, \"মেয়াদোত্তীর্ণ ওষুধ\" (36s, v3), was sent to Boss on WhatsApp for approval, with approve and remake buttons.",
+      "effective_at": "2026-11-29T07:32:13Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Video #3 sent for WhatsApp approval",
+      "update_id": "goal_update_46d7ff6213cd",
+      "updated_at": "2026-11-29T07:32:13Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "The 80/89/6 options are Google tap-the-number codes, not phone numbers — Boss taps the matching number on his phone.",
+      "description": "Google shows a changing number during sign-in verification and the same number must be tapped on the phone to approve; the 02 number is still the one to give for confirmation.",
+      "effective_at": "2026-11-29T03:58:16Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "80/89/6 are tap-to-confirm codes, not numbers",
+      "update_id": "goal_update_3a842a92dcc3",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Google holds only the 02 and 12 numbers, so the 02 number is the one to give for confirmation.",
+      "description": "The 04 number is not in Google; it came from Meta/Facebook records, so it should be removed from Instagram settings after the selfie check.",
+      "effective_at": "2026-11-29T03:53:46Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Google phone list checked — only 02 and 12",
+      "update_id": "goal_update_3ff9dc3595f0",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Gmail access is lost — authentication is failing after the morning password change, so the inbox cannot be checked.",
+      "description": "The Gmail connection broke after the password was changed, and Boss needs to reconnect it to restore access.",
+      "effective_at": "2026-11-29T03:52:18Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Gmail access lost after password change",
+      "update_id": "goal_update_2e6d9eba52b2",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "The 02 number is Boss's running number; the 04 number is not his and its source is still unknown.",
+      "description": "Boss gave only the Banglalink and Airtel numbers in the morning verification, so Instagram's 04 number came from elsewhere.",
+      "effective_at": "2026-11-29T03:51:40Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Recovery numbers clarified — 02 is running, 04 is not his",
+      "update_id": "goal_update_29363240ca24",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Instagram asked for approval on another device, but no approval appeared in the browser and @bhulthekeshikha is still not in the linked accounts.",
+      "description": "Boss logged out of the browser, so that route is closed; the email-code path and the phone-app selfie remain the ways in.",
+      "effective_at": "2026-11-29T02:59:50Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Another-device approval never arrived",
+      "update_id": "goal_update_052a1dbb5f80",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "New password set, but Instagram returned to the selfie screen and the browser upload button still does nothing.",
+      "description": "Boss must upload the selfie from the Instagram app on his phone; the browser route cannot do it.",
+      "effective_at": "2026-11-29T02:40:38Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Password reset completed — selfie upload still dead",
+      "update_id": "goal_update_c919c26bb0f6",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Recovery code accepted — the Change password screen is reached and the 08:35 verify mail confirms the account is bhulthekeshikha.",
+      "description": "Boss is to set the new password himself in the live browser; the selfie check may still follow in the phone app.",
+      "effective_at": "2026-11-29T02:37:20Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Recovery code accepted — Change password screen reached",
+      "update_id": "goal_update_e4a1743e720c",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Gmail reconnected and the Instagram recovery emails were found, with 180 days left for human verification.",
+      "description": "The inbox held the 07:41 reset mail and the 08:05 recovery code mail, offering login without password, a reset link, and an app code.",
+      "effective_at": "2026-11-29T02:13:13Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Gmail reconnected — Instagram recovery emails found",
+      "update_id": "goal_update_0e4263e25b5b",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Phone-code recovery is dead — the SIM ending in 04 is gone, so the email link is the only route.",
+      "description": "The app also could not find the account by email because the gated account does not appear in search, and Boss confirmed the SIM cannot be recovered.",
+      "effective_at": "2026-11-29T02:08:56Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Phone-code path dead — the 04 SIM is gone",
+      "update_id": "goal_update_012727661870",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "The account exists and the signed-in session is still live; the app cannot find it because it is gated.",
+      "description": "Boss shared the 'Can't find an account with [redacted-email]' screen, and Afaz advised against tapping Sign up.",
+      "effective_at": "2026-11-29T02:01:45Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "'Can't find account' explained — account still exists",
+      "update_id": "goal_update_a657953e3d08",
+      "updated_at": "2026-11-29T13:37:40Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Password reset started — Instagram sent a reset link to [redacted-email].",
+      "description": "Boss chose Forgot password, and Instagram sent a link rather than a code for Boss to open in Gmail.",
+      "effective_at": "2026-11-29T01:41:35Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Password reset started — reset link sent to Gmail",
+      "update_id": "goal_update_2b14b182f6b4",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Fresh login test failed — the saved password did not match, so no OTP step was reached.",
+      "description": "Boss asked for a fresh login check, and Instagram rejected the password as incorrect.",
+      "effective_at": "2026-11-29T01:39:06Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Fresh login test failed — password did not match",
+      "update_id": "goal_update_73da74574214",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "The selfie upload button does nothing in the browser; Boss must upload the selfie from the Instagram app on his phone.",
+      "description": "Boss reported the upload click brings nothing up, and a fresh browser link showed the same dead button, so the phone app is the only path left.",
+      "effective_at": "2026-11-29T01:24:17Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Selfie upload button not working",
+      "update_id": "goal_update_d5abd0fef8f0",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Instagram demands a verification selfie before the account opens; the Reel stays live at its direct link but is hidden while signed in.",
+      "description": "Boss could not log in and kept getting blocked; Instagram shows a 'Confirm you're human' gate and now asks for a clear solo verification selfie.",
+      "effective_at": "2026-11-29T00:49:14Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Instagram gated by human verification",
+      "update_id": "goal_update_5ed5782a9987",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "TikTok never sent the code — its slider puzzle blocked sending, and Boss will solve the puzzle himself in the browser.",
+      "description": "Boss reported the TikTok code had not arrived; the 'Send code' step shows a slider puzzle that was not passed, so no SMS code was sent and TikTok is temporarily throttling retries.",
+      "effective_at": "2026-11-29T00:48:13Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "TikTok signup blocked by puzzle check",
+      "update_id": "goal_update_41bd1f35e900",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T00:46:55Z",
+      "current_state": "First video published as a YouTube Short; Facebook Reel awaits Boss's permission approval, with paid costs quoted for 1–2 videos a day.",
+      "description": "Create daily short videos about everyday mistakes people make, showing each mistake and its solution in a short story. A researcher finds daily mistakes, a storyteller turns each into a story, and a video editor makes a presentable short video, starting with two videos a day. The page launches on Facebook, YouTube, Instagram and TikTok under the name ভুল থেকে শেখা.",
+      "effective_at": "2026-11-29T00:46:55Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Added ভুল থেকে শেখা video content",
+      "update_id": "goal_update_2917c8d538b2",
+      "updated_at": "2026-11-29T00:46:55Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Account list made showing which email or number opened each ভুল থেকে শেখা platform.",
+      "description": "Boss asked for a list of every ভুল থেকে শেখা social account with its opening email or number, kept as a data document and in notes.",
+      "effective_at": "2026-11-29T00:31:49Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "ভুল থেকে শেখা account list documented",
+      "update_id": "goal_update_2b409ca5a710",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "First video now live on YouTube, Facebook, and Instagram.",
+      "description": "The Instagram Reel went live while TikTok was still waiting for its signup code.",
+      "effective_at": "2026-11-29T00:26:47Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "First video live on Instagram too",
+      "update_id": "goal_update_16ef8615f076",
+      "updated_at": "2026-11-29T13:37:40Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "First Instagram Reel posting, with 2 Reels a day planned at 10:00 and 19:30.",
+      "description": "Boss asked for the Instagram post to go ahead with a plan; the first week runs 29 November to 5 December with 13 Reels planned.",
+      "effective_at": "2026-11-29T00:25:56Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "First Instagram Reel posting and daily plan set",
+      "update_id": "goal_update_a7a3a34bd2ed",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "Instagram @bhulthekeshikha created with logo and bio; TikTok opening started with the official number.",
+      "description": "Boss gave his date of birth for both accounts and the official number for TikTok after the Yahoo email proved already registered.",
+      "effective_at": "2026-11-29T00:23:14Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Instagram account created; TikTok opening started",
+      "update_id": "goal_update_81ed596d2de4",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "YouTube application targeted for January 2027, with brand deals and long-video ads as the main income.",
+      "description": "Boss confirmed views are not the main income target; the plan targets the January 2027 YouTube application before the February 2027 requirements double.",
+      "effective_at": "2026-11-29T00:20:37Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Monetization direction confirmed",
+      "update_id": "goal_update_406a37a851f0",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T09:06:58Z",
+      "current_state": "First video live as a YouTube Short and a Facebook Reel.",
+      "description": "The salary video went live on both platforms, with the Instagram and TikTok accounts still being opened.",
+      "effective_at": "2026-11-29T00:12:34Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "First video live on YouTube and Facebook",
+      "update_id": "goal_update_f4ea7ef8997b",
+      "updated_at": "2026-11-29T09:06:58Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "Boss made Afaz responsible for monetizing and promoting the page across YouTube, Facebook, Instagram, and TikTok.",
+      "description": "Boss assigned monetization and promotion to Afaz, including preparing the YouTube channel and Facebook Page and adding an Instagram and TikTok presence.",
+      "effective_at": "2026-11-29T00:09:53Z",
+      "goal_id": "goal_b3729ca03318",
+      "title": "Monetization and promotion assigned to Afaz",
+      "update_id": "goal_update_df317715cf25",
+      "updated_at": "2026-11-29T13:37:40Z"
+    }
+  ]
+}
