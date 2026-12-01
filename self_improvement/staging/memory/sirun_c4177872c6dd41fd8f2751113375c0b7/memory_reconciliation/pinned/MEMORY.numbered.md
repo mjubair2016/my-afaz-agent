@@ -1,0 +1,28 @@
+    1│# MEMORY.md
+    2│
+    3│<!-- Your curated long-term memory: durable facts, preferences, and commitments. Keep it tight: promote what lasts here, and leave raw day-to-day detail in your daily notes. -->
+    4│
+    5│## Facts
+    6│- Owner is **Jafrul** ([redacted-email], GitHub hasanjunait2023 — **junait with T**). Call him Jafrul.
+    7│- Business timezone is **Asia/Dhaka (UTC+6)** for all work, even when he is in the USA. Bangladesh is his primary business location.
+    8│- He cannot use a VPN in Bangladesh and will not. Never require one.
+    9│- Main projects: Solixoo (garments merchandising SaaS, live solixoo.ecomex.cloud), Agentic OS (os.ecomex.cloud), Second Brain (second-brain repo, 1,256 notes), Impact Investment PLC / IIP (@iip.invest).
+   10│- **Rosui Ghor** — homemade Chira Bhaja (flattened-rice snack); on 2026-11-27 he shared four photos of it and asked for a nicely made promotional video using them.
+   11│- On 2026-11-27 he supplied two handover files: `workspace/user/files/JAFRUL-TOTAL-SETUP-BLUEPRINT-A-to-Z.md` and `workspace/user/files/JAFRUL-PROFILE-BEHAVIOR-AND-WHAT-HE-WANTS.md`, and asked to set up / configure / install everything in them and prepare Muse accordingly.
+   12│- Inventory on 2026-11-27 (fresh VM): system skills 57 present, system connector docs 208 present, custom skills 0, custom connectors 0, no projects, no tools. Node v24.22.1, npm 10.9.4, Python 3.12.3, Git 2.43.0, FFmpeg 8.1.2, Bun 1.4.4 verified. Go, Rust/Cargo, PHP, Java, Docker, pnpm missing at inventory time.
+   13│- Setup replication completed 2026-11-27 evening (verified live by Muse): custom skills 749 (751 entries incl. 2 reports), runtimes Go 1.22.12, Rust 1.75.0, PHP 8.3.6, Java 21.0.13.1, Docker 29.1.3, pnpm 9.6.0 installed; 4 custom connectors built (cloudflare/hostinger/n8n/vercel-deploy) with no credentials stored; cobalt 11.7.1 + CLI-Anything hub 0.4.1 installed; solixoo.ecomex.cloud 200 and os.ecomex.cloud/api/state 200 verified. Still blocked on owner-only access: GitHub, VPS SSH host-key + key, Cloudflare/Hostinger/n8n/Vercel credentials, 10 platform connectors re-authorization. No projects cloned yet; Second Brain graph and n8n 66 tools unverified.
+   14│- Video generation via Muse's built-in media tool is **not available for this account in its country/region** (403, lasting restriction, 2026-11-27). Do not retry it. For his video work, use the installed professional toolchains (HyperFrames/GSAP, Remotion, OpenMontage) per his rule — do not substitute generic AI video generation.
+   15│
+   16│## Preferences
+   17│- Communicate in **Bengali by default**; product UI/panels in English.
+   18│- Proof-first: test counts, live URLs, screenshots, verification against his reference — not claims.
+   19│- Premium, professional, high-class design; motion/soft-3D polish; verify visually.
+   20│- Do not ask between phases; work autonomously phase after phase.
+   21│- One email must not be both merchandiser and platform admin (separation of duties) in Solixoo.
+   22│
+   23│## Commitments
+   24│- Replicate the Jafrul Total Setup Blueprint A-to-Z (2026-11-27): runtimes, 749 custom skills + 57 system skills, 4 custom connectors, platform connectors, MCP servers, cobalt + CLI-Anything, VPS/SSH/Caddy/GitHub-push conventions, Solixoo + Agentic OS + Second Brain projects, with verification.
+   25│- Owner-only items only: Ollama Cloud API key, SMTP credentials, Slack incoming-webhook URL, ADR-0024 signature, paid Hostinger Mail order decision, ADR-0025 human pilot choice, any new credential/payment/legal commitment. Request credentials only via secure entry flow, never in plain chat. Secrets live in Secure Vault / connector OAuth / VPS .env (chmod 600).
+   26│- Skill-install safety: inspect repos first, copy only SKILL.md folders, never run untrusted install scripts/binaries/code during installs.
+   27│- Chat isolation (owner-set standing rule, 2026-11-27): every chat is separate — work, results, decisions and approvals stay in the chat that started them and are never carried to another chat unless Jafrul explicitly asks. Never mention another chat's work in a chat unless he brings it up first or explicitly asks to share it. Source: `workspace/user/files/chat-isolation.md`.
+   28│
