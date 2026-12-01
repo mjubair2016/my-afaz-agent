@@ -1,0 +1,3 @@
+Child commands observed after the shell exited:
+
+[No remaining process was observed; children may have exited during capture.]

@@ -1,0 +1,39 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && python3 - <<'"'"'EOF'"'"'
+src = open('"'"'run61x-domain-discovery.py'"'"').read()
+base = src.replace('"'"''"'"''"'"'CANDIDATES = [
+    (c["company"], c["country"])
+    for c in json.load(open(BASE + "run61x-importinfo-report.json"))["kept"]
+]'"'"''"'"''"'"', '"'"''"'"''"'"'CANDIDATES = __CANDS__'"'"''"'"''"'"')
+base = base.replace('"'"'run61x-domain-discovery.json'"'"', '"'"'__LOG__'"'"')
+base = base.replace('"'"'run61x-batchMD.json'"'"', '"'"'__OUT__'"'"')
+wd = base.replace('"'"'__CANDS__'"'"', '"'"''"'"''"'"'[
+    ("Torrid", "USA"), ("May Queen", "USA"),
+    ("Woman Within", "USA"), ("Yours", "UK"),
+    ("Chicos", "USA"), ("Eloquii", "USA"),
+    ("Girlfriend Collective", "USA"), ("11 Honore", "USA"),
+    ("Mara Hoffman", "USA"), ("Birdsong", "UK"),
+    ("Warp + Weft", "USA"), ("Marina Rinaldi", "Italy"),
+    ("Big Bud Press", "USA"), ("The Hour", "USA"),
+    ("ModCloth", "USA"), ("Wray", "USA"),
+    ("Rebdolls", "USA"), ("Nic + Zoe", "USA"),
+    ("Tanya Taylor", "USA"), ("Maggy London", "USA"),
+    ("Whimsigirl", "Malaysia"), ("Gene Martino", "Malaysia"),
+]'"'"''"'"''"'"').replace('"'"'__LOG__'"'"', '"'"'run62-domain-discovery-WD.json'"'"').replace('"'"'__OUT__'"'"', '"'"'run62-batchWD.json'"'"')
+open('"'"'run62-domain-discovery-WD.py'"'"','"'"'w'"'"').write(wd)
+EOF
+python3 -m py_compile run62-domain-discovery-WD.py && nohup python3 -u run62-domain-discovery-WB.py > run62-domain-discovery-WB.log 2>&1 & nohup python3 -u run62-domain-discovery-WC.py > run62-domain-discovery-WC.log 2>&1 & nohup python3 -u run62-domain-discovery-WD.py > run62-domain-discovery-WD.log 2>&1 & echo "WB WC WD started"; sleep 2; ps aux | grep domain-discovery | grep -v grep | wc -l'
+
+'python3' '-u' 'run62-domain-discovery-WC.py'
+
+'python3' '-u' 'run62-domain-discovery-WD.py'
+
+'python3' '-u' 'run62-domain-discovery-WB.py'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://pikeur.net/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://mayqueen.com/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://apeainthepod.com/'
+

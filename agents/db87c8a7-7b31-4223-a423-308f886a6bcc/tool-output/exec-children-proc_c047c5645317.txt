@@ -1,0 +1,39 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && python3 - <<'"'"'EOF'"'"'
+src = open('"'"'run61x-domain-discovery.py'"'"').read()
+base = src.replace('"'"''"'"''"'"'CANDIDATES = [
+    (c["company"], c["country"])
+    for c in json.load(open(BASE + "run61x-importinfo-report.json"))["kept"]
+]'"'"''"'"''"'"', '"'"''"'"''"'"'CANDIDATES = __CANDS__'"'"''"'"''"'"')
+base = base.replace('"'"'run61x-domain-discovery.json'"'"', '"'"'__LOG__'"'"')
+base = base.replace('"'"'run61x-batchMD.json'"'"', '"'"'__OUT__'"'"')
+wf = base.replace('"'"'__CANDS__'"'"', '"'"''"'"''"'"'[
+    ("Greyson Clothiers", "USA"), ("Levelwear", "Canada"),
+    ("Malbon", "USA"), ("Dunning Golf", "USA"),
+    ("Original Penguin", "USA"), ("FootJoy", "USA"),
+    ("True Linkswear", "USA"), ("J Lindeberg", "Sweden"),
+    ("Fairway & Greene", "USA"), ("TASC Performance", "USA"),
+    ("Flag & Anthem", "USA"), ("Straight Down", "USA"),
+    ("B Draddy", "USA"), ("Eastside Golf", "USA"),
+    ("Turtleson", "USA"), ("Sid Mashburn", "USA"),
+    ("Stuburt", "UK"), ("Lyle & Scott", "UK"),
+    ("Callaway", "USA"), ("PXG", "USA"),
+    ("Ping", "USA"), ("KJUS", "Switzerland"),
+    ("Rhoback", "USA"), ("Devereux", "USA"),
+    ("Bad Birdie", "USA"), ("Proud 90", "USA"),
+    ("Waggle Golf", "USA"), ("Trap Golf", "USA"),
+    ("Ashworth", "USA"), ("Sounder", "UK"),
+    ("Manors Golf", "UK"), ("Municipal", "USA"),
+    ("Holderness & Bourne", "USA"), ("Primo", "USA"),
+    ("Good Good Golf", "USA"), ("Ben Sherman", "UK"),
+    ("Macade", "USA"),
+]'"'"''"'"''"'"').replace('"'"'__LOG__'"'"', '"'"'run62-domain-discovery-WF.json'"'"').replace('"'"'__OUT__'"'"', '"'"'run62-batchWF.json'"'"')
+open('"'"'run62-domain-discovery-WF.py'"'"','"'"'w'"'"').write(wf)
+EOF
+python3 -m py_compile run62-domain-discovery-WF.py && nohup python3 -u run62-domain-discovery-WF.py > run62-domain-discovery-WF.log 2>&1 & echo WF-started; sleep 90; for f in run62-domain-discovery-W*.log; do echo "== $f: $(tail -1 $f)"; done; ls run62-batchW*.json 2>/dev/null'
+
+'python3' '-u' 'run62-domain-discovery-WF.py'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://tasc-performance.com/'
+
