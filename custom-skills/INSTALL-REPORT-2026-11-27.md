@@ -1,7 +1,7 @@
 # INSTALL REPORT — Phase 2 Batch 1: Video/Motion Custom Skills
 
 - **Date:** 2026-11-27 (Asia/Dhaka)
-- **Owner:** Jafrul (hasanjunait2023@gmail.com, GitHub hasanjunait2023)
+- **Owner:** Jafrul ([redacted-email], GitHub hasanjunait2023)
 - **Scope:** Blueprint §5.2 — 24 video/motion repos → 179 folders (169 real + 10 wrappers)
 - **Destination:** `~/workspace/custom-skills/`
 - **Videos made:** 0 (install only)

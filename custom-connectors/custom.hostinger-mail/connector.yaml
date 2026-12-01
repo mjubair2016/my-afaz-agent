@@ -1,0 +1,6 @@
+id: "custom.hostinger-mail"
+title: "Hostinger Mail"
+description: "Send, read and manage Hostinger Mail mailboxes through the Hostinger Mail API."
+include_in_prompt: true
+require_auth: true
+aliases: ["Hostinger Email API"]

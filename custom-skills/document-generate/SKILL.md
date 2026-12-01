@@ -497,7 +497,7 @@ Fix any failures before proceeding.
 **Redaction scan before commit.** Generated docs frequently contain example
 credentials; scan the staged doc content and block on a HIGH credential (a
 live-format secret in committed docs is a leak). The per-span placeholder
-filter passes obvious docs examples (e.g. `AKIAIOSFODNN7EXAMPLE`); a
+filter passes obvious docs examples (e.g. `[redacted-aws-key-id]`); a
 live-format secret blocks wherever it appears, fenced or not:
 
 ```bash

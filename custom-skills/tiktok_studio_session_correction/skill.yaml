@@ -1,0 +1,28 @@
+name: tiktok_studio_session_correction
+title: TikTok Studio session correction
+description: Corrects TikTok Studio browser uploads so drafts stay in one session and captions paste cleanly.
+category: Media
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: aba5a77b7169377d4efcbb9c3c55cd76b0c0b2f7ccad0723e9b24b881d645bd6
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-196977a7
+  - message:assistant-msg-a928471b
+  - message:assistant-msg-4105b9cb
+  - b7952657
+  - b1d9f011
+  - /home/hatch/workspace/custom-skills/short-video-distribution/SKILL.md
+  - /opt/muse/skills/social-publishing/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Next 10 TikTok browser uploads complete with no lost draft re-upload caused by a window switch and no duplicate post from a stale draft
+    window_days: 14
+  needs_review: false
+  rationale: 'TikTok #6 and #7 drafts saved in the old browser window were not visible in the fresh signed in window, forcing a re-upload and creating a stale draft that must never be posted again (handles message:assistant-msg-196977a7, message:assistant-msg-a928471b). The same sign in and verification flow recurred for #8 (message:assistant-msg-4105b9cb), and caption line breaks crashed the editor twice before the paste in one go lesson (b7952657, b1d9f011). The base social_publishing skill routes TikTok Studio through browser.browse for a single explicitly approved post (/opt/muse/skills/social-publishing/SKILL.md), while short_video_distribution Core Rule 5 and its anti-pattern prohibit driving a logged-in browser for its multi-platform Shorts/Reels/TikTok distribution task (/home/hatch/workspace/custom-skills/short-video-distribution/SKILL.md). This amendment therefore states an explicit precedence boundary: it applies only to a single TikTok Studio browser upload the user explicitly authorized, and for a multi-platform distribution task the short_video_distribution skill governs with no logged-in browser upload. Within that boundary it adds only the session-bound draft correction and its caption rule.'
+  review_after: 2026-12-15T12:37:37.199454+00:00
+  reviewed_at: 2026-12-01T12:37:37.199454+00:00
+  run_id: sirun_5c7c56b5cf9a46879323493461401713

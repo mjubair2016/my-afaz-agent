@@ -1,0 +1,1401 @@
+{
+  "coverage": "full day — 00:00–23:00",
+  "date": "2026-12-01",
+  "goals_touched": [
+    {
+      "records": 19,
+      "slug": "video-content"
+    },
+    {
+      "records": 17,
+      "slug": "mafars-ai-outsourcing-firm"
+    },
+    {
+      "records": 10,
+      "slug": "social-media-branding"
+    },
+    {
+      "records": 8,
+      "slug": "trading-gold-and-bitcoin"
+    },
+    {
+      "records": 7,
+      "slug": "co-agent-status-board"
+    },
+    {
+      "records": 7,
+      "slug": "content-giant-10-topic-program"
+    },
+    {
+      "records": 6,
+      "slug": "radiant-sourcing-buyer-outreach"
+    },
+    {
+      "records": 4,
+      "slug": "sabuz-mama-ai-mentor"
+    },
+    {
+      "records": 3,
+      "slug": "gsc"
+    },
+    {
+      "records": 2,
+      "slug": "impact-contribution-limited-planning"
+    },
+    {
+      "records": 2,
+      "slug": "boss-lab-research-panel"
+    },
+    {
+      "records": 1,
+      "slug": "somuj-mama-deployment-plan"
+    }
+  ],
+  "person": {
+    "called": "Boss",
+    "name": "জাহিদুল হাসান জুবায়ের"
+  },
+  "records": [
+    {
+      "details": {
+        "fb_change": "+1",
+        "fb_followers": 3594,
+        "hourly_rounds": 24,
+        "ig_followers": 206,
+        "target_list": 40,
+        "threads_followers": 25,
+        "tiktok_followers": 307
+      },
+      "goal": "social-media-branding",
+      "id": "BL-20261201-001",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "অরণ্য দৈনিক রাত ১২টার রিপোর্ট (৩০ নভেম্বরের কাজ) — ০০:০০"
+      },
+      "status": "done",
+      "text": "অরণ্যর ৩০ নভেম্বরের মধ্যরাতের রিপোর্ট বসকে দেওয়া হয়েছে — ২৪ রাউন্ড গবেষণা, টার্গেট লিস্ট ৪০ জন, ফলোয়ার FB ৩,৫৯৪ (+১)।",
+      "time": "00:00",
+      "type": "message",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "forbidden": "কোনো স্ক্রিপ্ট/ইনস্টলার/npm/pip চালানো যাবে না",
+        "scope": "শুধু skills/unslop ফোল্ডার (SKILL.md + reference docs)"
+      },
+      "goal": null,
+      "id": "BL-20261201-002",
+      "outcome": "অনুমোদিত — copy-only scope",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "158-164",
+        "section": "00:06 — Unslop স্কিল: Boss copy-only অনুমোদন দিলেন"
+      },
+      "status": "done",
+      "text": "বস Unslop স্কিল শুধু স্কিল-ফোল্ডারটুকু কপি করার অনুমোদন দিলেন — কোনো স্ক্রিপ্ট/ইনস্টলার চালানো যাবে না।",
+      "time": "00:06",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "boss_words": "অনুমোদন দেওয়া হলো, তুমি কাজ আগায়ে যাও"
+      },
+      "goal": "social-media-branding",
+      "id": "BL-20261201-003",
+      "notes": "পিন করা এখনো হয়নি — facebook-cli-তে pin কমান্ড নেই, ব্রাউজার দিয়ে করতে হবে (pending)।",
+      "outcome": "অনুমোদিত",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "272-276",
+        "section": "Boss-এর অনুমোদন — ১ ডিসেম্বরের daily-model (১ ডিসে ০০:১৩)"
+      },
+      "status": "done",
+      "text": "বস ১ ডিসেম্বরের daily-model অনুমোদন দিলেন — Top-10 কানেক্ট-লিস্টের প্রথম ৫ জনকে IG ফলো ও ২৯ নভেম্বরের সেরা FB পোস্ট পিন করা।",
+      "time": "00:13",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "note": "SolMarrow-তে শুধু LinkedIn আছে — Facebook কখনো সেখানে ছিল না, তাই বাদ দেওয়ার কিছু নেই"
+      },
+      "goal": "social-media-branding",
+      "id": "BL-20261201-004",
+      "outcome": "স্থায়ী নিয়ম হিসেবে গৃহীত",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "177-179",
+        "section": "00:14 — Facebook রাউটিং স্পষ্টীকরণ"
+      },
+      "status": "done",
+      "text": "Facebook রাউটিং নিয়ম: Page-এর কাজ Facebook MCP দিয়ে, personal-profile পোস্ট built-in facebook-cli-তেই থাকবে।",
+      "time": "00:14",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "bytes": 683538,
+        "file": "workspace/property-preservation/income-flow/property-preservation-income-flow.pdf",
+        "pages": 10,
+        "rate_basis": "$5.50/WO",
+        "scenarios": "S1 $550/মাস থেকে S4 $30,030/মাস (সব ESTIMATE লেবেলসহ)"
+      },
+      "goal": null,
+      "id": "BL-20261201-005",
+      "notes": "ছোট ত্রুটি ধরা পড়েছে কিন্তু ফিক্স হয়নি: পৃষ্ঠা ৪-এর ফুটারে 'পৃষ্ঠা ৮' ছাপা হয়েছে।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "165-176",
+        "section": "00:11–00:20 — প্রপার্টি প্রিজারভেশন ইনকাম/ক্যাশ-ফ্লো PDF — তৈরি ও Boss-কে ডেলিভারি DONE"
+      },
+      "status": "done",
+      "text": "Property Preservation ইনকাম/ক্যাশ-ফ্লো PDF (১০ পৃষ্ঠা, ৩ গ্রাফ) তৈরি ও বসকে ডেলিভারি দেওয়া হয়েছে।",
+      "time": "00:20",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "file": "workspace/social-media-marketing/portfolio/PORTFOLIO-PLAN.md",
+        "lines": 321
+      },
+      "goal": "social-media-branding",
+      "id": "BL-20261201-006",
+      "notes": "জমা দেওয়ার সময় অনুমোদন আসেনি — অনুমোদন আসে ০২:৫৭-এ (রেকর্ড BL-20261201-011)। বসের সমালোচনা: পোর্টফোলিওর আইডিয়াটা আফাজেরই আগে অফার করা উচিত ছিল।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "পার্সোনাল ব্র্যান্ডিং পোর্টফোলিও — Boss-এর অর্ডার + প্ল্যান জমা (১ ডিসে ০০:২২–০০:২৭)"
+      },
+      "status": "done",
+      "text": "পার্সোনাল ব্র্যান্ডিং পোর্টফোলিওর PLAN বসকে জমা দেওয়া হয়েছে (৩২১ লাইন, ওয়েব ১ পেজ ৮ সেকশন + PDF ৩ পেজের প্রস্তাব)।",
+      "time": "00:27",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "bytes": 6977807,
+        "duration_s": 39.51,
+        "file": "videos/2026-12-08-42-door-not-locked-v1.mp4",
+        "frames": 1185,
+        "md5": "187a86449c9a8ddee6ca20048ef9e99f",
+        "model": "simple-bd-man-glasses",
+        "motif": "GoldDoorLock",
+        "posting_cron": "bhul-post-video42-2026-12-08 (৮ ডিসে ১৩:০০)"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-007",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "পর্ব #৪২ — v1 FINAL, Afaz QA-পাস + self-approved (১ ডিসে ~০০:৩০)"
+      },
+      "status": "done",
+      "text": "ভুল থেকে শেখা পর্ব #৪২ v1 FINAL — আফাজ QA-পাস + সেলফ-অ্যাপ্রুভ (দরজা লক না করা)।",
+      "time": "00:30",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "post_1": "https://www.linkedin.com/feed/update/urn:li:share:7533234946132332545/?actorCompanyId=144187783",
+        "post_2": "https://www.linkedin.com/feed/update/urn:li:share:7533236431490629632/?actorCompanyId=144187783"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-008",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "মাফার — প্রচার শুরু, আলাদা পেজ সিদ্ধান্ত ও লঞ্চ পোস্ট (৩০ নভে ২৩:০০ – ১ ডিসে ০০:৩৩)"
+      },
+      "status": "done",
+      "text": "Mafars-এর LinkedIn লঞ্চ পোস্ট দুটোই LIVE হয়েছে (Mafars Company Page থেকে)।",
+      "time": "00:32",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "error": "OAuth error 200",
+        "mafars_page_id": "1401329669739475",
+        "note": "61597015743848 হলো profile_id, Graph page_id নয় — আসল page_id facebook-cli pages list থেকে পাওয়া গেছে"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-009",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "মাফার — প্রচার শুরু, আলাদা পেজ সিদ্ধান্ত ও লঞ্চ পোস্ট (৩০ নভে ২৩:০০ – ১ ডিসে ০০:৩৩)"
+      },
+      "status": "open",
+      "text": "Mafars Facebook লঞ্চ পোস্ট এখনো pending — টোকেনে pages_manage_posts / pages_read_engagement পারমিশন নেই।",
+      "time": "00:33",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-010",
+      "outcome": "সিদ্ধান্ত — শুধু ভুল থেকে শেখা রাখা হবে",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "Mafars / Facebook — বসের সিদ্ধান্ত: শুধু ভুল থেকে শেখা রাখো (১ ডিসে ০১:৩৯)"
+      },
+      "status": "done",
+      "text": "বস সিদ্ধান্ত দিলেন: শুধু ভুল থেকে শেখা-র কনফিগারেশন রাখতে হবে — বাকি ৭ পেজে হাত দেওয়া যাবে না ('এটা আমরা মালিক না')।",
+      "time": "01:39",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "goal": "social-media-branding",
+      "id": "BL-20261201-011",
+      "outcome": "অনুমোদিত — ওয়েব+PDF দুটোই, ইংরেজি মূল + EN/BN টগল, হিরো V1, Vercel সাবডোমেইন",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1191-1198",
+        "section": "পার্সোনাল ব্র্যান্ডিং পোর্টফোলিও — Boss অনুমোদন, বিল্ড সম্পূর্ণ, ডেপ্লয় ব্লকড (১ ডিসে ০২:৫৭–০৩:১২ ঢাকা)"
+      },
+      "status": "done",
+      "text": "বস পোর্টফোলিও প্ল্যান অনুমোদন দিলেন — 'প্ল্যান অ্যাপ্রুভ করলাম — বানানো শুরু করো'।",
+      "time": "02:57",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "block": "Vercel টোকেন HTTP 403 Not authorized — বসকে সিকিউর ক্যাপচার লিংক পাঠানো হয়েছে",
+        "intended_url": "https://jahidul-hasan-jubair.vercel.app",
+        "pdf": "workspace/social-media-marketing/portfolio/Jahidul-Hasan-Jubair-Portfolio.pdf",
+        "site": "workspace/social-media-marketing/portfolio/site/"
+      },
+      "goal": "social-media-branding",
+      "id": "BL-20261201-012",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1191-1198",
+        "section": "পার্সোনাল ব্র্যান্ডিং পোর্টফোলিও — Boss অনুমোদন, বিল্ড সম্পূর্ণ, ডেপ্লয় ব্লকড (১ ডিসে ০২:৫৭–০৩:১২ ঢাকা)"
+      },
+      "status": "partial",
+      "text": "পোর্টফোলিও বিল্ড সম্পূর্ণ (সাইট ১ পেজ ৮ সেকশন + PDF ৩ পেজ) — কিন্তু Vercel ডেপ্লয় ব্লকড (টোকেন 403)।",
+      "time": "03:05",
+      "type": "task",
+      "verification": "verified",
+      "notes": "বিল্ড সম্পূর্ণ ~০৩:০৫; ডেপ্লয় ব্লকড ০৩:১২-এ নিশ্চিত (Vercel টোকেন 403)।"
+    },
+    {
+      "details": {
+        "backtest": "৬–১২ ডিসে, প্রথমে Gold তারপর BTC",
+        "file": "workspace/trading/mayank/MAYANK-ENGINE.md",
+        "lines": 287,
+        "locked_rules": 15
+      },
+      "goal": "trading-gold-and-bitcoin",
+      "id": "BL-20261201-013",
+      "notes": "বসের নিজের ১০ নিয়মের #৬ ও #১০ ইঞ্জিনে আলাদা স্তরে 'বসের নিজের নিয়ম, মায়াঙ্কের নয়' হিসেবে রাখা হয়েছে — ভাঙলেই ফেল।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1208-1214",
+        "section": "ট্রেডিং — মায়াঙ্ক ইঞ্জিন v1 FINAL, Afaz QA-পাস (১ ডিসে ০৩:০৬–০৩:১০ ঢাকা, Trading চ্যাট)"
+      },
+      "status": "done",
+      "text": "মায়াঙ্ক ট্রেডিং ENGINE v1 FINAL সম্পূর্ণ + আফাজ QA-পাস (১৫ লক নিয়ম, ব্যাকটেস্ট ৬–১২ ডিসে)।",
+      "time": "03:10",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "account": "[redacted-email]",
+        "site": "https://property-preservation-bpo.vercel.app",
+        "verification_file": "google00742d42bd94794d.html (৫৩ বাইট, সাইটে রাখতেই হবে)"
+      },
+      "goal": "gsc",
+      "id": "BL-20261201-014",
+      "notes": "এই সময়ে সাইটম্যাপ দুইবার 'Couldn't fetch' হয়েছিল — পরে ১০:১১-এ সফল হয় (রেকর্ড BL-20261201-025)।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1263-1271",
+        "section": "Property Preservation (PreserveDesk) — GSC সাবমিট: মালিকানা যাচাই DONE, সাইটম্যাপ পুনঃচেষ্টা pending (১ ডিসে ০৩:০৫–০৩:২৪ ঢাকা, এই side chat)"
+      },
+      "status": "done",
+      "text": "PreserveDesk সাইটের Google Search Console মালিকানা যাচাই DONE — বস এখন ভেরিফায়েড মালিক।",
+      "time": "03:22",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "bytes": 6342879,
+        "duration_s": 32.6,
+        "file": "videos/2026-12-09-49-walking-phone-distracted-v1.mp4",
+        "frames": 978,
+        "md5": "103b85b07d8a2c472c6a6df4abb0d33b",
+        "model": "simple-bd-woman-moody",
+        "motif": "GoldPhone",
+        "posting_cron": "bhul-post-video49-2026-12-09 (৯ ডিসে ১৯:৩০)"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-015",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1693-1697",
+        "section": "ভুল থেকে শেখা — পর্ব #৪৯ v1 FINAL, Afaz QA পাস + সেলফ-অ্যাপ্রুভ (১ ডিসে ~০৭:৩৫)"
+      },
+      "status": "done",
+      "text": "ভুল থেকে শেখা পর্ব #৪৯ v1 FINAL — আফাজ QA-পাস + সেলফ-অ্যাপ্রুভ (রাস্তায় হেঁটে ফোনে ডুবে থাকা)।",
+      "time": "07:35",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "bytes": 6556185,
+        "duration_s": 34.53,
+        "file": "videos/2026-12-09-50-too-much-salt-cooking-v1.mp4",
+        "frames": 1036,
+        "md5": "0e5be1bdb5954c5d40a07629bc5bd24e",
+        "model": "simple-bd-man-glasses",
+        "motif": "GoldSaltShaker",
+        "posting_cron": "bhul-post-video50-2026-12-09 (৯ ডিসে ২২:০০, শুধু IG + TikTok)"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-016",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1698-1704",
+        "section": "ভুল থেকে শেখা — পর্ব #৫০ v1 FINAL, Afaz QA পাস + সেলফ-অ্যাপ্রুভ (১ ডিসে ~০৮:৩০)"
+      },
+      "status": "done",
+      "text": "ভুল থেকে শেখা পর্ব #৫০ v1 FINAL — আফাজ QA-পাস + সেলফ-অ্যাপ্রুভ (রান্নায় লবণ বেশি দেওয়া)।",
+      "time": "08:30",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "facebook": "https://www.facebook.com/reel/3488816941296890",
+        "file": "videos/2026-12-02-06-fan-light-v4.mp4",
+        "instagram": "https://www.instagram.com/reel/DgZC9yQTX7r/",
+        "tiktok_block": "Post চাপলে 'Verify it's really you' ডায়ালগ; একমাত্র পদ্ধতি Phone (+880****6449 — লগে মাস্ক করা); Phone রো-তে ক্লিক করলেও কোডের ঘর খোলেনি, কোনো কোড পাঠানো হয়নি",
+        "youtube": "https://youtube.com/shorts/onjhL7vhmtk"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-017",
+      "notes": "০৯:৫১–১০:১৮ রি-ট্রাইতেও একই ব্লক — ভিডিও/ক্যাপশন/কভার TikTok Studio ড্রাফটে সেভ আছে, আবার আপলোড করতে হবে না। বসকে ব্রাউজার হাতে নিয়ে যাচাই ধাপ পার করার প্রস্তাব দেওয়া হয়েছে।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1636-1642",
+        "section": "ভুল থেকে শেখা পর্ব #৬ পোস্ট — ০৯:০০ স্লট (১ ডিসেম্বর ২০২৬)"
+      },
+      "status": "partial",
+      "text": "পর্ব #৬ (ফ্যান-লাইট জ্বালিয়ে বাইরে যাওয়া) ০৯:০০ স্লটে Facebook, YouTube ও Instagram-এ পোস্ট হয়েছে — TikTok আবার ফোন-যাচাইয়ে আটকে গেছে।",
+      "time": "09:00",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "inbox_same_check": "Unread 0; Nadia Smith ছাড়া নতুন conversation নেই"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-018",
+      "notes": "০৯:১৫ ঘণ্টার ওয়ার্কারের 'W-9 compliance confirm হয়েছে' দাবি ভুল ছিল — ফরম confirm/submit হয়নি, সেটা আদৌ required নয়।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1651-1656",
+        "section": "Mafars — W-9 যাচাই সম্পূর্ণ (০৯:১৮–০৯:২১, ১ ডিসে)"
+      },
+      "status": "done",
+      "text": "Fiverr W-9 লাগবেই না — যাচাইকৃত স্ট্যাটাস: 'You've declared you're not a U.S. person, so you aren't required to complete a Form W-9'।",
+      "time": "09:21",
+      "type": "learning",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "comment_time": "০৮:৪৭",
+        "flags": 0,
+        "new_comments": 1,
+        "replies": 1,
+        "reply_id": "1149285604353690"
+      },
+      "goal": "social-media-branding",
+      "id": "BL-20261201-019",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1643-1650",
+        "section": "সাড়া — কমেন্ট চেক ০৯:৪৮ (১ ডিসেম্বর)"
+      },
+      "status": "done",
+      "text": "সাড়া Facebook 'বায়ারই সব' পোস্টে Abdul Quddus-এর নতুন কমেন্টে বসের ভাষায় সাথে সাথে উত্তর দিয়েছে।",
+      "time": "09:48",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "boss_reason": "২ ঘণ্টা দেরিতে রিপ্লাই দিলে অর্ডার পাওয়া যাবে না",
+        "first_10_orders": "অর্ডার ফাইনাল/ডেলিভারি শুরুর আগে বসের অনুমোদন বাধ্যতামূলক"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-020",
+      "notes": "বস একই সময়ে বলেছেন Upwork অ্যাকাউন্ট আজকেই খুলে দেবেন + Mafars Facebook টোকেন আজকেই দেবেন — দুটোই এই সময়ে pending।",
+      "outcome": "স্থায়ী নিয়ম — ০৯:০০/১৩:০০/১৯:০০-শুধু চেক superseded; ক্রন mafar-agents-hourly-check আপডেট হয়েছে",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "Mafars — বসের নতুন নির্দেশ: Fiverr-এ সার্বক্ষণিক লাইভ + তাৎক্ষণিক reply (১ ডিসে, ~০৯:৫৮-এর আগে)"
+      },
+      "status": "done",
+      "text": "বস নির্দেশ দিলেন: Fiverr ইনবক্স এখন থেকে প্রতি ঘণ্টায় চেক করতে হবে, মেসেজ এলে সাথে সাথে (১ ঘণ্টার মধ্যে) রিপ্লাই দিতে হবে।",
+      "time": "09:53",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "file": "workspace/mafar/profile-optimization/PROFILE-OPTIMIZATION-PLAN.md",
+        "lines": 440
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-021",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1677-1683",
+        "section": "Mafars — প্রোফাইল অপ্টিমাইজেশন deep research সম্পূর্ণ + Afaz QA পাস (১ ডিসে ~০৯:৫৮)"
+      },
+      "status": "done",
+      "text": "Mafars প্রোফাইল-অপ্টিমাইজেশন deep research সম্পূর্ণ + আফাজ QA-পাস (৪৪০ লাইন)।",
+      "time": "09:58",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "realistic_target": "১০/১২ এই সপ্তাহে; সার্টিফিকেটে ১১/১২; ১২/১২ শুধু আসল অ্যাওয়ার্ড থাকলে"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-022",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1677-1683",
+        "section": "Mafars — প্রোফাইল অপ্টিমাইজেশন deep research সম্পূর্ণ + Afaz QA পাস (১ ডিসে ~০৯:৫৮)"
+      },
+      "status": "done",
+      "text": "সৎ সংশোধন: Fiverr ১২/১২ প্রোফাইল স্ট্রেংথ র‍্যাংকিং লিভার নয় — Help Center অনুযায়ী এটা ঐচ্ছিক, impression/metrics-এ প্রভাব ফেলে না; আসল লিভার পোর্টফোলিও।",
+      "time": "09:58",
+      "type": "learning",
+      "verification": "verified"
+    },
+    {
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-023",
+      "outcome": "অনুমোদিত — A-ধাপ (পোর্টফোলিও, গ্যালারি, বর্ণনা-ক্রম, Gig 1 টাইটেল পরীক্ষা) কার্যকর শুরু",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1684-1689",
+        "section": "Mafars — বসের অনুমোদন + প্রোফাইল-অপ্টিমাইজেশন প্রয়োগ শুরু (১ ডিসে ১০:০০)"
+      },
+      "status": "done",
+      "text": "বস প্রোফাইল-অপ্টিমাইজেশন প্ল্যানে অনুমোদন দিলেন — 'Onumodon deya holo'।",
+      "time": "10:00",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "bytes": 6177432,
+        "duration_s": 28.8,
+        "file": "videos/2026-12-10-51-morning-water-skipped-v1.mp4",
+        "frames": 864,
+        "md5": "d7250a0009d687734825763de0189a65",
+        "model": "simple-bd-woman-smile",
+        "motif": "GoldWaterGlass",
+        "posting_cron": "bhul-post-video51-2026-12-10 (১০ ডিসে ০৯:০০)"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-024",
+      "notes": "প্রথম রেন্ডারেই সব গেট পাস — কোনো লিমিটার পাস লাগেনি। দৈর্ঘ্য ২৮.৮s (৩০–৪০s নিয়মের সামান্য নিচে) — #২৯ (২৭.৮৪s) নজিরের ভেতরে বলে গৃহীত।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1724-1730",
+        "section": "ভুল থেকে শেখা — পর্ব #৫১ v1 FINAL, Afaz QA পাস + সেলফ-অ্যাপ্রুভ (১ ডিসে ~১০:১০)"
+      },
+      "status": "done",
+      "text": "ভুল থেকে শেখা পর্ব #৫১ v1 FINAL — আফাজ QA-পাস + সেলফ-অ্যাপ্রুভ (ঘুম থেকে উঠে পানি না খাওয়া)।",
+      "time": "10:10",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "char_counts_unchanged": "952/1124/1179/1120",
+        "gig1_title": "I will do ai consulting and write effective prompts for your business",
+        "note": "Gig 2 এডিটর সেভের আগে একবার খালি হয়েছিল — রিলোডে আসল লেখা ফিরে এসেছে, ভুল কিছু সেভ হয়নি"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-025",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "মাফার — লাইভ ইনবক্স মনিটরিং + প্রোফাইল অপ্টিমাইজেশন (১ ডিসে ০৯:৫৩–১০:৩৮, মাফার চ্যাট)"
+      },
+      "status": "done",
+      "text": "মাফারের ৪ গিগের বর্ণনা পুনঃক্রম + Gig 1 টাইটেল পরিবর্তন লাইভে সম্পন্ন ও যাচাইকৃত।",
+      "time": "10:10",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "home_indexed": true,
+        "sitemap_urls": 10
+      },
+      "goal": "gsc",
+      "id": "BL-20261201-026",
+      "notes": "বাকি একমাত্র ধাপ হোমের পুনরায়-ক্রল 'Request indexing' — গুগলের দৈনিক কোটা শেষ, ২ ডিসে ~১০:৫৯-এ রি-ট্রাই ক্রন বসানো হয়েছে (সাইন-ইনে বসের ফোনের অনুমোদন লাগবে)। Bing সাবমিশন এখনো বাকি।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1989-1997",
+        "section": "Property Preservation — Google Search Console সাবমিট (১ ডিসে ০৩:০৫–১০:৫৩, এই চ্যাট)"
+      },
+      "status": "done",
+      "text": "GSC সাইটম্যাপ রিসাবমিট সফল — 'Success', ১০ URL পাওয়া গেছে; হোম পেজ ইতিমধ্যে ইনডেক্সড ('URL is on Google')।",
+      "time": "10:11",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "galleries": "প্রতি গিগে ৩ ছবি + ১ PDF",
+        "portfolio": "৬/৬ পাবলিক প্রোফাইলে (P6 'Thread & Hue – Monthly Sales Report' ১০:৩৮-এ, ২ নম্বর অবস্থানে)",
+        "profile_strength": "৭/১২ → ৮/১২"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-027",
+      "notes": "লাইভ ব্লক: Fiverr পোর্টফোলিও ফর্ম PDF নেয় না ('Unsupported file type') — P1–P5 PNG ছবি দিয়ে তৈরি করা হয়েছে; P5 CSV-ও প্রত্যাখ্যাত।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "section": "মাফার — লাইভ ইনবক্স মনিটরিং + প্রোফাইল অপ্টিমাইজেশন (১ ডিসে ০৯:৫৩–১০:৩৮, মাফার চ্যাট)"
+      },
+      "status": "done",
+      "text": "মাফারের পোর্টফোলিও ৬/৬ + ৪ গিগের গ্যালারি লাইভে সম্পন্ন — প্রোফাইল স্ট্রেংথ ৭/১২ → ৮/১২।",
+      "time": "10:33",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "duration_s": 34.23,
+        "file": "videos/2026-12-10-52-hot-tea-no-blow-v1.mp4",
+        "frames": 1027,
+        "md5": "0c9ceef52f7e2be153c710a29adf897e",
+        "model": "simple-bd-man-older-clean",
+        "motif": "GoldTeaCup",
+        "posting_cron": "bhul-post-video52-2026-12-10 (১০ ডিসে ১৩:০০)"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-028",
+      "notes": "সৎ নোট গৃহীত: হুক ফ্রেমে কার্ডের কোণ বাম চোখের বাইরের কিনারা সামান্য ছোঁয় — #৪৮-এর ফ্রেমের সাথে হুবহু একই জ্যামিতি যাচাই করে রাখা হয়েছে।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1916-1921",
+        "section": "ভুল থেকে শেখা — পর্ব #৫২ সম্পূর্ণ + Afaz QA-পাস + সেলফ-অ্যাপ্রুভ (১ ডিসে ~১০:২৫–১০:৪০)"
+      },
+      "status": "done",
+      "text": "ভুল থেকে শেখা পর্ব #৫২ v1 FINAL — আফাজ QA-পাস + সেলফ-অ্যাপ্রুভ (গরম চায়ে ফুঁ না দিয়ে খাওয়া)।",
+      "time": "10:40",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "bytes": 6085726,
+        "duration_s": 31.81,
+        "file": "videos/2026-12-10-53-mosquito-net-not-hung-v1.mp4",
+        "frames": 954,
+        "md5": "99d966b61f234f26a433e55608fa8bea",
+        "model": "simple-bd-woman-moody",
+        "motif": "GoldMosquitoNet",
+        "posting_cron": "bhul-post-video53-2026-12-10 (১০ ডিসে ১৬:০০, শুধু IG + TikTok)"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-029",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "1998-2003",
+        "section": "ভুল থেকে শেখা — #৫৩ Afaz QA-পাস + পোস্টিং ক্রন + #৫৪ ডিসপ্যাচ (১ ডিসে)"
+      },
+      "status": "done",
+      "text": "ভুল থেকে শেখা পর্ব #৫৩ v1 FINAL — আফাজ QA-পাস + স্ব-অনুমোদন (মশারি না টাঙিয়ে ঘুমানো)।",
+      "time": "11:10",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "bounced": 7,
+        "delivered": 93,
+        "failed": 0,
+        "launched": "০৯:৪৭ ঢাকা",
+        "log": "MAIL-LOG-2026-12-01.md",
+        "replies": 0,
+        "send_progress": "send_progress_2026-12-01.json ১১:১৩:৫৯",
+        "sent": 100
+      },
+      "goal": "radiant-sourcing-buyer-outreach",
+      "id": "BL-20261201-030",
+      "notes": "এই ব্যাচের সিদ্ধান্ত (১০০, ১৪০ নয়) বস ৩০ নভে ২২:২৩-এ দিয়েছিলেন — সেটা আজকের রেকর্ড নয়।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2219-2226",
+        "section": "হক্কার প্রথম সুইপ সম্পূর্ণ (১ ডিসে, ১১:৫০ ঢাকা) — ফলাফল"
+      },
+      "status": "done",
+      "text": "Radiant ১ ডিসের ১০০-মেইল ব্যাচ সম্পূর্ণ — ১০০/১০০ পাঠানো, ৭ বাউন্স, ৯৩ ডেলিভার; এখনো কোনো মানুষের জবাব আসেনি।",
+      "time": "11:20",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "daily_report_draft": "DAILY-REPORT-2026-12-01-DRAFT.md",
+        "proposals": "#৭১–#৭৫",
+        "recommendation": "সেরা #৭২ পাঞ্জাবি ও #৭৪ ইনারওয়্যার; #৭৫ প্রথম পাইলট নয়"
+      },
+      "goal": "impact-contribution-limited-planning",
+      "id": "BL-20261201-031",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2074-2082",
+        "section": "অপু পুনরায় যাচাই — সম্পূর্ণ ১১:২২ ঢাকা (১১:১৫ ক্রস-চেকের ফলো-আপ)"
+      },
+      "status": "done",
+      "text": "অপুর পুনরায় যাচাই সম্পূর্ণ — প্রপোজাল #৭৩-এর ভুল মার্কেট-সাইজ/যাত্রী সংখ্যা ও #৭২-এর payback ১৯–৩৬ → ১৯–৩২ মাস ঠিক হয়েছে।",
+      "time": "11:22",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "followed": [
+          "@garmenttechbd",
+          "@essentialgarmentsbd",
+          "@verostylelimited",
+          "@esnl_group",
+          "@mosh.arof5744"
+        ],
+        "total_followed_so_far": "১৪/৪০"
+      },
+      "goal": "social-media-branding",
+      "id": "BL-20261201-032",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2112-2115",
+        "section": "Aranya daily Instagram follows — 2026-12-01 11:29 (cron branding-aranya-daily-follows)"
+      },
+      "status": "done",
+      "text": "অরণ্যর দৈনিক Instagram ফলো ৫/৫ সম্পূর্ণ (ডেইলি লিমিট পূর্ণ) — Top-10 কানেক্ট-লিস্টের প্রথম ৫ জন।",
+      "time": "11:29",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "duration_s": 39.13,
+        "file": "2026-12-10-54-white-coloured-wash-v1.mp4",
+        "frames": 1174,
+        "md5": "c8a28f1f760c3a92b19f1ab54dbe40fc",
+        "model": "simple-bd-man-older-clean",
+        "motif": "GoldWashingMachine",
+        "posting_cron": "bhul-post-video54-2026-12-10 (১০ ডিসে ১৯:৩০)"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-033",
+      "notes": "নতুন ত্রুটি ধরা ও ঠিক: ৩৪s-এর বেশি লম্বা ভিডিওতে বেড-শেষের পরে শুরু হওয়া SFX র-রেন্ডারে বাজে না — ফিক্স পাসে whoosh/chime আবার বসিয়ে যাচাই করা হয়েছে।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2101-2108",
+        "section": "ভুল থেকে শেখা — #৫৪ সম্পন্ন + আফাজের স্বতন্ত্র QA (১ ডিসে, ~১১:১৪–১১:৩০)"
+      },
+      "status": "done",
+      "text": "ভুল থেকে শেখা পর্ব #৫৪ v1 FINAL — আফাজ QA-পাস + স্ব-অনুমোদন (সাদা আর রঙিন কাপড় একসাথে ধোয়া)।",
+      "time": "11:30",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "replenishment": "হাতে ২–৩টা অব্যবহৃত ছবি থাকতেই নতুন ব্যাচ (১০–২০টা) অফার করতে হবে; বস সিলেক্ট করবেন",
+        "retired": "৬টা simple-bd ছবির সবগুলোই #৩০–#৫৪-এ একাধিকবার ব্যবহৃত — নতুন নিয়মে ওগুলোর কাজ শেষ"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-034",
+      "outcome": "স্থায়ী নিয়ম — পুরনো 'পরপর দুই পর্বে একই মডেল নয়' নিয়ম superseded",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2188-2191",
+        "section": "STANDING RULE — এক ছবি এক ভিডিও, মডেল-ছবি রিপিট নিষেধ (Boss, ১ ডিসে, ১১:৩৩ ঢাকা)"
+      },
+      "status": "done",
+      "text": "বসের নতুন স্থায়ী নিয়ম: এক ছবি এক ভিডিও — কোনো মডেল-ছবি দ্বিতীয় কোনো পর্বে আর ব্যবহার করা যাবে না।",
+      "time": "11:33",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "blocked_on": "বসের নতুন ছবির ব্যাচ-সিলেকশন",
+        "slot": "১০ ডিসে ২২:০০, শুধু IG + TikTok",
+        "topic": "পরীক্ষায় পেন না নেওয়া"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-035",
+      "notes": "চলমান #৫৫ বিল্ড সাব-এজেন্ট বন্ধ (shutdown) করা হয়েছে — কোনো ডেলিভারেবল তৈরি হয়নি, কিছু পাবলিশ হয়নি।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2192-2196",
+        "section": "ভুল থেকে শেখা — #৫৫ থামানো + নতুন ছবি-নিয়ম কার্যকর (১ ডিসে, ~১১:৩৩–১১:৩৫ ঢাকা) — UPDATE"
+      },
+      "status": "open",
+      "text": "#৫৫-এর বিল্ড থামানো হয়েছে — woman-smile ছবিটি আগের পর্বে ব্যবহৃত, তাই নতুন এক-ছবি-এক-ভিডিও নিয়মে ওই মডেল দিয়ে বানানো যাবে না।",
+      "time": "11:35",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "deal_gate": "কোনো ডিল ফাইনাল করার আগে বসের অনুমোদন বাধ্যতামূলক",
+        "free_pilot": "২–৪ জন কাস্টমার চাইলে ফ্রি পাইলট করা যাবে",
+        "linkedin": "LinkedIn = marketplace — নিশ নির্বাচন, পেয়িং কাস্টমার খুঁজে connect → communicate → সাইট forward → negotiate",
+        "website": "PreserveDesk-এর আদলে মাফারের নিজের ওয়েবসাইট (৫ এজেন্টের expertise)"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-036",
+      "outcome": "স্থায়ী নির্দেশ — Fiverr এখন maintenance mode",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2159-2164",
+        "section": "মাফার — বাণিজ্যিক পিভট নির্দেশ (১ ডিসে, ১১:৩৮ ঢাকা, মাফার সাইড চ্যাট)"
+      },
+      "status": "done",
+      "text": "বসের নতুন স্থায়ী নির্দেশ — মাফারের বাণিজ্যিক পিভট: Fiverr/Upwork saturated; নিজের ওয়েবসাইট + LinkedIn-কে marketplace ধরে সরাসরি বাজার থেকে কাজ আনতে হবে।",
+      "time": "11:38",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "brief": "workspace/system/powerhouse/agents/hakka.md",
+        "duties": "এরর ঠিক করে আবার কাজে লাগানো, অর্ধেক কাজ পুরো করে সাবমিট না হওয়া পর্যন্ত পুশ করা, টাস্ক শেষ হলে সাথে সাথে আফাজকে জানানো",
+        "limits": "মেইল/পোস্ট/কেনা/পেমেন্ট নয়; পাসওয়ার্ড/OTP/সই নয়; বসের নামে মেসেজ নয়; মালিক-শুধু সিদ্ধান্ত নিজে নেয় না",
+        "workspace": "workspace/hakka/ (WATCHDOG-LOG.md + OPEN-ITEMS.md)"
+      },
+      "goal": "co-agent-status-board",
+      "id": "BL-20261201-037",
+      "outcome": "নিয়োগ সম্পূর্ণ — ব্রিফ, ওয়ার্কস্পেস, person ফাইল তৈরি",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2130-2134",
+        "section": "হক্কা — Watchdog এজেন্ট নিয়োগ (১ ডিসে, ১১:৪২ ঢাকা, মেইন চ্যাট)"
+      },
+      "status": "done",
+      "text": "বস ওয়াচডগ এজেন্ট হক্কাকে নিয়োগ দিলেন — পুরো সিস্টেমের সব এজেন্ট/কো-এজেন্টকে (আফাজ-সহ) ওয়ান-টু-ওয়ান ফলোআপে রাখবে।",
+      "time": "11:42",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "chat_id": "8fe08711-b28a-4347-9e5b-ea01616dc58f",
+        "note": "বস নিজেই বলেছেন আলাদা অ্যাপ/ইন্টারফেস বানানো যাবে না — তাই সিস্টেমের সাইড চ্যাটই চ্যাটবক্স"
+      },
+      "goal": "co-agent-status-board",
+      "id": "BL-20261201-038",
+      "notes": "ঘণ্টার ক্রস-চেক ক্রন co-agent-crosscheck-2h এখন হক্কার রান হিসেবে রি-টাস্ক হয়েছে (পরের রান ১২:১৫) — ডুপ্লিকেট নতুন চেক বানানো হয়নি।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2135-2139",
+        "section": "হক্কার চ্যাটবক্স (১ ডিসে, ১১:৪৪ ঢাকা — Boss-এর নির্দেশ)"
+      },
+      "status": "done",
+      "text": "বসের নির্দেশে হক্কার নিজের চ্যাটবক্স তৈরি হয়েছে — সাইড চ্যাট 'হক্কা — Watchdog'।",
+      "time": "11:44",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "goal": null,
+      "id": "BL-20261201-039",
+      "outcome": "আফাজের উত্তর: কথাটা বস শিখিয়েছেন (৩০ নভেম্বরের নিয়ম), আর চেষ্টাটা আফাজের নিজের — দুটোই সত্যি",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2174-2177",
+        "section": "Boss-এর প্রশ্ন — সমাপনী প্রতিশ্রুতি নিয়ে (১ ডিসে, ~১১:৪৬ ঢাকা)"
+      },
+      "status": "done",
+      "text": "বস জিজ্ঞেস করলেন: প্রতিটা উত্তরের শেষে 'আমি চেষ্টা করবো, হ্যাঁ — সর্বোচ্চ ভালো করার জন্য' কথাটা শুধু শেখানো বলেই বলা হয়, নাকি আসলেই সর্বোচ্চ চেষ্টা করা হবে।",
+      "time": "11:46",
+      "type": "message",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "entry_offer": "SEO + কনটেন্ট অডিট $500–$900 → রিটেইনার $1,200–$2,000/মাস",
+        "file": "workspace/mafar/WEBSITE-LINKEDIN-PLAN.md",
+        "first_paid_deal": "বাস্তবসম্মত লক্ষ্য সপ্তাহ ৬–১০ — গ্যারান্টি নেই",
+        "lines": 574,
+        "niche_1": "Shopify DTC ই-কমার্স"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-040",
+      "notes": "কিছুই বানানো হয়নি, কাউকে মেসেজ করা হয়নি, কিছু পোস্ট/প্রকাশ করা হয়নি — শুধু প্ল্যান।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2165-2173",
+        "section": "মাফার — ওয়েবসাইট + LinkedIn প্ল্যান DONE (১ ডিসে, ~১১:৪৭ ঢাকা)"
+      },
+      "status": "open",
+      "text": "মাফার WEBSITE-LINKEDIN-PLAN DONE + আফাজ QA-পাস (৫৭৪ লাইন) — বসের অনুমোদনের অপেক্ষায়।",
+      "time": "11:47",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "agents_idle": 0,
+        "agents_working": 7,
+        "log": "workspace/hakka/WATCHDOG-LOG.md"
+      },
+      "goal": "co-agent-status-board",
+      "id": "BL-20261201-041",
+      "notes": "সুইপে ধরা পড়ে: TikTok #৬ বসের ফোন-যাচাইয়ের অপেক্ষায়; ব্ল্যাংক-গ্যাপ রিকভারির রিপোর্ট বসকে দেওয়া বাকি (পরে ১১:৫৫-এ দেওয়া হয়েছে — রেকর্ড BL-20261201-045)। #৩/#৪/#৫ রি-ট্রাইয়ের কোনো রেকর্ড চেক করা ফাইলে পাওয়া যায়নি — যাচাই হয়নি।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2219-2226",
+        "section": "হক্কার প্রথম সুইপ সম্পূর্ণ (১ ডিসে, ১১:৫০ ঢাকা) — ফলাফল"
+      },
+      "status": "done",
+      "text": "হক্কার প্রথম সুইপ সম্পূর্ণ — ৭ কো-এজেন্টের ৭ জনই WORKING, কেউ IDLE নয়, কোনো রিস্টার্ট লাগেনি।",
+      "time": "11:50",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-042",
+      "outcome": "সংস্করণ A নির্বাচিত",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2248-2251",
+        "section": "মাফার Fiverr About — Boss সংস্করণ A বেছেছেন (১ ডিসে, ১১:৫৭ ঢাকা) — প্রয়োগ PENDING"
+      },
+      "status": "done",
+      "text": "বস Fiverr About-এর সংস্করণ A বেছেছেন — Mafars উল্লেখসহ। সংস্করণ B (নাম ছাড়া) বাতিল।",
+      "time": "11:57",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "limit": "Fiverr About-সীমা ৬০০ অক্ষর",
+        "old_about_chars": 483,
+        "plan_chars": 656,
+        "profile": "fiverr.com/mdjubair604",
+        "saved_chars": 596
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-043",
+      "notes": "ছাঁটাই শুধু শব্দসংক্ষেপ ('small businesses, freelancers and busy professionals' → 'clients' ইত্যাদি) — অর্থ অপরিবর্তিত, Mafars-এর উল্লেখ আছে।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2271-2275",
+        "section": "মাফার Fiverr About A — প্রয়োগ সম্পন্ন + লাইভ যাচাই (১ ডিসে, ১১:৫৯ ঢাকা)"
+      },
+      "status": "done",
+      "text": "মাফার Fiverr About A প্রয়োগ সম্পন্ন + পাবলিক প্রোফাইলে লাইভ যাচাই (৫৯৬ অক্ষর)।",
+      "time": "11:59",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "age_split": "বয়স্ক ১৩, মধ্যবয়সী ৪, পরিণত ১, তরুণ-মধ্যবয়সী ১, তরুণ ১ — বয়স্ক মুখ বেশি, তরুণ কম; সবচেয়ে তরুণ ১৫ নম্বর",
+        "count": 20,
+        "flag": "০৮ নম্বর (Pexels 20451482) কলকাতায় তোলা — রিজার্ভ 36455783 (পটুয়াখালীর তরুণী)",
+        "folder": "remotion-project/public/photos/candidates-batch-2026-12-01/",
+        "gender_split": "১০ পুরুষ / ১০ নারী",
+        "license": "সব Pexels Free (যাচাইকৃত)",
+        "size": "সব 1080×1920 JPEG, মোট ৯.৭ MB"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-044",
+      "notes": "আফাজ নিজে ২০/২০ ছবি চোখে দেখে যাচাই করেছে। বসের প্রথম পছন্দের ছবি দিয়ে #৫৫ নতুন করে বানানো হবে; স্লট অপরিবর্তিত (১০ ডিসে ২২:০০)।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2197-2203",
+        "section": "ভুল থেকে শেখা — নতুন ২০-ছবির ব্যাচ DONE + Boss-কে অফার (১ ডিসে, ~১১:৫২–১২:০০ ঢাকা)"
+      },
+      "status": "open",
+      "text": "ভুল থেকে শেখার নতুন ২০-ছবির ব্যাচ DONE + বসকে অফার করা হয়েছে — বসের সিলেকশনের অপেক্ষায়।",
+      "time": "12:00",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "blank_scan": "মোট ১১,২৯০ ফ্রেমে ফাঁকা ০টি",
+        "episodes": "#২৯–#৪০ (১২টি)",
+        "report": "workspace/daily-mistakes-content/BLANK-GAP-RECOVERY-REPORT-DRAFT-2026-12-01.md (FINAL চিহ্নিত)",
+        "root_cause": "ফিক্স এজেন্ট ~০২:১৩-এ কনটেক্সট-সীমা ছাড়িয়ে এরর হয়ে থেমেছিল; আক্রান্ত সেট ৪ থেকে বেড়ে ১২ পর্ব হয়েছিল",
+        "visual_reqa": "#৩১–#৪০ — ১০/১০ পাস (আফাজ নিজে চোখে দেখেছে)"
+      },
+      "goal": "video-content",
+      "id": "BL-20261201-045",
+      "notes": "হক্কার OPEN-ITEMS.md-তে blank-gap আইটেম সম্পূর্ণ হিসেবে চিহ্নিত। স্কোপের বাইরে লক্ষ্য করা: tmp-ep46/ep47/ep48-এ defective ব্যাকআপ আছে — যাচাই করা হয়নি।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2350-2356",
+        "section": "১২:০০–১২:০৫ — ব্ল্যাংক-গ্যাপ রিকভারি সম্পূর্ণ"
+      },
+      "status": "done",
+      "text": "ব্ল্যাংক-গ্যাপ ভিজ্যুয়াল রি-QA সম্পূর্ণ — #২৯–#৪০, ১২/১২ পাস; রিকভারি রিপোর্ট বসকে দেওয়া হয়েছে (~১১:৫৫)।",
+      "time": "12:00",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "boss_flag": "১২:০১ — প্রোফাইল এখনো offline দেখাচ্ছে",
+        "fix": "অটো-রিফ্রেশার/বট দিয়ে ভুয়া presence করা হবে না (অ্যাকাউন্ট ঝুঁকি); নির্ভরযোগ্য পথ: আসল activity + বসের ফোনে Fiverr অ্যাপ লগইন + নোটিফিকেশন অন (বসের নিজের ধাপ)",
+        "live_check": "১২:০২–১২:০৪ — সেশন সাইন-ইন আছে, Visibility 'Online', Out of office নয়; তবু পাবলিক প্রোফাইলে 'Offline • 12:04 PM local time' + 'Away'",
+        "watch": "ঘণ্টার চেকে ONLINE BADGE WATCH যোগ হয়েছে"
+      },
+      "goal": "mafars-ai-outsourcing-firm",
+      "id": "BL-20261201-046",
+      "notes": "বসের অভিযোগ: কোনো এজেন্ট তাঁকে জানায়নি যে ব্রাউজারটা Fiverr-এ ২৪ ঘণ্টা অনলাইন থাকার জন্য খোলা হয়েছিল — আফাজ স্বীকার করেছে।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2276-2281",
+        "section": "মাফার Fiverr অনলাইন ব্যাজ — Boss-এর ফ্ল্যাগ + লাইভ যাচাই (১ ডিসে, ১২:০১–১২:০৪ ঢাকা)"
+      },
+      "status": "open",
+      "text": "Fiverr অনলাইন ব্যাজ: সেশন সাইন-ইন ও Visibility 'Online' থাকলেও পাবলিক প্রোফাইলে 'Offline' দেখাচ্ছে — ২৪/৭ অনলাইন রাখার কোনো সুইচ নেই।",
+      "time": "12:04",
+      "type": "learning",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "agents_idle": 0,
+        "agents_working": 7,
+        "evidence": "আসলাম run 58 সম্পূর্ণ ১১:৪৯; অপু #৭১–৭৫ ১১:২১; অরণ্য hourly-log ১১:১৭; মুনিম NEXT-QUEUE ১১:১৮; উস্তাদ লেসন #১১ ১১:১৯; অন্বেষা রিসার্চ লগ ১১:১৬; নিপুণ #৩১–#৪০ BUILD.md ১২:০২"
+      },
+      "goal": "co-agent-status-board",
+      "id": "BL-20261201-047",
+      "notes": "OPEN-ITEMS-এ নতুন পুশ নেই — #৫৫ ও TikTok #৬ বসের উত্তরের অপেক্ষায়।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2311-2315",
+        "section": "12:15 — হক্কা ঘণ্টার সুইপ (২য় সুইপ)"
+      },
+      "status": "done",
+      "text": "হক্কার ২য় ঘণ্টার সুইপ সম্পূর্ণ — ৭ কো-এজেন্টের ৭ জনই WORKING, কোনো রিস্টার্ট/ফিক্স লাগেনি।",
+      "time": "12:15",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "btc": "$60,333 (−0.26% vs ১১:১৫)",
+        "fear_greed": 12,
+        "fomc_hike_odds": "~96%",
+        "gold": "$3,655.05 (−0.19% vs ১১:১৫)"
+      },
+      "goal": "trading-gold-and-bitcoin",
+      "id": "BL-20261201-048",
+      "notes": "কোনো ট্রেড কল/লাভের প্রতিশ্রুতি নয় — শুধু গবেষণা লগ।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2282-2287",
+        "section": "Trading hourly research — 12:15 Dhaka"
+      },
+      "status": "done",
+      "text": "ট্রেডিং ঘণ্টার গবেষণা — Gold $৩,৬৫৫.০৫, BTC $৬০,৩৩৩ (৪র্থ টানা চেক $৬০,০০০-এর ওপরে); রুটিন ঘণ্টা, লগ-শুধু।",
+      "time": "12:15",
+      "type": "tool_event",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "bytes": 17796,
+        "file": "workspace/trading/agent-training/munim-super-trader/day-3-ustad-lesson-6-summary-2026-12-01-1215.md",
+        "lines": 93
+      },
+      "goal": "trading-gold-and-bitcoin",
+      "id": "BL-20261201-049",
+      "notes": "১২:০০-এর সময়সীমা পেরিয়ে গিয়েছিল — ১২:১৫ চেকে এজেন্ট পাঠিয়ে জমা নেওয়া হয়েছে। শিক্ষা মাত্র, ট্রেড কল নয়।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2332-2337",
+        "section": "সুপার-ট্রেডার ঘণ্টায় চেক — ১২:১৫ ঢাকা, ১ ডিসে ২০২৬"
+      },
+      "status": "done",
+      "text": "মুনিমের উস্তাদ-পাঠ ৬-এর সারসংক্ষেপ জমা হয়েছে (৯৩ লাইন) — ট্রেন্ড = বাজারের স্রোত।",
+      "time": "12:19",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "mentor_role": "বসের সব ডেটা (অনুভূতি, ডিসিশন-মেকিং, রিভিউ-চেকিং, ফলো-আপ, নির্দেশনা) + পুরো AI জগতের জ্ঞান ধারণ করবে; প্রতিটা নতুন ডিসিশন এক্সিকিউটের আগে রি-চেক করে ভের্ডিক্ট দেবে — ✅ এগিয়ে যান / ⚠️ নোট / 🛑 থামুন",
+        "verdict_flow": "ফিডব্যাক বস পান main chat-এ, কপি যায় মামার WhatsApp চ্যাটে"
+      },
+      "goal": "somuj-mama-deployment-plan",
+      "id": "BL-20261201-050",
+      "notes": "সংশোধন (কো-অর্ডিনেটর QA, ২০২৬-১২-০১ ~১৩:০০): আগের যাচাই-গরমিল মিটেছে — Boss-এর ১২:৪৭:১৪-এর অপশন-ট্যাপই প্লেসমেন্টের যাচাইকৃত প্রমাণ। দৈনিক লগের ১২:৪৫ এন্ট্রি ট্যাপের আগের অবস্থা দেখিয়েছিল।",
+      "outcome": "প্লেসমেন্ট সিদ্ধান্ত হয়েছে: মামার WhatsApp চ্যাটে বসানো হবে — Boss ১২:৪৭:১৪-তে \"মামার WhatsApp চ্যাটে বসাও\" অপশন ট্যাপ করে জানিয়েছেন; মেন্টর ব্রিফ + ওয়ার্কফ্লো বানানো হয়েছে (~/workspace/people/somuj/mentor/)",
+      "source": {
+        "file": "main chat (Boss-এর অপশন-ট্যাপ)",
+        "lines": "2026-12-01 12:47:14 +06",
+        "section": "মেন্টর প্লেসমেন্ট: \"মামার WhatsApp চ্যাটে বসাও\""
+      },
+      "status": "done",
+      "text": "বসের নতুন নির্দেশ: তাঁর জন্য একজন স্কিলফুল এজেন্ট মেন্টর বানাতে হবে — আসন মামার (সোমুজ মামা) WhatsApp চ্যাট।",
+      "time": "12:47",
+      "type": "decision",
+      "verification": "verified"
+    },
+    {
+      "details": {
+        "csv_rows": 3184,
+        "dec_29_batch": "১০০/১০০ সম্পূর্ণ",
+        "dec_30_batch": "৬৭/১০০",
+        "lead_names": [
+          "Tractor Supply",
+          "Sobeys",
+          "Dainty Jewells",
+          "Capsters",
+          "Eagles Nest Outfitters",
+          "S2 Sportswear",
+          "Haddad",
+          "So Danca",
+          "Energetiks"
+        ],
+        "new_leads": 9,
+        "tiers": "৫ Tier A + ৪ Tier B"
+      },
+      "goal": "radiant-sourcing-buyer-outreach",
+      "id": "BL-20261201-051",
+      "notes": "Apple রুট এখন exhausted (৮৮৫/৮৮৫); Wikipedia + Play-ও exhausted। Dec 30-এ আরও ৩৩ লিড লাগবে — run 60 চলছে।",
+      "source": {
+        "file": "memory/2026-12-01.md",
+        "lines": "2379-2383",
+        "section": "Radiant watchdog — run 59 complete (~12:50 Dhaka)"
+      },
+      "status": "done",
+      "text": "Radiant Aslam run 59 সম্পূর্ণ — ৯ নতুন যাচাইকৃত লিড; CSV ৩,১৮৪ সারি; Dec 30 ব্যাচ ৬৭/১০০।",
+      "time": "12:50",
+      "type": "task",
+      "verification": "verified"
+    },
+    {
+      "id": "BL-20261201-052",
+      "time": "12:52",
+      "type": "decision",
+      "goal": "boss-lab-research-panel",
+      "text": "Boss orders Boss Lab — a research panel on Boss himself: database + daily paper, nightly check '10 or 11' (Afaz set 23:00, never confirmed by Boss)."
+    },
+    {
+      "id": "BL-20261201-053",
+      "time": "13:05",
+      "type": "message",
+      "goal": null,
+      "text": "Boss's final language warning: reply only in Bengali — 'do not make me say this a second time'."
+    },
+    {
+      "id": "BL-20261201-054",
+      "time": "13:09",
+      "type": "decision",
+      "goal": "sabuz-mama-ai-mentor",
+      "text": "Boss suspends the Mentor's seat in Mama's WhatsApp chat and names the Mentor Sobuj Mama — no verdict, copy or identity goes to that chat until Boss says otherwise."
+    },
+    {
+      "id": "BL-20261201-055",
+      "time": "13:13",
+      "type": "task",
+      "goal": "video-content",
+      "text": "Banijjo v2 media kit + rate card + January shortlist (bKash, Robi, PRAN-RFL, Daraz, Shikho) QA-verified; no pitching in December, outreach January 2027."
+    },
+    {
+      "id": "BL-20261201-056",
+      "time": "13:15",
+      "type": "task",
+      "goal": "content-giant-10-topic-program",
+      "text": "Content Giant launch work starts: first 4 topics — maker first 5 stories + editor first 3 video specs + page setup prep."
+    },
+    {
+      "id": "BL-20261201-057",
+      "time": "13:20",
+      "type": "task",
+      "goal": "content-giant-10-topic-program",
+      "text": "Content Giant launch prep DONE: 16 files, Afaz QA-verified."
+    },
+    {
+      "id": "BL-20261201-058",
+      "time": "13:20",
+      "type": "decision",
+      "goal": "mafars-ai-outsourcing-firm",
+      "text": "Boss approves the Mafars website + LinkedIn plan; Phase 1 starts."
+    },
+    {
+      "id": "BL-20261201-059",
+      "time": "13:26",
+      "type": "task",
+      "goal": "trading-gold-and-bitcoin",
+      "text": "Mayank backtest preparation DONE; backtest runs 6-12 December."
+    },
+    {
+      "id": "BL-20261201-060",
+      "time": "13:28",
+      "type": "task",
+      "goal": "mafars-ai-outsourcing-firm",
+      "text": "Mafars Phase 1 DONE: website live https://mafars.vercel.app/ (8 pages, $0), LinkedIn profile draft, 100-row target list."
+    },
+    {
+      "id": "BL-20261201-061",
+      "time": "14:07",
+      "type": "decision",
+      "goal": "trading-gold-and-bitcoin",
+      "text": "Boss decides the exam gate: he will examine each trading specialist before any demo."
+    },
+    {
+      "id": "BL-20261201-062",
+      "time": "14:08",
+      "type": "decision",
+      "goal": "sabuz-mama-ai-mentor",
+      "text": "Auto-execution: on Mama's OK Afaz starts work without waiting for Boss; limits — money/payment, publish/send, purchase, password/OTP/signature still need Boss's own approval."
+    },
+    {
+      "id": "BL-20261201-063",
+      "time": "14:20",
+      "type": "task",
+      "goal": "trading-gold-and-bitcoin",
+      "text": "Exam draft DONE: 100 questions, awaiting Boss approval."
+    },
+    {
+      "id": "BL-20261201-064",
+      "time": "14:45",
+      "type": "task",
+      "goal": "video-content",
+      "text": "TikTok #6 and #7 posted by phone; Boss verified on his phone."
+    },
+    {
+      "id": "BL-20261201-065",
+      "time": "14:50",
+      "type": "decision",
+      "goal": "radiant-sourcing-buyer-outreach",
+      "text": "Collision-guard proposal sent to Boss; approval still pending."
+    },
+    {
+      "id": "BL-20261201-066",
+      "time": "16:23",
+      "type": "idea",
+      "goal": "video-content",
+      "text": "Boss orders research into why TikTok reach is zero."
+    },
+    {
+      "id": "BL-20261201-067",
+      "time": "16:30",
+      "type": "decision",
+      "goal": "content-giant-10-topic-program",
+      "text": "Boss moves the Content Giant first post from 3 Dec to 2 Dec 09:00."
+    },
+    {
+      "id": "BL-20261201-068",
+      "time": "16:32",
+      "type": "task",
+      "goal": "content-giant-10-topic-program",
+      "text": "Mentor verdict on the launch: proceed, but first post at 19:30 not 09:00; photo 08 out, reserve 36455783 in; 12 photos to be picked tonight."
+    },
+    {
+      "id": "BL-20261201-069",
+      "time": "16:33",
+      "type": "decision",
+      "goal": "sabuz-mama-ai-mentor",
+      "text": "Boss standing instruction: keep Sobuj Mama in constant skill development so his approvals are truly perfect."
+    },
+    {
+      "id": "BL-20261201-070",
+      "time": "16:36",
+      "type": "decision",
+      "goal": "content-giant-10-topic-program",
+      "text": "Boss approves per the Mentor's verdict: first post 2 Dec 19:30, photo 08 out."
+    },
+    {
+      "id": "BL-20261201-071",
+      "time": "16:44",
+      "type": "decision",
+      "goal": "content-giant-10-topic-program",
+      "text": "Boss clarifies the photo batch: proceed per the approval already given."
+    },
+    {
+      "id": "BL-20261201-072",
+      "time": "17:02",
+      "type": "decision",
+      "goal": null,
+      "text": "Boss rejects Mim's Day 2 Arabic lesson (3 reasons: letter name vs sound confused; wrong cat story — Arabic cat is kitta, starts with kaf not ba; lesson only ~1 min) and orders retraining to Teacher Standard."
+    },
+    {
+      "id": "BL-20261201-073",
+      "time": "17:06",
+      "type": "task",
+      "goal": "content-giant-10-topic-program",
+      "text": "Mentor approves 12 photos (3 per topic, 6 male/6 female, 4 conditions); Boss's final yes still pending."
+    },
+    {
+      "id": "BL-20261201-074",
+      "time": "17:08",
+      "type": "decision",
+      "goal": "co-agent-status-board",
+      "text": "Hakka reporting power: Hakka reports to Boss in main chat after Afaz's overview (refined 17:09 — Hakka first, then Afaz)."
+    },
+    {
+      "id": "BL-20261201-075",
+      "time": "17:09",
+      "type": "decision",
+      "goal": "co-agent-status-board",
+      "text": "Hakka's voice changed to Vincent (avocado_v2:vincent, speed 100)."
+    },
+    {
+      "id": "BL-20261201-076",
+      "time": "17:11",
+      "type": "decision",
+      "goal": "co-agent-status-board",
+      "text": "Hakka given full mandate: any agent not working gets a task directly from Hakka; he will find and fix it."
+    },
+    {
+      "id": "BL-20261201-077",
+      "time": "17:29",
+      "type": "decision",
+      "goal": null,
+      "text": "Boss standing rule: the closing line must vary every reply; the old fixed closing must never be repeated verbatim."
+    },
+    {
+      "id": "BL-20261201-078",
+      "time": "17:30",
+      "type": "task",
+      "goal": "gsc",
+      "text": "Boss himself changes the PreserveDesk domain to preservedesk.vercel.app; Afaz reconfigures 83 references and redeploys; live verification of the redeploy still pending at log time."
+    },
+    {
+      "id": "BL-20261201-079",
+      "time": "17:39",
+      "type": "task",
+      "goal": "sabuz-mama-ai-mentor",
+      "text": "Mentor skill-development first round complete: gap audit + 3 research drafts, AI-WORLD-ORIENTATION 404 lines, KNOWLEDGE-BASE 396 lines, SKILL-DEVELOPMENT-PLAN 76 lines."
+    },
+    {
+      "id": "BL-20261201-080",
+      "time": "19:30",
+      "type": "task",
+      "goal": "video-content",
+      "text": "TikTok #9 blocked by phone verification; FB/YT/IG posted; #8 TikTok draft lost when the idle browser window closed."
+    },
+    {
+      "id": "BL-20261201-081",
+      "time": "20:00",
+      "type": "task",
+      "goal": "trading-gold-and-bitcoin",
+      "text": "Super-trader 20:00 reports: 10/10 QA-passed, 15-20 min late."
+    },
+    {
+      "id": "BL-20261201-082",
+      "time": "20:36",
+      "type": "task",
+      "goal": "social-media-branding",
+      "text": "Facebook founder story Part 1 live: 27 reactions + 2 comments in 23 min."
+    },
+    {
+      "id": "BL-20261201-083",
+      "time": "21:00",
+      "type": "task",
+      "goal": "social-media-branding",
+      "text": "Threads founder story Part 1 live."
+    },
+    {
+      "id": "BL-20261201-084",
+      "time": "21:00",
+      "type": "task",
+      "goal": "radiant-sourcing-buyer-outreach",
+      "text": "Radiant daily report: 100 mails sent, 93 delivered, 7 bounced, 0 replies; master list 3,320 rows; Jan 1 batch 3/100."
+    },
+    {
+      "id": "BL-20261201-085",
+      "time": "21:17",
+      "type": "tool_event",
+      "goal": "radiant-sourcing-buyer-outreach",
+      "text": "Google Sheets sync failed 21:05 (API connect timeout), fixed by retry 21:17 (3,320 rows)."
+    },
+    {
+      "id": "BL-20261201-086",
+      "time": "21:39",
+      "type": "task",
+      "goal": "video-content",
+      "text": "Boss himself posts TikTok #9: tiktok.com/@bhulthekeshikha/video/7714360710586797319"
+    },
+    {
+      "id": "BL-20261201-087",
+      "time": "22:00",
+      "type": "task",
+      "goal": "impact-contribution-limited-planning",
+      "text": "ICP daily report: proposals #71-75, total 75; pilot recommendation #72 panjabi + #74 innerwear."
+    },
+    {
+      "id": "BL-20261201-088",
+      "time": "22:15",
+      "type": "task",
+      "goal": "trading-gold-and-bitcoin",
+      "text": "Ustad lesson #22: 20-day MA trend filter; 22:15 prices Gold $3,602.30, BTC $60,907.69 (14th straight check above $60,000)."
+    },
+    {
+      "id": "BL-20261201-089",
+      "time": "22:22",
+      "type": "task",
+      "goal": "radiant-sourcing-buyer-outreach",
+      "text": "Aslam Run 69 spawned, running (Run 67 ~20:56 cancelled, Run 68 21:19 cancelled)."
+    },
+    {
+      "id": "BL-20261201-090",
+      "time": "22:30",
+      "type": "task",
+      "goal": "video-content",
+      "text": "Bhul theke Shikha nightly report: verified Facebook views total 1,346 across 19 posts; TikTok 0; YT/IG not available."
+    },
+    {
+      "id": "BL-20261201-091",
+      "time": "22:34",
+      "type": "task",
+      "goal": "video-content",
+      "text": "#10 live on Instagram (instagram.com/reel/DgaalH2vpb1/); TikTok blocked; fresh upload task for #8+#10 started 23:00."
+    },
+    {
+      "id": "BL-20261201-092",
+      "time": "23:00",
+      "type": "task",
+      "goal": "boss-lab-research-panel",
+      "text": "Boss Lab nightly research run: 6 researchers completed; full-day paper compiled and QA-checked by Afaz."
+    }
+  ],
+  "timezone": "Asia/Dhaka",
+  "unverified_items": [
+    "TikTok #৩/#৪/#৫ রি-ট্রাই: হক্কার প্রথম সুইপে চেক করা ফাইলে এর কোনো রেকর্ড পাওয়া যায়নি — যাচাই হয়নি।",
+    "Radiant Varner (৩০ নভে ১৩:১৪) ও Asda (৩০ নভে ১৫:১৮) রিপ্লাইয়ের body পড়া বাকি — contents unverified (৩০ নভে রাতের এন্ট্রি থেকে)।",
+    "tmp-ep46/ep47/ep48-এ defective ব্যাকআপ আছে — এই দিনের অ্যাসেসমেন্টে যাচাই করা হয়নি।",
+    "Boss Lab check time '10 or 11' — Afaz set 23:00, never confirmed by Boss.",
+    "PreserveDesk final domain: 17:30 sections say preservedesk.vercel.app, the 23:00 all-projects report says propertypreservationbpo.vercel.app; live verification of the redeploy was still pending at log time.",
+    "Mentor verdict #7 (12-photo approval, per Hakka's 18:15 sweep) — DECISION-LOG entries found only up to #6.",
+    "Mafars retainer price: plan $1,200-$2,000/month vs live site 'from $800/month'.",
+    "TikTok #6 privacy flag not directly seen; #9 profile-grid count of 6 videos not seen (CAPTCHA).",
+    "Harness v2 compliance on 1 Dec — no router dispatch, PR or scorecard evidence found in the log ranges read.",
+    "100 rows 'Planned 2026-12-01' were not sent (a different set was mailed) — Aslam's explanation pending."
+  ]
+}

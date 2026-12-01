@@ -1,6 +1,6 @@
 # Cloudflare Skills Install Report — 2026-11-27
 
-Owner: Jafrul (hasanjunait2023@gmail.com, GitHub hasanjunait2023)
+Owner: Jafrul ([redacted-email], GitHub hasanjunait2023)
 Batch: Phase 2 Cloudflare — official Cloudflare skills (+24 folders)
 Timezone: Asia/Dhaka (UTC+6)
 

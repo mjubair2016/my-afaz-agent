@@ -1,0 +1,6 @@
+id: "custom.facebook-mcp"
+title: "Facebook MCP"
+description: "Manage a Facebook Page through the Graph API: post, schedule, reply to and moderate comments, read insights, and send Page DMs."
+include_in_prompt: true
+require_auth: true
+aliases: ["Facebook", "Facebook Page"]

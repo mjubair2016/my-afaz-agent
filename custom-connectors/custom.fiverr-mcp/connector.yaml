@@ -1,0 +1,6 @@
+id: "custom.fiverr-mcp"
+title: "Fiverr MCP"
+description: "Search Fiverr's marketplace for freelancers, check seller profiles, gigs and reviews, and scope a project with Mira."
+include_in_prompt: true
+require_auth: false
+aliases: ["Fiverr"]

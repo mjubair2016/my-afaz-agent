@@ -1,0 +1,23 @@
+name: short_video_final_qa
+title: Short video final QA gate
+description: Pass a short video only after a full blank frame scan and audio and card checks on the final file.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - cf36d00b
+  - 319c5312
+  - 0f3ba9b3
+  - 5c7a2cbf
+  - c52e8e7c
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Next 10 short video episodes pass QA with zero blank frame or dead tail escapes found after QA
+    window_days: 14
+  needs_review: false
+  rationale: 'Episodes #29 to #40 carried blank frames at the sting to mistake transition that sampled QA missed, including 18 blank frames in #40 and smaller counts in #33 #36 and #39 (cf36d00b). Recovery required a full re-render and scan of 11 episodes (319c5312, 0f3ba9b3), and later episodes still caught escapes only by full verification such as 75 blank frames in #47 (5c7a2cbf) and a silently failed audio fix in #50 caught by tail measurement (c52e8e7c). Existing verification guidance is generic and the character animation QA skill covers a different artifact, so this skill codifies the full scan plus visual transition check that closed the gap.'
+  review_after: 2026-12-15T12:37:37.199454+00:00
+  reviewed_at: 2026-12-01T12:37:37.199454+00:00
+  run_id: sirun_5c7c56b5cf9a46879323493461401713

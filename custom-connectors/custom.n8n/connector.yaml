@@ -1,0 +1,6 @@
+id: "custom.n8n"
+title: "n8n"
+description: "Reach Jafrul's own n8n instance through its MCP server for workflows, agents, skills, data tables and projects."
+include_in_prompt: true
+require_auth: true
+aliases: ["n8n MCP", "Agent Hub"]

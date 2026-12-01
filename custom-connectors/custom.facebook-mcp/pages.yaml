@@ -1,0 +1,47 @@
+# Facebook Pages registry — one Page token per page, one provider per page.
+# Token source: Graph API Explorer -> me/accounts -> the access_token shown
+# next to the page. Tokens are short-lived (~1-2h Explorer tokens); on expiry
+# re-paste via the same provider's reconnect capture link.
+# Verify a new token with: fb-run.py --provider <provider> <page_id> call-tool
+#   --name get_page_posts --arguments-file /tmp/empty-args.json
+# BOSS 2026-12-01 01:39: "এটা আমরা মালিক না" — keep ONLY ভুল থেকে শেখা configured
+# for now; Mafars token comes tomorrow. Do NOT configure the other 7 pages
+# unless Boss explicitly says so.
+pages:
+  - name: ভুল থেকে শেখা
+    page_id: "1561796923683442"
+    provider: custom.facebook-mcp
+    status: verified 2026-11-30 23:08 (get_page_info + get_page_posts live)
+  - name: Mafars
+    page_id: "1401329669739475"
+    profile_id: "61597015743848"
+    provider: custom.facebook-mcp-mafars
+    status: READ works with correct Graph page_id 1401329669739475 (get_page_info OK 2026-12-01 00:32) — 61597015743848 is the PROFILE id (profile.php?id=), NOT the page id; browser-reported URL id was wrong. POST still fails OAuth 200 (token lacks pages_manage_posts/pages_read_engagement) — needs a Mafars Page token generated WITH those permissions ticked in Explorer, then me/accounts → Mafars row.
+  - name: Safi Trading
+    page_id: "105890772127495"
+    provider: custom.facebook-mcp-safi-trading
+    status: pending token
+  - name: Safi Trading Int.
+    page_id: "100753635040257"
+    provider: custom.facebook-mcp-safi-trading-int
+    status: pending token
+  - name: Safi Jubair Vlog
+    page_id: "108878641368310"
+    provider: custom.facebook-mcp-safi-jubair-vlog
+    status: pending token
+  - name: Safi Apparels
+    page_id: "103902244777043"
+    provider: custom.facebook-mcp-safi-apparels
+    status: pending token
+  - name: Safi Fashion
+    page_id: "105847761244594"
+    provider: custom.facebook-mcp-safi-fashion
+    status: pending token
+  - name: Safi Export Zone
+    page_id: "434415180652539"
+    provider: custom.facebook-mcp-safi-export-zone
+    status: pending token
+  - name: Bazaar Ghaat
+    page_id: "805411869833085"
+    provider: custom.facebook-mcp-bazaar-ghaat
+    status: pending token

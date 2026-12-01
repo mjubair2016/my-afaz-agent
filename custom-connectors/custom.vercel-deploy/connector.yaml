@@ -1,0 +1,6 @@
+id: "custom.vercel-deploy"
+title: "Vercel Deploy"
+description: "Deploy a static frontend to Vercel by uploading files by SHA1 and creating a deployment for the Agentic OS project."
+include_in_prompt: true
+require_auth: true
+aliases: ["Vercel deployment"]

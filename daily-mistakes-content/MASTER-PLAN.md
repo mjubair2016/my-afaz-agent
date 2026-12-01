@@ -34,7 +34,7 @@
 | **Facebook** | ভুল থেকে শেখা (Page ID 1561796923683442), Digital Creator — https://www.facebook.com/profile.php?id=61596689475929 | ✅ রেডি — ২টা Reel পোস্ট হয়েছে (#১ বেতন, #২ OTP)। ইউজারনেম @bhulthekeshikha এখনো বসেনি — পরে আবার চেষ্টা করতে হবে। |
 | **YouTube** | ভুল থেকে শেখা — @bhulthekeshikha — https://www.youtube.com/@bhulthekeshikha | ✅ রেডি — ২টা Short লাইভ (#১: youtube.com/shorts/6h-vuwne_AE, #২: youtube.com/shorts/NMol581ED9o)। |
 | **Instagram** | ভুল থেকে শেখা — **@bhulthekeshikha.bd** — https://www.instagram.com/bhulthekeshikha.bd/ | ✅ রেডি — Professional (Creator) ✅, লোগো ✅, বায়ো ✅, Accounts Center-এ লিংক ✅। ১ম Reel লাইভ (#২ OTP): https://www.instagram.com/reel/DgUzmX9zVQG/ |
-| **TikTok** | @bhulthekeshikha (খোলা হয়নি) | ⏳ বাকি — Boss নিজে সাইনআপের পাজলটা করবেন (ফোন +880 1970 796 449, জন্ম ৯ ফেব্রু ১৯৯৪)। অ্যাকাউন্ট হলেই ক্রস-পোস্ট শুরু। |
+| **TikTok** | @bhulthekeshikha (খোলা হয়নি) | ⏳ বাকি — Boss নিজে সাইনআপের পাজলটা করবেন (ফোন +880-XXXX-XXXXXX, জন্ম [redacted-DOB])। অ্যাকাউন্ট হলেই ক্রস-পোস্ট শুরু। |
 
 **নোট:** পুরনো Instagram @bhulthekeshikha এখনো সেলফি-গেটে আটকে আছে (১৮০ দিন সময় আছে) — ওটাতে প্রথম Reel-টা আছে, কিন্তু সক্রিয় অ্যাকাউন্ট এখন @bhulthekeshikha.bd।
 
