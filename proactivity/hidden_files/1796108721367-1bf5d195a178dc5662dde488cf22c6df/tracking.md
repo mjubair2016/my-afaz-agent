@@ -1,0 +1,697 @@
+## [source:1] Radiant Sourcing buyer outreach
+
+active · Updated: 2026-12-01T06:50:30Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Changed since checkpoint:** true
+- **Description:** Find and verify new garments buyers for Radiant Sourcing and send outreach by email, with follow-ups, so new buyers are secured. Radiant currently has only one buyer, Crazy Line in Israel, and works across woven, knit and sweater for men, women and kids. Hostinger Mail is connected and tested, the first six mails are sent, the buyer list has grown to 207 in one file and in Notion, and Aslam collects buyers daily for 100 mails a day, finishing by 21:00 with a daily report.
+- **Goal id:** goal_18dc68002404
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Run 59 finished: 9 new verified leads added; buyer list now 3,184 rows; Dec 30 batch at 67/100.
+- **Updated at:** 2026-12-01T06:50:30Z (UTC)
+
+## [source:2] GSC হোম ইনডেক্স অনুরোধ — পুনরায় চেষ্টা
+
+active · Updated: 2026-12-01T04:53:34Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_2b265c7037e6"})`
+
+- **Changed since checkpoint:** true
+- **Description:** PreserveDesk সাইটের Google Search Console ইনডেক্সিং অনুরোধের ফলো-আপ। মালিকানা যাচাই ও সাইটম্যাপ সফল (১০ URL), হোম পেজ ইতিমধ্যে ইনডেক্সড। ১ ডিসেম্বর পুনরায়-ক্রলের অনুরোধ গুগলের দৈনিক কোটায় আটকেছে; ২ ডিসেম্বর আবার চেষ্টা করতে হবে, সাইন-ইনে বসের ফোনের অনুমোদন লাগবে।
+- **Goal id:** goal_2b265c7037e6
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** গুগলের দৈনিক কোটা শেষ — হোমের পুনরায়-ক্রল অনুরোধ ২ ডিসেম্বর সকাল ~১০টায় আবার চেষ্টা হবে।
+- **Updated at:** 2026-12-01T04:53:34Z (UTC)
+
+## [source:3] Total system Notion backup
+
+active · Updated: 2026-11-29T13:37:39Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_30285e51ae29"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Keep a complete A-to-Z backup of Afaz's total system — Powerhouse, Production House, router, QA, Idea Box, and standing rules — in a separate Notion workspace, with no passwords, keys, phone numbers, or buyer emails. The backup is replaced with a fresh copy every Sunday, starting 6 December 2026.
+- **Goal id:** goal_30285e51ae29
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Backup created in Notion with six sub-pages; next weekly replacement on 6 December.
+- **Updated at:** 2026-11-29T13:37:39Z (UTC)
+
+## [source:4] Agentic OS
+
+active · Updated: 2026-11-29T13:37:39Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_3a75d9502738"})`
+
+- **Changed since checkpoint:** false
+- **Description:** A realtime command centre showing every agent, project, and latest progress in one place. It covers all eight co-agents plus Afaz across Radiant, ICP, branding, video, trading, Solixoo, Rosui Ghor, and the Idea Box, with totals refreshed every 15 minutes from real files. It is built in Space as a desktop web and mobile app-like experience, maintained for life.
+- **Goal id:** goal_3a75d9502738
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Agentic OS v2 is live with a Work Timeline page and 3D-style avatars for every agent.
+- **Updated at:** 2026-11-29T13:37:39Z (UTC)
+
+## [source:5] Mafars AI outsourcing firm
+
+active · Updated: 2026-11-29T20:44:30Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_44b9261d463c"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Boss asked for Mafars, an AI outsourcing firm working 24/7 on freelance sites. The agency model is possible, though AI alone cannot open accounts, bid, or withdraw because KYC and payment are in a human name and auto-bidding is banned on Upwork. Phase 1 prep and Block 2 are done and QA-checked, the Fiverr MCP is connected for buyer-side research, and Boss's Fiverr buyer account is logged in — Block 3 seller setup, verification and payment stay with Boss.
+- **Goal id:** goal_44b9261d463c
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Fiverr buyer account mdjubair604 logged in at 35%; seller setup still waits on Boss.
+- **Updated at:** 2026-11-29T20:44:30Z (UTC)
+
+## [source:6] Social media branding
+
+active · Updated: 2026-12-01T05:32:26Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_5fae3f8b157f"})`
+
+- **Changed since checkpoint:** true
+- **Description:** Manage Boss's personal branding across Facebook, Instagram, LinkedIn, Threads, Twitter and TikTok, with daily 23:00 drafts, comment replies checked at 10:00, and a daily TikTok video ready for Boss to post. X and TikTok stay Boss's to post from Afaz's drafts and videos, while Facebook, Instagram, LinkedIn and Threads are automated. Co-agent Aranya researches trends and target people hourly, prepares follow lists, and reports at midnight, growing Instagram by 5 follows a day.
+- **Goal id:** goal_5fae3f8b157f
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Instagram growth today: 5 follows completed and the daily limit reached, with 26 more pending and 14 total followed so far.
+- **Updated at:** 2026-12-01T05:32:26Z (UTC)
+
+## [source:7] Rosui Ghor Chira Bhaja promotional video
+
+active · Updated: 2026-11-27T18:16:17Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_721ba2242839"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Make a polished promotional video for Rosui Ghor's homemade Chira Bhaja using the four product photos Jafrul shared. The video should present the product attractively for promotion, using the supplied photos as its source material.
+- **Goal id:** goal_721ba2242839
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Vertical and 1:1 reels delivered; waiting for Jafrul's choice on music or price/weight/phone/order text.
+- **Updated at:** 2026-11-27T18:16:17Z (UTC)
+
+## [source:8] Radiant Events লিড ও মার্কেট আপডেট
+
+active · Updated: 2026-11-30T21:23:12Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_75d7ead93d49"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Radiant Events-এর জন্য ঢাকার সম্ভাব্য ক্লায়েন্ট লিড সংগ্রহ (শুধু পাবলিক তথ্য, কাউকে যোগাযোগ নয়) এবং মার্কেট ও ট্রেন্ড অ্যানালাইসিস চালিয়ে যাওয়া। প্রতিদিন রাত ২১:০০-এ সংক্ষিপ্ত আপডেট। ট্যাগলাইন, প্যাকেজের দাম ও লঞ্চের সিদ্ধান্ত Boss-এর — সেগুলোতে হাত দেওয়া হয় না।
+- **Due at:** 2026-12-01 23:59:59+00
+- **Goal id:** goal_75d7ead93d49
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** আউটরিচ ক্যালেন্ডার ও মেসেজ খসড়া তৈরি — পাঠানো হয়নি; Boss-এর ৩টি সিদ্ধান্তের (ট্যাগলাইন, প্রেরকের নাম/যোগাযোগ, Subject) অনুমোদন লাগবে।
+- **Updated at:** 2026-11-30T21:23:12Z (UTC)
+
+## [source:9] Idea Box
+
+active · Updated: 2026-11-29T13:37:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_868311fe3fa4"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Every business idea or topic Boss shares goes into the Idea Box so nothing is missed, kept in one file per idea with research, data analysis, a report and a plan. Each idea waits for Boss's approval of its plan before work starts, and ongoing reports keep updating the same file.
+- **Goal id:** goal_868311fe3fa4
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Idea Box set up; NGB campaign filed as IDEA-006, with research waiting for Boss's go-ahead.
+- **Updated at:** 2026-11-29T13:37:40Z (UTC)
+
+## [source:10] Somuj Mama deployment plan
+
+active · Updated: 2026-11-29T20:44:30Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_8d5b465817da"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Boss asked Afaz to deploy his maternal uncle Monirul Amin Sobuj for real output as research and analysis lead for ICP and NGB. The plan has been delivered to Mama, and Afaz now runs the automated loop — sending material, analysing replies, replying directly, and submitting only the final report to Boss.
+- **Goal id:** goal_8d5b465817da
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Afaz now handles Mama fully without waiting for OK, and the ICP daily report reached Mama at 22:46 and 22:48.
+- **Updated at:** 2026-11-29T20:44:30Z (UTC)
+
+## [source:11] Facebook mutual friends list over 20
+
+active · Updated: 2026-11-27T18:16:17Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_8ffa375536f5"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Build a list of Jafrul's Facebook friends with more than 20 mutual friends, including each person's name and Facebook profile link. The first attempt checked about 272 friends and found 123 over 20, but profile links were not collected and the list did not reach the end.
+- **Goal id:** goal_8ffa375536f5
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Partial list delivered — 272 friends checked and 123 over 20, but links missing and list incomplete after the browser crashed.
+- **Updated at:** 2026-11-27T18:16:17Z (UTC)
+
+## [source:12] Social media profile audit
+
+active · Updated: 2026-11-29T00:46:56Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_9a19d58895ea"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Analyse Jafrul's Facebook, Instagram and LinkedIn profiles and check whether they present him correctly. LinkedIn has been reviewed and its gaps identified; Facebook and Instagram still need their links before they can be checked.
+- **Goal id:** goal_9a19d58895ea
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Profiles confirmed as yours, and the LinkedIn Founder entry is complete with ICP's 1 November 2026 start and focus line, ready to paste.
+- **Updated at:** 2026-11-29T00:46:56Z (UTC)
+
+## [source:13] ভুল থেকে শেখা video content
+
+active · Updated: 2026-12-01T06:16:40Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_b3729ca03318"})`
+
+- **Changed since checkpoint:** true
+- **Description:** Create daily short videos about everyday mistakes people make, showing each mistake and its solution in a short story. A researcher finds daily mistakes, a storyteller turns each into a story, and a video editor makes a presentable short video, starting with two videos a day. The page launches on Facebook, YouTube, Instagram and TikTok under the name ভুল থেকে শেখা.
+- **Goal id:** goal_b3729ca03318
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Nipun finalized #54, wrote #55’s story and is fixing #31–#40; #55 needs a photo decision before build.
+- **Updated at:** 2026-12-01T06:16:40Z (UTC)
+
+## [source:14] Impact Contribution Limited planning
+
+active · Updated: 2026-11-30T16:09:11Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_b43346a0dd48"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Advance Impact Contribution Limited (ICP), formerly IIP, from planning through its business model and step-by-step execution, with Muse as the planning and support lead. The community has 130+ members, a director board is being formed, and a draft roadmap covers verifying the name, director contributions, and funds before community growth and a pilot project. ICP's Notion data has been researched and summarised, and its folder and roadmap are now under the ICP name.
+- **Goal id:** goal_b43346a0dd48
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** 15 new proposals added today — total now 55; 22:00 meeting report posted in ICP chat.
+- **Updated at:** 2026-11-30T16:09:11Z (UTC)
+
+## [source:15] Eximtool garments buyer leads with emails
+
+active · Updated: 2026-11-27T18:16:17Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_b778989b38b9"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Collect garments buyer leads from Eximtool, including email IDs and other available lead data, and compile them into a document file. The site showed 4,292 verified buyers in total, with 485 in garments/RMG across 25 pages.
+- **Goal id:** goal_b778989b38b9
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** No buyer emails collected — contacts unlock only on Pro at ৳999/month; waiting for Jafrul to log in again and decide on Pro.
+- **Updated at:** 2026-11-27T18:16:17Z (UTC)
+
+## [source:16] Co-agent status board
+
+active · Updated: 2026-12-01T06:17:23Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_ccbfe2cd24f1"})`
+
+- **Changed since checkpoint:** true
+- **Description:** Give Boss one place to see what the co-agents are doing across Radiant, ICP and branding. The board is updated daily at 23:30, alongside the daily reports at 21:00, 22:00 and 23:00 in each project's chat.
+- **Goal id:** goal_ccbfe2cd24f1
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** All 7 co-agents working as of 12:15; no restarts needed.
+- **Updated at:** 2026-12-01T06:17:23Z (UTC)
+
+## [source:17] Jafrul total setup blueprint implementation
+
+active · Updated: 2026-11-29T13:37:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f06fef7b0016"})`
+
+- **Changed since checkpoint:** false
+- **Description:** Set up, configure, and install everything in Jafrul's total setup blueprint and profile files, and prepare Muse to work in that way. This covers runtimes, custom skills, connectors, projects, and the standing Bengali-first, Asia/Dhaka working setup.
+- **Goal id:** goal_f06fef7b0016
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Powerhouse and Production House built and agent intelligence tested; Airtable connection blocked on both routes.
+- **Updated at:** 2026-11-29T13:37:40Z (UTC)
+
+## [source:18] Trading — Gold and Bitcoin
+
+active · Updated: 2026-12-01T06:19:48Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Changed since checkpoint:** true
+- **Description:** Learn trading from zero and build it into a profession, focused only on Gold (XAU/USD) and Bitcoin (BTC/USD). Munim, the trading agent, follows a one-week training to 5 December and gives instructions to trade by, while Ustad teaches one story-style lesson a day at 09:00 and Anwesha researches around the clock and reports nightly at 23:00. Practice starts on demo, real money only later, and never with borrowed money.
+- **Goal id:** goal_f7803ba58ecc
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Munim is back online after submitting the late Lesson 6 summary, and all ten specialists are active again.
+- **Updated at:** 2026-12-01T06:19:48Z (UTC)
+
+## [source:19] সুপার-ট্রেডার ঘণ্টায় চেক — ১১:১৫
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T05:18:43Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** ১০ জন স্পেশালিস্টই গত ঘণ্টায় কাজ করেছে (DXY কম্পাস MAP-এ যোগ + Day 4 প্রস্তুতি), আর মুনিম প্রায় ৩ ঘণ্টা নতুন আউটপুট না দেওয়ায় তাকে পাঠ ৬-এর সারসংক্ষেপ ১২:০০-এর মধ্যে জমা দিতে বলা হয়েছে।
+- **Effective at:** 2026-12-01T05:18:43Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** ১১:১৫-এর ঘণ্টায় চেক শেষ — ১০ স্পেশালিস্ট সক্রিয়, মুনিমকে আবার চালু করা হয়েছে।
+- **Update id:** goal_update_111a658806ad
+- **Updated at:** 2026-12-01T05:18:43Z (UTC)
+
+## [source:20] Episode #6 posted — 3 of 4 platforms live
+
+ভুল থেকে শেখা video content · Updated: 2026-12-01T03:47:44Z · Item details: `tracking.get({"goal_id":"goal_b3729ca03318"})`
+
+- **Description:** Episode #6 (fan-light) went live on three platforms, but TikTok stopped at identity verification, so Boss will need to post that one from the app himself.
+- **Effective at:** 2026-12-01T03:47:44Z (UTC)
+- **Goal:** ভুল থেকে শেখা video content
+- **Goal id:** goal_b3729ca03318
+- **Summary:** Episode #6 posted live on Facebook, YouTube and Instagram; TikTok blocked at phone verification — Boss needs to post it from the app.
+- **Update id:** goal_update_11fabeb6ac2c
+- **Updated at:** 2026-12-01T03:47:44Z (UTC)
+
+## [source:21] সকাল ৯টার ট্রেডিং ব্রিফিং — ১ ডিসেম্বর
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T03:03:58Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** রাতের সারসংক্ষেপে বিটকয়েনের নভেম্বর বন্ধ (~$৫৯,৩০০–৫৯,৫০০) আর এইমাত্র $৬০,০০০-এর ওপরে ওঠা জানানো হয়েছে, তবে ডেইলি ক্লোজ নয় বলে ব্রেকআউট বলা হয়নি।
+- **Effective at:** 2026-12-01T03:03:58Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** ১ ডিসের সকাল ৯টার ব্রিফিং Trading চ্যাটে দেওয়া হয়েছে — পাঠ ৪ ক্যান্ডেলস্টিক ও মুনিমের Day 3 ট্রেনিংসহ।
+- **Update id:** goal_update_181c971137c7
+- **Updated at:** 2026-12-01T03:03:58Z (UTC)
+
+## [source:22] আসলাম নিষ্ক্রিয় — রান ৫২ শুরু
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T02:18:54Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** সকাল ০৮:১৫-র চেকে দেখা গেল রান ৫১ শেষ হয়ে গেছে, তাই আসলামকে আবার কাজে লাগানো হয়েছে — সে এখন ২৯ ডিসেম্বরের আংশিক ব্যাচ ভরাট ও নতুন যাচাইকৃত বায়ার খুঁজছে।
+- **Effective at:** 2026-12-01T02:18:54Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** আসলাম নিষ্ক্রিয় পাওয়া গেছে — নতুন রান ৫২ শুরু হয়েছে, বায়ার খোঁজা আবার চলছে।
+- **Update id:** goal_update_1dbecc849eca
+- **Updated at:** 2026-12-01T02:18:54Z (UTC)
+
+## [source:23] Aslam run 57 halted on duplicate-agent collision
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T05:26:35Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** The watchdog's run-57 agent found a second Aslam agent already running the same pipeline and halted to avoid duplicate rows; run 56's fetcher process is still alive in the background, and 163 salvaged leads with a scope review are saved for a careful follow-up pass.
+- **Effective at:** 2026-12-01T05:26:35Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** Run 57 stopped before appending: a duplicate run-57 agent is running the same pipeline, so no leads were added and the buyer list is unchanged.
+- **Update id:** goal_update_24143d98d467
+- **Updated at:** 2026-12-01T05:26:35Z (UTC)
+
+## [source:24] Apu re-verification done — 2 major errors fixed
+
+Co-agent status board · Updated: 2026-12-01T05:24:03Z · Item details: `tracking.get({"goal_id":"goal_ccbfe2cd24f1"})`
+
+- **Description:** The idle-time restart paid off: Apu re-checked today's five proposals, corrected a wrong market-size claim and a wrong payback period, marked unverified figures, and prepared the daily report draft for the 22:00 meeting.
+- **Effective at:** 2026-12-01T05:24:03Z (UTC)
+- **Goal:** Co-agent status board
+- **Goal id:** goal_ccbfe2cd24f1
+- **Summary:** Apu's restart run finished at 11:22 — his re-verification caught and fixed 2 major errors, and the 1 Dec report draft is ready for 22:00.
+- **Update id:** goal_update_2f2676eee7e1
+- **Updated at:** 2026-12-01T05:24:03Z (UTC)
+
+## [source:25] Instagram-এ আজ ৫ জন ফলো সম্পন্ন
+
+Social media branding · Updated: 2026-12-01T05:32:26Z · Item details: `tracking.get({"goal_id":"goal_5fae3f8b157f"})`
+
+- **Description:** আজকের ৫টি ফলো সম্পন্ন হয়েছে — @garmenttechbd, @essentialgarmentsbd, @verostylelimited, @esnl_group ও @mosh.arof5744 — এবং তালিকায় মোট ১৪ জন ফলো হয়েছে।
+- **Effective at:** 2026-12-01T05:32:26Z (UTC)
+- **Goal:** Social media branding
+- **Goal id:** goal_5fae3f8b157f
+- **Summary:** আজ ৫ জনকে Instagram-এ ফলো করা হয়েছে; ডেইলি লিমিট পূর্ণ, বাকি ২৬ জন পেন্ডিং।
+- **Update id:** goal_update_2f4fca206268
+- **Updated at:** 2026-12-01T05:32:26Z (UTC)
+
+## [source:26] Hourly team check — 11:15
+
+ভুল থেকে শেখা video content · Updated: 2026-12-01T05:16:45Z · Item details: `tracking.get({"goal_id":"goal_b3729ca03318"})`
+
+- **Description:** The 11:15 hourly check found Nipun active — episode #53 approved and episode #54 rendered and in QA — while Prochar and Banijya had no new files in the past hour.
+- **Effective at:** 2026-12-01T05:16:45Z (UTC)
+- **Goal:** ভুল থেকে শেখা video content
+- **Goal id:** goal_b3729ca03318
+- **Summary:** Nipun finished episode #53 (QA-approved) and rendered episode #54; Prochar and Banijya idle in the last hour.
+- **Update id:** goal_update_38f81a77848f
+- **Updated at:** 2026-12-01T05:16:45Z (UTC)
+
+## [source:27] Super-Trader hourly check — 10:15
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T04:23:40Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** The 10:15 check found nine specialists with no new output for over three hours, so all ten were re-dispatched as agents to add the morning DXY compass to their market maps, and the hourly status report went to the Trading chat.
+- **Effective at:** 2026-12-01T04:23:40Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** Nine of ten specialists were idle since ~06:25 and have been restarted; Munim's DXY compass is done and the 12-line hourly report is out.
+- **Update id:** goal_update_3ad96a1645d0
+- **Updated at:** 2026-12-01T04:23:40Z (UTC)
+
+## [source:28] Hourly lesson 09:00 — Partial profit booking
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T03:18:07Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** Ustad's 09:00 lesson taught partial profit booking — close half at the first target and let the rest run with the stop at breakeven — using today's real Bitcoin bounce off $57,873 and gold near $3,622 as the worked example.
+- **Effective at:** 2026-12-01T03:18:07Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** 09:00 hourly lesson done: partial profit booking, with live BTC $60,355 and gold $3,622.
+- **Update id:** goal_update_3d0a3f076d9e
+- **Updated at:** 2026-12-01T03:18:07Z (UTC)
+
+## [source:29] Added GSC হোম ইনডেক্স অনুরোধ — পুনরায় চেষ্টা
+
+GSC হোম ইনডেক্স অনুরোধ — পুনরায় চেষ্টা · Updated: 2026-12-01T04:53:34Z · Item details: `tracking.get({"goal_id":"goal_2b265c7037e6"})`
+
+- **Description:** PreserveDesk সাইটের Google Search Console ইনডেক্সিং অনুরোধের ফলো-আপ। মালিকানা যাচাই ও সাইটম্যাপ সফল (১০ URL), হোম পেজ ইতিমধ্যে ইনডেক্সড। ১ ডিসেম্বর পুনরায়-ক্রলের অনুরোধ গুগলের দৈনিক কোটায় আটকেছে; ২ ডিসেম্বর আবার চেষ্টা করতে হবে, সাইন-ইনে বসের ফোনের অনুমোদন লাগবে।
+- **Effective at:** 2026-12-01T04:53:34Z (UTC)
+- **Goal:** GSC হোম ইনডেক্স অনুরোধ — পুনরায় চেষ্টা
+- **Goal id:** goal_2b265c7037e6
+- **Summary:** গুগলের দৈনিক কোটা শেষ — হোমের পুনরায়-ক্রল অনুরোধ ২ ডিসেম্বর সকাল ~১০টায় আবার চেষ্টা হবে।
+- **Update id:** goal_update_43dfe3b344ca
+- **Updated at:** 2026-12-01T04:53:34Z (UTC)
+
+## [source:30] Aslam watchdog: run 57 started after run 56 timeout
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T05:19:01Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** The watchdog found no Aslam run active — run 56 had been cut off by a timeout with no leads added — so it started run 57 to keep buyer research going.
+- **Effective at:** 2026-12-01T05:19:01Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** Aslam was idle after run 56 timed out; run 57 spawned and is now researching new verified buyers.
+- **Update id:** goal_update_44bc118f660f
+- **Updated at:** 2026-12-01T05:19:01Z (UTC)
+
+## [source:31] Aslam run 59 complete — 9 new leads
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T06:50:30Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** Aslam's run 59 finished with 9 new verified buyer leads added to the list and Notion, and the Dec 30 batch is now 67 of 100 — 33 more are still needed for the next send day.
+- **Effective at:** 2026-12-01T06:50:30Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** Run 59 done: 9 new verified leads added; buyer list now 3,184 rows; Dec 30 batch 67/100.
+- **Update id:** goal_update_5420992446d5
+- **Updated at:** 2026-12-01T06:50:30Z (UTC)
+
+## [source:32] সুপার-ট্রেডার ঘণ্টায় চেক — ১২:১৫
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T06:19:48Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** দুপুর ১২:১৫-র চেকে ১০ জনের শেষ আউটপুট ~১০:২৩–১০:২৬ পাওয়া গেছে, আর মুনিমের ১২:০০-এর সময়সীমা পেরিয়ে যাওয়া সারসংক্ষেপ এখন জমা হয়েছে।
+- **Effective at:** 2026-12-01T06:19:48Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** ১০ স্পেশালিস্ট সক্রিয়; মুনিম বসে ছিল — পাঠ ৬-এর সারসংক্ষেপ জমা হয়েছে, আবার চালু হলো।
+- **Update id:** goal_update_5cfedc087dc8
+- **Updated at:** 2026-12-01T06:19:48Z (UTC)
+
+## [source:33] Super-Trader hourly check — 08:15
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T02:21:21Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** The 08:15 hourly check found no one idle over 2 hours, with the last outputs at about 06:24–06:28, and the 12-line status report was sent to the Trading chat.
+- **Effective at:** 2026-12-01T02:21:21Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** Hourly check done at 08:15: all 10 specialists active, Munim's 08:00 DXY compass 15 minutes late and being produced now.
+- **Update id:** goal_update_5d61f25ea4b6
+- **Updated at:** 2026-12-01T02:21:21Z (UTC)
+
+## [source:34] সুপার-ট্রেডার ঘণ্টায় চেক — ০৯:১৫
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T03:18:38Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** সুপার-ট্রেডার টিমের ঘণ্টায় ফলো-আপে যাচাই হলো ১০ স্পেশালিস্ট ও মুনিম সবাই সক্রিয় আছে; মুনিমের DXY কম্পাস (১০৪.৪৫) জমা হয়েছে, তবে ১০ জনের MAP-এ কম্পাস যোগ করা এখনো বাকি — ০৯:১৫ চেকে তা আবার কিউয়ে লেখা হয়েছে।
+- **Effective at:** 2026-12-01T03:18:38Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** ০৯:১৫ ঘণ্টায় চেক সম্পূর্ণ — ১০ স্পেশালিস্টের কেউ বসে নেই, DXY কম্পাস হয়েছে।
+- **Update id:** goal_update_6235e0604c82
+- **Updated at:** 2026-12-01T03:18:38Z (UTC)
+
+## [source:35] ঘণ্টার শেখা ১১:০০ — রিস্ক-টু-রিওয়ার্ড ১:২
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T05:19:24Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** আজকের লাইভ বাজার (BTC $60,537.75, Gold $3,622.11) দিয়ে দেখানো হলো — দুটো বাজারেই হিসাব মেলেনি, তাই নিয়ম বলে ট্রেড নয়।
+- **Effective at:** 2026-12-01T05:19:24Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** ১১:০০ ঘণ্টার শেখা শেষ — টেকনিক: রিস্ক-টু-রিওয়ার্ড ১:২, Afaz QA-পাস।
+- **Update id:** goal_update_690189c88b86
+- **Updated at:** 2026-12-01T05:19:24Z (UTC)
+
+## [source:36] Hourly team check — 09:15
+
+ভুল থেকে শেখা video content · Updated: 2026-12-01T03:16:27Z · Item details: `tracking.get({"goal_id":"goal_b3729ca03318"})`
+
+- **Description:** The 09:15 hourly check found no new files in the last hour, though Nipun completed episodes #49 and #50 (both v1 FINAL, QA-passed) just before the hour, while প্রচার and বাণিজ্য have not touched a file since 30 November 21:00.
+- **Effective at:** 2026-12-01T03:16:27Z (UTC)
+- **Goal:** ভুল থেকে শেখা video content
+- **Goal id:** goal_b3729ca03318
+- **Summary:** Hourly check 09:15: no new files in the last hour; Nipun finished episodes #49 and #50 just before, প্রচার and বাণিজ্য idle since last night.
+- **Update id:** goal_update_6f2b82193531
+- **Updated at:** 2026-12-01T03:16:27Z (UTC)
+
+## [source:37] Hourly cross-check 11:15 — 6 working, Apu restarted
+
+Co-agent status board · Updated: 2026-12-01T05:19:23Z · Item details: `tracking.get({"goal_id":"goal_ccbfe2cd24f1"})`
+
+- **Description:** Hourly check verified all seven co-agents from their workspace files: Aslam, Aranya, Munim, Ustad, Anwesha and Nipun are all working with fresh output in the last hour, while Apu had no new output since 09:24 and was restarted on his standing idle-time re-verification work.
+- **Effective at:** 2026-12-01T05:19:23Z (UTC)
+- **Goal:** Co-agent status board
+- **Goal id:** goal_ccbfe2cd24f1
+- **Summary:** 11:15 cross-check done — 6 of 7 co-agents working, Apu was idle and has been restarted.
+- **Update id:** goal_update_79f8ff5ced18
+- **Updated at:** 2026-12-01T05:19:23Z (UTC)
+
+## [source:38] Aslam idle — run 54 restarted
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T04:17:05Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** No Aslam run was active and the buyer list stood at 3,054 lines, so a fresh run was started to find new leads and complete the 30 December batch.
+- **Effective at:** 2026-12-01T04:17:05Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** Aslam was idle at the 10:15 check, so watchdog spawned research run 54 to collect new verified buyer leads.
+- **Update id:** goal_update_7c88c71af3f1
+- **Updated at:** 2026-12-01T04:17:05Z (UTC)
+
+## [source:39] ০৮:১৫ ঘণ্টার ক্রস-চেক — সবাই কাজে আছে
+
+Co-agent status board · Updated: 2026-12-01T02:18:14Z · Item details: `tracking.get({"goal_id":"goal_ccbfe2cd24f1"})`
+
+- **Description:** ঘণ্টার ক্রস-চেকে সব কো-এজেন্টের নতুন আউটপুট যাচাই হয়েছে — নিপুণের পর্ব #৫০, অপুর প্রপোজাল #৬৬–৭০, আসলামের run51 — আর স্ট্যাটাস বোর্ড আপডেট করে ৫টি গ্রুপ চ্যাটে আলাদা আপডেট পাঠানো হয়েছে।
+- **Effective at:** 2026-12-01T02:18:14Z (UTC)
+- **Goal:** Co-agent status board
+- **Goal id:** goal_ccbfe2cd24f1
+- **Summary:** ০৮:১৫ চেক: ৭ জনের ৭ জনই কাজে আছে; কাউকে আবার চালু করতে হয়নি।
+- **Update id:** goal_update_8bb3f747b735
+- **Updated at:** 2026-12-01T02:18:14Z (UTC)
+
+## [source:40] Run 55 done — 15 new leads, run 56 started
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T05:02:53Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** Run 55's 15 new leads were verified in the files, and a fresh run was started to fill the 29 December batch to 100 and then complete the 30 December batch.
+- **Effective at:** 2026-12-01T05:02:53Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** Run 55 added 15 verified leads (CSV now 3,080 rows, Dec 29 batch 63/100) and watchdog immediately spawned run 56 to keep Aslam working.
+- **Update id:** goal_update_9b13e767a3b7
+- **Updated at:** 2026-12-01T05:02:53Z (UTC)
+
+## [source:41] Hourly lesson 08:15 — Never average down
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T02:20:52Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** Ustad's hourly lesson taught Boss never to average down, using today's real Bitcoin prices to show how adding to a loser turns a $27.79 loss into a $44.92 one.
+- **Effective at:** 2026-12-01T02:20:52Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** 08:15 hourly lesson done — "Don't add to a losing trade" (never average down), QA-passed and filed.
+- **Update id:** goal_update_9d04f46d94cd
+- **Updated at:** 2026-12-01T02:20:52Z (UTC)
+
+## [source:42] ঘণ্টার শেখা: ডলার দেখে সোনা বোঝা
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T06:18:13Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** উস্তাদের ঘণ্টার শেখায় আজ ডলার ইনডেক্স (DXY) দেখে সোনা বোঝার নিয়ম শেখানো হয়েছে, আজকের বাজারের আসল সংখ্যা দিয়ে।
+- **Effective at:** 2026-12-01T06:18:13Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** ১২:১৫-এর শেখা তৈরি — ডলার ২০ মাসের সর্বোচ্চের কাছে থাকায় সোনায় চাপ, এই সম্পর্কটাই আজকের টেকনিক।
+- **Update id:** goal_update_a231b6382880
+- **Updated at:** 2026-12-01T06:18:13Z (UTC)
+
+## [source:43] Hourly team check 12:15
+
+ভুল থেকে শেখা video content · Updated: 2026-12-01T06:16:40Z · Item details: `tracking.get({"goal_id":"goal_b3729ca03318"})`
+
+- **Description:** The 12:15 hourly check found Nipun working (episode #54 finalised with covers, episode #55 story written, blank-gap fixes noted across episodes #31–#40), while Prochar and Banijya had no new files in the last hour, and episode #55's story reuses a model photo already used in earlier episodes.
+- **Effective at:** 2026-12-01T06:16:40Z (UTC)
+- **Goal:** ভুল থেকে শেখা video content
+- **Goal id:** goal_b3729ca03318
+- **Summary:** Hourly check 12:15: Nipun active (#54 final, #55 story, #31–#40 blank-gap fixes); Prochar and Banijya idle in the last hour; #55 reuses a photo already used before, so a decision is needed before it is built.
+- **Update id:** goal_update_b4bac915bd85
+- **Updated at:** 2026-12-01T06:16:40Z (UTC)
+
+## [source:44] আসলাম রান ৫৩ সম্পূর্ণ — ১২ নতুন লিড
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T03:46:25Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** আসলামের রান ৫৩ সম্পূর্ণ হয়েছে: ১২টি নতুন যাচাই করা বায়ার লিড (YMI Jeans সহ) তালিকায় যোগ হয়েছে, মোট এখন ৩,০৫৩টি; Notion ও Google Sheet-ও আপডেট করা হয়েছে। ২৯ ডিসেম্বরের ব্যাচে এখনো ৬৪টি লিড লাগবে, পরের রান সেটা চালিয়ে যাবে।
+- **Effective at:** 2026-12-01T03:46:25Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** রান ৫৩ শেষ — ১২টি নতুন যাচাই করা লিড যোগ হয়েছে; ২৯ ডিসেম্বরের ব্যাচ এখন ৩৬/১০০।
+- **Update id:** goal_update_b5ba580ecdd0
+- **Updated at:** 2026-12-01T03:46:25Z (UTC)
+
+## [source:45] ০৮:১৫ ঘণ্টার চেক — সোনার সাপোর্ট ভাঙল, বিটকয়েন $60,000-এর নিচে
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T02:17:24Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** ঘণ্টার গবেষণায় সোনা এক ঘণ্টায় ০.৮১% পড়ে $3,620 সাপোর্ট ভেঙেছে (ডলার শক্ত + ফেড hike-এর বাজি), আর বিটকয়েন $60,000-এর দিকে চাপ দিচ্ছে কিন্তু এখনো ভাঙেনি।
+- **Effective at:** 2026-12-01T02:17:24Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** সকাল ০৮:১৫ চেক: সোনা $3,620 সাপোর্ট ভেঙে $3,618.25-এ; বিটকয়েন $59,551-এ $60,000-এর ঠিক নিচে — Trading চ্যাটে জানানো হয়েছে।
+- **Update id:** goal_update_b789c0065dca
+- **Updated at:** 2026-12-01T02:17:24Z (UTC)
+
+## [source:46] Hourly cross-check 09:20 — 6 working, Apu restarted
+
+Co-agent status board · Updated: 2026-12-01T03:22:43Z · Item details: `tracking.get({"goal_id":"goal_ccbfe2cd24f1"})`
+
+- **Description:** Apu was idle for over an hour after finishing the 10 December proposals, so his next batch was restarted, while Nipun waits for episode 51's story before building.
+- **Effective at:** 2026-12-01T03:22:43Z (UTC)
+- **Goal:** Co-agent status board
+- **Goal id:** goal_ccbfe2cd24f1
+- **Summary:** 09:20 hourly check done — 6 of 7 co-agents working, Nipun idle, Apu restarted for the 11 December batch.
+- **Update id:** goal_update_c67ac63a34be
+- **Updated at:** 2026-12-01T03:22:43Z (UTC)
+
+## [source:47] নতুন কমেন্টের উত্তর — ০৯:৪৮ চেক
+
+Social media branding · Updated: 2026-12-01T03:52:55Z · Item details: `tracking.get({"goal_id":"goal_5fae3f8b157f"})`
+
+- **Description:** সাড়ার ০৯:৪৮ চেকে "বায়ারই সব" পোস্টে Abdul Quddus-এর নতুন কমেন্টের বসের ভাষায় সাথে সাথে উত্তর দেওয়া হয়েছে; অন্য প্ল্যাটফর্মগুলোতে নতুন কমেন্ট পাওয়া যায়নি।
+- **Effective at:** 2026-12-01T03:52:55Z (UTC)
+- **Goal:** Social media branding
+- **Goal id:** goal_5fae3f8b157f
+- **Summary:** ১টি নতুন Facebook কমেন্টের উত্তর দেওয়া হয়েছে; Instagram, Threads ও LinkedIn-এ নতুন কমেন্ট নেই।
+- **Update id:** goal_update_c725d06d9368
+- **Updated at:** 2026-12-01T03:52:55Z (UTC)
+
+## [source:48] আসলাম রান ৫৩ চালু
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T03:16:28Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** সকাল ০৯:১৫-র চেকে দেখা গেল আসলাম বসে ছিল (রান ৫২ শেষ হয়েছিল, নতুন লিড আর আসছিল না), তাই তাকে আবার চালু করা হয়েছে — নতুন যাচাই করা বায়ার লিড খুঁজে তালিকায় যোগ করছে এবং পরের দিনের ১০০ জনের ব্যাচ বানাচ্ছে।
+- **Effective at:** 2026-12-01T03:16:28Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** আসলাম আবার কাজে ফিরেছে — রান ৫৩ চলছে।
+- **Update id:** goal_update_c93e9c3141a6
+- **Updated at:** 2026-12-01T03:16:28Z (UTC)
+
+## [source:49] Hourly team check — 10:15
+
+ভুল থেকে শেখা video content · Updated: 2026-12-01T04:17:16Z · Item details: `tracking.get({"goal_id":"goal_b3729ca03318"})`
+
+- **Description:** The hourly file check found episode 51 rendered and episode 52 in composition, the 09:00 episode posted to three platforms, and no new commercial work in the last hour.
+- **Effective at:** 2026-12-01T04:17:16Z (UTC)
+- **Goal:** ভুল থেকে শেখা video content
+- **Goal id:** goal_b3729ca03318
+- **Summary:** Hourly check at 10:15: Nipun rendered episode 51 and is composing episode 52; Prochar posted episode 6 to Facebook, YouTube and Instagram; Banijya idle; TikTok post still blocked on identity verification.
+- **Update id:** goal_update_cab6e7795609
+- **Updated at:** 2026-12-01T04:17:16Z (UTC)
+
+## [source:50] Hourly cross-check 12:15 — all 7 working
+
+Co-agent status board · Updated: 2026-12-01T06:17:23Z · Item details: `tracking.get({"goal_id":"goal_ccbfe2cd24f1"})`
+
+- **Description:** Hakka's 12:15 sweep verified fresh output from every co-agent within the last hour, updated the status board, and sent short updates to all five group chats plus the Hakka chatbox.
+- **Effective at:** 2026-12-01T06:17:23Z (UTC)
+- **Goal:** Co-agent status board
+- **Goal id:** goal_ccbfe2cd24f1
+- **Summary:** Hourly cross-check at 12:15: all 7 co-agents working, none idle, no restarts needed.
+- **Update id:** goal_update_d3c012b60e11
+- **Updated at:** 2026-12-01T06:17:23Z (UTC)
+
+## [source:51] Run 54 done — 12 new leads, run 55 started
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T04:37:59Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** Run 54's 12 new leads were verified in the files, and a fresh run was started to fill the 29 December batch to 100 and then complete the 30 December batch.
+- **Effective at:** 2026-12-01T04:37:59Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** Run 54 added 12 verified leads (CSV now 3,065 rows, Dec 29 batch 48/100) and watchdog immediately spawned run 55 to keep Aslam working.
+- **Update id:** goal_update_d77b2daa6d06
+- **Updated at:** 2026-12-01T04:37:59Z (UTC)
+
+## [source:52] 1 Dec morning reminder prepared
+
+Social media branding · Updated: 2026-12-01T02:59:26Z · Item details: `tracking.get({"goal_id":"goal_5fae3f8b157f"})`
+
+- **Description:** Both of Boss's own posts for today were checked and are ready — the X draft text and the TikTok video — and the short Bengali reminder is prepared for delivery.
+- **Effective at:** 2026-12-01T02:59:26Z (UTC)
+- **Goal:** Social media branding
+- **Goal id:** goal_5fae3f8b157f
+- **Summary:** 1 Dec reminder ready: today's X draft and TikTok video both verified and prepared for Boss to post.
+- **Update id:** goal_update_ebdac068ced7
+- **Updated at:** 2026-12-01T02:59:26Z (UTC)
+
+## [source:53] আসলাম রান ৫২ সম্পূর্ণ — ৫ নতুন বায়ার
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T02:30:09Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** ইন্টারনেট সংযোগ ফিরে আসায় আসলাম পুরনো যাচাই-বাকি পাঁচটি লিডই নিজেদের সাইট থেকে নিশ্চিত করেছে, আর ২৯ ডিসেম্বরের ব্যাচে আরও পাঁচটি ঠিকানা যোগ হয়েছে।
+- **Effective at:** 2026-12-01T02:30:09Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** আসলাম রান ৫২ সম্পূর্ণ — ৫ নতুন যাচাইকৃত বায়ার যোগ, মোট ৩,০৪১ সারি; ২৯ ডিসেম্বরের ব্যাচ ২৪/১০০।
+- **Update id:** goal_update_f0201923b0c1
+- **Updated at:** 2026-12-01T02:30:09Z (UTC)
+
+## [source:54] Hourly team check — 08:15
+
+ভুল থেকে শেখা video content · Updated: 2026-12-01T02:16:31Z · Item details: `tracking.get({"goal_id":"goal_b3729ca03318"})`
+
+- **Description:** Hourly check at 08:15 Dhaka verified from file activity that Nipun completed episode #50 (story, narration, composition, render, covers and build notes), while Prochar and Banijya produced no new files in the past hour.
+- **Effective at:** 2026-12-01T02:16:31Z (UTC)
+- **Goal:** ভুল থেকে শেখা video content
+- **Goal id:** goal_b3729ca03318
+- **Summary:** Nipun finished episode #50 in the last hour; Prochar and Banijya have been idle since 03:00 Dhaka.
+- **Update id:** goal_update_f205b14c355b
+- **Updated at:** 2026-12-01T02:16:31Z (UTC)
+
+## [source:55] ঘণ্টার চেক ০৯:১৫ — BTC $60,000 ভেঙেছে
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T03:17:08Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** সকাল ০৯:১৫-এর ঘণ্টার চেকে বিটকয়েন $60,000-এর ওপরে উঠেছে (২০ টানা চেকের পর প্রথমবার) আর সোনা $3,600-এর নিচ থেকে ফিরে এসেছে; নজর এখন আজকের ISM PMI + JOLTS ডেটা আর ৪ ডিসের জবস রিপোর্টের দিকে।
+- **Effective at:** 2026-12-01T03:17:08Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** BTC $60,000 ভেঙে $60,290-এ; সোনা $3,644.40-এ ঘুরে দাঁড়িয়েছে — Trading চ্যাটে জানানো হয়েছে।
+- **Update id:** goal_update_fda7bdf26d75
+- **Updated at:** 2026-12-01T03:17:08Z (UTC)
+
+## [source:56] Aslam restarted — run 59
+
+Radiant Sourcing buyer outreach · Updated: 2026-12-01T06:16:26Z · Item details: `tracking.get({"goal_id":"goal_18dc68002404"})`
+
+- **Description:** The watchdog found no Aslam research run active and restarted him on the next run — collecting new verified buyer leads, updating the buyer list and Notion, and building the next 100-mail batch.
+- **Effective at:** 2026-12-01T06:16:26Z (UTC)
+- **Goal:** Radiant Sourcing buyer outreach
+- **Goal id:** goal_18dc68002404
+- **Summary:** Aslam was idle after run 58 finished; watchdog restarted him as run 59 at 12:15.
+- **Update id:** goal_update_fdb7a8dcc2d1
+- **Updated at:** 2026-12-01T06:16:26Z (UTC)
+
+## [source:57] Hourly cross-check — all 7 co-agents working
+
+Co-agent status board · Updated: 2026-12-01T04:20:43Z · Item details: `tracking.get({"goal_id":"goal_ccbfe2cd24f1"})`
+
+- **Description:** The 10:16 Dhaka hourly check found all seven co-agents active with fresh verified output in the last hour, so nothing was restarted and the status board was updated.
+- **Effective at:** 2026-12-01T04:20:43Z (UTC)
+- **Goal:** Co-agent status board
+- **Goal id:** goal_ccbfe2cd24f1
+- **Summary:** Hourly cross-check at 10:16 Dhaka: all 7 co-agents verified working, no restarts needed.
+- **Update id:** goal_update_fe1a5a1300b0
+- **Updated at:** 2026-12-01T04:20:43Z (UTC)
+
+## [source:58] Hourly lesson: Higher Lows
+
+Trading — Gold and Bitcoin · Updated: 2026-12-01T04:21:07Z · Item details: `tracking.get({"goal_id":"goal_f7803ba58ecc"})`
+
+- **Description:** Today's lesson teaches reading the staircase of daily lows, using gold's three rising lows and Bitcoin's broken structure as live examples.
+- **Effective at:** 2026-12-01T04:21:07Z (UTC)
+- **Goal:** Trading — Gold and Bitcoin
+- **Goal id:** goal_f7803ba58ecc
+- **Summary:** Ustad's 10:15 lesson on higher lows is done and QA-passed.
+- **Update id:** goal_update_ffb121522244
+- **Updated at:** 2026-12-01T04:21:07Z (UTC)
+
