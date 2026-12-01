@@ -1,0 +1,259 @@
+{
+  "results": [
+    {
+      "citation_hash_id": "f722",
+      "excerpt": "Last Updated: Just now\nLast Crawl: Just now\nBTC · Bitcoin\nExchange: Binance | Trading pair: BTC/USDT\nType: crypto\n\nCurrent price and status:\nTrading schedule: 24/7\nLatest available price as of 2026-12-01 00:19:22 UTC: 59453.48 USDT\nQuote snapshot as of 2026-12-01 00:19:22 UTC:\nOpen: 60046.4 USDT | High: 60652.01 USDT | Low: 57873 USDT | Previous close: 60046.4 USDT | Reported change: -592.92 USDT | Reported change (%): -0.9874%\n\nRequested period: 2026-11-01 to 2026-11-30 (inclusive) (UTC)\nShown dates/periods: 2026-11-01 to 2026-11-30\nHistorical prices (USDT): 15 rows; daily middle sampled from 28 observations\nDate/period (UTC) | Open | High | Low | Close\n2026-11-01 | 77582.02 | 78422.23 | 77517.2 | 78354\n2026-11-02 | 78354.01 | 78878.01 | 76705 | 76816\n2026-11-04 | 77453.85 | 81196.01 | 75736.38 | 80504.01\n2026-11-06 | 76088.01 | 76416.24 | 74888 | 75844\n2026-11-08 | 75867.58 | 76200 | 73510 | 74851.44\n2026-11-11 | 73796.06 | 74811.45 | 73209.12 | 74015.19\n2026-11-13 | 71460 | 71514.01 | 67568 | 68314\n2026-11-15 | 64150.01 | 66132.01 | 62006 | 65351.05\n2026-11-17 | 64882.88 | 65447 | 63336 | 64947.35\n2026-11-20 | 61986.73 | 62639.52 | 57778.35 | 58951.51\n2026-11-22 | 60215.78 | 61669.99 | 58768.51 | 61271.08\n2026-11-24 | 61270.92 | 61682.01 | 59260 | 59832\n2026-11-26 | 60458 | 61622.38 | 59915 | 60577.18\n2026-11-29 | 59373.34 | 61000 | 58237 | 60013.02\n2026-11-30 | 60013.02 | 60652.01 | 59005 | 59378.61\n\nRecent daily prices (USDT):\nDate (UTC) | Open | High | Low | Close\n2026-11-28 | 59923.1 | 60266.01 | 58934.56 | 59373.34\n\nGeneral information (latest stored; not as of requested period):\nMarket cap: 1.20T USD\nPrice returns | 5 sessions: -1.79% | 1 month: -23.46% | 6 months: -19.4% | Year to date: -33.16% | 1 year: -31.18%\nCirculating supply: 20117925 | Total supply: 20117925 | Maximum supply: 21000000\nConsensus: proof of work",
+      "sources": [
+        "MASE"
+      ],
+      "structured_entity": {
+        "candles": {
+          "daily": [],
+          "monthly": [
+            {
+              "close": 59430,
+              "high": 81196.01,
+              "low": 55130,
+              "open": 77582.02,
+              "timestamp": 1793491200,
+              "volume": 610226.75
+            }
+          ],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": null,
+            "52WeekHighDate": null,
+            "52WeekLow": null,
+            "52WeekLowDate": null,
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": -592.92,
+            "countryCode": "US",
+            "cryptoProfile": {
+              "circulatingSupply": 20117925,
+              "maxSupply": 21000000,
+              "proofType": "PoW",
+              "totalSupply": 20117925
+            },
+            "currency": "USD",
+            "currentPrice": 59453.48,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "binance",
+            "finnhub_industry": null,
+            "fiveDayReturn": -1.79,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "BINANCE": "BTCUSDT",
+              "finnhubSymbol": "BINANCE:BTCUSDT"
+            },
+            "highPrice": 60652.01,
+            "ipoDate": null,
+            "key": "BINANCE:BTCUSDT",
+            "lastUpdatedAt": 1796084362,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": 57873,
+            "marketCap": 1199822995456,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": -23.46,
+            "oneYearReturn": -31.18,
+            "openPrice": 60046.4,
+            "percentChange": -0.9874,
+            "previousClosedPrice": 60046.4,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": -19.4,
+            "symbol": "BTC",
+            "tenYearReturn": null,
+            "tickertype": "crypto",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": -33.16
+          },
+          "domain": "ticker",
+          "kgid": 6052635449212954051,
+          "name": "Bitcoin"
+        },
+        "vertical": "finance"
+      },
+      "title": "Bitcoin (BTC): Financial Market Data",
+      "url": "https://finnhub.io/?q=%22BTC%22",
+      "vertical_data": {
+        "candles": {
+          "daily": [],
+          "monthly": [
+            {
+              "close": 59430,
+              "high": 81196.01,
+              "low": 55130,
+              "open": 77582.02,
+              "timestamp": 1793491200,
+              "volume": 610226.75
+            }
+          ],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": null,
+            "52WeekHighDate": null,
+            "52WeekLow": null,
+            "52WeekLowDate": null,
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": -592.92,
+            "countryCode": "US",
+            "cryptoProfile": {
+              "circulatingSupply": 20117925,
+              "maxSupply": 21000000,
+              "proofType": "PoW",
+              "totalSupply": 20117925
+            },
+            "currency": "USD",
+            "currentPrice": 59453.48,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "binance",
+            "finnhub_industry": null,
+            "fiveDayReturn": -1.79,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "BINANCE": "BTCUSDT",
+              "finnhubSymbol": "BINANCE:BTCUSDT"
+            },
+            "highPrice": 60652.01,
+            "ipoDate": null,
+            "key": "BINANCE:BTCUSDT",
+            "lastUpdatedAt": 1796084362,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": 57873,
+            "marketCap": 1199822995456,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": -23.46,
+            "oneYearReturn": -31.18,
+            "openPrice": 60046.4,
+            "percentChange": -0.9874,
+            "previousClosedPrice": 60046.4,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": -19.4,
+            "symbol": "BTC",
+            "tenYearReturn": null,
+            "tickertype": "crypto",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": -33.16
+          },
+          "domain": "ticker",
+          "kgid": 6052635449212954051,
+          "name": "Bitcoin"
+        },
+        "vertical": "finance"
+      }
+    },
+    {
+      "citation_hash_id": "da94",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 2 hours ago\nBitcoin (BTC) Price History & Historical Data | BTC/USD | HTX\nThis page displays the daily OHLCV historical price data for Bitcoin BTC/USDT, covering the period from 06-12-2021 to 12-01-2026, with a total of 1,999 complete records. The most recent complete period is 12-01-2026, and the data was generated at --.\n...\nLatest Complete Period 12-01-2026\nTime Zone UTC+8, Quote Currency USDT, Data Coverage 1,999Day, Date, Opening Price, Highest Price, Lowest Price, Closing Price, Volume, 11/18/2026 (UTC+8)\n$64,102.8, $65,270.04, $63,023.52, $63,152.06\n$156.56M\n11/17/2026 (UTC+8)\n$64,464.28, $65,516.25, $63,351.49, $64,151.01\n$167.83M\n11/16/2026 (UTC+8)\n$64,756.3, $65,659.55, $63,921.46, $64,501.33\n$172.80M\n11/15/2026 (UTC+8)\n$65,739.2, $66,181.25, $62,028.48, $64,773.8\n$455.96M\n11/14/2026 (UTC+8)\n$68,903.6, $69,129.74, $65,096, $65,736.53\n$199.63M\n11/13/2026 (UTC+8)\n...\n11/12/2026 (UTC+8)\n$73,991.97, $74,794.9, $71,281.47, $71,732.37\n$192.80M\n11/11/2026 (UTC+8)\n$73,244, $74,483.61, $72,762.36, $74,006.93\n$217.84M\n...\n11/02/2026 (UTC+8)\n$78,015.58, $78,871.79, $77,291.3, $77,549.81\n$284.32M\n11/01/2026 (UTC+8)\n$77,604.5, $78,272.38, $77,425.71, $78,013.8\n$141.25M\n10/31/2026 (UTC+8)\n$77,640.67, $77,712.63, $76,349.95, $77,604.4\n$191.77M\n...\n2026 High 96,768.60 USDT 01-14-2026\n2026 Low 58,367.00 USDT 11-25-2026\nBest Month on Record +47.63% 2024-02（Based on the month’s opening and closing prices.）\n...\nAggregation Method Based on daily OHLCV data, aggregated by week/month for open, high, low, close, and volume\nNumerical Precision Subject to actual precision\nLatest Complete Period 12-01-2026\n| Date | Opening Price | Highest Price | Lowest Price | Closing Price | Change |\n...\n| 12-01-2026 | $58,907.10 | $59,466.36 | $57,881.02 | $58,724.23 | -0.31% |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin (BTC) Price History & Historical Data | BTC/USD | HTX",
+      "url": "https://www.htx.com.de/price/btc/history/?start=1763395200000&end=1794931200000&period=1day&pageNo=1"
+    },
+    {
+      "citation_hash_id": "d11b",
+      "excerpt": "Last Updated: 1 day ago\nLast Crawl: less than 1 hour ago\nBitcoin ended November near $59,000 after losing roughly a quarter of its value during the month, marking its worst monthly performance since the 2022 crypto bear market.\n...\n### Asset class breakdown: How November might end\n| **Asset / Index** | **November Close / Level** | **Monthly Trend & Key Macro Driver** |\n...\n| **Bitcoin (BTC)** | ~$59,200 – $59,500 | **Down ~23%–25%**; worst month since June 2022 amid record $5.8B ETF outflows and exchange security shocks. |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin crashes 25%, Gold posts third monthly loss as markets brace for December Fed showdown",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crashes-25-gold-posts-third-monthly-loss-as-markets-brace-for-december-fed-showdown-202611301948"
+    },
+    {
+      "citation_hash_id": "ec45",
+      "excerpt": "Last Updated: 4 days ago\nLast Crawl: 3 days ago\nAs I write this on Friday around noon Kyiv time, Bitcoin trades near $61,600 on OKX. Ether is around $1,727. November opened at $77,532 on OKX’s monthly candle, so Bitcoin is down about 20.5% for the month and Ether about 23%. That puts November neck and neck with June, which closed down 20.4% on the same exchange. The month closes at 00:00 UTC on December 1 (02:00 Kyiv), and below roughly $61,700 it becomes the worst month since June 2022, as Investing.com already called it on Wednesday using its own data. It’s that close.\n...\n$61,600 is also, more or less, the price at which the average dollar in US spot Bitcoin ETFs is supposed to break even.\n...\nBitcoin closed the UTC day at about $60,460, up roughly 5.5% from the low, and hasn’t been back under $59,900 since.\n...\nThe settlement price was $61,600.17.\n...\n## What I’m watching into the monthly close\n...\n- $61,700 at the monthly close. More psychology than technicals, but “worst month since 2022” headlines tend to feed the next week’s flows.\n- $62,000 to $65,000.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Ends November on the ETF Break-Even. Or 18% Below It.",
+      "url": "https://medium.com/@vitalyoleksienko/bitcoin-ends-november-on-the-etf-break-even-or-18-below-it-43fa75af2f98"
+    },
+    {
+      "citation_hash_id": "953e",
+      "excerpt": "Last Updated: 1 day ago\nLast Crawl: 3 hours ago\nBitcoin fell after closing lower for eight straight weeks, the second-longest losing streak on record.\n- U.S. spot bitcoin ETFs lost $389 million on Friday, their eighth straight session of outflows, taking November's total to $5.78 billion, already a monthly record with one day left to go.\n- Puts traded almost twice as much as calls on Deribit, with the Dec. 4 $58,000 put holding the most open interest of any contract.\nBitcoin BTC  $58,086.85 is ending November on the back foot, trading lower since midnight UTC after posting its eighth straight weekly loss, the second-longest losing streak on record. The largest cryptocurrency has dropped about 23% this month, on course for its steepest monthly decline since June 2022.\n...\nBitcoin has been stuck between $57,500 and $62,000 since Tuesday, and is priced below where it stood before Nvidia reinstated CEO Jensen Huang a week ago.\n...\nNovember's outflows already total $5.78 billion, the largest for any month on record.\n...\nPuts, which pay off if bitcoin falls, traded 4,704 BTC across Deribit expiries through Dec. 11, almost double the 2,560 BTC of calls and a reversal from a week ago, when calls traded more than puts. The Dec. 4 $58,000 put is the busiest contract at 651 BTC, around $39 million.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin (BTC) price set for worst month since 2022 as stocks rally, put options dominate",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+    },
+    {
+      "citation_hash_id": "8ca8",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: less than 1 hour ago\nBitcoin (BTC) Price History & Historical Data | BTC/USD | HTX\nThis page displays the daily OHLCV historical price data for Bitcoin BTC/USDT, covering the period from 06-12-2021 to 12-01-2026, with a total of 1,999 complete records. The most recent complete period is 12-01-2026, and the data was generated at --.\n...\nLatest Complete Period 12-01-2026\nTime Zone UTC+8, Quote Currency USDT, Data Coverage 1,999Day, Date, Opening Price, Highest Price, Lowest Price, Closing Price, Volume, 12/01/2026 (UTC+8)\n$58,907.1, $59,821.41, $57,881.02, $59,658\n$97.93M\n11/30/2026 (UTC+8)\n$60,007.96, $60,993.82, $58,494.81, $58,915\n$248.49M\n11/29/2026 (UTC+8)\n$59,515, $60,205, $58,219.61, $60,004.57\n$169.37M\n11/28/2026 (UTC+8)\n$60,127, $60,555.55, $58,977.47, $59,531.58\n$194.90M\n11/27/2026 (UTC+8)\n$60,666.41, $62,222.82, $58,809.81, $60,159\n$172.28M\n11/26/2026 (UTC+8)\n$58,358, $61,621.62, $58,119, $60,623.61\n$161.05M\n11/25/2026 (UTC+8)\n$59,718, $60,279.84, $57,334.08, $58,367\n$235.76M\n11/24/2026 (UTC+8)\n$62,909.76, $62,930, $59,415.09, $59,730.25\n$271.25M\n11/23/2026 (UTC+8)\n$60,901, $64,579.23, $60,392.33, $62,896.81\n$156.76M\n11/22/2026 (UTC+8)\n$59,941.01, $61,671.39, $58,797.46, $60,896.43\n$143.42M\n11/21/2026 (UTC+8)\n$59,481.46, $60,945.9, $55,156.6, $59,919\n$510.76M\n11/20/2026 (UTC+8)\n$63,106.57, $63,409.09, $59,403.15, $59,472\n...\n11/12/2026 (UTC+8)\n$73,991.97, $74,794.9, $71,281.47, $71,732.37\n$192.80M\n11/11/2026 (UTC+8)\n$73,244, $74,483.61, $72,762.36, $74,006.93\n$217.84M\n11/10/2026 (UTC+8)\n$75,540, $75,540, $72,903.79, $73,259.6\n$224.11M\n11/09/2026 (UTC+8)\n$7\n...\n11/05/2026 (UTC+8)\n$80,265.99, $80,915.42, $75,580, $76,049.46\n$238.82M\n11/04/2026 (UTC+8)\n$77,677.41, $81,111.28, $75,778.3, $80,228.02\n$279.22M\n11/03/2026 (UTC+8)\n$77,495, $77,865.2, $76,425.76, $77,677.5\n$292.90M\n11/02/2026 (UTC+8)\n$78,015.58, $78,871.79, $77,291.3, $77,549.81\n$284.32M\n...\n2026 High 96,768.60 USDT 01-14-2026\n2026 Low 58,367.00 USDT 11-25-2026\nBest Month on Record +47.63% 2024-02（Based on the month’s opening and closing prices.）\n...\nAggregation Method Based on daily OHLCV data, aggregated by week/month for open, high, low, close, and volume\n...\nLatest Complete Period 12-01-2026\n| Date | Opening Price | Highest Price | Lowest Price | Closing Price | Change |\n...\n| 12-01-2026 | $58,907.10 | $59,821.41 | $57,881.02 | $59,658.00 | +1.27% |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin (BTC) Price History & Historical Data | BTC/USD | HTX",
+      "url": "https://www.htx.com.hr/price/btc/history/"
+    },
+    {
+      "citation_hash_id": "a365",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 1 day ago\nBitcoin is trading near $60,700 on 26 November 2026 after bouncing from a low near $57,200, but the short-term outlook stays bearish.\n...\n**November 2026:** the earlier $72,000–$85,000 range has been invalidated. Revised range for the rest of the month is $55,000–$65,000. A daily close above $65,000 would improve the outlook, while a sustained close below $56,800 could expose $53,250 and lower.\n## Bitcoin Price Today: Market Snapshot\n**BTC Price:** Around $60,700\n...\n## Bitcoin Price Prediction Summary\nThe table below brings together the daily, weekly and monthly BTC price prediction. All figures are ranges and levels to watch, not guaranteed price targets.\n| Timeframe | Range to Watch | Key Support | Key Resistance | Bias |\n...\n| November 2026 (rest of month) | $55,000 – $65,000 | $56,800; $55,100; $53,250 | $65,000; $68,000; $72,000 | Bearish |\n| December 2026 (early view) | $52,000 – $72,000 | $55,100; $53,250; $52,000 | $65,000; $68,000; $72,000 | Neutral to bearish |\n...\nDeeper support | $53,250 | Monthly | Bitcoin's realized price; a sustained close below $56,800 could bring it into focus |\n...\n## Bitcoin Price Prediction Weekly (23–29 November 2026)\n**Expected range: $55,000 – $65,000.** Bitcoin may remain under pressure this week, although a short-term relief rally is possible after the oversold bounce.\n...\n## Bitcoin Price Prediction Monthly: November 2026\nBitcoin Price Prediction Monthly target is revised to the range**: $55,000 – $65,000. Overall outlook: bearish.** Bitcoin opened November near $77,800 after a weak October, and it is now down more than 20% for the month.\n...\nBearish | Sustained close below $56,800 | $53,250 (realized price), then $52,000, especially with ETF outflows, a stronger dollar and a hawkish Fed | Recovery above $62,500 |\n...\n**December 2026 early view:** Expected range of $52,000 – $72,000 with a neutral to bearish bias. The 8–9 December FOMC meeting is the key event, and a rate hike is now being openly discussed by Fed officials.\n...\nWhat is the Bitcoin price prediction for November 2026?**\nAnswer: The revised range for the rest of November is $55,000–$65,000. A daily close above $65,000 could move toward $68,000–$72,000, while a sustained close below $56,800 could move toward $53,250–$52,000.\n**What is the BTC price prediction for December 2026?**\nAnswer: Our early view is a $52,000–$72,000 range with a neutral to bearish bias. The 8–9 December FOMC meeting",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Price Prediction Today: BTC Weekly & November 2026 Outlook",
+      "url": "https://beta.delta.exchange/blog/bitcoin-price-prediction"
+    },
+    {
+      "citation_hash_id": "0a4f",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 6 hours ago\n| Date | Open | High | Close | Low | Volume |\n...\n| 12/01/2026 | $58,899.80 | $59,457.00 | $58,900.70 | $58,720.00 | $24.45M |\n| 11/30/2026 | $59,983.90 | $60,999.20 | $58,901.20 | $58,463.00 | $355.79M |\n| 11/29/2026 | $59,495.80 | $60,192.20 | $59,982.70 | $58,240.20 | $216.23M |\n| 11/28/2026 | $60,118.90 | $60,545.40 | $59,495.80 | $58,943.10 | $228.23M |\n| 11/27/2026 | $60,627.60 | $62,234.30 | $60,123.30 | $58,787.90 | $523.78M |\n| 11/26/2026 | $58,339.80 | $61,630.60 | $60,627.60 | $58,100.10 | $437.61M |\n| 11/25/2026 | $59,718.60 | $60,289.70 | $58,339.90 | $57,300.00 | $483.73M |\n| 11/24/2026 | $62,892.80 | $62,933.10 | $59,718.60 | $59,391.30 | $543.54M |\n| 11/23/2026 | $60,890.50 | $64,600.00 | $62,892.80 | $60,380.80 | $838.69M |\n| 11/22/2026 | $59,937.20 | $61,670.70 | $60,890.50 | $58,768.10 | $434.18M |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin price history | BTC historical price data",
+      "url": "https://www.okx.com/en-us/price-history/bitcoin-btc"
+    }
+  ],
+  "search_engines": [
+    "MASE"
+  ],
+  "search_session_id": "d56201ec4aea432ba5c5844fad85b392",
+  "tool": "web_search"
+}
