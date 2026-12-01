@@ -1,0 +1,28 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && cat > run36-fetch-chain.sh <<'"'"'EOF'"'"'
+#!/bin/bash
+# Run 36 — wave 1 fetch chain: non-empty batches, one at a time.
+cd /home/hatch/workspace/radiant-sourcing
+LOG=run36-fetch-chain.log
+: > $LOG
+for B in GU GV GW GX GY GZ HA HB HC HD HE HF HG HH HI HJ HK HL HN HP HQ HR HS HU HV HW HX HY HZ IA IB IC; do
+  echo "=== $B $(date -u +%H:%M:%S) ===" | tee -a $LOG
+  python3 run36-fetch.py run36-batch$B.json >> $LOG 2>&1
+  echo "--- $B done rc=$? $(date -u +%H:%M:%S) ---" | tee -a $LOG
+done
+echo "WAVE1 FETCH DONE $(date -u +%H:%M:%S)" | tee -a $LOG
+EOF
+chmod +x run36-fetch-chain.sh && nohup ./run36-fetch-chain.sh > run36-fetch-chain-nohup.out 2>&1 &
+echo "launched pid $!"'
+
+'/bin/bash' './run36-fetch-chain.sh'
+
+'python3' 'run36-fetch.py' 'run36-batchGU.json'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://barco.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://landau.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://koihappiness.com/pages/contact-us'
+

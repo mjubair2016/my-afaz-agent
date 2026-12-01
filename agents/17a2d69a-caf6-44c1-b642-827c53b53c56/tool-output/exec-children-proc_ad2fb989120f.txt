@@ -1,0 +1,6 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && sed -i '"'"'s/^f.configure(stealthy_headers=True)$/pass  # stealthy headers passed per-call below/; s/p = f.get(url)/p = f.get(url, stealthy_headers=True)/'"'"' run69-rescue.py && grep -n "stealthy\|f.get" run69-rescue.py && mv run69-confirmed.json run69-confirmed-salvage.json && nohup /home/hatch/workspace/tools/scrapling-venv/bin/python run69-rescue.py > run69-rescue.log 2>&1 & echo "rescue relaunched"; sleep 2; tail -3 run69-rescue.log'
+
+'/home/hatch/workspace/tools/scrapling-venv/bin/python' 'run69-rescue.py'
+

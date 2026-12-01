@@ -1,0 +1,18 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 -u run59-apple.py > run59-apple.log 2>&1 & echo "apple pid $!"; nohup python3 -u run59-importinfo.py > run59-importinfo.log 2>&1 & echo "importinfo pid $!"; sleep 5; ls -la run59-apple.log run59-importinfo.log; tail -3 run59-apple.log run59-importinfo.log'
+
+'python3' '-u' 'run59-apple.py'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Hirota&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Fresko%20Mexico&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=City%20Market%20Mexico&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://apps.apple.com/us/app/savegnago-em-casa-compre-on/id1557290947?uo=4'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Bodega%20Aurrera&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://apps.apple.com/us/app/meu-bh/id1475114370?uo=4'
+
