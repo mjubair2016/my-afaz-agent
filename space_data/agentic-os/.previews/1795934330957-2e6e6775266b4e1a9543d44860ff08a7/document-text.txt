@@ -1,0 +1,165 @@
+Agentic OS
+Command centre
+[button:
+Overview] [button:
+Agents] [button:
+Projects] [button:
+Team] [button:
+Activity] [button:
+Schedules]
+System live
+Snapshot just now · 12:38 pm Dhaka · auto-refresh every 15 min
+JH
+Jahidul Hasan Jubair
+Owner · Boss
+# Overview
+Every agent, project and update — one glance.
+[input search: Search agents, projects and activity]
+[button:
+Refresh now]
+Snapshot just now · 12:38 pm Dhaka · auto-refresh every 15 min
+6 / 8
+Agents on task
+1
+Waiting on you
+8
+Active projects
+14
+Automations running
+## Your agent team — live
+[button: View all]
+[button:
+[hidden] AF
+Afaz
+Working
+Chief of Staff — oversees every agent, project and schedule
+Coordinating all teams; cross-checking every co-agent every 2 hours
+Snapshot just now · Always on · cross-check every 2h
+] [button:
+[hidden] AS
+Aslam
+Working
+Radiant Sourcing — buyer hunting & data collection
+Buyer research runs — finding and verifying garment buyer leads
+Snapshot just now · Continuous · watchdog hourly · daily report 21:00
+] [button:
+[hidden] AP
+Apu
+Working
+ICP — market research & business proposals
+Researching low-risk, short-term profitable project proposals for ICP
+Snapshot just now · 24/7 research · daily meeting & report 22:00
+] [button:
+[hidden] AR
+Aranya
+Working
+Social media growth — trends, people, engagement
+Hourly trend & people research across Facebook, Instagram, LinkedIn, Threads
+Snapshot just now · Hourly research · daily report 00:00
+] [button:
+[hidden] MU
+Munim
+In training
+Trading executor — follows the rules, never gambles
+One-week training (to 5 Dec) before any live instruction role
+29% · Training day 2 of 7 · Day 1: risk management (6 rules) · Paper trading only · never borrowed money
+Snapshot just now · Daily training module 09:00
+] [button:
+[hidden] US
+Ustad
+Waiting on Boss
+Trading tutor — teaches Boss story-style, from zero
+One lesson a day, hands-on, no moving on until understood
+Snapshot just now · Daily lesson 09:00
+] [button:
+[hidden] AN
+Anwesha
+Working
+Trading research — Gold & Bitcoin, around the clock
+Hourly market checks: prices, levels, Fed/dollar news, ETF flows
+Snapshot just now · Hourly checks · nightly report 23:00
+] [button:
+[hidden] NI
+Nipun
+Idle
+Expert video editor — ভুল থেকে শেখা
+Editing daily mistake-and-lesson videos to a world-class standard
+Snapshot just now · Per production plan · 2 videos/day
+]
+## Projects — latest movement
+[button: View all]
+Solixoo
+SaaS · Garments merchandising all-in-one
+Live
+Last: Live at solixoo.ecomex.cloud — Next.js + TypeScript + PostgreSQL/Drizzle
+Next: Ongoing development — Afaz is CEO & Head of Development; phases proceed autonomously
+[hidden] AF
+Led by Afaz · Snapshot just now
+Agentic OS
+Command centre · this dashboard
+Active
+Last: This system — every agent, project, schedule and update in one place
+Next: Auto-refresh every 15 minutes from live workspace + schedule evidence
+[hidden] AF
+Led by Afaz · Snapshot just now
+Radiant Sourcing
+Garments buying office · buyer outreach
+Active
+809 verified buyer rows · 100 mails/day · Dec 2–6 batches prepared
+Last: Aslam run 8: 70 new verified leads; first batch sent 28 Nov (5 delivered, 1 bounce — Ernsting's family)
+Next: Dec 2 batch: 100 verified mails, spaced through the day, done by 21:00
+[hidden] AS
+Led by Aslam · Snapshot just now
+ICP — Impact Contribution Limited
+Community investment · 100–130 members, share model 25% ICP / 75% members
+Waiting on Boss
+Last: MOA/AOA draft v1 received — 12 directors, authorised capital ৳2 crore; 4 verification points prepared
+Next: Awaiting Boss: send verification message to Niloy Bhai + rename Facebook Page by 30 Nov
+[hidden] AP
+Led by Apu · Snapshot just now
+Trading — Gold & Bitcoin
+XAU/USD + BTC/USD only · education & paper trading first
+Active
+Munim in training (day 2 of 7) · Ustad on Lesson 2 · Anwesha researching hourly
+Last: 09:00 briefing: gold closed ~$3,653 (Fri), BTC ~$59.3k under $60k, Fed meeting 8–9 Dec ahead
+Next: Lesson 3 after Boss confirms Lesson 1 · Munim Day 3 module · no real-money trades yet
+[hidden] AF
+Led by Afaz · Snapshot just now
+## Activity pulse
+Recorded updates, last 7 days
+M
+T
+W
+T
+F
+S
+S
+11 recorded updates in the last 7 days
+## Realtime activity
+Live
+[hidden] AS
+Aslam · Buyer research run 8 — 70 genuinely new verified-public leads; master list reaches 809 rows
+Sun 29 Nov · 10:51 am Dhaka
+[hidden] AN
+Anwesha · Hourly log updated — BTC ~$59.2–59.4k, gold spot closed for the weekend, no level broken
+Sun 29 Nov · 10:16 am Dhaka
+[hidden] MU
+Munim · Training Day 2 delivered — trend following: two tests for a trend, stop-loss outside it
+Sun 29 Nov · 9:00 am Dhaka
+[hidden] US
+Ustad · Lesson 2 delivered — what Gold and Bitcoin are, and why their prices move differently
+Sun 29 Nov · 9:00 am Dhaka
+[hidden] NI
+Nipun · Video #1 published as an Instagram Reel (@bhulthekeshikha)
+Sun 29 Nov · 6:26 am Dhaka
+[hidden] NI
+Nipun · Video #1 published as a Facebook Reel on the ভুল থেকে শেখা page
+Sun 29 Nov · 6:11 am Dhaka
+[button: Full timeline]
+[hidden] [button:
+[hidden] Overview] [button:
+[hidden] Agents] [button:
+[hidden] Projects] [button:
+[hidden] Team] [button:
+[hidden] Activity] [button:
+[hidden] Schedules]

@@ -1,0 +1,121 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0c19a91a-3a48-4de4-b3f8-2043e18a8321/",
+  "duration_ms": 8206.104846,
+  "output_dir": "/home/hatch/workspace/space_data/agentic-os/.previews/.tmp/1795934330957-2e6e6775266b4e1a9543d44860ff08a7",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/space_data/agentic-os/.previews/.tmp/1795934330957-2e6e6775266b4e1a9543d44860ff08a7/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/space_data/agentic-os/.previews/.tmp/1795934330957-2e6e6775266b4e1a9543d44860ff08a7/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": null
+    }
+  },
+  "targets": null,
+  "mobile_layout": null,
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 0,
+    "broken": [],
+    "duplicate": [],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 1,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 1,
+      "bytes_up": 1950,
+      "bytes_down": 1243
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 1,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 17,
+  "aria_snapshot": "- complementary:\n  - text: Agentic OS Command centre\n  - navigation \"Main\":\n    - button \"Go to Overview\": Overview\n    - button \"Go to Agents\": Agents\n    - button \"Go to Projects\": Projects\n    - button \"Go to Team\": Team\n    - button \"Go to Activity\": Activity\n    - button \"Go to Schedules\": Schedules\n  - paragraph: System live\n  - paragraph: Snapshot just now · 12:38 pm Dhaka · auto-refresh every 15 min\n  - text: JH Jahidul Hasan Jubair Owner · Boss\n- main:\n  - heading \"Overview\" [level=1]\n  - paragraph: Every agent, project and update — one glance.\n  - searchbox \"Search agents, projects and activity\"\n  - button \"Refresh snapshot now\": Refresh now\n  - status: Snapshot just now · 12:38 pm Dhaka · auto-refresh every 15 min\n  - paragraph: 6 / 8\n  - paragraph: Agents on task\n  - paragraph: \"1\"\n  - paragraph: Waiting on you\n  - paragraph: \"8\"\n  - paragraph: Active projects\n  - paragraph: \"14\"\n  - paragraph: Automations running\n  - heading \"Your agent team — live\" [level=2]\n  - button \"View all agents\": View all\n  - button \"Open Afaz workspace\":\n    - paragraph: Afaz\n    - text: Working\n    - paragraph: Chief of Staff — oversees every agent, project and schedule\n    - paragraph: Coordinating all teams; cross-checking every co-agent every 2 hours\n    - paragraph: Snapshot just now · Always on · cross-check every 2h\n  - button \"Open Aslam workspace\":\n    - paragraph: Aslam\n    - text: Working\n    - paragraph: Radiant Sourcing — buyer hunting & data collection\n    - paragraph: Buyer research runs — finding and verifying garment buyer leads\n    - paragraph: Snapshot just now · Continuous · watchdog hourly · daily report 21:00\n  - button \"Open Apu workspace\":\n    - paragraph: Apu\n    - text: Working\n    - paragraph: ICP — market research & business proposals\n    - paragraph: Researching low-risk, short-term profitable project proposals for ICP\n    - paragraph: Snapshot just now · 24/7 research · daily meeting & report 22:00\n  - button \"Open Aranya workspace\":\n    - paragraph: Aranya\n    - text: Working\n    - paragraph: Social media growth — trends, people, engagement\n    - paragraph: Hourly trend & people research across Facebook, Instagram, LinkedIn, Threads\n    - paragraph: Snapshot just now · Hourly research · daily report 00:00\n  - button \"Open Munim workspace\":\n    - paragraph: Munim\n    - text: In training\n    - paragraph: Trading executor — follows the rules, never gambles\n    - paragraph: One-week training (to 5 Dec) before any live instruction role\n    - progressbar\n    - paragraph: \"29% · Training day 2 of 7 · Day 1: risk management (6 rules) · Paper trading only · never borrowed money\"\n    - paragraph: Snapshot just now · Daily training module 09:00\n  - button \"Open Ustad workspace\":\n    - paragraph: Ustad\n    - text: Waiting on Boss\n    - paragraph: Trading tutor — teaches Boss story-style, from zero\n    - paragraph: One lesson a day, hands-on, no moving on until understood\n    - paragraph: Snapshot just now · Daily lesson 09:00\n  - button \"Open Anwesha workspace\":\n    - paragraph: Anwesha\n    - text: Working\n    - paragraph: Trading research — Gold & Bitcoin, around the clock\n    - paragraph: \"Hourly market checks: prices, levels, Fed/dollar news, ETF flows\"\n    - paragraph: Snapshot just now · Hourly checks · nightly report 23:00\n  - button \"Open Nipun workspace\":\n    - paragraph: Nipun\n    - text: Idle\n    - paragraph: Expert video editor — ভুল থেকে শেখা\n    - paragraph: Editing daily mistake-and-lesson videos to a world-class standard\n    - paragraph: Snapshot just now · Per production plan · 2 videos/day\n  - heading \"Projects — latest movement\" [level=2]\n  - button \"View all projects\": View all\n  - paragraph: Solixoo\n  - paragraph: SaaS · Garments merchandising all-in-one\n  - text: Live\n  - paragraph: \"Last: Live at solixoo.ecomex.cloud — Next.js + TypeScript + PostgreSQL/Drizzle\"\n  - paragraph: \"Next: Ongoing development — Afaz is CEO & Head of Development; phases proceed autonomously\"\n  - paragraph: Led by Afaz · Snapshot just now\n  - paragraph: Agentic OS\n  - paragraph: Command centre · this dashboard\n  - text: Active\n  - paragraph: \"Last: This system — every agent, project, schedule and update in one place\"\n  - paragraph: \"Next: Auto-refresh every 15 minutes from live workspace + schedule evidence\"\n  - paragraph: Led by Afaz · Snapshot just now\n  - paragraph: Radiant Sourcing\n  - paragraph: Garments buying office · buyer outreach\n  - text: Active\n  - paragraph: 809 verified buyer rows · 100 mails/day · Dec 2–6 batches prepared\n  - paragraph: \"Last: Aslam run 8: 70 new verified leads; first batch sent 28 Nov (5 delivered, 1 bounce — Ernsting's family)\"\n  - paragraph: \"Next: Dec 2 batch: 100 verified mails, spaced through the day, done by 21:00\"\n  - paragraph: Led by Aslam · Snapshot just now\n  - paragraph: ICP — Impact Contribution Limited\n  - paragraph: Community investment · 100–130 members, share model 25% ICP / 75% members\n  - text: Waiting on Boss\n  - paragraph: \"Last: MOA/AOA draft v1 received — 12 directors, authorised capital ৳2 crore; 4 verification points prepared\"\n  - paragraph: \"Next: Awaiting Boss: send verification message to Niloy Bhai + rename Facebook Page by 30 Nov\"\n  - paragraph: Led by Apu · Snapshot just now\n  - paragraph: Trading — Gold & Bitcoin\n  - paragraph: XAU/USD + BTC/USD only · education & paper trading first\n  - text: Active\n  - paragraph: Munim in training (day 2 of 7) · Ustad on Lesson 2 · Anwesha researching hourly\n  - paragraph: \"Last: 09:00 briefing: gold closed ~$3,653 (Fri), BTC ~$59.3k under $60k, Fed meeting 8–9 Dec ahead\"\n  - paragraph: \"Next: Lesson 3 after Boss confirms Lesson 1 · Munim Day 3 module · no real-money trades yet\"\n  - paragraph: Led by Afaz · Snapshot just now\n  - heading \"Activity pulse\" [level=2]\n  - paragraph: Recorded updates, last 7 days\n  - 'img \"Activity over the last 7 days: 11 events\"'\n  - text: M T W T F S S\n  - paragraph: 11 recorded updates in the last 7 days\n  - heading \"Realtime activity\" [level=2]\n  - text: Live\n  - list:\n    - listitem:\n      - paragraph: Aslam · Buyer research run 8 — 70 genuinely new verified-public leads; master list reaches 809 rows\n      - paragraph: Sun 29 Nov · 10:51 am Dhaka\n    - listitem:\n      - paragraph: Anwesha · Hourly log updated — BTC ~$59.2–59.4k, gold spot closed for the weekend, no level broken\n      - paragraph: Sun 29 Nov · 10:16 am Dhaka\n    - listitem:\n      - paragraph: \"Munim · Training Day 2 delivered — trend following: two tests for a trend, stop-loss outside it\"\n      - paragraph: Sun 29 Nov · 9:00 am Dhaka\n    - listitem:\n      - paragraph: Ustad · Lesson 2 delivered — what Gold and Bitcoin are, and why their prices move differently\n      - paragraph: Sun 29 Nov · 9:00 am Dhaka\n    - listitem:\n      - paragraph: \"Nipun · Video #1 published as an Instagram Reel (@bhulthekeshikha)\"\n      - paragraph: Sun 29 Nov · 6:26 am Dhaka\n    - listitem:\n      - paragraph: \"Nipun · Video #1 published as a Facebook Reel on the ভুল থেকে শেখা page\"\n      - paragraph: Sun 29 Nov · 6:11 am Dhaka\n  - button \"View full activity timeline\": Full timeline",
+  "document_text": {
+    "path": "/home/hatch/workspace/space_data/agentic-os/.previews/.tmp/1795934330957-2e6e6775266b4e1a9543d44860ff08a7/document-text.txt",
+    "chars": 5129,
+    "truncated": false
+  },
+  "audit_session_id": "cf11e2ef-5d5a-4978-9b8e-c672c01638c4",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 2018,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": null
+  },
+  "color_scheme": {
+    "declared": "light",
+    "media_dependent": null,
+    "dark_frame": false
+  },
+  "cold_launch_ms": 2388.0443210000003,
+  "desktop_ms": 4605.46745,
+  "browser_launches": 1,
+  "audit_path": "shared",
+  "diagnostics": {
+    "audit_path": "shared",
+    "concurrent_ran": false,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0
+  }
+}

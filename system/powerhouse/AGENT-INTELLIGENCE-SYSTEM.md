@@ -87,3 +87,5 @@ Afaz রাউটার দেখে (SKILL-ROUTER.md) ঠিক করে ক�
 | রাউটার (পুল প্রোটোকল সহ) | `~/workspace/system/SKILL-ROUTER.md` |
 
 **মনে রাখবে:** এই ফাইলগুলো শুধু নিয়মের ফাইল — Powerhouse-র আসল কাজের ফোল্ডার (Radiant, ICP, Trading, ব্র্যান্ডিং, ভুল থেকে শেখা) যেমন আছে তেমনই থাকবে, এই সিস্টেম সেগুলো ছোঁবে না।
+
+**পুল রিকোয়েস্ট লিখতে হলে এই টেমপ্লেট ব্যবহার করো:** `~/workspace/system/production-house/PULL-REQUEST-TEMPLATE.md`

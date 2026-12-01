@@ -188,3 +188,53 @@ Boss কাজ দিলে Afaz ১ মিনিটে ভাগ করে:
 - QA: `~/workspace/system/production-house/qa/`
 - Persona ব্রিফ টেমপ্লেট: `~/workspace/system/production-house/PERSONA-BRIEF-TEMPLATE.md`
 - Powerhouse হোম (আলাদা, ছোঁয়া যাবে না): `~/workspace/radiant-sourcing/`, `~/workspace/icp/`, `~/workspace/trading/`, `~/workspace/social-media-marketing/`, `~/workspace/daily-mistakes-content/`
+- ডিসপ্যাচ লগ: `~/workspace/system/production-house/DISPATCH-LOG.md`
+- পুল-রিকোয়েস্ট টেমপ্লেট: `~/workspace/system/production-house/PULL-REQUEST-TEMPLATE.md`
+- QA স্কোরকার্ড টেমপ্লেট: `~/workspace/system/quality-reports/SCORECARD-TEMPLATE.md`
+- হারনেস চেক (দৈনিক অডিট): `~/workspace/system/production-house/HARNESS-CHECK.md` + `harness-audit.sh`
+- B-টিমের ডেলিভারি ফোল্ডার: `~/workspace/system/production-house/deliveries/`
+
+---
+
+## ডিসপ্যাচ প্রোটোকল v2 (৩০ নভেম্বর ২০২৬ — হারনেস v2)
+
+**এই প্রোটোকল ভাঙলে সেটা লুকানো যাবে না — বাইপাস লগে উঠবে।**
+
+### ১. Afaz-ই একমাত্র এন্ট্রি পয়েন্ট
+- Powerhouse-র কোনো এজেন্ট B-টিমের সাথে সরাসরি যোগাযোগ করবে না — শুধু Afaz-এর মাধ্যমে।
+- B-টিমের কোনো ওয়ার্কার Powerhouse-র ফোল্ডারে লিখবে না, Powerhouse-র এজেন্টের সাথে কথা বলবে না।
+- Afaz ছাড়া কেউ B-টিমকে কাজ দিতে পারবে না।
+
+### ২. প্রতিটা ডিসপ্যাচে লিখিত পুল রিকোয়েস্ট বাধ্যতামূলক
+- Powerhouse এজেন্ট `PULL-REQUEST-TEMPLATE.md` ফরম্যাটে লিখিত PR পাঠাবে (`~/workspace/system/powerhouse/pull-requests/`-এ ফাইল)।
+- Afaz PR পেয়ে `DISPATCH-LOG.md`-এ লাইন যোগ করবে — PR আইডিসহ।
+- লিখিত PR ছাড়া কোনো ডিসপ্যাচ নয়। (২৯ নভেম্বরের টেস্টে লিখিত PR ছিল না — সেটা টেস্ট বলে লগে চিহ্নিত আছে; এখন থেকে আর নয়।)
+
+### ৩. টিম বাছাইয়ের টেবিল (কোন কাজ, কোন টিম)
+| কাজের ধরন | টিম | লিড |
+|---|---|---|
+| গভীর রিসার্চ / ট্রেন্ড / ডেটা যাচাই | B7 Research | Synthesist |
+| ফাইন্যান্স / হিসাব / বাজেট / প্রমাণ | B5 Finance | Financial Analyst |
+| মার্কেটিং / ক্যাম্পেইন / ব্র্যান্ডিং | B3 Marketing | Growth Hacker |
+| সেলস / আউটরিচ / প্রপোজাল | B4 Sales | Sales Coach |
+| কোড / ডেভ / অটোমেশন | B1 Dev | (টিম ব্রিফ দেখো) |
+| ডিজাইন / UI / গ্রাফিক্স | B6 Design | (টিম ব্রিফ দেখো) |
+| ভিডিও / কনটেন্ট / স্ক্রিপ্ট | B8 Video & Content | (টিম ব্রিফ দেখো) |
+| অপারেশন / প্রজেক্ট ম্যানেজমেন্ট | B9 Ops & PM | (টিম ব্রিফ দেখো) |
+| সিকিউরিটি / QA / টেস্ট | B2 QA & Security | (টিম ব্রিফ দেখো) |
+| মাল্টি-টিম / বিশেষ প্রজেক্ট | B10 Special Projects | (টিম ব্রিফ দেখো) |
+
+- একটা কাজে একাধিক টিম লাগলে সবাইকে একসাথে প্যারালালে ডিসপ্যাচ করো — সিরিয়ালে নয়।
+- টিম ঠিক করতে না পারলে B-নিরীক্ষককে জিজ্ঞেস করো — অনুমানে পাঠিও না।
+
+### ৪. QA গেট — স্কোরকার্ড ছাড়া ডেলিভারি নয়
+- প্রতিটা ডেলিভারি ঐ টিমের QA ম্যানেজার চেক করবে (জরুরি ৩০ মিনিট / সাধারণ ২ ঘণ্টা)।
+- স্কোরকার্ড (`~/workspace/system/quality-reports/YYYY-MM-DD-<team>-<task>-scorecard.md`) ফাইল না হলে ডেলিভারি Afaz-এর কাছে যাবে না, Boss-এর কাছে তো নয়ই।
+- পাস ১৫/২৫। ১৫-র নিচে → কারণসহ ফেরত → আবার করে → আবার চেক। একই ভুল দ্বিতীয়বার হলে −২।
+- B-নিরীক্ষক ফাইনাল চেক করে Afaz-কে দেবে।
+
+### ৫. বাইপাস নিয়ম
+- রাউটারের বাইরে কোনো ডিসপ্যাচ (সরাসরি কো-অর্ডিনেটর/সাবএজেন্ট দিয়ে কাজ) হলে সেটা **BYPASS** — `DISPATCH-LOG.md`-এ কারণসহ লিখতে হবে।
+- সাপ্তাহিক বাইপাস সংখ্যা **০ হতে হবে**, যদি না Boss নিজে অনুমোদন দিয়ে থাকেন।
+- ৩০ নভেম্বর ২০২৬-এর বেসলাইন: সারাদিন ০টি রাউটার ডিসপ্যাচ — সব কাজ সরাসরি হয়েছে (কারণ: গতি)। এটাই সৎ হিসাব, লগে আছে।
+- বাইপাস ধরতে প্রতিদিন রাতে `HARNESS-CHECK.md` অডিট চলবে (`harness-audit.sh`)।

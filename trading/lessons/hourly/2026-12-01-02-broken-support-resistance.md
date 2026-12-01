@@ -1,0 +1,42 @@
+# Hourly Lesson — Broken Support Becomes Resistance
+**Date:** Tuesday, 1 December 2026, 02:15 (Asia/Dhaka)
+**Technique:** Broken Support Becomes Resistance — when a floor breaks, it turns into a ceiling
+**Teacher:** Ustad | **Checked by:** Afaz (QA)
+
+## Today's market — what the research found
+
+**Bitcoin (BTC/USD):**
+- $58,026.64 at 02:13 Dhaka (Finnhub, Binance BTC/USDT, 20:13:14 UTC 30 Nov) — reported change −$2,405.06 (−3.98%) vs the previous close of $60,431.70 (Finnhub).
+- Today's candle so far: open $60,431.71, high $60,652.01, low $57,968.47 — a $2,683.54 range. Price poked $652.01 above $60,000 intraday, then fell back to $1,973.36 below it, sitting just $58.17 above the day's low.
+- It is still sliding: at 23:46 Dhaka it was $58,985 (EconoTimes / CoinGecko, 12:46 p.m. ET), and by 02:13 Dhaka it had lost a further $958.36. Against the last closed daily candle (29 Nov close $60,013.02), tonight's price is −$1,986.38 (−3.31%).
+- One-month return: −23.46% (Finnhub). November is closing down about 23% — the worst November since 2018 and the worst month since June 2022, with more than $350 billion wiped from Bitcoin's market value (Cointelegraph / BitcoinWorld, 30 Nov).
+- What is moving it: record US spot Bitcoin ETF outflows of $5.78 billion in November through 27 Nov, beating June's previous monthly record of $4.51 billion (crypto.news, via BitcoinWorld); eight straight weekly losses; Bitcoin closed the week below $60,000 for the first time since June, with the daily RSI at 27.9, below the oversold threshold of 30 (Cointelegraph, via BitcoinWorld); and Strategy (formerly MicroStrategy) is removed from MSCI indices after the 30 Nov close, forcing passive funds to sell more than $1 billion of its shares (fxmag / BloomingBit, 30 Nov).
+
+**Gold (XAU/USD):**
+- $3,629.795 per troy ounce (Finnhub, OANDA XAU/USD, latest) — down $22.53 (−0.62%) vs the previous close of $3,652.325 (Finnhub). Cross-checks cluster tightly: $3,634.85 at 00:14 Dhaka (Forexuro Malaysia), $3,632.62 at 23:04 Dhaka 30 Nov (Forexuro Australia), $3,627.82 (CommodityPriceAPI).
+- Gold is $74.70 below its 29 Nov high of $3,704.49, and $23.56 below its 29 Nov close of $3,653.35 (Finnhub daily candles). One-month return: −5.74% (Finnhub). November took gold from about $4,036 to a 15-month low of $3,426.35 on 25 Nov (CEOWORLD, 30 Nov).
+- Next big events this week: ISM Manufacturing today (1 Dec), ADP Employment (2 Dec), ISM Services (3 Dec), Non-Farm Payrolls on 4 Dec, forecast 90,000–100,000 jobs, unemployment 4.1% (Billion Markets, 30 Nov); then the Fed meeting on 8–9 Dec (BitcoinWorld, 30 Nov).
+
+## The technique: Broken Support Becomes Resistance
+
+1. A support level is a floor only while it holds. The moment price closes clearly below it, that floor flips its job: the old support becomes the new resistance. Traders who bought at the floor are now trapped in losses, and when price bounces back to the level, they sell to get out — which is exactly why the bounce stops there.
+2. So the level does not disappear when it breaks — it changes sides. $60,000 held Bitcoin up for months; now that price has closed a week below it for the first time since June, $60,000 is the ceiling Bitcoin must break back through, not the floor it can rest on.
+3. The proof comes from the retest. After a break, price often bounces back up to the old level to "knock on the door". If it is turned away there, the flip is confirmed — the level is resistance now, and the downtrend has a new guard at the gate. If price closes back above it instead, the break was false and the floor is a floor again.
+4. The practical rule is simple: never buy a dip into a level that has already broken. A dip to broken support is not a bargain — it is price returning to a ceiling. Wait for the retest, watch whether the level holds price down or lets it through, and only then decide.
+5. This also tells you where a stop belongs. If you do trade the bounce, your stop goes on the other side of the flipped level — because a close back above old support means your whole idea was wrong, and the market has just told you so.
+
+## Real example from today's market
+
+Bitcoin is the example tonight. For months $60,000 was the floor — Bitcoin has now closed a week below it for the first time since June (Cointelegraph, via BitcoinWorld). Today the level flipped in front of us: the candle opened at $60,431.71, pushed up to $60,652.01, and then fell through $60,000 to $58,026.64 by 02:13 Dhaka (Finnhub) — $1,973.36 below the old floor, only $58.17 above the day's low of $57,968.47. Overnight it already knocked on the door once: it fell to $58,179.11, rallied to $60,927.99, and closed near $59,196, failing to hold $60,000 across eight hourly crosses (Coinstreet briefing, 30 Nov, 5:00 a.m. ET). That failed retest is the lesson in one picture: the floor became a ceiling, and every bounce back to $60,000 is now selling into resistance, not buying a dip. Gold shows the same flip in miniature: its 29 Nov close of $3,653.35 is now the first resistance above tonight's $3,629.795 — yesterday's close is today's ceiling until price proves otherwise.
+
+## One line to remember
+
+**When a floor breaks, don't buy the dip — the old support is now the resistance.**
+
+## Afaz QA check (before sending)
+
+- Technique correctness: polarity / role reversal (broken support becomes resistance) is a standard, correct technical-analysis principle; the lesson presents it as a wait-for-the-retest discipline, not a prediction, and it does not promise what price will do next. Correct.
+- Numbers verified against sources: BTC $58,026.64 at 20:13:14 UTC (= 02:13:14 Dhaka), previous close $60,431.70, reported change −$2,405.06 (−3.9798%), day open $60,431.71 / high $60,652.01 / low $57,968.47, 29 Nov close $60,013.02, 1-month return −23.46% (Finnhub excerpt); BTC $58,985 at 12:46 p.m. ET (= 17:46 UTC = 23:46 Dhaka) (EconoTimes / CoinGecko); BTC $58,323.35 at 01:13 Dhaka (previous hourly lesson); ETF outflows $5.78B through 27 Nov vs June record $4.51B, November −23% worst since 2018, weekly close below $60,000 first time since June, RSI 27.9 (BitcoinWorld / Cointelegraph / crypto.news); Strategy MSCI removal after 30 Nov close, forced selling over $1B (fxmag / BloomingBit); overnight low $58,179.11, rally high $60,927.99, close near $59,196, eight failed hourly crosses of $60,000 (Coinstreet briefing, 30 Nov 5:00 a.m. ET). Gold $3,629.795, previous close $3,652.325, reported change −$22.53 (−0.6169%), 29 Nov high $3,704.49, 29 Nov close $3,653.35, 1-month return −5.74% (Finnhub); gold cross-checks $3,634.85 (Forexuro Malaysia, 00:14 Dhaka), $3,632.62 (Forexuro Australia, 23:04 Dhaka 30 Nov), $3,627.82 (CommodityPriceAPI); November range $4,036 to $3,426.35 low on 25 Nov (CEOWORLD); NFP 4 Dec forecast 90K–100K jobs, 4.1% unemployment (Billion Markets, 30 Nov); Fed meeting 8–9 Dec (BitcoinWorld). Maths: $60,431.70 − $58,026.64 = $2,405.06; $2,405.06 / $60,431.70 = 3.9798%; $60,652.01 − $57,968.47 = $2,683.54; $60,652.01 − $60,000 = $652.01; $60,000 − $58,026.64 = $1,973.36; $58,026.64 − $57,968.47 = $58.17; $58,985 − $58,026.64 = $958.36; $60,013.02 − $58,026.64 = $1,986.38; $1,986.38 / $60,013.02 = 3.31%; $58,323.35 − $58,026.64 = $296.71; $3,652.325 − $3,629.795 = $22.53; $22.53 / $3,652.325 = 0.6169%; $3,704.49 − $3,629.795 = $74.695; $3,653.35 − $3,629.795 = $23.555. Time conversions: 20:13:14 UTC = 02:13:14 Dhaka; 12:46 p.m. ET = 17:46 UTC = 23:46 Dhaka. All match their sources.
+- Source note: Finnhub's live snapshot and its daily-candle series disagree slightly on the previous close ($60,431.70 in the snapshot vs $60,013.02 = 29 Nov close in the candle series; gold $3,652.325 vs $3,653.35). Both are used only where each is self-consistent — the snapshot for the current price and its reported change, the candle series for the dated closes — and the lesson's example does not depend on the disputed figure.
+- Against Boss's 10 mistakes (02-boss-mistakes.md): no conflict. The lesson directly supports Rule 1 (know your entry — a retest of the flipped level is the confirmation an entry needs), Rule 2 (exit planned before entry — the stop goes beyond the flipped level), Rule 6 (no overtrading — every dip to old support is not a buy), and Rule 9 (don't fight the market — buying into broken support is fighting the downtrend). It contains no trade call, no profit promise, and nothing about borrowed money.
+- Status: QA-passed, safe to send.

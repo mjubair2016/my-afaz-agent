@@ -1,0 +1,13 @@
+# Production House — ডিসপ্যাচ লগ (append-only)
+
+**নিয়ম:** প্রতিটা রাউটার ডিসপ্যাচের একটাই লাইন। কখনো লাইন মুছবে না, বদলাবে না — ভুল হলে নতুন লাইনে সংশোধন লিখবে। Bypass (রাউটারের বাইরে কাজ) হলে সেটাও এই লগে লিখতে হবে — লুকানো যাবে না।
+
+| তারিখ / সময় (ঢাকা) | কাজ | অনুরোধকারী | B-টিম | পুল-রিকোয়েস্ট রেফ | ডেলিভারি ফাইল | QA স্কোর /২৫ | অবস্থা |
+|---|---|---|---|---|---|---|---|
+| 2026-11-29 13:22 | Bangladesh garments export market — latest trends (রিসার্চ) | Afaz | B7 Research | — (টেস্ট, লিখিত PR ছাড়া সরাসরি ডিসপ্যাচ) | `system/production-house/test-run-2026-11-29/B7-research-garments-export.md` | ২৪ | DONE (TEST) |
+| 2026-11-29 13:22 | Bangladesh garments export market — latest trends (ফাইন্যান্স) | Afaz | B5 Finance | — (টেস্ট, লিখিত PR ছাড়া সরাসরি ডিসপ্যাচ) | `system/production-house/test-run-2026-11-29/B5-finance-garments-export.md` | ২৩ | DONE (TEST) |
+| 2026-11-29 13:22 | Bangladesh garments export market — latest trends (মার্কেটিং) | Afaz | B3 Marketing | — (টেস্ট, লিখিত PR ছাড়া সরাসরি ডিসপ্যাচ) | `system/production-house/test-run-2026-11-29/B3-marketing-garments-export.md` | ২৩ | DONE (TEST) |
+| 2026-11-30 23:28 | — (সারাদিনের সব কাজ) | Afaz | — | — | — | — | BYPASS (বেসলাইন) — ৩০ নভেম্বর ২৩:২৮ পর্যন্ত ০টি রাউটার ডিসপ্যাচ; সব কাজ সরাসরি কো-অর্ডিনেটর/সাবএজেন্ট দিয়ে হয়েছে (কারণ: গতি)। হারনেস ব্যবহার হয়নি — এটাই সৎ হিসাব। |
+| 2026-11-30 23:29 | TikTok + Instagram ব্র্যান্ড-ডিল / ইনফ্লুয়েন্সার রেট, ডিসেম্বর ২০২৬ (মাইক্রো ১০k–১০০k) + ভুল থেকে শেখা-র চার্জের সুপারিশ | Afaz (বাণিজ্য-র জন্য) | B7 Research | PR-2026-11-30-B7-TIKTOK-RATES | `system/production-house/deliveries/B7-tiktok-instagram-brand-rates-2026-12.md` | ২৩ | DONE — ডেলিভারি ২৩:৩১; স্কোরকার্ড `system/quality-reports/2026-11-30-B7-tiktok-brand-rates-scorecard.md` |
+| 2026-12-01 16:29 | TikTok রিচ রিসার্চ — ভুল থেকে শেখা (ডাটা স্ন্যাপশট + ওয়েব রিসার্চ + ফিক্স প্ল্যান) | Afaz | — (কো-অর্ডিনেটর নিজে; B-টিম পুল নয়) | PR-2026-12-01-TIKTOK-REACH | `daily-mistakes-content/research/tiktok-reach-2026-12-01/` (৩ ফাইল) | ২৪ | DONE — ডেলিভারি ১৬:২৯; স্কোরকার্ড `system/quality-reports/2026-12-01-tiktok-reach-research-scorecard.md` |
+| 2026-12-01 17:30 | পর্ব #৫৫ বিল্ড-প্রস্তুতি — পরীক্ষায় পেন না নেওয়া (কম্পোজিশন + Root রেজিস্ট্রেশন + PREP BUILD.md; রেন্ডার নয়) | Afaz | — (কো-অর্ডিনেটর নিজে; B-টিম পুল নয়) | PR-2026-12-01-EP55-PREP | `daily-mistakes-content/remotion-project/src/CompositionEp55.tsx` + `daily-mistakes-content/videos/2026-12-10-55-exam-no-pen-v1-BUILD.md` | ২৩ | DONE (PREP) — ডেলিভারি ১৭:৩০; স্কোরকার্ড `system/quality-reports/2026-12-01-ep55-prep-scorecard.md`; বাকি: Boss-এর ছবি-বাছাই + রেন্ডার; ক্লোজিং শব্দ UNVERIFIED (রেন্ডার-টাইম QA seg5 শুনবে) |

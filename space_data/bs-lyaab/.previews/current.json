@@ -1,0 +1,18 @@
+{
+  "version": "1796145399018-5db37fcea5e74cd4995b75cc82105b0f",
+  "captured_at_ms": 1796145399018,
+  "capture_source": "build_audit_frame",
+  "source_image": ".previews/1796145399018-5db37fcea5e74cd4995b75cc82105b0f/space-source.png",
+  "thumbnail": {
+    "path": ".previews/1796145399018-5db37fcea5e74cd4995b75cc82105b0f/space-thumbnail_360x360.webp",
+    "width_px": 360,
+    "height_px": 360,
+    "content_type": "image/webp"
+  },
+  "preview_card": {
+    "path": ".previews/1796145399018-5db37fcea5e74cd4995b75cc82105b0f/space-preview-card_640x400.webp",
+    "width_px": 640,
+    "height_px": 400,
+    "content_type": "image/webp"
+  }
+}
