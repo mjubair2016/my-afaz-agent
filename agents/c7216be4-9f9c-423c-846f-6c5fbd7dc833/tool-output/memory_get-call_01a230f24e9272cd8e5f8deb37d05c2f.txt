@@ -1,0 +1,255 @@
+# Memory file `memory/2026-12-01.md`
+
+```markdown
+- **Boss প্ল্যান অনুমোদন দিয়েছেন ০২:৫৭** ("প্ল্যান অ্যাপ্রুভ করলাম — বানানো শুরু করো") — প্ল্যানের সুপারিশগুলোই ডিফল্ট: ওয়েব+PDF দুটোই, ইংরেজি মূল + EN/BN টগল, হিরো V1, ICP অক্ষরের লোগো, তিন ভেঞ্চার কার্ড, Vercel সাবডোমেইন আপাতত; যোগাযোগে Radiant অফিসিয়াল নম্বর +880-XXXX-XXXXXX ও [redacted-email]।
+- **বিল্ড সম্পূর্ণ ০৩:০৫–০৩:০৯:** সাইট `~/workspace/social-media-marketing/portfolio/site/` (index.html, styles.css, app.js, favicon.svg, assets — মোট ২.৫ MB; ৮ সেকশন: hero → proof → story → sourcing → ICP → ventures → writing → contact; ৩ অডিয়েন্স দরজা, ইন্টার‌্যাক্টিভ ৫-ধাপ সোর্সিং, অফিস-ট্যুর ভিডিও, WhatsApp বোতাম, সাম্প্রতিক-কাজ ফিড)। PDF `portfolio/Jahidul-Hasan-Jubair-Portfolio.pdf` — ঠিক ৩ পেজ, A4, QR কোড স্ক্যান-যাচাইকৃত (ডিকোড হয় https://jahidul-hasan-jubair.vercel.app)। হিরো V1-এর মুখ আসল 11-headshot ছবির সাথে মিলিয়ে যাচাই — মিলেছে।
+- **Afaz QA-তে ধরা + ঠিক করা (০৩:১২):** বিল্ডার দুটো বানানো টাইমলাইন ঢুকিয়েছিল — স্যাম্পল ১৫–২০ দিন, প্রোডাকশন ৩০–৬০ দিন — প্ল্যানে বা Radiant প্রোফাইলে নেই; সাইট + build_pdf.py দুই জায়গা থেকেই সরিয়ে PDF পুনরায় বানানো + পুনঃযাচাই (৩ পেজ অক্ষত)। lingerie / QA team / BSCI-SEDEX-WRAP-OEKO-TEX / info@radiantsourcing.net রাখা হয়েছে — সব Radiant-এর নিজের প্রোফাইল PDF থেকে নেওয়া; প্রোফাইলের ক্লায়েন্ট নাম + "10,00,000 pcs/mo" + "100% on-time" দাবি ইচ্ছাকৃতভাবে বাদ।
+- **ব্লকার — Vercel ডেপ্লয়:** টোকেন api.vercel.com-এ 403 "Not authorized" দিচ্ছে; Full Access টোকেনের সিকিউর ক্যাপচার লিংক Boss-কে পাঠানো হয়েছে (০৩:১২)। উদ্দিষ্ট URL jahidul-hasan-jubair.vercel.app এখন 404 (নাম ফাঁকা)। টোকেন এলেই ডেপ্লয় + লাইভ যাচাই (টগল/দরজা/মোবাইল/লিংক) বাকি। ১০-সেকেন্ডের ট্রাস্ট টেস্টও বাকি (টিমের বাইরের ২–৩ জন লাগবে)।
+- **ঘাটতি অপরিবর্তিত:** ফ্যাক্টরি/স্যাম্পল/শিপমেন্ট/মিটিং/টিম ছবি এখনো নেই (সেকশন ৪ টেক্সট-only, স্টক ছবি ব্যবহার হয়নি); নামসহ টেস্টিমোনিয়াল নেই — সেকশন বাদ রাখা হয়েছে। info@radiantsourcing.net মেইল আসলেই পায় কিনা যাচাই বাকি (কাজের মেইলবক্স jubair@radiantsourcing.net)।
+- Boss ০৩:০৫-এ "Chalie jao" বলেছেন — কাজ চালিয়ে যাওয়ার নির্দেশ; Afaz নিশ্চিত করেছে বিল্ড চলছে।
+
+## সাড়া — পুরনো IG কমেন্টের উত্তর (১ ডিসে ০৩:০১ রান)
+- Instagram-এ ২১ অক্টোবরের নতুন-অফিস রিলে Khondaker Mahbub Morshed Hasib-এর ৩টি পুরনো কমেন্ট আগে ধরা পড়েনি — সাড়া তিনটিতেই Boss-এর ভাষায় উত্তর দিয়েছে (reply IDs: 18029413469947574, 18101068148116744, 17884317591543316), রিডব্যাকে যাচাইকৃত। Facebook/Threads/LinkedIn-এ নতুন কমেন্ট ০; কোনো 429 নেই।
+
+## দৈনিক ০৯:০০ রিমাইন্ডার ডেলিভারি (১ ডিসে, Social Media Marketing চ্যাট)
+- Boss-এর দুটো নিজের কাজ পাঠানো হয়েছে: X ড্রাফট (founder story, 180/280 অক্ষর — "From Jafarganj village to my own sourcing office in Uttara, Dhaka…") + TikTok ভিডিও `media/tiktok/2026-12-01-tiktok.mp4` (২১ সেকেন্ড, 1080×1920, H.264+AAC, মিউজিকসহ — ffprobe-যাচাইকৃত) + ভয়েস নোট। Afaz নিজে কিছু পোস্ট করেনি।
+
+## মাফার ঘণ্টায় চেক — ১ ডিসে ১০:১৫ রান
+- ব্যস্ত ঘণ্টা: প্রোফাইল অপ্টিমাইজেশন (Boss-এর ০৯:৫৩ নির্দেশ, প্ল্যান অনুমোদন ১০:০০)। রিসার্চ প্ল্যান ~০৯:৫৮, বিল্ড শেষ ১০:০৫ — ৬টি পোর্টফোলিও PDF, ৮টি গ্যালারি PNG, ৪টি গিগ কম্পিলেশন PDF, BUILD-NOTES.md (QA-তে লেআউট বাগ ধরা + ঠিক করা)।
+- গিগ এডিট ১০:০১–১০:১০ (ব্রাউজার): ৪টি লাইভ গিগের বর্ণনা সাজানো (Transparency শেষে), Gig 1 টাইটেল বদল — লাইভে যাচাইকৃত, Fiverr রিজেক্ট করেনি।
+- পোর্টফোলিও/গ্যালারি আপলোড ব্রাউজার টাস্ক ১০:১১ থেকে চলছে (এই রান শেষে এখনো চলমান)।
+- ইনবক্স চেক ১০:১৮ (ক্লাউড ব্রাউজার, mdjubair604): নতুন মেসেজ নেই, Unread 0, শুধু Nadia Smith (~১৭:১৬, ৩০ নভে); নতুন অর্ডার নেই। নোটিফিকেশনে শুধু পুরনো W-9 রিমাইন্ডার — W-9 আসলে প্রয়োজন নেই (০৯:২১ যাচাইকৃত)।
+- গিগ স্ট্যাটাস: ৪টি লাইভ; Gig 5 Level 1 পর্যন্ত স্থগিত। ব্লকার নেই; FB লঞ্চ পোস্ট Boss-এর Mafars Page টোকেনের অপেক্ষায়।
+- লগ: ~/workspace/mafar/HOURLY-LOG.md-এ ১০:১৫ এন্ট্রি যোগ করা হয়েছে।
+
+## WhatsApp অনুমোদন ফ্লো — কার্যকর প্রমাণ (২৯ নভে)
+- WhatsApp সংযুক্ত হওয়ার পর ভুল থেকে শেখা অনুমোদন কিউ থেকে ভিডিও #3 (মেয়াদোত্তীর্ণ ওষুধ, 36s, v3, ফাইল 2026-11-29-03-expired-medicine-v3.mp4) Boss-কে পাঠানো হয়; Boss জানান প্রথমবার পৌঁছায়নি, তাই ১৩:৪৭-এ আবার পাঠানো হয়। কিউ এন্ট্রি `sent` চিহ্নিত।
+- ভিডিও #2 v5 (OTP শেয়ার করা, 33s, ফাইল 2026-11-30-02-otp-share-v5.mp4) Afaz-এর ফুল QA পাসের পর ১৪:০৭-এ WhatsApp অনুমোদনের জন্য পাঠানো হয়।
+- **Boss WhatsApp বোতামে অনুমোদন দেন: "✅ অনুমোদন — পোস্ট করো" (ভিডিও #2 OTP v5-এর জন্য)।** সিদ্ধান্তটি ভুল থেকে শেখা চ্যাটে (aa73db8c-2f5f-41c1-9645-6cdff32bb227) পাঠানো হয় Facebook/YouTube/Instagram/TikTok-এ পোস্ট করার নির্দেশসহ।
+- Boss পরে WhatsApp-এ ভিডিওটির প্রশংসা করেন: "Great work khub sundor video hoiche"।
+
+## আলো ছবির ব্যাচ — WhatsApp ফরোয়ার্ড সম্পন্ন (৩০ নভে ২১:২৯)
+- আলোর প্রথম ৬-ছবির ব্যাচ (A1 স্যুট+সবুজ টাই, A2 পাঞ্জাবি+কোটি, A3 দোকানে গার্মেন্টস, A4 সবুজ দেয়াল মার্কেটিং, A5 গাছের পাশে, A6 সোফায় বসা) Boss-এর স্পষ্ট নির্দেশে WhatsApp-এ পাঠানো হয়, সব ৬টি JPEG যাচাইকৃত।
+- ব্যাচের সাথে দেওয়া সিদ্ধান্ত-নোট অনুযায়ী: ২, ৫, ৬ বাদ; ১, ৩, ৪-এর অনুমোদন বাকি; A1 ও A4 সেদিনই পোস্টে যাওয়ায় ৩ দিনের বিরতির পর ব্যবহার হবে। জরুরি শট-লিস্ট (ফ্যাক্টরি, স্যাম্পল টেবিল, শিপমেন্ট/কার্টন, বায়ার মিটিং, টিম, গোছানো ডেস্ক) তখনো Boss-এর কাছ থেকে পেন্ডিং।
+
+## উস্তাদের ঘণ্টায় শেখা — WhatsApp ডেলিভারি সিরিজ (৩০ নভে ১৮:২৮ – ১ ডিসে ০৯:১৫)
+- Boss-এর নির্দেশে (৩০ নভে ১৮:২৭) প্রতি ঘণ্টায় একটি করে ছোট ট্রেডিং টেকনিক WhatsApp-এ পাঠানো শুরু হয় — প্রতিটি লেসন ফাইল `~/workspace/trading/lessons/hourly/`-এ সংরক্ষিত, Afaz QA-যাচাইকৃত (সোর্সসহ দাম, Boss-এর ১০ ভুলের সাথে সাংঘর্ষিক নয়, কোনো ট্রেড কল/লাভের প্রতিশ্রুতি নয়)।
+- ৩০ নভে ডেলিভারি: ১৮:০০ Round-Number Levels; ১৯:০০ Long Upper Wick; ২০:০০ Failed Breakout (Bull Trap); ২১:০০ Support Becomes Resistance; ২২:০০ Daily Range দিয়ে স্টপ-লস মাপা; ২৩:০০ Session Fade (সকালের মুভে সিদ্ধান্ত নয়)।
+- ১ ডিসে ডেলিভারি: ০০:০০ খাড়া মুভের পেছনে ছুটো না; ০১:০০ Wait for the Candle to Close; ০২:০০ ভাঙা সাপোর্ট এখন রেজিস্ট্যান্স; ০৩:০০ Oversold মানেই কিনো না (RSI 27.9–28.2); ০৪:০০ Multi-Timeframe Check (ঘণ্টার বাউন্স ≠ ট্রেন্ড বদল); ০৫:০০ বড় খবরের আগে ট্রেড নয়; ০৬:০০ Position Size — প্রতি ট্রেডে ১% রিস্ক; ০৭:০০ রেঞ্জের মাঝখানে ট্রেড নয়, কিনারা ধরে ট্রেড; ০৮:০০ লসে থাকা ট্রেডে যোগ করো না (Don't Average Down); ০৯:০০ আংশিক লাভ তোলা (Partial Profit Booking)।
+
+## ট্রেডিং — মায়াঙ্ক ইঞ্জিন v1 FINAL সম্পন্ন + Afaz QA-পাস (১ ডিসে ০৩:০৬–০৩:১০, Trading চ্যাট)
+- Boss ০৩:০৬-এ "Chalie jao" বলায় Afaz জাকারিয়াকে ইঞ্জিন v1 FINAL লিখতে ডিসপ্যাচ করে (আগের পরিকল্পনায় ৩–৫ ডিসে ছিল — তাড়াতাড়ি আনা হলো)।
+- **MAYANK-ENGINE.md v1 FINAL তৈরি** (৫৩ KB, ১৩ সেকশন, ২৮৭ লাইন): ১৫টি লক নিয়ম L1–L15 (প্রতিটায় ভিডিও+টাইমস্ট্যাম্প সোর্স; এন্ট্রি = ক্যান্ডেল-ক্লোজ + হাই/লো ব্রেক, EMA শুধু হোল্ডিং/কনফার্মেশন ফিল্টার — ট্রিগার নয়), ৪টি পরীক্ষা-সাপেক্ষ নকশা T1–T4, ১৩-টিকের চেকলিস্ট, ব্যাকটেস্ট পরিকল্পনা ধাপ A।
+- **Afaz নিজে QA করেছে ০৩:১০:** এন্ট্রি/এক্সিট সেকশন + ব্যাকটেস্ট সেকশন পুরো পড়া, বাতিল নিয়ম grep-যাচাই (৩ ট্রেড/২ লস/৪% শুধু বাতিল-তালিকা ও ফুটনোটে আছে, নিয়ম হিসেবে নেই), হেডারে "Afaz QA-পাস, ১ ডিসে ২০২৬ ০৩:১০" যোগ করা হয়েছে।
+- **টানাপোড়েনের সমাধান:** Boss-এর ১০ নিয়মের #৬ (দিনে সর্বোচ্চ ট্রেড) ও #১০ (পরপর ২ লসে দিন শেষ) মায়াঙ্কের বাতিল B1/B3-এর সাথে মিললেও §৫-এ আলাদা স্তরে রাখা হয়েছে — "Boss-এর নিজের নিয়ম, মায়াঙ্কের নয়" (VALIDATION-CRITERIA §৩.৪ অনুযায়ী ভাঙলেই ফেল)। #১০ Boss-এর নিয়ম হিসেবেই থাকবে; #৬-এর সংখ্যা দিনের প্ল্যানে ঠিক হবে (নির্দিষ্ট ৩ নয় — Boss-এর মূল ফাইলেও সংখ্যা লেখা নেই)।
+- **ব্যাকটেস্ট ধাপ A: ৬–১২ ডিসে** — প্রথমে Gold, তারপর BTC; ৫-মিনিট ক্যান্ডেল, ≥১২ মাস বা ≥১০০ ট্রেড, খরচ (স্প্রেড+স্লিপেজ+সোয়াপ) বাধ্যতামূলক, ৭০/৩০ out-of-sample, পাসের মাপকাঠি A1–A8 (VALIDATION-CRITERIA লক)। ৮টি খোলা প্রশ্ন বাকি (ডেইলি লস লিমিটের %, লিকুইডিটি সুইপের মাপ, ৩০° ঢালের মাপসহ) — ব্যাকটেস্টের আগে জাকারিয়া সংজ্ঞা চূড়ান্ত করবে।
+
+## ট্রেডিং — সুপার-ট্রেডার টিম: Day 2 সম্পন্ন, মুনিমের প্রথম QA, Day 3 জমা (১ ডিসে ০৩:১৫–০৯:১৫)
+- **০৩:১৫ চেক:** ১০ স্পেশালিস্টই ~২ ঘণ্টা বসে ছিল (শেষ আউটপুট ০০:২৫–০০:৩২) — ডিসপ্যাচ দিয়ে আবার চালু; সবাই Market Map Day 2 (চালক + সোর্স, লাইভ দামসহ) শেষ + সিস্টেম v1 খসড়া পলিশ করেছে (ফাইল ০৩:২১–০৩:২৩ ডিস্কে যাচাইকৃত)।
+- **মুনিমের প্রথম QA-পাস (QA-10-SYSTEMS-DAY1.md): পাস ২ (BTC — সবচেয়ে সম্পূর্ণ খসড়া, Silver), আংশিক পাস ৭ (Gold, ETH, EUR/USD, USD/JPY, AUD/USD, Oil, NAS100), ঠিক করতে হবে ১ (GBP/USD — ট্রেন্ড-সংজ্ঞা, ঝুঁকির %, দৈনিক সীমা নেই)।** কোনো বানানো দাম পাওয়া যায়নি; সব রিপোর্টে "সিগন্যাল: নেই", ডেমো ট্রেড ০।
+- **০৬:১৫ চেক:** স্পেশালিস্টরা আবার বসে ছিল — চালু করে QA-মন্তব্য প্রয়োগ + Market Map Day 3 (সেশন ও লিকুইডিটি) জমা (০৬:২৪–০৬:২৮ যাচাইকৃত)। সংশোধনগুলো: GBP-র ৩ জরুরি আইটেম লেখা হয়েছে, ETH-র "৯ সপ্তাহ" → "৯ সেশন" ঠিক + রেশিও একই সময়ের দামে, Silver-র সেশন-সময় ~১৯:০০–২২:৩০-এ ঠিক, Oil-র স্প্রেড একই সময়ের দামে।
+- **মুনিমের মাসিক-বন্ধ রায়:** নভেম্বর বন্ধ $59,430 (০৬:০০), $59,068-এর ওপরে — **ব্রেকডাউন ফেল / ফেক ভাঙা**।
+- **০৮:১৫–০৯:১৫:** মুনিমের DXY কম্পাস DONE ০৮:২২ (DXY 104.45; ফাইল dxy-compass-2026-12-01-0800.md); AUD/USD Caixin PMI ৫১.৬ (০৭:৪৫ প্রকাশ) MAP-এ যোগ করেছে। ০৯:১৫ পর্যন্ত কম্পাস কারো MARKET-MAP-এ যোগ করা বাকি — কিউতে আছে। পরের মাইলফলক: আজ ২০:০০-এ ১০ জনের দৈনিক রিপোর্ট।
+
+## ট্রেডিং — বাজারের রাতভর ঘটনা ও মাসিক বন্ধ (১ ডিসে ০২:১৫–০৯:১৫, অন্বেষার যাচাইকৃত দাম)
+- ০২:১৫ BTC $58,000 ভেঙে $57,972 (আগে জানানো হয়েছিল); **০৩:১৫ এক ঘণ্টায় ফিরে $58,753** (+১.৩৫%); ০৪:১৫ BTC $59,075, সোনা $3,653 (রুটিন, লগ-only)।
+- **০৫:১৫ BTC $59,073 রেজিস্ট্যান্স ভেঙে $59,541;** সোনা $3,659.15।
+- **মাসিক বন্ধ ০৬:০০/০৬:১৫:** BTC নভেম্বর বন্ধ ~$59,500 — মাসে ~−২৪%, জুন ২০২২-এর পর সবচেয়ে খারাপ মাস, $60,000-এর ওপরে বন্ধ হয়নি। সোনা নভেম্বরে −৬.৪%, টানা তৃতীয় মাসিক পতন; ০৬:১৫-এ $3,643.35।
+- **০৮:১৫ সোনা $3,620 সাপোর্ট ভেঙে $3,618.25** (একসময় $3,595.22 পর্যন্ত নেমেছিল; কারণ: শক্ত ডলার DXY ~১০৪.৪ + FOMC hike বাজি); BTC $59,551।
+- **০৯:১৫ BTC $60,000 ভেঙে $60,290** — ২০ টানা চেক নিচে থাকার পর প্রথমবার ওপরে (তিন উৎসে নিশ্চিত; ২৪ঘ হাই $60,652); সোনা ফিরে $3,644.40। সতর্কতা অপরিবর্তিত: ডেইলি ক্লোজ + রিটেস্ট ছাড়া ব্রেকআউট নিশ্চিত নয়।
+- আজকের নজর: রাত ২১:০০ ঢাকা ISM Manufacturing PMI + JOLTS; ৪ ডিসে US জবস রিপোর্ট; ৮–৯ ডিসে FOMC।
+
+## ট্রেডিং — দৈনিক ০৯:০০ ব্রিফিং ডেলিভারি (১ ডিসে)
+- ব্রিফিং পোস্ট + ভয়েস নোট দেওয়া হয়েছে: রাতের সারসংক্ষেপ (BTC ০৮:৫৮-এ $60,130, সোনা $3,645.40 — উৎসসহ)।
+- **উস্তাদের পাঠ ৪ (ক্যান্ডেলস্টিক) ডেলিভারি হয়েছে** — তবে পাঠ ৩-এর "বুঝেছি" Boss-এর কাছ থেকে এখনো পেন্ডিং; ব্রিফিংয়ে সেটা স্পষ্ট করে বলা হয়েছে, "বুঝেছি" এলে কাল পাঠ ৫ আসবে।
+- **মুনিমের Day 3 ট্রেনিং (সাপোর্ট/রেজিস্ট্যান্স + ব্রেকআউট, ৫ পরীক্ষা, ১% ঝুঁকির কাজ-করা উদাহরণ) ডেলিভারি হয়েছে** — আজকের লাইভ BTC $60,000 ছোঁয়াকেই ভুয়া-ব্রেকআউটের উদাহরণ হিসেবে ব্যবহার করা হয়েছে।
+
+## Co-agent cross-check — 10:16 Dhaka (hourly, job co-agent-crosscheck-2h)
+
+All 7 co-agents verified WORKING from workspace files (window 09:16–10:16 Dhaka); no restarts needed.
+
+- **Aslam (Radiant)** — WORKING. 100-mail batch sending since 09:47 Dhaka; 35 sent by 10:16 (#35, ~1/min). BUYER-PIPELINE.md updated 09:45 (Run 53: 119 clean candidates, GB–GI). BUYER-LIST.csv still absent at the named path (lives in buyer-list/ subfolder). Watchdog covers him; not spawned.
+- **Apu (ICP)** — WORKING. 5 new proposals #71–75 for 11 Dec delivered 09:24–09:25 Dhaka (wristwatch, panjabi/ethnic wear, school bag/luggage, innerwear, shoe repair) + README; total now 75.
+- **Aranya (SMM)** — WORKING. hourly-log.md updated 09:16 Dhaka (H&M: Bangladesh still a key sourcing market; Tk 17,000 minimum wage live from 1 Dec; price-vs-delivery comparison).
+- **Munim (Trading)** — WORKING. NEXT-QUEUE-0600.md updated 09:18 Dhaka: monthly-close verdict — breakdown failed, fake break; Nov close $59,430; only 2 of 5 tests passed. DXY compass 08:22 (104.45).
+- **Ustad (Trading)** — WORKING. Hourly lesson #09 (partial profit booking) + 09:15 voice note (BTC $60k break), both 09:17 Dhaka; 09:00 briefing voice note 09:02.
+- **Anwesha (Trading)** — WORKING. Research log 2026-12-01.md updated 09:16 Dhaka: gold $3,644.40, BTC $60,290 (09:15 Dhaka).
+- **Nipun (video)** — WORKING. Episode #51 video built 09:57 Dhaka (6.18 MB) + 2 covers; BUILD.md 10:04. Episode #52 build agent running since ~10:05. Today 4 videos (#48–#51).
+
+Status board updated in place: ~/workspace/co-agent-status/index.html (all 7 cards + Afaz, checked 10:16). Five separate short Bengali updates sent to the group chats (Radiant, ICP, SMM, Trading ×3 lines, ভুল থেকে শেখা). Main-chat Bengali summary + voice note to be delivered by the main agent from the run result.
+
+## উস্তাদের ঘণ্টায় শেখা — ১০:১৫ ডেলিভারি (১ ডিসে)
+- **১০:০০ Higher Lows — সিঁড়ি (Staircase):** সোনা তিনটা higher low বানিয়েছে ($3,551.34 → $3,557.69 → $3,640.33); বিটকয়েনের সিঁড়ি ভাঙা। নিয়ম: সিঁড়ির সাথে ট্রেড, ভাঙা ধাপ মানেই অপেক্ষা; সিঁড়ি একা কেনার সিগন্যাল নয়, শুধু ফিল্টার। লেসন ফাইল: `~/workspace/trading/lessons/hourly/2026-12-01-10-higher-lows-staircase.md` (Afaz QA-পাস, সোর্সসহ দাম যাচাইকৃত)। WhatsApp-এ ছোট সামারি ডেলিভারি হয়েছে।
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ১ ডিসে ১০:১৫
+- ৯ স্পেশালিস্ট বসে ছিল (শেষ আউটপুট ~০৬:২৪–০৬:২৮ ঢাকা; ০৯:১৫-তে দেওয়া কম্পাস-MAP কাজটাও হয়নি) — ১০ জনকে এজেন্ট হিসেবে আবার চালু করা হয়েছে (কম্পাস MAP-এ যোগ + Day 4 ATR/স্প্রেড প্রস্তুতি)। অসি বসে ছিল না (Caixin PMI ৫১.৬ যোগ ০৮:২১), তবে কম্পাস কাজটার জন্য তাকেও পাঠানো হয়েছে।
+- মুনিম বসে নেই — DXY কম্পাস DONE ০৮:২২ (DXY 104.45, সোনা $3,646.02, BTC $60,030.95); এখন ০৯:০০–১২:০০ স্লটে Ustad-এর পাঠ ৬ (ট্রেন্ড) পড়ছে; ২০:০০-এ ১০ জনের দ্বিতীয় রিপোর্টের অপেক্ষা।
+- ১২ লাইনের রিপোর্ট Trading চ্যাটে দেওয়া হয়েছে। পরের যাচাই ১১:১৫-র চেকে — MAP-এ কম্পাস যোগ হয়েছে কি না।
+
+- নাসডাক (NAS100) ১০:১৫ চেকের কাজ DONE ~১০:৩০ ঢাকা — মুনিমের ০৮:০০ DXY কম্পাস (DXY 104.45, সোনা $3,646.02, BTC $60,030.95) MARKET-MAP.md-এর Day 2 অংশে যোগ; Day 4 (৪ ডিসে) ATR/স্প্রেড মাপার পরিকল্পনা MAP §৪-এ লেখা (সংখ্যা অনুমানে নয়); NEXT-QUEUE.md-এ ১০:১৫ এন্ট্রি যোগ। পরের কাজ: ১ ডিসে ২০:০০-এর দৈনিক রিপোর্ট সময়মতো।
+
+## ভুল থেকে শেখা — পর্ব #৬ পোস্টিং (১ ডিসে ০৯:০০ স্লট, এই চ্যাটে ডেলিভারি ~০৯:৪৮–০৯:৫১)
+- **৩ প্ল্যাটফর্মে লাইভ + Afaz নিজে লিংক খুলে যাচাই করেছে:** Facebook রিল https://www.facebook.com/reel/3488816941296890 · YouTube Short https://youtube.com/shorts/onjhL7vhmtk (শিরোনাম: "বের হওয়ার আগে একবার চোখ বুলান — বিলটাই বাঁচবে! | ভুল থেকে শেখা") · Instagram রিল https://www.instagram.com/reel/DgZC9yQTX7r/ (media_fbid 17908183506416786, cover-a offset 10000ms)।
+- **Instagram:** প্রথম চেষ্টা সার্ভিস রিস্টার্টে মাঝপথে থেমেছিল — পোস্ট হয়নি যাচাই করে আবার পোস্ট করা হয়েছে, ডুপ্লিকেট হয়নি।
+- **TikTok পাবলিশ হয়নি — ব্লকার:** TikTok Studio-তে আপলোড সম্পূর্ণ প্রস্তুত ছিল, কিন্তু Post-এ "Verify it's really you" ডায়ালগ আটকে দিয়েছে; একমাত্র পদ্ধতি Phone +880****6449, Phone রো-তে ক্লিকে কোড-ফিল্ড খোলেনি, কোড পাঠানোই হয়নি। পোস্টিং লগ: `~/workspace/daily-mistakes-content/published/2026-12-01-ep06-fan-light.md`।
+- **সংশোধন/নোট:** টাস্কে দেওয়া BUILD.md ফাইলনাম ভুল ছিল — আসল ফাইল `videos/2026-12-02-06-fan-light-v4-BUILD.md`; BUILD.md-তে YouTube শিরোনাম ছিল না, সিরিজের নিয়মে "<টেকঅ্যাওয়ে>! | ভুল থেকে শেখা" নেওয়া হয়েছে। ভিডিও ফাইল: `videos/2026-12-02-06-fan-light-v4.mp4` (md5 b850242d…)।
+- **Afaz-এর ফলো-আপ (একই সকালে):** TikTok আপলোড ক্লাউড ব্রাউজার (Environment 1, সাইন-ইন সেশন ধরে রাখা) দিয়ে আবার চেষ্টা শুরু করা হয়েছে — কোডের ধাপ এলে ব্রাউজার Boss-এর হাতে দেওয়া হবে নিজে কোড বসানোর জন্য; ব্যাকআপ হিসেবে ভিডিও ফাইলটি এই চ্যাটে Boss-কে দেওয়া হয়েছে (অ্যাপ থেকে পোস্টের জন্য)। TikTok রি-ট্রাইয়ের ফলাফল এই লেখা পর্যন্ত আসেনি — **পেন্ডিং**।
+
+## ভুল থেকে শেখা — পর্ব #৫১ Afaz QA-পাস + সেলফ-অ্যাপ্রুভ + FINAL (১ ডিসে ~১০:০৪–১০:১০)
+- পর্ব #৫১ (ঘুম থেকে উঠে পানি না খাওয়া) v1 **প্রথম রেন্ডারেই সব গেট পাস** — কোনো লিমিটার পাস লাগেনি, কোনো ত্রুটিপূর্ণ ব্যাকআপ নেই। ফাইল: `videos/2026-12-10-51-morning-water-skipped-v1.mp4`, md5 `d7250a0009d687734825763de0189a65`, 6,177,432 বাইট, 864f / 28.8s, 1080×1920 30fps; মডেল simple-bd-woman-smile; মোটিফ GoldWaterGlass; টেকঅ্যাওয়ে "ঘুম থেকে উঠে এক গ্লাস পানি খান — শরীর সতেজ রাখুন।"
+- **Afaz নিজে স্বাধীনভাবে যাচাই করেছে (এজেন্টের দাবি নয়):** volumedetect mean −23.3 dB / max −3.3 dB (গেট ≤ −3.0 PASS); silencedetect দুই থ্রেশহোল্ডেই (−50dB d=0.4 ও −45dB d=0.3) ঠিক একটাই নীরবতা 19.333–19.833s (0.5s, f580–f595); blackdetect 0; ফাঁকা-ফ্রেম স্ক্যান নিজে চালিয়ে 864 ফ্রেমে blank: []; নিজে ১৫ ফ্রেম দেখেছে (f6/f52 চোখ পরিষ্কার, f90 ফাঁকা নয়, f138 ফ্রিজে কার্ড পুরো + লাল বর্ডার, f200/f229/f317/f426/f580/f595/f665/f742/f782/f812/f863 সব পাস — f782-এর হালকা কন্ট্রাস্ট #৫০-এর গ্রহণযোগ্য প্যাটার্ন); #৫০-লিক grep নিজে চালিয়ে 0; Root.tsx-তে Ep51 import লাইন 63 + JSX লাইন 130 মিলেছে।
+- **কভার যাচাইয়ের নোট:** Afaz-এর ffmpeg single-select এক্সট্রাকশনের md5 কভার A/B ফাইলের md5-এর সাথে মেলেনি (JPEG quirk, #২৯ শিক্ষা) — তবে কভার দুটো চোখে দেখে নিশ্চিত: cover A = f138 ফ্রিজ ফ্রেম (md5 `118576c2…`), cover B = f6 হুক ফ্রেম (md5 `fcb307f1…`)। IG cover-a offset 4600ms।
+- BUILD.md-র স্ট্যাটাস "v1 FINAL — Afaz QA পাস + সেলফ-অ্যাপ্রুভ ২০২৬-১২-০১ ~১০:১০"-তে আপডেট করা হয়েছে। দৈর্ঘ্য 28.8s — ৩০–৪০s নিয়মের সামান্য নিচে, #২৯-এর 27.84s নজিরের ভেতরে।
+- **পোস্টিং ক্রন তৈরি:** `bhul-post-video51-2026-12-10` — ১০ ডিসেম্বর ২০২৬, ০৯:০০, সব প্ল্যাটফর্ম (FB → YT → IG → TikTok)। Boss-কে ভিডিও + কভার B + ভয়েস নোটসহ রিপোর্ট দেওয়া হয়েছে।
+
+## ভুল থেকে শেখা — পর্ব #৫২ ডিসপ্যাচ (১ ডিসে ~১০:০৫, চলমান — শেষ হয়নি)
+- Boss "Kaj chalie jao" বলায় কাজ চালু রাখা হয়েছে; নিপুণকে পর্ব #৫২ বানাতে ডিসপ্যাচ করা হয়েছে (এজেন্ট এখনো **রানিং**, ফাইনাল রিপোর্ট আসেনি)।
+- **#৫২ স্পেসিফিকেশন:** টপিক গরম চায়ে ফুঁ না দিয়ে খাওয়া; মডেল simple-bd-man-older-clean (#৫১-এর woman-smile থেকে রোটেশন); মোটিফ GoldTeaCup (শুধু রেক্ট, স্কয়ার ভিউপোর্ট); টেকঅ্যাওয়ে "গরম চা ফুঁ দিয়ে ঠান্ডা করে খান — মুখ পোড়াবেন না।"; ফাইনাল ফাইলনাম হবে `videos/2026-12-10-52-hot-tea-no-blow-v1.mp4`; স্লট ১০ ডিসেম্বর ২০২৬, ১৩:০০ — সব প্ল্যাটফর্ম।
+- অগ্রগতি (১০:১৫ ঘণ্টায় চেকে ফাইল-যাচাই): স্টোরি লেখা ১০:০৬, `CompositionEp52.tsx` আপডেট ১০:১৫; Root.tsx সম্পাদনার কাজ চলতে দেখা গেছে।
+
+## ভুল থেকে শেখা টিম — ঘণ্টায় চেক ১০:১৫ (১ ডিসে, ফাইল-mtime যাচাই)
+- **নিপুণ — সক্রিয়:** #৫১ রেন্ডার + QA সম্পন্ন (ওপরে দেখো), #৫২ কম্পোজিশন চলছে।
+- **প্রচার — সক্রিয় (পোস্টিং):** পর্ব #৬-এর ০৯:০০ পোস্টিং সম্পন্ন (FB/YT/IG লাইভ, লগ `published/`-তে); তবে `promotion/` ফোল্ডারে গত ১ ঘণ্টায় নতুন ফাইল নেই (পোস্টিং লগ `daily-mistakes-content/published/`-তে থাকে, `promotion/published/` পথের অস্তিত্ব নেই)।
+- **বাণিজ্য — বসে আছে:** `business/`-এ গত ২ ঘণ্টায় নতুন ফাইল নেই; সর্বশেষ ফাইল `business/research/MARKET-RESEARCH-v2-DRAFT.md` (৩০ নভে ২১:০০)।
+
+## ভুল থেকে শেখা — পর্ব #৬ TikTok রি-ট্রাই ফলাফল (১ ডিসে ০৯:৫১–১০:১৮) — আগের "পেন্ডিং" এন্ট্রির আপডেট
+- **রি-ট্রাই শেষ হয়েছে — আবারও পোস্ট হয়নি, একই ব্লকার:** ক্লাউড ব্রাউজার দিয়ে TikTok Studio-তে ভিডিও (2026-12-02-06-fan-light-v4.mp4, 1080p, 37s, 9.72 MB) আপলোড, হুবহু ক্যাপশন (২২৩/৪০০০ অক্ষর), কভার ফ্রেম ০০:১০, Now/Everyone — সব তৈরি হয়েছিল; Post চাপলেই আবার "Verify it's really you" ডায়ালগ, একমাত্র পদ্ধতি Phone +880****6449; Phone রো-তে ক্লিকে কোডের ঘর খোলেনি, কোড পাঠানো হয়নি — রিফ্রেশের আগে ও পরে দুবারই একই। কোনো CAPTCHA/স্লাইডার আসেনি; আর জোর করে চেষ্টা করা হয়নি।
+- **ড্রাফট TikTok Studio-তে সেভ হয়ে আছে** — আপলোড/ক্যাপশন/কভার আবার করতে হবে না; যাচাইয়ের ধাপ পার হলেই পোস্ট চলে যাবে।
+- Boss-কে রিপোর্ট দেওয়া হয়েছে + ব্রাউজার হাতে নেওয়ার প্রস্তাব দেওয়া হয়েছে (তিনি নিজে Phone রো-তে ক্লিক করে কোডের ঘর খুললে কোড বসিয়ে দেবেন, আগের রাতের মতো)। পোস্টিং লগ `published/2026-12-01-ep06-fan-light.md`-তে রি-ট্রাই অংশ যোগ করা হয়েছে।
+
+## ভুল থেকে শেখা — পর্ব #৫২ সম্পূর্ণ + Afaz QA-পাস + সেলফ-অ্যাপ্রুভ (১ ডিসে ~১০:২৫–১০:৪০) — আগের "ডিসপ্যাচ চলমান" এন্ট্রির আপডেট
+- পর্ব #৫২ (গরম চায়ে ফুঁ না দিয়ে খাওয়া) v1 FINAL তৈরি। ফাইল: `videos/2026-12-10-52-hot-tea-no-blow-v1.mp4`, md5 `0c9ceef52f7e2be153c710a29adf897e`, 5,460,882 বাইট, 1027f / 34.23s, 1080×1920 30fps; মডেল simple-bd-man-older-clean; মোটিফ GoldTeaCup (শুধু রেক্ট, স্কয়ার ভিউপোর্ট); টেকঅ্যাওয়ে "গরম চা ফুঁ দিয়ে ঠান্ডা করে খান — মুখ পোড়াবেন না।"; স্লট ১০ ডিসেম্বর ১৩:০০, সব প্ল্যাটফর্ম।
+- কাঁচা রেন্ডার অডিও max গেট (−2.6 dB) + মরা লেজে ফেল করেছিল — এক অডিও-শুধু পাসে ফিক্স (ভিডিও স্ট্রিম অপরিবর্তিত); ত্রুটিপূর্ণ কাঁচা রেন্ডার ব্যাকআপ `tmp-ep52/raw-render-backup.mp4` — কখনো পোস্ট হবে না।
+- **Afaz নিজে স্বাধীনভাবে যাচাই করেছে:** md5 মিলেছে; volumedetect mean −23.1 dB / max −4.1 dB (গেট ≤ −3.0 PASS); silencedetect দুই থ্রেশহোল্ডেই ঠিক একটাই নীরবতা 24.605–25.105s (0.5s, f738–f753); blackdetect 0; ফাঁকা-ফ্রেম স্ক্যান নিজে চালিয়ে 1027 ফ্রেমে blank: []; নিজে ১৫ ফ্রেম দেখেছে (f6/f52/f90/f138/f200/f266/f419/f537/f738/f753/f828/f905/f945/f975/f1026 — সব পাস); হুকের চোখ: #৪৮-এর Afaz-পাস করা ফাইনালের f6/f52 নিজে তুলে মিলিয়ে দেখেছে — জ্যামিতি পিক্সেল-হুবহু এক, কার্ড শুধু বাম চোখের বাইরের কিনারা সামান্য ছোঁয়, চোখ স্পষ্ট দৃশ্যমান — গৃহীত; f945-এর ফলো-লাইন হালকা কন্ট্রাস্ট #৫০-এর একই গৃহীত প্যাটার্ন; কভার A/B-র md5 Afaz-এর নিজের এক্সট্রাকশনের সাথে হুবহু মিলেছে (A `9742bdf5…` = f138, B `dbc5742c…` = f6) + চোখে দেখে একই; IG cover-a offset 4600ms; #৫১-লিক grep নিজে চালিয়ে কন্টেন্ট-কীওয়ার্ড শূন্য ("51"-এর ১০টা মিল শুধু rgba 251,252,253 + "51 pops" + ফ্রেম-নম্বর); Root.tsx-তে Ep52 import লাইন 64 + JSX লাইন 132 মিলেছে।
+- BUILD.md-তে Afaz QA-পাস + সেলফ-অনুমোদন লাইন যোগ করা হয়েছে। **পোস্টিং ক্রন তৈরি:** `bhul-post-video52-2026-12-10` — ১০ ডিসেম্বর ২০২৬, ১৩:০০ Asia/Dhaka, সব প্ল্যাটফর্ম (FB → YT → IG → TikTok)। Boss-কে ভিডিও + কভার B + ভয়েস নোটসহ রিপোর্ট দেওয়া হয়েছে।
+
+## ভুল থেকে শেখা — পর্ব #৫৩ ডিসপ্যাচ (১ ডিসে ~১০:৪০, চলমান — শেষ হয়নি)
+- নিপুণকে পর্ব #৫৩ বানাতে ডিসপ্যাচ করা হয়েছে; ফাইনাল রিপোর্ট এখনো আসেনি — **পেন্ডিং**।
+- **#৫৩ স্পেসিফিকেশন:** টপিক মশারি না টাঙিয়ে ঘুমানো (আলসেমিতে মশারি না টাঙানো → সারারাত মশার কামড়, ঘুম হয়নি, সকালে চুলকানি + ডেঙ্গুর ভয়); মডেল simple-bd-woman-moody (#৫২-এর man-older-clean থেকে রোটেশন; woman-moody-র জন্য হুক জুম ১.২০); মোটিফ GoldMosquitoNet (শুধু রেক্ট, স্কয়ার ভিউপোর্ট); টেকঅ্যাওয়ে "ঘুমানোর আগে মশারি টাঙান — মশা থেকে বাঁচুন।"; ফাইনাল ফাইলনাম হবে `videos/2026-12-10-53-mosquito-net-not-hung-v1.mp4`; স্লট ১০ ডিসেম্বর ২০২৬, ১৬:০০ — শুধু Instagram + TikTok।
+
+## Radiant Aslam run 54 (~04:15–04:50 UTC)
+- 12 new verified-public leads (4 Tier A + 8 Tier B), all → Dec 29 batch (36 → 48/100; 52 more needed; Dec 30 still 0/100). 56 candidates checked (Wikipedia harvest, 2 waves: HB–HF).
+- CSV 3,053 → 3,065 rows, 0 duplicates; Notion 12 pages created, 3 spot-verified; Google Sheet SYNC DONE 3,065 rows.
+- Fetch incident: chain 1 paused on a new-domain web-read approval for aswatson.com — approved, fetch resumed.
+- 1 unverified: Kanesue example@kanesue.co.jp (placeholder). Pool nearly exhausted; remaining routes: import-data names, app-listing checks.
+
+## Radiant Sourcing — catch-up decision RESOLVED + 1 Dec send STARTED (Radiant chat, 2026-11-30 night → 2026-12-01 morning)
+- **STATE CHANGE — catch-up decision no longer pending:** Boss answered 2026-11-30 22:23 ("কাল ১০০টাই পাঠাও", also tapped the options widget): **1 Dec sends 100, NOT 140.** This supersedes the long-pending 100-vs-140 question asked since 2026-11-30 09:12. Recorded in `~/workspace/radiant-sourcing/CATCH-UP-2026-11-30.md` and `~/MEMORY.md`.
+- **1 Dec batch composition (per the approved plan):** held 40 (Tier 1: 27 first, in 3 chunks of 9 with a bounce check after each chunk; then Tier 2: 13) + Nov-30 batch's first 60 (Tier S 16 + Tier A.1–A.44) = 100. Slip: Nov-30 batch's remaining 40 → 2 Dec together with the Dec-1 batch's first 60 = 100 on 2 Dec; every later batch slips one day; Draft 2/3 windows shift with their batches.
+- **Send script built + dry-run verified 2026-11-30 ~22:30:** `~/workspace/radiant-sourcing/send_batch_2026-12-01.py` — dry run confirmed exactly 100 unique recipients, held set == Tier 1 + Tier 2 exactly, zero overlap with the Nov-30 set, no never-send address (bounced/Held/excluded/Crazy Line asserted out), corrected customer-name-free bodies, lockfile, resume-safety (skips rows already Sent), bounce checks at #9/#18/#27/#40/#60/#80 aborting on ≥3 new bounces. Log target: `MAIL-LOG-2026-12-01.md`.
+- **Send LAUNCHED 2026-12-01 ~09:47 Dhaka** (pid 2593, lockfile held, bounce baseline INBOX max uid 2386). First mail sent (anita.a@anita.net); at the ~10:20 check the log showed **39/100 SENT, process still running** — completion NOT yet verified in this conversation; expected finish ~12:00. Do not record the batch as complete until the final log/CSV is checked.
+- **Boss's mail-capacity question (2026-11-30 evening) — answered with verified numbers:** capacity 100/day (Boss's rule + safe limit; script does ~70/hour, so 100 takes ~1.5–2h). Sent on 30 Nov: 19 (18 overnight #43–#60 + 1 Red Tape profile mail), 5 bounced / 14 delivered. 3-day totals: 28 Nov 6 + 29 Nov 60 + 30 Nov 19 = 85 sent → average ~28/day; 70 delivered → ~23/day. Low average was due to the pending decision + bounce pauses, not capacity.
+- **Overnight egress outage (2026-12-01):** VM egress proxy dead from ~00:40 UTC (curl → 000 / CONNECT 403); Aslam run 51 (07:23–07:31 Dhaka) found 0 new leads because of it — no search quota spent. Connectivity **recovered ~02:19 UTC**, verified by Afaz (example.com → HTTP 200) before the 09:00 send window, so the send was not blocked.
+- **Aslam run 51:** 0 new leads (outage); CSV 3,036 rows, 0 duplicates; Dec 29 batch 19/100; Notion 'Planned 2027-01-06' status option added (43 → 44 options); Google Sheet synced at 3,036 rows. Live-browser re-check queue of 6 leads stayed unverified (browser.open denied; site: searches returned nothing) — Woodworm Cricket, Tact Squad, Indufesa (out of scope — Honduran hardware, never add), Palomino Skate, EzyMart, Hogl Shoes.
+- **Aslam run 52 (watchdog-spawned, completed ~08:30 Dhaka):** 5 of the 6 queued leads verified and added (Woodworm Cricket help@woodworm.tv, Tact Squad info@tactsquad.com, Palomino Skate admin@palomino.co.uk, EzyMart info@ezymart.net.au, Hogl Shoes office@hoegl.com); CSV 3,036 → **3,041 rows** (Afaz-verified, 0 duplicates); Notion +5 pages; Dec 29 batch 19 → **24/100**. Re-check queue closed except Indufesa (never add).
+- **Aslam run 53 (watchdog-spawned, completed ~09:46 Dhaka):** 12 new verified-public leads (1 Tier A: YMI Jeans customercare@ymijeans.com; 11 Tier B incl. Brookshire Brothers, Festival Foods, Rouses, Woodman's, Choices Markets, Coppa's, Van de Velde, C1rca, Macbeth, Vision Street Wear, Quality Dairy); CSV 3,041 → **3,053 rows** (Afaz-verified, 0 duplicates); Notion +12 pages; Google Sheet synced 3,053; Dec 29 batch 24 → **36/100**; Dec 30 still 0/100 stub. A runtime restart mid-run killed fetch chains but no work was lost (lead files already written).
+- Boss responded positively on 2026-11-30 night ("Great work") and on 2026-12-01 ~02:37 said "Kaj chaliye jak" (keep the work going) — work continues on autopilot per standing rules.
+
+## ভুল থেকে শেখা — পর্ব #৫২ ডেলিভারি সম্পূর্ণ + খোলা কাজের অবস্থা (১ ডিসে ~১০:৪০, ফ্লাশ নোট)
+- #৫২-এর Boss-ডেলিভারি বার্তা এই চ্যাটে পাঠানো হয়েছে: ভিডিও ফাইল + কভার B + ভয়েস নোট `voice-message-afaz-ep52-approved.mp3` (222,654 বাইট) + পোস্টিং ক্রনের জন্য FRESH নেভ উইজেট `widget-546a1e0b-d9cf-4998-ab61-4ed796027d76` (ক্রন `bhul-post-video52-2026-12-10`, next run Thu 2026-12-10 13:00 +06 যাচাইকৃত)। ডেলিভারিতে হুকের চোখ-জ্যামিতির সৎ নোটও Boss-কে জানানো হয়েছে (#৪৮-এর হুবহু একই জ্যামিতি, চোখ স্পষ্ট দৃশ্যমান)।
+- #৫৩ ডিসপ্যাচের এজেন্ট: `c11da658-25dd-4f43-98a5-0b55e11330b1` (ওপরের #৫৩ এন্ট্রির পরিপূরক তথ্য; রিপোর্ট এখনো পেন্ডিং)।
+- **এখনো খোলা (পরিবর্তন হয়নি):** (১) #৩১–#৪০-এর ফিক্স করা sting→mistake উইন্ডোগুলোর Afaz-এর নিজের ভিজ্যুয়াল রি-QA — স্লটের আগে বাকি (#৩০ পাস ১ ডিসে ০৩:০৫; পরের #৩১/#৩২/#৩৩, ৬ ডিসে)। (২) ব্ল্যাংক-গ্যাপ রিকভারির রিপোর্ট Boss-কে এখনো দেওয়া হয়নি — তিনি ঘুমিয়ে থাকাকালীন প্রথম ফিক্স এজেন্ট ০২:১৩-এ এরর হয়ে মারা গিয়েছিল এবং আক্রান্ত সেট ৪ থেকে বেড়ে ১২ পর্ব (#২৯–#৪০) হয়েছিল, এই তথ্যসহ রিপোর্ট বকেয়া। (৩) #৬ TikTok — Boss-এর ব্রাউজার হাতে নেওয়ার উত্তরের অপেক্ষায় (ড্রাফট সেভ আছে)। (৪) বাণিজ্য research v2 DRAFT-এর §৪-এর ৫টি সুপারিশে Afaz-এর সিদ্ধান্ত বাকি।
+
+## Radiant watchdog — run 54 done, run 55 spawned (10:37)
+- Run 54 verified: BUYER-LIST.csv 3,066 lines (3,065 rows), backup .bak-run54 exists, last rows are the 12 new run-54 leads; NEXT-BATCH-100-2026-12-29.md PARTIAL 48/100; 12 new verified leads (Bare Necessities, Keel, Splash About, XTG, DFI Retail, Triveni, Bhatebhateni, Friendly Grocer, Softlogic, AgonSwim, FEMSA, Żabka); Notion 12 pages, Google Sheet synced 3,065 rows. 1 unverifiable: Kanesue example@kanesue.co.jp (placeholder). No mail sent.
+- Aslam idle again after run 54, so watchdog spawned run 55 (agent d7dfd0e2-52b1-4f32-aca7-751b0b9b413b) — fill Dec 29 batch to 100, then complete Dec 30 stub; try ImportYeti/Importinfo + Google Play routes as pool is nearly exhausted.
+
+## মাফার — লাইভ ইনবক্স মনিটরিং + প্রোফাইল অপ্টিমাইজেশন (১ ডিসে ০৯:৫৩–১০:৩৮, মাফার চ্যাট)
+- **Boss-এর নির্দেশ ০৯:৫৩ — লাইভ ফলোআপ:** Fiverr ইনবক্স এখন থেকে প্রতি ঘণ্টায় চেক (আগের ৩ বার/দিনের রুটিন বাতিল); মেসেজ এলে Afaz সাথে সাথে, ১ ঘণ্টার মধ্যে রিপ্লাই দেবে (২ ঘণ্টা দেরি = অর্ডার হারানোর ঝুঁকি)। অর্ডার ফাইনাল/ডেলিভারি শুরু প্রথম ১০ অর্ডারে Boss-এর অনুমোদন ছাড়া নয়। ক্রন `mafar-agents-hourly-check` এই নিয়মে আপডেট করা হয়েছে (গ্রাউন্ড ট্রুথসহ: LinkedIn পোস্ট লাইভ, W-9 লাগবে না, Facebook টোকেনের অপেক্ষায়)।
+- **Boss ০৯:৫৩ আরও বলেছেন:** Upwork অ্যাকাউন্ট আজকেই (১ ডিসে) খুলে দেবেন + মাফারের Facebook টোকেন আজকেই দেবেন — দুটোই এখনো পেন্ডিং।
+- **প্রোফাইল-অপ্টিমাইজেশন রিসার্চ DONE + Afaz QA-পাস ~০৯:৫৮:** `~/workspace/mafar/profile-optimization/PROFILE-OPTIMIZATION-PLAN.md` (৪৪০ লাইন)। **সৎ সংশোধন: ১২/১২ প্রোফাইল স্ট্রেংথ র‍্যাংকিং লিভার নয়** — Fiverr Help Center: "Profile Strength is optional and not completing the score will not affect your impressions or freelancer metrics" (শুধু বায়ারের আস্থা)। সবচেয়ে বড় লিভার পোর্টফোলিও। বাস্তব লক্ষ্য: ১০/১২ এই সপ্তাহে, সার্টিফিকেটে ১১/১২, ১২/১২ শুধু আসল অ্যাওয়ার্ড থাকলে।
+- **Boss অনুমোদন দিয়েছেন ১০:০০ ("Onumodon deya holo")** — প্ল্যানের A-ধাপ কার্যকর শুরু।
+- **গিগ এডিট DONE + লাইভ যাচাই ১০:০১–১০:১০:** Gig 1-এর নতুন টাইটেল Fiverr মেনে নিয়েছে — "I will do ai consulting and write effective prompts for your business" (URL slug অপরিবর্তিত; শুধু advisory "shorter titles sell better")। ৪টি গিগের বর্ণনাই পুনঃক্রমিত — সমস্যা+ফলাফল দিয়ে শুরু, Transparency প্যারাগ্রাফ শেষে; অক্ষর সংখ্যা অপরিবর্তিত (৯৫২/১১২৪/১১৭৯/১১২০)। মাঝে Gig 2 এডিটর সেভের আগে একবার খালি হয়েছিল — রিলোডে আসল লেখা ফিরে এসেছে, ভুল কিছু সেভ হয়নি। About/দাম/প্যাকেজ/ট্যাগ অপরিবর্তিত।
+- **ফাইল তৈরি + Afaz QA-পাস ১০:০৫:** ৬টি পোর্টফোলিও PDF (`profile-optimization/portfolio-pdfs/`, নাম ৩৫–৩৮ অক্ষর, বর্ণনা ৫৪৫–৬৫৫ অক্ষর — Fiverr সীমার মধ্যে, fictional লেবেলসহ), ৮টি গ্যালারি ছবি (`gallery/`, ১২৮০×৭৬৯, ব্র্যান্ড রঙ, টেক্সট ১১.৬–১৪.৪%), ৪টি গিগ কম্পিলেশন PDF (`compilations/`)। P6 কম্পিলেশন নেই (Gig 5 হোল্ডে — লঞ্চে বানানো হবে); P5 CSV আলাদা সংযুক্তির জন্য রাখা।
+- **লাইভ ব্লক আবিষ্কার ১০:১৭ — পোর্টফোলিও ফর্ম PDF নেয় না:** Help Center PDF তালিকাভুক্ত করলেও লাইভ ফর্ম শুধু .jpg/.jpeg/.png/.gif/.mp4/.avi নেয় ("Unsupported file type")। Afaz-এর সিদ্ধান্ত (অনুমোদিত প্ল্যানের ভেতরে): P1–P5 তাদের মিলে যাওয়া PNG ছবি দিয়ে তৈরি; P6 এই রানে বাদ (Gig 5-এর ছবি ছিল না, ভুল ছবি ব্যবহার নিষেধ)।
+- **পোর্টফোলিও + গ্যালারি আপলোড DONE + লাইভ যাচাই ১০:১১–১০:৩৩:** প্রোফাইল স্ট্রেংথ **৭/১২ → ৮/১২**। P1–P5 পাবলিক প্রোফাইলে প্রকাশিত (নাম/বর্ণনা হুবহু; দাম একক সংখ্যা ১৫/৩৫/১৫/১০/২০ — Fiverr "Up to $50" দেখায়; Pin টগল Fiverr UI-তে নেই, ক্রমই ফিচার)। ৪টি গিগের গ্যালারিতেই ৩ ছবি + ১ PDF ("Changes saved!") — Gig 3 PDF-ও লাইভ (grant ID-তে byte-count-এর "8194" মিশে যাওয়ার ত্রুটি সংশোধনের পর)। প্রত্যাখ্যান: পোর্টফোলিও PDF + P5 CSV (ছবি-শুধু); "Beauty & Personal Care" ইন্ডাস্ট্রি অপশন নেই → "Beauty & Cosmetics" বসেছে।
+- **P6 ছবি তৈরি + Afaz QA-পাস ১০:১৯:** `gallery/gig-05-sample-proof.png` (১২৮০×৭৬৯; সংখ্যা সোর্সের সাথে যাচাই: $1,692 / ৩০ অর্ডার / Dresses $506 / Marketplace 41.8% / AOV $56.40 / ২৮ Oct; একটা ওভারল্যাপ ত্রুটি ধরা পড়ে ঠিক করা হয়েছে)।
+- **P6 প্রকাশিত + যাচাই ১০:৩৪–১০:৩৮:** "Thread & Hue – Monthly Sales Report" লাইভ (ক্যাটাগরি "Data Analytics" — হুবহু "Data Analysis" অপশন নেই; কোনো গিগ লিংক নয়); Reorganize করে ২ নম্বর অবস্থানে, P1-এর ঠিক পরে। **পোর্টফোলিও এখন সম্পূর্ণ ৬/৬; প্রোফাইল ৮/১২-ই আছে** (পোর্টফোলিও আইটেম একবারই গোনা হয়)। **অনুমোদিত প্ল্যানের A-ধাপ সম্পূর্ণ:** পোর্টফোলিও ৬/৬, গ্যালারি, বর্ণনা পুনঃক্রম, Gig 1 টাইটেল পরীক্ষা — সব লাইভ।
+- **ঘণ্টায় চেক ১০:১৫ (ক্রন রান):** ইনবক্স ১০:১৮ যাচাই — Unread 0, নতুন মেসেজ নেই, শুধু Nadia Smith-এর পুরোনো কথোপকথন; নতুন অর্ডার নেই। HOURLY-LOG.md-তে এন্ট্রি যোগ হয়েছে।
+- **এখনো Boss-এর কাছে পেন্ডিং:** About সংস্করণ A (Mafars উল্লেখসহ) না B (নাম ছাড়া) — অপশন উইজেট পাঠানো হয়েছে ১০:০০; শিক্ষা/সার্টিফিকেট/অ্যাওয়ার্ডের তথ্য; ইনট্রো ভিডিওর স্ক্রিপ্ট অনুমোদন + রেকর্ডিংয়ের দিন; Upwork অ্যাকাউন্ট + Mafars Facebook টোকেন (আজকেই দেওয়ার কথা)।
+
+## ১০:১৬ — সাড়া কমেন্ট চেক (branding-comments-instant)
+- Facebook (টাইমলাইন ১০ পোস্ট + ভুল থেকে শেখা পেজের ৫ ভিডিও), Instagram (JHJ + bhulthekeshikha.bd), Threads (৫ পোস্ট), LinkedIn (SolMarrow, ৩ পাবলিশড পোস্ট) — সব যাচাই।
+- নতুন কমেন্ট ০, উত্তর ০, ফ্ল্যাগ ০; কোনো ৪২৯ হয়নি। IG পুরনো রিলের ৬ কমেন্টের ID যাচাই করা হয়েছে — সব seen-এ আছে। লগ: ~/workspace/social-media-marketing/co-agent-sara/work-log.md (১০:১৬ চেক)।
+
+## সাড়া — কমেন্ট চেক ১০:৩১ (branding-comments-instant)
+- Facebook, Instagram, Threads, LinkedIn — সব প্ল্যাটফর্মে নতুন কমেন্ট ০; উত্তর ০, ফ্ল্যাগ ০, কোনো ৪২৯ হয়নি।
+- Facebook: BGMEA পোস্টে আগের ২ কমেন্টেই উত্তর দেওয়া আছে; "বায়ারই সব" পোস্টে Abdul Quddus-এর কমেন্টে সাড়া ০৯:৪৮-এ উত্তর দিয়েছে (আগের রান)।
+- LinkedIn: ১ ডিসেম্বর ০৯:৩০-এর ICP pilot chain shop পোস্ট (f41eba3e) পাবলিশ হয়েছে; মোট ৩ পাবলিশড পোস্ট, comments null / totals 0 — ড্রাফট লাগেনি।
+- নোট: ১ ডিসেম্বরের নতুন FB পোস্ট এখনো ব্যক্তিগত টাইমলাইনে আসেনি (৩০ নভেম্বরের পোস্ট #3-ও আসেনি) — ভুল থেকে শেখা ভিডিওগুলো সম্ভবত পেজে যাচ্ছে।
+- লগ: ~/workspace/social-media-marketing/co-agent-sara/work-log.md
+
+## সাড়া কমেন্ট চেক — ১০:৪৬
+- Facebook: BGMEA/$254M পোস্টে আগের ২ কমেন্টই (দুটোতেই সাড়া উত্তর দিয়েছে), "বায়ারই সব"-এ আগের ৬ কমেন্টই (৫ বস, ১ সাড়া) — নতুন কমেন্ট ০।
+- Instagram: @jahidul_hasan_jubair ও @bhulthekeshikha.bd — সাম্প্রতিক সব পোস্টে ০ কমেন্ট।
+- Threads: সাম্প্রতিক ৩ পোস্টে total_count ০।
+- LinkedIn (SolMarrow): আজ ০৯:৩০-এ নতুন পোস্ট পাবলিশ হয়েছে (f41eba3e, ICP pilot chain shop) — comments null / totals 0, ড্রাফট লাগেনি।
+- নতুন কমেন্ট ০, উত্তর ০, ফ্ল্যাগ ০, কোনো ৪২৯ হয়নি। লগ: ~/workspace/social-media-marketing/co-agent-sara/work-log.md
+
+## ভুল থেকে শেখা — #৬ TikTok রি-ট্রাই + #৫২ Afaz QA বিবরণ (১ ডিসে, ফ্লাশ সংযোজন)
+- **#৬ TikTok রি-ট্রাই ০৯:৫১–১০:১৮ (ক্লাউড ব্রাউজার):** আবার পোস্ট হয়নি — একই পরিচয়-যাচাই ব্লক। ভিডিও `2026-12-02-06-fan-light-v4.mp4` আপলোড সম্পূর্ণ (1080P, 37s, 9.72 MB), ক্যাপশন হুবহু বসানো (২২৩/৪০০০ অক্ষর), কভার ফ্রেম ০০:১০, Now/Everyone — ড্রাফট TikTok Studio-তে সেভ আছে, আবার আপলোড করতে হবে না। Post চাপলে "Verify it's really you" ডায়ালগে একমাত্র পদ্ধতি Phone +880****6449; Phone রো-তে ক্লিক করলেও কোডের ঘর খোলেনি, কোনো কোড পাঠানো হয়নি — রিফ্রেশের আগে ও পরে দুবারই একই; কোনো CAPTCHA আসেনি। রি-ট্রাইয়ের বিবরণ `published/2026-12-01-ep06-fan-light.md`-তে যোগ করা হয়েছে এবং Boss-কে ব্রাউজার হাতে নিয়ে যাচাই ধাপ পার করার প্রস্তাব + ভয়েস নোট পাঠানো হয়েছে (তার উত্তরের অপেক্ষা — আগের খোলা-কাজ এন্ট্রির (৩) নম্বর আইটেমের বিস্তারিত ভিত্তি এটাই)।
+- **#৫২ Afaz QA-পাসের যাচাই-বিবরণ (ডেলিভারি এন্ট্রির পরিপূরক):** Afaz নিজে যাচাই করেছে — ফাইল md5 `0c9ceef52f7e2be153c710a29adf897e` (BUILD.md-র সাথে মিলেছে), 1027f/34.23s, 1080×1920; mean −23.1 dB, max −4.1 dB; নীরবতা ঠিক একটাই দুই থ্রেশহোল্ডেই 24.605–25.105s; ব্ল্যাক ফ্রেম ০; নিজে চালানো ফাঁকা-ফ্রেম স্ক্যানে 1027 ফ্রেমে blank: []। নিজে ১৫ ফ্রেম দেখেছে (f6/f52/f90/f138/f200/f266/f419/f537/f738/f753/f828/f905/f945/f975/f1026) — সব PASS; হুকের চোখ-জ্যামিতি #৪৮-এর Afaz-পাস ফাইনালের f6/f52 নিজে তুলে মিলিয়ে হুবহু এক পেয়েছে (কার্ড বাম চোখের বাইরের কিনারা সামান্য ছোঁয়, চোখ স্পষ্ট দৃশ্যমান — গৃহীত)। কভার A/B-র md5 নিজের তোলা f138/f6-এর সাথে হুবহু মিলেছে; #৫১-লিক grep-এ কন্টেন্ট-কীওয়ার্ড শূন্য ("51" মিলগুলো শুধু rgba 251,252,253, "51 pops" ও ফ্রেম-নম্বর); Root.tsx-এ Ep52 import লাইন 64 + JSX লাইন 132 যাচাইকৃত। Afaz QA নোট BUILD.md-তে যোগ হয়েছে — **#৫২ v1 FINAL, Afaz QA-পাস + সেলফ-অনুমোদিত**।
+
+## Property Preservation — Google Search Console সাবমিট (১ ডিসে ০৩:০৫–১০:৫৩, এই চ্যাট)
+- **Boss অনুমোদন:** অপশন উইজেটে "হ্যাঁ, সার্চ কনসোলে সাবমিট করে দাও" বেছে নিয়েছেন — PreserveDesk সাইট `https://property-preservation-bpo.vercel.app`-এর GSC সাবমিট শুরু।
+- **সাইন-ইন + মালিকানা যাচাই DONE:** [redacted-email] (Md Jubair) দিয়ে সাইন-ইন; 2-Step Verification-এ Boss ফোনে Yes + ৪৪ চেপে অনুমোদন দিয়েছেন। URL-prefix প্রপার্টি যোগ হয়েছে। HTML যাচাই ফাইল `google00742d42bd94794d.html` (৫৩ বাইট, লেখা `google-site-verification: google00742d42bd94794d.html`) সাইটের রুটে বসিয়ে ডেপ্লয় করা হয়েছে — লাইভ যাচাই HTTP 200, ঠিক ৫৩ বাইট। **মালিকানা যাচাই সফল — Boss এখন ভেরিফায়েড মালিক। এই ফাইলটি সাইট থেকে সরানো যাবে না।**
+- **প্রথম সাইটম্যাপ চেষ্টা ব্যর্থ (ক্ষণিক):** সাইটম্যাপ জমা হলেও গুগল "Couldn't fetch" / "Robots.txt unreachable" দেখিয়েছে, ০ URL। Afaz নিজে curl দিয়ে যাচাই করেছে — robots.txt ও sitemap.xml দুটোই লাইভ HTTP 200, Googlebot user-agent দিয়েও ঠিকঠাক আসে; সাইটের দিকে কোনো ত্রুটি ছিল না।
+- **পুনরায় সাবমিট সফল ১০:১১:** Boss "Abr resubmit koro" বলার পর আবার চেষ্টা; সাইন-ইনে আবার ফোনের অনুমোদন লেগেছে (Yes + ৯১, Boss "Done" জানিয়েছেন)। **সাইটম্যাপ "Success" — ১০টি URL পাওয়া গেছে** (শেষ পড়া ১ ডিসে)। **হোম পেজ ইতিমধ্যে ইনডেক্সড — URL Inspection: "URL is on Google", "Page is indexed"।**
+- **বাকি একমাত্র ধাপ:** হোমের পুনরায়-ক্রল "Request indexing" — গুগলের দৈনিক কোটা শেষ ("Quota Exceeded — please try submitting this again tomorrow"), আজ আর সম্ভব নয়। হোম ইতিমধ্যে ইনডেক্সড থাকায় সার্চে উপস্থিতিতে কোনো ক্ষতি নেই।
+- **Boss অনুমোদন দিয়েছেন "হ্যাঁ, কাল আবার চেষ্টা করো"** — একবারের ক্রন `gsc-indexing-retry-2026-12-02` বসানো হয়েছে: **২ ডিসেম্বর সকাল ~১০:৫৯ (Asia/Dhaka)** রান হবে; তখন সাইন-ইনে আবার Boss-এর ফোনের অনুমোদন লাগবে। Tracked item: "GSC হোম ইনডেক্স অনুরোধ — পুনরায় চেষ্টা" (`goal_2b265c7037e6`)। `SEO-PLAN.md`-এর F-01 অবস্থা ও `MEMORY.md`-এর GSC লাইন এই অনুযায়ী আপডেট করা হয়েছে।
+- **Bing Webmaster Tools সাবমিশন এখনো বাকি** (পরে করা যাবে, owner-only অ্যাকাউন্ট লাগবে)।
+
+## ভুল থেকে শেখা — #৫৩ Afaz QA-পাস + পোস্টিং ক্রন + #৫৪ ডিসপ্যাচ (১ ডিসে)
+- **#৫৩ v1 FINAL — Afaz QA-পাস + স্ব-অনুমোদন:** টপিক মশারি না টাঙিয়ে ঘুমানো; ফাইল `videos/2026-12-10-53-mosquito-net-not-hung-v1.mp4` — md5 `99d966b61f234f26a433e55608fa8bea`, 6,085,726 বাইট, 954f/31.81s, 1080×1920। Afaz নিজে যাচাই: mean −22.4 dB, max −4.1 dB; নীরবতা ঠিক একটাই দুই থ্রেশহোল্ডেই (−50dB d=0.4 ও −45dB d=0.3) 22.172–22.672s (f665–f680); কালো ফ্রেম ০; ফাঁকা-ফ্রেম স্ক্যান 954 ফ্রেমে blank: []; নিজে ১৫ ফ্রেম দেখেছে — সব PASS। মডেল simple-bd-woman-moody (হুক জুম ১.২০→১.৩৬; #৫২-এর man-older-clean থেকে আলাদা — রোটেশন ঠিক আছে); মোটিফ GoldMosquitoNet (শুধু রেক্ট, স্কয়ার ভিউপোর্ট)। কভার A (f138) md5 `63e1311ee8362ccbf6f1da02e2205674`, কভার B (f6) md5 `4e27dd986c916f11c40c90fb46b5dec4` — Afaz-এর নিজের তোলা ফ্রেমের সাথে হুবহু মিলেছে; #৫২-লিক grep-এ কন্টেন্ট-কীওয়ার্ড শূন্য; Root.tsx-এ Ep53 import লাইন 65 + JSX লাইন 134 যাচাইকৃত। BUILD.md-তে Afaz QA নোট যোগ হয়েছে। সৎ নোট (গৃহীত, প্যাচ লাগে না): এন্ড কার্ডের f872/f902-এ ফলো লাইন মুখের ওপরে কিছুটা হালকা কন্ট্রাস্টে, f953-এ পুরো পরিষ্কার — #৫০/#৫২-এর একই প্যাটার্ন। কাঁচা রেন্ডার (md5 `eb1e6576…`, ব্যাকআপ `tmp-ep53/raw-render-backup.mp4` — কখনো পোস্ট করা যাবে না) শুধু max −2.3 dB-তে গেট ফেল করেছিল; একটাই লিমিটার-শুধু পাসে (`alimiter=limit=0.62:level=false`, ভিডিও স্ট্রিম কপি) ফিক্স।
+- **#৫৩ পোস্টিং ক্রন তৈরি:** `bhul-post-video53-2026-12-10` — ১০ ডিসেম্বর ২০২৬, ১৬:০০ (Asia/Dhaka), শুধু ইনস্টাগ্রাম + টিকটক; IG কভার-A অফসেট 4600ms, TikTok কভার ফ্রেম-পিকার 4.6s। ক্যাপশন: "মশারি না টাঙিয়ে ঘুমালাম! 🦟 / সারারাত মশা কামড়ালো, একটুও ঘুম হলো না — তোমারও কি এমন হয়? / ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা।" পোস্টের আগে md5 মেলানো বাধ্যতামূলক শর্তসহ ক্রনে লেখা আছে।
+- **স্ট্যান্ডিং নির্দেশনা আপডেট:** `NIPUN-STANDING-INSTRUCTIONS.md`-তে ep52 শিক্ষা (man-older-clean-এ চওড়া হুক কার্ড চলে; ep50-এর ন্যারো-কার্ড নিয়ম শুধু man-glasses-এর জন্য) এবং ep53-এর ৩টি শিক্ষা যোগ হয়েছে — (১) ট্রান্সফর্মে `{/*...*/}` কমেন্ট ব্লকের জন্য `{{/*...*/}}` + replace হ্যাক নয় (`*/}}` → `*/` বদলে JSX-এর বন্ধ `}` হারিয়ে যায়); (২) ট্রান্সফর্মের পর সব Sequence-এর from/duration টাইমলাইনের সাথে grep করে মেলানো বাধ্যতামূলক (ep53-এ এন্ড-কার্ড `from={888}` রয়ে গিয়েছিল, ঠিক করে from={815} করা হয়); (৩) seg-তে বাক্য-সীমানার বিরতি −45dB-তে না পেলে −40dB-তে মাপবে।
+- **#৫৪ ডিসপ্যাচ — চলমান, এখনো সম্পন্ন নয়:** নিপুণকে পাঠানো হয়েছে ১ ডিসে ~১১:০০। টপিক: সাদা আর রঙিন কাপড় একসাথে ধোয়া (রং উঠে সাদা শার্ট নষ্ট); টেকঅ্যাওয়ে "সাদা আর রঙিন কাপড় আলাদা ধোন — রং উঠে যাবে।" স্লট ১০ ডিসেম্বর ২০২৬, ১৯:৩০ — সব প্ল্যাটফর্ম; ফাইলনাম `2026-12-10-54-white-coloured-wash-v1.mp4`; মডেল simple-bd-man-older-clean (শুধু clean ভার্সন); মোটিফ GoldWashingMachine। Ep53 কম্পোজিশন থেকে ট্রান্সফর্মের নির্দেশ দেওয়া হয়েছে; নিপুণের রিপোর্ট ও Afaz QA এখনো বাকি।
+
+## Radiant — Aslam run 55 (2026-12-01 ~10:40–11:00 Dhaka)
+- 15 new verified-public leads (0 Tier S, 0 Tier A, 15 Tier B), all → Dec 29 batch. CSV 3,065 → 3,080 rows, 0 duplicates; batch↔CSV equality verified exact (63 = 63). Dec 29 PARTIAL 63/100 (37 more needed); Dec 30 still 0/100.
+- New routes tried: (1) Wikipedia-list re-harvest — EXHAUSTED, the country clothing-brand list pages don't exist; (2) ImportInfo U.S. importer directory — thin, bot-rate-limited, 1 lead (Matisse Footwear); ImportYeti Cloudflare-blocked for curl; (3) Google Play app-listing checks — PRODUCTIVE: 165 not-found candidates → 43 raw → 14 kept after manual scope review (29 dropped: named-person, developer/IT, helpdesk, security@, wrong-company matches).
+- Notion: 15 pages created, 3 spot-verified. Google Sheet synced, SYNC DONE 3,080 rows.
+- Next routes for run 56: Apple App Store listings, Play re-check of run47 deep-probe not-found pool, trade-directory names → domain fetch.
+- Flags carried forward: Cue (re-verify before Dec 2 batch), Adastria (verify before Dec 13), Ron Herman Japan (verify before Dec 14), Dion Lee (administration flag), Patrizia Pepe HELD — do not send. Corona Chile and Fábricas de Francia DEAD — never add.
+
+## Radiant watchdog — run 55 done, run 56 spawned (11:02)
+- Run 55 verified: BUYER-LIST.csv 3,081 lines (3,080 rows), backup .bak-run55 exists, last rows are the new run-55 leads; NEXT-BATCH-100-2026-12-29.md PARTIAL 63/100. 15 new verified Tier B leads (14 from Google Play app listings + Matisse Footwear via ImportInfo); Notion 15 pages; Sheet synced 3,080 rows. Wikipedia lists exhausted; ImportYeti Cloudflare-blocked; ImportInfo rate-limits.
+- Aslam idle again after run 55, so watchdog spawned run 56 (agent c72aee94-e689-4bf5-be8d-4d2d44cbcb5a) — fill Dec 29 batch to 100 (37 more), then Dec 30; suggested routes: Apple App Store listings, Play re-check of run-47 pool, Kompass/Europages.
+
+## ১১:০১ — সাড়া কমেন্ট চেক (branding-comments-instant)
+- Facebook, Instagram (@jahidul_hasan_jubair + @bhulthekeshikha.bd), Threads, LinkedIn (SolMarrow) — সব যাচাই: নতুন কমেন্ট ০, উত্তর ০, ফ্ল্যাগ ০, কোনো ৪২৯ হয়নি।
+- FB-তে সবচেয়ে নতুন পোস্ট এখনো ৩০ নভেম্বরের BGMEA/$254M; ১ ডিসেম্বরের নতুন FB পোস্ট টাইমলাইনে এখনো আসেনি। LinkedIn-এ আজ ০৯:৩০-এর পোস্ট (f41eba3e) পাবলিশড, comments null।
+
+## ভুল থেকে শেখা — ঘণ্টায় ফলো-আপ, ১১:১৫ ঢাকা (cron bhul-team-hourly-check)
+- **নিপুণ — সক্রিয়:** #৫৩ v1 FINAL — Afaz QA-পাস + স্ব-অনুমোদন ~১১:১০ (BUILD.md, ৯৫৪f/৩১.৮১s, md5 মিলেছে)। #৫৪ (সাদা কাপড় রঙিন কাপড়ের সাথে ধোয়া): স্টোরি ১০:৫৬, CompositionEp54 ১১:০৯, কাঁচা রেন্ডার ১১:১২, fixed mp4 ১১:১৪ (৬,৪০৬,২৯০ বাইট), scan-final.json ১১:১৫ — রেন্ডার শেষ, QA ধাপে; কভার A/B ও BUILD.md এখনো লেখা হয়নি। #৫২-ও আজ সকালে শেষ।
+- **প্রচার — বসে আছে:** গত ১ ঘণ্টায় নতুন ফাইল নেই; শেষ ফাইল ০৩:০০ ঢাকা (GROWTH-TRACKER.md, CHECKLIST-2026-12-01.md)। promotion/published/ ডিরেক্টরি নেই।
+- **বাণিজ্য — বসে আছে:** গত ১ ঘণ্টায় নতুন ফাইল নেই; শেষ ফাইল ০৩:০০ ঢাকা (business/research/MARKET-RESEARCH-v2-DRAFT.md)।
+- ব্লকার: ফাইল থেকে কোনো ব্লকার দেখা যায়নি।
+
+## Trading hourly research — 11:15 Dhaka
+- Gold (XAU/USD) spot $3,662.02 (gold-api, 05:15 UTC) — +0.05% vs 10:15, above Friday close $3,653.97. PAXG $3,627.92 / XAUt $3,626.57 (CoinGecko).
+- Bitcoin $60,492 (CoinGecko) — +0.02% vs 10:15, third straight check above $60,000; Kraken $60,521.70 (24h high $60,570), Coinbase $60,488.67. 24h vol ~$33.86B, mcap ~$1.217T. Next resistance $60,690 / $61,000–61,606; support $60,000 / $59,073 / $58,000.
+- News: no breaking in the last hour — recaps only ($60k recovery, November close, ETF outflows, Fed hike bets ~92% for Dec 8–9 FOMC). Fear & Greed 12 (Extreme Fear).
+- Decision: routine hour, log-only — appended to ~/workspace/trading/research/2026-12-01.md; no message to the Trading chat. Watch next: $60,690/$61,000 break or fall back below $60,000; US ISM PMI + JOLTS today.
+
+## অরণ্য ঘণ্টায় রিসার্চ, ১১:১৫ ঢাকা (cron branding-setu-hourly)
+- নতুন ২টা অ্যাঙ্গেল: (১) Textile Focus — রাজীব কামরুল হক (MD, Aspire Garments) — "আসল পে-রোল বোঝা": ১৭,০০০ টাকা শুধু এন্ট্রি-লেভেল হেলপার, বেশিরভাগ শ্রমিক গ্রেড ১–৩ (১৯,২০০–২১,৫০০) + ২x ওভারটাইম/বোনাস; (২) Shadow Live BD — ৯ বছরের ইনক্রিমেন্টে নেট লাভ মাত্র ১,৩৮৯ টাকা — সিনিয়রিটির প্রশ্ন। সোশ্যাল ফিড বাকিটা ৩০ নভেম্বরের রিসাইকেল।
+- টার্গেট লিস্ট ৪০-ক্যাপে পূর্ণ — কেউ যোগ হয়নি; নতুন কিউ প্রার্থী: রাজীব কামরুল হক (প্রোফাইল লিংক এখনো যাচাই হয়নি)। প্রতিযোগী আজ ২ জন আগেই যোগ হয়েছে — ক্যাপ পূর্ণ। লগ: hourly-log.md।
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ১১:১৫ ঢাকা, ১ ডিসে ২০২৬
+- ১০ স্পেশালিস্ট সবাই সক্রিয় — শেষ আউটপুট ~১০:২৩–১০:২৬ ঢাকা: মুনিমের ০৮:০০ DXY কম্পাস (DXY 104.45) সবার MARKET-MAP-এ যোগ হয়েছে + Day 4 (৪ ডিসে) ATR/স্প্রেড মাপার প্রস্তুতি লেখা হয়েছে। কেউ বসে নেই, নতুন কিউ-কাজ লাগেনি; পরের কিউ: ২০:০০-এর দৈনিক রিপোর্ট সময়মতো।
+- মুনিম বসে ছিল — শেষ নিজের আউটপুট ০৮:২২-এর DXY কম্পাস, তারপর ~৩ ঘণ্টায় নতুন ফাইল নেই (০৯:০০–১২:০০ স্লট: Ustad-এর পাঠ ৬ পড়া + সারসংক্ষেপ বাকি)। NEXT-QUEUE-0600.md-এ ১১:১৫ চেক লিখে কিউ-কাজ দেওয়া হয়েছে: পাঠ ৬-এর সারসংক্ষেপ ১২:০০-এর মধ্যে জমা দিতে হবে।
+- ১১টা NEXT-QUEUE ফাইলে ১১:১৫ চেক লেখা হয়েছে। কোনো ট্রেড কল নয়, লাভের প্রতিশ্রুতি নয়, ধারের টাকা নয়।
+
+## Mafars hourly check — 11:15 Dhaka
+- All 5 agents idle this hour; only new file: profile-optimization/gallery/gig-05-sample-proof.png (10:19 Dhaka). 10:11 upload browser task no longer listed — outcome unverified.
+- Inbox check 11:16–11:17 (cloud browser, mdjubair604): Unread 0, no new messages, no new orders. Nadia Smith thread now shows "no longer available" / messaging unavailable — her account appears unavailable; last activity unchanged ~17:16, 30 Nov. W-9 notification only, already known; W-9 not required.
+- All 4 gigs live; Gig 5 held till Level 1. FB launch post still pending Boss's Mafars Page token.
+- Report sent to Mafars side chat; run logged in ~/workspace/mafar/HOURLY-LOG.md.
+
+## Radiant Aslam watchdog — 11:15 Dhaka (run 57 spawn)
+- Check: no Aslam run active (active agents were Apu ICP cross-check + Nipun video #54 only). Run 56 (previous watchdog spawn) was INTERRUPTED by cron execution timeout ~05:15 UTC — appended no leads. Run 55 had completed with 15 new verified leads; BUYER-LIST.csv at 3,081 lines, last modified 05:13 UTC.
+- Action: spawned Aslam run 57 (agent 45c9f04f-1a4b-4f62-8948-1b585dacb347) with the standing brief + instruction to salvage run 56's working files (run56-*.py/json/log) and complete NEXT-BATCH-100-2026-12-30.md first if incomplete.
+```
+
+<!-- More: yes. Fetch more from `memory/2026-12-01.md` with `memory_get` parameters {"path":"memory/2026-12-01.md","from":2050}. -->

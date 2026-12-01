@@ -1,0 +1,18 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 run56-play47.py > run56-play47.log 2>&1 & echo started $!'
+
+'python3' 'run56-play47.py'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://play.google.com/store/search?q=Omar%20Effendi&c=apps&hl=en_US'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://play.google.com/store/search?q=Gran%20Chapur&c=apps&hl=en_US'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://play.google.com/store/search?q=Me%20Salve&c=apps&hl=en_US'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://play.google.com/store/search?q=Grand%20Way&c=apps&hl=en_US'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://play.google.com/store/search?q=Designer%20Depot&c=apps&hl=en_US'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://play.google.com/store/search?q=Les%20Ailes%20de%20la%20Mode&c=apps&hl=en_US'
+

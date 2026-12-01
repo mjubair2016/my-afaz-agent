@@ -1,0 +1,306 @@
+# Memory file `memory/2026-12-01.md`
+
+```markdown
+## 07:15 — Radiant Aslam watchdog (radiant-aslam-watchdog)
+- Aslam run ACTIVE — agent 62e593c4 running ~13.6h, last activity ~3 min before check. No spawn needed; watchdog stayed silent per standing rule.
+- Evidence: BUYER-LIST.csv 3,036 lines, last modified 07:06 Dhaka; NEXT-BATCH-100-2026-12-29.md updated 07:06 Dhaka; run50 working files (fetch/verify/append/notion/consolidate) written 07:13–07:15 Dhaka — Aslam is actively working right now.
+
+## ভুল থেকে শেখা — ঘণ্টায় ফলো-আপ (০৭:১৫ ঢাকা)
+- নিপুণ — সক্রিয়: #৪৮ v1 FINAL (QA-পাস + সেলফ-অ্যাপ্রুভ ~০৬:৪৫; mp4 5,377,732 বাইট, 950f/31.68s; কভার A/B + BUILD.md), তারপর #৪৯-এর স্টোরি (০৬:৪৯) ও CompositionEp49.tsx (০৭:১১) — #৪৯ কম্পোজিশন ধাপে।
+- প্রচার — বসে আছে: গত ১ ঘণ্টায় promotion/-এ নতুন ফাইল নেই; শেষ কাজ ৩০ নভেম্বর ২১:০০ (GROWTH-TRACKER.md, CHECKLIST-2026-12-01.md)।
+- বাণিজ্য — বসে আছে: গত ১ ঘণ্টায় business/-এ নতুন ফাইল নেই; শেষ কাজ ৩০ নভেম্বর ২১:০০ (research/MARKET-RESEARCH-v2-DRAFT.md)।
+- ব্লকার: ফাইল-অ্যাক্টিভিটি থেকে কোনো ব্লকার দেখা যায়নি।
+
+## Mafars hourly check — 07:15 Dhaka
+- No workspace changes in the last hour except the hourly log itself. All 5 agents idle; no new deliverables, orders, inbox or Mira messages.
+- Ground truth holds: Gigs 1, 4, 2, 3 all LIVE; Gig 5 held till Level 1. No inbox check (not a 09:00/13:00/19:00 check time). Blocker: none new — launch posts still await Boss's "post koro".
+- Hourly report sent to Mafars side chat (মাফার — AI আউটসোর্সিং ফার্ম); run logged in ~/workspace/mafar/HOURLY-LOG.md.
+
+## Trading hourly research — 07:15 Dhaka, 1 Dec 2026
+- Routine hour, log-only; no Trading chat message sent.
+- Gold (XAU/USD) spot $3,647.72 (+$4.37 / +0.12% vs 06:15 check), still below Friday close $3,653.97. PAXG $3,612.87.
+- Bitcoin $59,400 (−$75 / −0.13% vs 06:15), 19th consecutive check below $60,000; holding between support $59,073 and resistance $60,000. Kraken $59,389.90, Coinbase $59,404.15 confirm.
+- No breaking news in the past hour; all news was November-close recaps (BTC ~−23–25% in Nov, gold ~−6.4%, third straight monthly loss). Fed Dec hike odds ~91–95% per CME FedWatch/FXStreet. Watch today: US ISM manufacturing PMI + JOLTS; jobs report 4 Dec; FOMC 8–9 Dec.
+- Logged to ~/workspace/trading/research/2026-12-01.md.
+
+## 07:15 — Aranya hourly research run (branding-setu-hourly)
+- Small slice: one social search + one web search on Bangladesh RMG/wage story. No new facts — CPD benchmarks, Prothom Alo op-ed, TBS loan ask, 31 closed factories all already logged in earlier runs; social feed is recycled 30 Nov material.
+- No people added: target list at 40-person cap. No competitor added: daily cap (1–2) already reached today (Kallol Mustafa 00:15, Md Shihab Uddoja Chowdhury 01:15).
+- Logged to ~/workspace/social-media-marketing/co-agent-aranya/hourly-log.md (07:15 entry). No chat message sent, per task.
+
+## কো-এজেন্ট ক্রস-চেক — ভোর ৭:১৫ (১ ডিসে ২০২৬)
+- আসলাম — কাজ চলছে: run50 ফাইল ভোর ৭:১৫, BUYER-PIPELINE.md ৭:০৮, রান সক্রিয় (১৩+ ঘণ্টা)।
+- অপু — বসে ছিল (শেষ কাজ ভোর ৫:২৪, ৯ ডিসের ব্যাচ #৬১–৬৫, মোট ৬৫টি) → আবার চালু: ১০ ডিসের ব্যাচ #৬৬–৭০ বানাচ্ছে।
+- অরণ্য — কাজ চলছে: ঘণ্টার লগ ভোর ৬:১৫ (মজুরি-বোর্ড ৪–২ ভোট AP-নিশ্চিত)।
+- মুনিম — কাজ চলছে: Day 1 ব্রেকআউট কেস-স্টাডি + NEXT-QUEUE-0600.md ভোর ৬:২৫–৬:২৬; সুপার-ট্রেডার চেক ৬:২৯-এ সম্পূর্ণ।
+- উস্তাদ — কাজ চলছে: ঘণ্টার শেখা #০৬ (পজিশন-সাইজ ১% রুল) ভোর ৬:১৯।
+- অন্বেষা — কাজ চলছে: রিসার্চ লগ ভোর ৭:১৫ (BTC $59,400, সোনা $3,647.72; মাসিক বন্ধ ভোর ৬টায় পেরিয়েছে)।
+- নিপুণ — কাজ চলছে: #৪৮ v1 ভোর ৬:৩৪–৬:৪৫, #৪৯-এর বিল্ড রান সক্রিয়।
+- স্ট্যাটাস বোর্ড ~/workspace/co-agent-status/index.html আপডেট করা হয়েছে; ৫টি গ্রুপ চ্যাটে আলাদা আলাদা ছোট আপডেট পাঠানো হয়েছে।
+
+## Ustad hourly learning — 07:15 (Asia/Dhaka)
+- Technique: Don't trade the middle of the range — trade the edges or wait (range thirds).
+- File: ~/workspace/trading/lessons/hourly/2026-12-01-07-range-middle-no-trade.md
+- Market at 07:13:16 Dhaka: BTC $59,467.42 (Finnhub/Binance, −1.17% on the snapshot, range $57,873–$60,652.01 — price inside the middle third, so no trade by this rule); Gold ~$3,637.15 (OunceHub 06:44:31 Dhaka, lower third, $28 above the 24h low $3,609.15). Drivers unchanged: record Nov ETF outflows $5.78B, PCE 3.3%/3.8%, ~94.5% Dec Fed-hike odds, dollar at 20-month high; ISM Manufacturing today, NFP Friday 4 Dec.
+- Afaz QA: technique correct, all numbers verified against sources, no conflict with Boss's 10 mistakes (supports Rules 1, 2, 5, 6, 9). QA-passed, safe to send.
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ০৭:১৫ ঢাকা (১ ডিসে)
+- ১০ স্পেশালিস্ট + মুনিম — সবাই সক্রিয়: শেষ আউটপুট ~০৬:২৪–০৬:২৮ ঢাকা (মুনিমের QA প্রয়োগ + MARKET-MAP Day 3)। গত ২ ঘণ্টায় কেউ বসে নেই — নতুন কিউ-কাজ দেওয়ার দরকার হয়নি। ১২ লাইনের রিপোর্ট Trading চ্যাটে পাঠানো হয়েছে।
+- মুনিম: মাসিক বন্ধের রায় DONE ০৬:২৪ — ব্রেকডাউন ফেল (ফেক ভাঙা); নভেম্বরের বন্ধ $59,430 (Finnhub/Binance) / $59,269 — $59,068-এর ওপরে। পরের কাজ: ০৮:০০ DXY কম্পাস।
+- BTC $58,000-ডিপ নিশ্চিত (০৭:১৫ চেক): Coinbase-এ সর্বনিম্ন ~$57,777 (৩০ নভে ১৯:৩৫–২০:২৫ UTC), Finnhub কোট-লো $57,873; Finnhub দৈনিক ক্যান্ডেল এখনো $59,005 দেখাচ্ছে (ফারাক নোটে আছে)। মাসিক বন্ধের রায় বদলায়নি। বিট ও মুনিমের কিউ-ফাইলে লেখা হয়েছে।
+- অসি: Caixin PMI ০৭:৪৫ ঢাকায় আসবে — ০৭:১৫-এ এখনো pending।
+- নিয়ম বহাল: কোনো ট্রেড কল নয়, লাভের প্রতিশ্রুতি নয়, ধারের টাকা নয়।
+- অপু আপডেট (ভোর ৭:২৩): ১০ ডিসের ব্যাচ #৬৬–৭০ সম্পূর্ণ ও যাচাইকৃত (৫টি ফাইল + README, মোট প্রপোজাল এখন ৭০টি) — চাল-ডাল, দুগ্ধজাত পণ্য, রং ও পেইন্ট, কৃষি উপকরণ, গদি ও বিছানা।
+
+## ভুল থেকে শেখা — পর্ব #৪৮ নিপুণের সেলফ-চেক PASS + Afaz-এর স্বাধীন যাচাই (আপডেট, ১ ডিসে ~০৬:৪২–০৭:৩০ ঢাকা)
+- **আগের অবস্থা বদল:** উপরের "#৪৮ ডিসপ্যাচ, কাজ চলমান" এন্ট্রিতে BUILD.md/QA pending ছিল — তা superseded। নিপুণ #৪৮ সম্পূর্ণ করে সেলফ-চেক PASS রিপোর্ট করেছে (হ্যান্ডঅফ ০৬:৪২ UTC-তে সম্পূর্ণ হিসেবে এসেছে); Afaz নিজে ফাইনাল ফাইলে স্বাধীন যাচাই চালিয়েছে।
+- **ফাইনাল ফাইল (নিপুণের রিপোর্ট + Afaz-এর exec যাচাইয়ে মিলেছে):** `videos/2026-12-09-48-water-bottle-not-taken-v1.mp4` — md5 `4e0fc89b6a26a1440f62672bc54b4776`, 5,377,732 বাইট, 950f / 31.68s, 1080×1920 30fps; mean −22.8 dB, max −4.2 dB; নীরবতা ঠিক একটাই দুই থ্রেশহোল্ডেই (−50dB ও −45dB) 22.038–22.538s = 0.5s; ব্ল্যাক ফ্রেম ০; #৪৭-লিক grep শূন্য; Root.tsx Ep48 import লাইন ৬০ + JSX লাইন ১২৪।
+- **Afaz নিজে ফ্রেম দেখেছে:** f138 (ফ্রিজে WaterBottleCard পুরো + লাল বর্ডার — কভার A-র সাথে চোখে হুবহু মিলেছে), f6 (হুক, চোখ পরিষ্কার), f52, f90 (sting→mistake উইন্ডোতে কার্ড পুরো, কাটা নয়), f152 (ফ্রিজ-পর কার্ড পুরো)।
+- **প্রথম রেন্ডার ত্রুটিপূর্ণ ছিল — নিপুণ নিজে ধরে ফিক্স করেছে, কখনো ডেলিভার হয়নি:** (১) WaterBottleCard `position:absolute`-এর কারণে ডানে/নিচে সরে কাটা যাচ্ছিল — আগের পর্বের হুবহু কাঠামোয় (`position:relative`, ইন-ফ্লো) আবার লেখা হয়েছে; (২) GoldWaterBottle মোটিফ নন-স্কয়ার ভিউপোর্টে ~১/৩ সাইজে রেন্ডার হচ্ছিল — `width={size} height={size}` দিয়ে ফিক্স। ত্রুটিপূর্ণ রেন্ডারের ব্যাকআপ `tmp-ep48/defective-v1-card-bottle-backup.mp4`, md5 `129f1ca1882d0c5dac8ab5fcda700e84` — **কখনো পোস্ট হবে না** (Afaz md5 মিলিয়ে যাচাই করেছে)।
+- **ep48 শিক্ষা NIPUN-STANDING-INSTRUCTIONS.md-এ যোগ হয়েছে:** মেক স্ক্রিপ্ট ফ্ল্যাট হতে হবে; কনক্যাটে seg5–seg6-এ sil30; কার্ড আগের পর্বের হুবহু কাঠামোয়; মোটিফ svg-তে স্কয়ার ভিউপোর্ট/সাইজ নির্দিষ্ট করে দিতে হবে।
+- **স্লট ও ক্যাপশন (BUILD.md অনুযায়ী):** ৯ ডিসে ২০২৬, ১৬:০০ ঢাকা — **শুধু IG + TikTok**; IG কভার-A অফসেট 4600ms; প্রস্তাবিত ক্যাপশন: "বের হওয়ার আগে পানি নিলাম না! 💧 / বাইরে গিয়ে তেষ্টা পেলো, দোকানের দামি পানি কিনতে হলো — তোমারও কি এমন হয়? / ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা।"
+- **এখনো বাকি (pending, done বলে ধরা যাবে না):** হ্যান্ডঅফ অনুযায়ী নিপুণ পোস্টিং ক্রন বানায়নি, কিছু পাবলিশ করেনি — Afaz-এর পূর্ণ QA সমাপ্তি-ঘোষণা, পোস্টিং ক্রন তৈরি ও Boss-কে ডেলিভারি এই কথোপকথনে এখনো সম্পন্ন হয়নি।
+
+## ভুল থেকে শেখা — পর্ব #৪৮ QA-সমাপ্তি + পোস্টিং ক্রন (আপডেট, ১ ডিসে ~০৬:৪৫ ঢাকা)
+- **আগের pending অবস্থা superseded:** উপরের এন্ট্রিতে "Afaz-এর পূর্ণ QA, পোস্টিং ক্রন ও Boss-কে ডেলিভারি এখনো সম্পন্ন হয়নি" লেখা ছিল — তা এখন সম্পন্ন। Afaz BUILD.md-র স্ট্যাটাস "v1 FINAL — Afaz QA পাস + সেলফ-অ্যাপ্রুভ ২০২৬-১২-০১ ~০৬:৪৫"-এ আপডেট করেছে।
+- **পোস্টিং ক্রন তৈরি:** `bhul-post-video48-2026-12-09` — ৯ ডিসে ২০২৬, ১৬:০০ ঢাকা, শুধু IG + TikTok; IG cover-a offset 4600ms; ত্রুটিপূর্ণ ব্যাকআপ (md5 `129f1ca1…`) কখনো পোস্ট না করার নির্দেশ ক্রনে স্পষ্ট লেখা আছে।
+- Boss-কে এই চ্যাটে ডেলিভারি দেওয়া হয়েছে (ভিডিও + কভার B + ভয়েস নোট `voice-message-afaz-ep48-approved.mp3`)।
+
+## ভুল থেকে শেখা — পর্ব #৪৯ সম্পূর্ণ + Afaz QA পাস (১ ডিসে ~০৭:২৯–০৭:৩৫ ঢাকা)
+- **আগের অবস্থা বদল:** ০৭:১৫ hourly এন্ট্রিতে #৪৯ "কম্পোজিশন ধাপে" ছিল — তা superseded; নিপুণ #৪৯ সম্পূর্ণ করে সেলফ-চেক PASS রিপোর্ট করেছে।
+- **টপিক:** রাস্তায় হাঁটার সময় ফোনে ডুবে থাকা (মেসেজ পড়তে পড়তে গর্তে পা পড়ে হোঁচট, ফোন ছিটকে পড়া, লজ্জা)। **মডেল:** simple-bd-woman-moody (হিজাব, গম্ভীর; #৪৮-এর man-older-clean থেকে আলাদা — রোটেশন বহাল)। **মোটিফ:** GoldPhone (কোডে আঁকা, স্কয়ার ভিউপোর্ট)। **টেকঅ্যাওয়ে:** "রাস্তায় হাঁটার সময় ফোন সরিয়ে রাখুন — নিজের নিরাপত্তা আগে।"
+- **ফাইনাল ফাইল (নিপুণের রিপোর্ট + Afaz-এর স্বাধীন exec যাচাইয়ে মিলেছে):** `videos/2026-12-09-49-walking-phone-distracted-v1.mp4` — md5 `103b85b07d8a2c472c6a6df4abb0d33b`, 6,342,879 বাইট, 978f / 32.60s (ffprobe duration 32.618s); mean −22.9 dB, max −4.0 dB; নীরবতা ঠিক একটাই দুই থ্রেশহোল্ডেই 23.205–23.705s = 0.5s (f696–f711); ব্ল্যাক ফ্রেম ০; ফাঁকা-ফ্রেম স্ক্যান 978 ফ্রেমে শূন্য; #৪৮-লিক grep শূন্য; Root.tsx Ep49 import লাইন ৬১ + JSX লাইন ১২৬।
+- **Afaz নিজে ১৫ ফ্রেম দেখেছে** (f6/f52 চোখ পরিষ্কার, f90 sting→mistake ফাঁকা নয়, f138 ফ্রিজে কার্ড পুরো + লাল বর্ডার, f711 সার্কেল + ফোন পূর্ণ সাইজে, f856/f896/f926/f977 রিক্যাপ প্যানেলে দুই লাইন পুরো পড়া যায়) + কভার A/B চোখে মিলিয়েছে (JPEG quirk-এ md5 আলাদা — #২৯ শিক্ষা অনুযায়ী গ্রহণযোগ্য)।
+- **অডিও ফিক্সের ইতিহাস:** কাঁচা রেন্ডার max −1.6 dB-তে গেট ফেল করেছিল (md5 `21b50806…`) — একটাই লিমিটার-শুধু পাস `alimiter=limit=0.62:level=false`-এ ফিক্স, ভিডিও স্ট্রিম অপরিবর্তিত।
+- **BUILD.md স্ট্যাটাস আপডেট:** "v1 FINAL — Afaz QA পাস + সেলফ-অ্যাপ্রুভ ২০২৬-১২-০১ ~০৭:৩৫"।
+- **পোস্টিং ক্রন তৈরি:** `bhul-post-video49-2026-12-09` — ৯ ডিসে ২০২৬, ১৯:৩০ ঢাকা, **সব প্ল্যাটফর্ম (FB + YT + IG + TikTok)**, ক্রম FB → YT → IG → TikTok; YT টাইটেল "রাস্তায় হাঁটার সময় ফোন সরিয়ে রাখুন — নিজের নিরাপত্তা আগে! | ভুল থেকে শেখা"; ক্যাপশন BUILD.md অনুযায়ী; IG cover-a offset 4600ms।
+- Boss-কে এই চ্যাটে ডেলিভারি দেওয়া হয়েছে (ভিডিও + কভার B + ভয়েস নোট `voice-message-afaz-ep49-approved.mp3`)।
+
+## ভুল থেকে শেখা — পর্ব #৫০ ডিসপ্যাচ, কাজ চলমান (১ ডিসে ~০৭:৩২ ঢাকা)
+- **#৫০ ডিসপ্যাচ নিপুণকে (এখনো সম্পন্ন নয় — pending/running):** টপিক রান্নায় লবণ না চেখে বেশি দেওয়া (লবণ বেশি পড়ে খাবার খাওয়া যায়নি, পরিবারের সামনে লজ্জা); মডেল simple-bd-man-glasses (#৪৯-এর woman-moody থেকে আলাদা — রোটেশন); মোটিফ সোনালি লবণের শেকার; টেকঅ্যাওয়ে "রান্নায় লবণ দেওয়ার আগে চেখে দেখুন — স্বাদ ঠিক রাখুন।"; স্লট ৯ ডিসে ২০২৬, ২২:০০ — **শুধু IG + TikTok**; ফাইনাল নাম নির্ধারিত `videos/2026-12-09-50-too-much-salt-cooking-v1.mp4`।
+- ডিসপ্যাচে ep49 শিক্ষাও যোগ করা হয়েছে: সেলফ-চেকে কার্ডের স্ট্যাটিক বাবলকে কাইনেটিক ভেবে ভুল না করা; select-ফিল্টারে এক্সাক্ট ফ্রেম তুলে ধারা মিলিয়ে নিশ্চিত হওয়া।
+
+## সংশোধনী + নতুন যাচাই — ফ্লাশ পয়েন্ট ১ ডিসে ০৭:৪২ ঢাকা
+- **সংশোধনী (#৪৯ পোস্টিং ক্রন সম্পর্কে):** উপরের এন্ট্রিতে #৪৯-এর পোস্টিং ক্রন `bhul-post-video49-2026-12-09` তৈরি বলে লেখা আছে — কিন্তু এই কথোপকথনে দৃশ্যমান টুল-ফলাফলে BUILD.md স্ট্যাটাস আপডেটের পর প্রথম `cron.add` চেষ্টাটি deferred-tool error-এ ফিরেছে ("tool cron.add is deferred and was not yet loaded"), অর্থাৎ ওই কলের মাধ্যমে তৈরি নিশ্চিত হয়নি। ফ্লাশের মুহূর্তে এই চ্যাটে সফল retry-এর টুল-ফলাফল দেখা যায়নি — তাই ক্রন তৈরির বিষয়টি retry সফল না হওয়া পর্যন্ত unconfirmed ধরা উচিত, সম্পন্ন বলে নয়। #৪৯-এর QA পাস/সেলফ-অ্যাপ্রুভ ও BUILD.md আপডেট (০৭:৩৫) অপরিবর্তিত আছে।
+- **ভুল থেকে শেখা টিমের ঘণ্টায় চেক — ০৭:১৫ (worker-যাচাই, ফাইল mtime):** নিপুণ সক্রিয় (#৪৮ শেষ, #৪৯ কম্পোজিশন ধাপে — পরে সম্পন্ন হয়েছে, উপরে দেখুন); **প্রচার — বসে আছে:** গত ১ ঘণ্টায় নতুন ফাইল নেই, শেষ কার্যকলাপ ৩০ নভে ২১:০০ (GROWTH-TRACKER.md, CHECKLIST-2026-12-01.md); **বাণিজ্য — বসে আছে:** গত ১ ঘণ্টায় নতুন ফাইল নেই, শেষ কার্যকলাপ ৩০ নভে ২১:০০ (research/MARKET-RESEARCH-v2-DRAFT.md); ফাইল-কার্যকলাপ থেকে কোনো ব্লকার দেখা যায়নি।
+
+## সংশোধনী — #৪৯ পোস্টিং ক্রন এখন নিশ্চিত (১ ডিসে ~০৭:৩৩ ঢাকা)
+- **আগের "unconfirmed" অবস্থা superseded:** উপরের ০৭:৪২ ফ্লাশ-পয়েন্ট সংশোধনীতে #৪৯ ক্রন তৈরি unconfirmed বলা হয়েছিল — এই কথোপকথনের টুল-ফলাফলে `cron.add` সফল হয়েছে: `bhul-post-video49-2026-12-09`, next run Wed 2026-12-09 19:30:00 +06 (Asia/Dhaka), সব প্ল্যাটফর্ম (FB + YT + IG + TikTok), ক্রম FB → YT → IG → TikTok; YT টাইটেল ও ক্যাপশন BUILD.md অনুযায়ী, IG cover-a offset 4600ms।
+
+## ভুল থেকে শেখা — পর্ব #৫০ সম্পূর্ণ + Afaz QA পাস + পোস্টিং ক্রন (১ ডিসে ~০৮:০৭–০৮:১২ ঢাকা)
+- **আগের অবস্থা বদল:** উপরের "#৫০ ডিসপ্যাচ, কাজ চলমান (pending/running)" এন্ট্রি superseded — নিপুণ #৫০ সম্পূর্ণ করে সেলফ-চেক PASS রিপোর্ট করেছে (হ্যান্ডঅফ সম্পূর্ণ 2026-12-01T02:07:29Z); Afaz নিজে স্বাধীন যাচাই করে QA পাস + সেলফ-অ্যাপ্রুভ দিয়েছে।
+- **টপিক/মডেল/মোটিফ/টেকঅ্যাওয়ে:** রান্নায় লবণ না চেখে বেশি দেওয়া; মডেল simple-bd-man-glasses (হুক জুম ১.৫০→১.৭০, drift +15; #৪৯-এর woman-moody থেকে আলাদা — রোটেশন বহাল); মোটিফ GoldSaltShaker (কোডে আঁকা, শুধু রেক্ট, স্কয়ার ভিউপোর্ট); টেকঅ্যাওয়ে "রান্নায় লবণ দেওয়ার আগে চেখে দেখুন — স্বাদ ঠিক রাখুন।"
+- **ফাইনাল ফাইল (নিপুণের রিপোর্ট + Afaz-এর exec যাচাইয়ে মিলেছে):** `videos/2026-12-09-50-too-much-salt-cooking-v1.mp4` — md5 `0e5be1bdb5954c5d40a07629bc5bd24e`, 6,556,185 বাইট, 1036f / 34.53s, 1080×1920 30fps; mean −21.8 dB, max −4.2 dB (গেট ≤ −3.0 PASS); নীরবতা ঠিক একটাই দুই থ্রেশহোল্ডেই (−50dB d=0.4 ও −45dB d=0.3) 24.476667–24.9766s = 0.5s (f734–f749); ব্ল্যাক ফ্রেম ০; ফাঁকা-ফ্রেম স্ক্যান Afaz নিজে চালিয়েছে — 1036 ফ্রেম, blank: []; #৪৯-লিক grep শূন্য; Root.tsx Ep50 import লাইন ৬২ + JSX লাইন ১২৮ (হাতে রেজিস্টার, git checkout নয়)।
+- **Afaz নিজে ১৬ ফ্রেম দেখেছে:** f6/f52 (সরু হুক কার্ডে দুই চোখ পরিষ্কার), f90 (sting→mistake উইন্ডো ফাঁকা নয়), f138 (ফ্রিজে কার্ড পুরো + লাল বর্ডার), f200, f331 (পরিণতি ঠিক 331-এ শুরু), f449 (উপলব্ধি ঠিক 449-এ শুরু), f584 (সমাধান-শুরুতে লেবেল+হেডিং; CheckCard পপ-ফ্রেমে spring ~0 — সঠিক), f734 (নীরবতা-শুরুতে স্ট্যাটিক ক্যাপশন), f749 (সার্কেল + শেকার পূর্ণ সাইজে), f800/f880 (টেকঅ্যাওয়ে ৩ লাইন পুরো), f914/f954/f984/f1035 (রিক্যাপ প্যানেলে দুই লাইন চার ফ্রেমেই পুরো পড়া যায় + CTA + ফলো + জেনেরিক টিজ "পরের পর্ব: নতুন ভুল, নতুন শিক্ষা")। সৎ নোট: f954-এ টিজ লাইন গাঢ় দাড়ির ওপরে কিছুটা হালকা কন্ট্রাস্টে, f984-এ ওয়াশ গভীর হলে পুরো পরিষ্কার — আগের পর্বগুলোর একই প্যাটার্ন, ত্রুটি নয়।
+- **কভার:** A `2026-12-09-50-too-much-salt-cooking-v1-cover-a.jpg` md5 `d53d749d17ac9fa145ca58faa9e41e1c`, 129,114 বাইট (f138 ফ্রিজ); B `…-cover-b.jpg` md5 `90a0d5d8dd8f84668bcdd669640cbc19`, 242,894 বাইট (f6 হুক); Afaz চোখে দেখে মিলিয়েছে (নিজের single-select md5 আলাদা — JPEG quirk, #২৯ শিক্ষা)। IG cover-a offset 4600ms।
+- **অডিও ফিক্সের ইতিহাস:** কাঁচা রেন্ডার (md5 `932212b7…`, ব্যাকআপ `tmp-ep50/raw-render-backup.mp4` — **কখনো পোস্ট হবে না**) max −2.9 dB-তে গেট ফেল + শেষে মরা লেজ (33.94–34.54s দ্বিতীয় নীরবতা) — এক সম্মিলিত অডিও-শুধু পাসে ফিক্স: বেড স্লাইস 8.00–12.00s ×0.8, স্প্লাইস 33.86s (−45dB ডিপ-শুরু 33.913229-এর ≥0.05s আগে), শেষ 0.25s ফেড-আউট, `alimiter=limit=0.62:level=false`, amix `normalize=0`, ভিডিও স্ট্রিম অপরিবর্তিত (স্ট্রিম md5 `3e58e573…`)।
+- **ep50 শিক্ষা (NIPUN-STANDING-INSTRUCTIONS.md-এ লেখা হয়েছে):** (১) বড় মুখের মডেলে (man-glasses, জুম ১.৫০+) হুক কার্ড সবসময় সরু (২৫২×৫০০) — চওড়া ৫০০px কার্ড বাম চোখ ঢেকেছিল, টেস্ট স্টিলে ধরা পড়ে ফিক্স; ছোট মুখের মডেলে (woman-moody, জুম ১.২০) চওড়া কার্ড চলে। (২) `adelay`-এর পরে `atrim` বসালে স্লাইস উধাও হয় — প্রথম ফিক্স-প্রচেষ্টা নীরবে ব্যর্থ হয়েছিল (টেইল mean −65.7), নিপুণ নিজে ধরে `amix duration=first` দিয়ে ঠিক করেছে (টেইল mean −29.6); ফিক্সের পর টেইলের volumedetect মেপে স্লাইস বসেছে কি না নিশ্চিত করতে হবে।
+- **BUILD.md স্ট্যাটাস আপডেট:** "v1 FINAL — Afaz QA পাস + সেলফ-অ্যাপ্রুভ ২০২৬-১২-০১ ~০৮:৩০"।
+- **পোস্টিং ক্রন তৈরি:** `bhul-post-video50-2026-12-09` — ৯ ডিসে ২০২৬, ২২:০০ ঢাকা, **শুধু IG + TikTok** (FB/YT নেই), ক্রম IG → TikTok; ক্যাপশন: "রান্নায় লবণ না চেখে বেশি দিলাম! 🧂 / তরকারিতে এক মুঠো লবণ বেশি পড়ে গেল, খাবারটা খাওয়া গেল না — তোমারও কি এমন হয়? / ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা।" + #ভুলথেকেশেখা।
+- Boss-কে এই চ্যাটে ডেলিভারি দেওয়া হয়েছে (ভিডিও + কভার B + ভয়েস নোট `voice-message-afaz-ep50-approved.mp3`)। **এতে ৯ ডিসেম্বরের পাঁচটা স্লটই (#৪৬–#৫০) তৈরি ও QA পাস।**
+
+## MEMORY.md বাইরের পরিবর্তন — ICP reporting v2 (ফাইল-ওয়াচারে ধরা, ১ ডিসে)
+- `~/MEMORY.md`-তে নতুন স্থায়ী নিয়ম যোগ হয়েছে (Boss, 2026-11-30 — 1 Dec 22:00 রান থেকে): অপু গবেষণা করে Afaz-কে রিপোর্ট করে; Afaz যাচাই + নিজের গভীর গবেষণা করে প্রতিদিন ২২:০০-তে Boss-কে ফাইনাল রিপোর্ট দেয়; Mama রিপোর্ট পাবেন শুধু Boss-এর অনুমতিতে; বসে থাকা অপু নিজের ডেটা আবার যাচাই করে Afaz-কে পুনঃনিশ্চিত করে।
+
+## 08:15 Dhaka — Mafars hourly check (cron mafar-agents-hourly-check)
+- No file changed in ~/workspace/mafar in the last hour except HOURLY-LOG.md (previous run's entry). No agent activity from any of the 5 agents.
+- Ground truth holds: Gigs 1, 4, 2, 3 all LIVE; Gig 5 held till Level 1. No orders/inbox/Mira messages. No inbox check (not 09:00/13:00/19:00).
+- Blocker unchanged: launch posts await Boss's "post koro".
+- Hourly report sent to Mafars side chat (মাফার — AI আউটসোর্সিং ফার্ম); run logged in ~/workspace/mafar/HOURLY-LOG.md.
+
+## 08:15 — ভুল থেকে শেখা hourly check (bhul-team-hourly-check)
+- নিপুণ — সক্রিয়। গত ১ ঘণ্টায় (০৭:১৫–০৮:১৫ ঢাকা) #৫০ (too-much-salt-cooking) সম্পূর্ণ: স্টোরি ০৭:৩৪, ন্যারেশন + CompositionEp50 ০৭:৪৭, mp4 রেন্ডার ০৮:০০, কভার ০৮:০১, BUILD.md ০৮:১১। #৪৯-ও ০৭:৩১-এ শেষ (BUILD.md)। #৫১ এখনো শুরু হয়নি।
+- প্রচার — বসে আছে। গত ১ ঘণ্টায় নতুন ফাইল নেই; সর্বশেষ GROWTH-TRACKER.md / CHECKLIST-2026-12-01.md ০৩:০০ ঢাকায়।
+- বাণিজ্য — বসে আছে। গত ১ ঘণ্টায় নতুন ফাইল নেই; সর্বশেষ research/MARKET-RESEARCH-v2-DRAFT.md ০৩:০০ ঢাকায়।
+- ব্লকার: ফাইল থেকে কোনো ব্লকার দেখা যায়নি।
+
+## 08:15 — Aranya hourly research (branding-setu-hourly)
+- Trend check only (social + web search): nothing new — wage story fully logged, today is day one of the Tk 17,000 minimum; social feed recycled 30 Nov material (Kallol Mustafa op-ed, Chowdhury graphic, III $137/$135/$124 infographic). No new post angle beyond the "today it starts" post already logged at 00:15.
+- No people added: target list at 40-person cap. No competitor added: daily cap of 2 already reached (Kallol Mustafa 00:15, Md Shihab Uddoja Chowdhury 01:15). Logged in hourly-log.md; no chat message sent, per task rules.
+
+## Trading hourly research — 08:15 Dhaka, 1 Dec 2026
+- Gold XAU/USD $3,618.25 (gold-api, 02:15:31 UTC) — −$29.47 (−0.81%) vs 07:15's $3,647.72. Broke $3,620–3,625 support; spot dipped below $3,600 intraday ($3,595.22, PANews/TokenPost). Driver: stronger USD (DXY ~104.4) + Dec 8–9 FOMC 25bps hike bets.
+- BTC $59,551 (CoinGecko) — +$151 (+0.25%) vs $59,400; Kraken last $59,887.10, 24h high $59,944.40 — pressing $60,000 but not broken; 20th consecutive check below $60,000.
+- Notable hour — reported to Trading chat (Bengali + voice note instruction) via chat.send_message. Logged in ~/workspace/trading/research/2026-12-01.md (08:15 entry). Next watch: ISM PMI + JOLTS today, US jobs report 4 Dec, FOMC 8–9 Dec.
+
+## কো-এজেন্ট ক্রস-চেক — ০৮:১৫ (ঢাকা)
+- ৭ জনের ৭ জনই WORKING; কাউকে আবার চালু করতে হয়নি; কোনো সক্রিয় রান নেই (subagent.list খালি)।
+- আসলাম — run51 ফাইল সকাল ৭:২৯–৭:৩০, BUYER-PIPELINE.md ৭:২৮-এ আপডেট (১,৪১৫ লাইন)। ⚠️ BUYER-LIST.csv এই পথে নেই — বোর্ডের পুরনো "৩,০৩০ লাইন" দাবি যাচাই হয়নি, বোর্ড থেকে সরানো হয়েছে।
+- অপু — ১০ ডিসেম্বরের ব্যাচ #৬৬–৭০ সকাল ৭:২৩-এ জমা; মোট প্রপোজাল ৭০টি।
+- অরণ্য — ঘণ্টার লগ সকাল ৮:১৫-এ আপডেট; মজুরির গল্পে নতুন কিছু নেই; নতুন মানুষ ০ (ক্যাপ ৪০)।
+- মুনিম — NEXT-QUEUE-0600.md সকাল ৭:১৭-এ আপডেট; Day 1 ব্রেকআউট কেস-স্টাডি ভোর ৬:২৫।
+- উস্তাদ — ঘণ্টার শেখা #০৭ সকাল ৭:১৭-এ সম্পূর্ণ; আজকের ৯টার লেসন আগেই তৈরি।
+- অন্বেষা — রিসার্চ লগ সকাল ৭:১৫–৭:১৬-এ আপডেট (BTC $59,400, সোনা $3,647.72)।
+- নিপুণ — পর্ব #৫০ v1 সকাল ৮:০০-এ তৈরি (৬.৫৬ MB, 1036f/34.53s), BUILD.md ৮:১১, সেলফ-চেক PASS, QA-র জন্য জমা।
+- স্ট্যাটাস বোর্ড ~/workspace/co-agent-status/index.html আপডেট করা হয়েছে (৭ কার্ড + আফাজ)।
+- ৫টি গ্রুপ চ্যাটে আলাদা সংক্ষিপ্ত আপডেট পাঠানো হয়েছে (Radiant, ICP, Social Media, Trading, ভুল থেকে শেখা)।
+
+## 08:15 — Radiant Aslam watchdog (cron radiant-aslam-watchdog)
+- Checked: NO Aslam run active — first idle check since the 30 Nov 17:37 long run began. Evidence: subagent.list active=[] (direct + descendants scopes); run-51 child agent cf0157ee completed 07:31 Dhaka ("Run 51 report — EGRESS-OUTAGE RUN, 0 new leads"); runs 47–50 children all done; parent agent 62e593c4 no longer listed running; no radiant-sourcing file written since 07:30:36 Dhaka (run51-conn-watch.log); no Aslam-related processes; BUYER-LIST.csv 3,037 lines, last modified 07:15 Dhaka; newest batch NEXT-BATCH-100-2026-12-29.md (partial ~19/100 per run 50), Dec 30 stub 0/100.
+- Action: spawned next Aslam run (run 52) with the standing brief + current state (egress outage dead since ~00:40 UTC, browser.open denied for scheduled runs, use §9 search-snippet rescue rules; top up Dec 29 first, then Dec 30). No mail sent by watchdog. One short Bengali message for the Radiant Sourcing chat prepared as result intent (Aslam was idle, now back at work).
+
+## 08:15 — Ustad hourly learning (cron trading-ustad-hourly-learning)
+- Technique: "Don't add to a losing trade" (never average down). File: ~/workspace/trading/lessons/hourly/2026-12-01-08-dont-average-down.md
+- Market at 08:13 Dhaka: BTC $59,585.54 (Finnhub, Binance BTC/USDT), day range $57,873–$60,652.01; gold ~$3,605–$3,621 cluster (feeds spread $3,595–$3,632, flagged). Example: buying 0.01 BTC at the $60,652.01 high and adding 0.01 at $59,585.54 turns a $27.79 loss at the $57,873 low into $44.92 (~62% bigger) for only a $533 breakeven improvement.
+- Afaz QA-passed: technique correct, numbers verified against sources, no conflict with Boss's 10 mistakes (supports Rules 1, 2, 5, 6, 7, 10). No trade call, no profit promise, no borrowed money. Short summary prepared for Boss's WhatsApp.
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ০৮:১৫ ঢাকা (১ ডিসে)
+- ১০ স্পেশালিস্ট + মুনিম — কেউ ২ ঘণ্টা বসে নেই: শেষ আউটপুট ~০৬:২৪–০৬:২৮ ঢাকা (মুনিমের QA প্রয়োগ + MARKET-MAP Day 3)। ১২ লাইনের রিপোর্ট Trading চ্যাটে পাঠানো হয়েছে।
+- **মুনিমের ০৮:০০ DXY কম্পাস ১৫ মিনিট দেরি** — মুনিমকে এখনই বানাতে পাঠানো হয়েছে (ফাইল: `agent-training/munim-super-trader/dxy-compass-2026-12-01-0800.md`); কম্পাস এলে ১০ জন নিজের MAP-এ যোগ করবে।
+- **অসি (AUD/USD)** — Caixin PMI-র ফল (০৭:৪৫ ঢাকা) MAP Day 2-এ যোগ করতে আলাদা পাঠানো হয়েছে।
+- ১০ জনের NEXT-QUEUE.md + মুনিমের NEXT-QUEUE-0600.md-এ ০৮:১৫ চেকের নোট যোগ হয়েছে। পরের কিউ: কম্পাস MAP-এ যোগ করা; ১ ডিসে ২০:০০-এর দ্বিতীয় দৈনিক রিপোর্ট সময়মতো; Day 4 (৪ ডিসে) ATR/স্প্রেড মাপা।
+- নিয়ম বহাল: কোনো ট্রেড কল নয়, লাভের প্রতিশ্রুতি নয়, ধারের টাকা নয়।
+
+## ০৮:২৫ — DXY কম্পাস (মুনিম, সুপার-ট্রেডার ফেজ ০)
+- ০৮:০০-র কম্পাস ১৫ মিনিট দেরিতে লেখা: `~/workspace/trading/agent-training/munim-super-trader/dxy-compass-2026-12-01-0800.md`।
+- DXY 104.45 (Reuters, পাতা ক্রল ০১:২৯ UTC = ০৭:২৯ ঢাকা); সোনা $3,646.02 (০৭:১১ ঢাকা), BTC $60,030.95 (০৮:১৯:২২ ঢাকা)। দুটোতেই শক্ত ডলারের চাপ।
+- ফারাক নোট: রয়টার্সের ২০-মাসের সর্বোচ্চ 104.59 (৩০ নভে) বনাম কিউ ফাইলের 104.53 (২৩ নভে) — যাচাই বাকি।
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ০৮:১৫ (ফল, ~০৮:২৫ ঢাকা)
+- **DXY কম্পাস DONE (মুনিম, ১৫ মিনিট দেরি):** `agent-training/munim-super-trader/dxy-compass-2026-12-01-0800.md` — DXY **104.45** (Reuters, ক্রল ০৭:২৯ ঢাকা); সোনা $3,646.02 (০৭:১১ ঢাকা, price-chart.com); BTC $60,030.95 (০৮:১৯:২২ ঢাকা, Finnhub/Binance — ০৮:১৫-র রিসার্চ চেকে CoinGecko $59,551 ছিল, ফিড/সময়ের ফারাক; কম্পাসের সংখ্যাই ফাইলে আছে)। সততার নোট: Reuters-এর ৩০ নভের সর্বোচ্চ 104.59 বনাম কিউ ফাইলের 104.53 (২৩ নভে) — ফারাক লেখা আছে, যাচাই বাকি। ১০ জন এখন নিজের MAP-এ কম্পাস যোগ করবে।
+- **Caixin PMI DONE (অসি):** RatingDog/Caixin উৎপাদন PMI নভে **৫১.৬** (অক্টো ৫২.০; পূর্বাভাস ৫১.৫) — ১ ডিসে ০৭:৪৫ ঢাকায় প্রকাশিত; Reuters/FXStreet/Bloomberg Law/Econoday — চার সূত্র একই সংখ্যা। `agents/audusd/MARKET-MAP.md`-এর Day 2 অংশে + NEXT-QUEUE.md-এ যোগ হয়েছে। NBS ৪৯.৪ (সংকোচন) আর Caixin ৫১.৬ (সম্প্রসারণ) আলাদা জরিপ — গুলিয়ে লেখা হয়নি।
+- দুই ডিসপ্যাচেরই ফাইল যাচাই করা হয়েছে — কাজ শেষ, কেউ বসে নেই।
+
+## Radiant — Aslam run 52 (02:19–02:40 UTC, 08:19–08:40 Dhaka)
+- VM egress RECOVERED ~02:19 UTC after ~1h40m outage (curl example.com + google.com rc=200). Direct-site fetching works again.
+- Batch A (25 candidates): **5 new verified-public leads, all re-check-queue rescues** — Woodworm Cricket help@woodworm.tv, Tact Squad info@tactsquad.com, Palomino Skate admin@palomino.co.uk (all Tier A); EzyMart info@ezymart.net.au, Hogl Shoes office@hoegl.com (Tier B, short-ask mail only). All re-verified 5/5 on the companies' own pages. Kelso hamish@ dropped (named-person inbox).
+- CSV 3,036 → 3,041 rows, 0 duplicates. Notion: 5 pages, 3 spot-verified. Google Sheet: SYNC DONE 3,041 rows. Dec 29 batch 19 → 24/100 (76 more needed); Dec 30 still 0/100. Re-check queue now CLOSED except Indufesa (out of scope, never add).
+- Woodworm note: brand now under The Sports HQ; Woodworm Ltd dissolved 2013 — trading status murky, re-verify before mailing.
+
+## 08:30 — Radiant Aslam run 52 সম্পূর্ণ (watchdog spawn)
+- **ফল:** ৫ নতুন যাচাইকৃত লিড; CSV ৩,০৩৬ → **৩,০৪১ সারি** (০ ডুপ্লিকেট); Notion-এ ৫ পেজ; ২৯ ডিসেম্বরের ব্যাচ ১৯ → **২৪/১০০** (আরও ৭৬ দরকার; ৩০ ডিসেম্বর এখনো ০/১০০); Google Sheet সিঙ্ক ৩,০৪১ সারি। কোনো মেইল পাঠানো হয়নি।
+- **Egress ফিরেছে ~০২:১৯ UTC** (~১ ঘণ্টা ৪০ মিনিট আউটেজের পর) — সরাসরি সাইট ফেচ আবার কাজ করছে।
+- **উদ্ধার (re-check queue):** Woodworm Cricket help@woodworm.tv, Tact Squad info@tactsquad.com, Palomino Skate admin@palomino.co.uk, EzyMart info@ezymart.net.au, Hogl Shoes office@hoegl.com — সব নিজের পেজে যাচাই। Woodworm সতর্কতা: The Sports HQ-এর অধীনে, Woodworm Ltd ২০১৩-তে dissolved — CSV/Notion-এ "re-verify before mailing" লেখা। Re-check queue এখন বন্ধ (Indufesa ছাড়া — out of scope, কখনো যোগ নয়)।
+- **পরের রান (৫৩)-এর নির্দেশনা:** fresh-discovery পুল প্রায় শেষ (~১% yield); বাকি রুট — import-data নাম, app-listing চেক, Wikipedia-harvest leftovers।
+- রেকর্ড: BUYER-PIPELINE.md, ASLAM-SKILL-UP.md §৯, RERUN-QUEUE-2026-11-29.md আপডেট।
+
+## 09:00 — Boss daily reminder (X + TikTok) check
+- X draft 2026-12-01-x.md present (180 chars): "From Jafarganj village to my own sourcing office in Uttara, Dhaka. Started as a trainee merchandiser in 2015. The start can be small — the dream must not be. — Jahidul Hasan Jubair"
+- TikTok video 2026-12-01-tiktok.mp4 present (1,735,654 bytes, built 30 Nov 17:05).
+- Reminder text prepared for main-agent delivery in the Social Media Marketing chat (Bengali, with full X text + video file to attach). Nothing missing; nothing posted by Afaz; no X credits bought.
+
+## ০৯:০০ ট্রেডিং ব্রিফিং (১ ডিসে ২০২৬)
+- Trading চ্যাটে পাঠানো হয়েছে (submission 4c28ea68-23e2-4e02-b699-3d470abc14e4) — (ক) রাতের সারসংক্ষেপ, (খ) উস্তাদের পাঠ ৪ ক্যান্ডেলস্টিক, (গ) মুনিমের Day 3 সাপোর্ট/রেজিস্ট্যান্স + ব্রেকআউট। ভয়েস নোট: Helio, speed 110, ২৭০,০৭৮ বাইট — ~/workspace/trading/voice-notes/2026-12-01-0900-briefing.mp3।
+- তাজা দাম (০৮:৫৮ ঢাকা): BTC $৬০,১৩০ — CoinGecko + Kraken $৬০,০৯৬.৭০ + Coinbase $৬০,০৯৩.৬৩, তিন উৎসেই $৬০,০০০-এর ওপরে; তবে ডেইলি ক্লোজ নয় বলে ব্রেকআউট বলা হয়নি। সোনা স্পট $৩,৬৪৫.৪০ (gold-api) — সকালে $৩,৫৯৫.২২ পর্যন্ত নেমে $৩,৬২০-এর ওপরে ফিরেছে। নভেম্বর বন্ধ: BTC ~$৫৯,৩০০–৫৯,৫০০ (−২৩ থেকে −২৪.৭%), সোনা −৬.৪%।
+- পাঠ ৩-এর আলাদা "বুঝেছি" চ্যাটে পাওয়া যায়নি (শেষ ১৪ টার্নে Boss-এর সরাসরি উত্তর নেই); তাই পাঠ ৪-এর শুরুতে আটকে থাকলে জানাতে বলা হয়েছে। ব্রিফ ফাইল: ~/workspace/goals/trading-gold-and-bitcoin/briefs/2026-12-01-0900.md। চ্যাটে দৃশ্যমান পোস্ট রান শেষে ট্রান্সক্রিপ্টে দেখা যায়নি — সাবমিশন গৃহীত, এটুকুই নিশ্চিত।
+- আজ রাত ০৯:০০ ঢাকা ISM PMI + JOLTS; ৪ ডিসে জবস রিপোর্ট; ৮–৯ ডিসে FOMC।
+
+## ভুল থেকে শেখা — ঘণ্টায় ফলো-আপ (০৯:১৫, ১ ডিসেম্বর)
+- **নিপুণ:** গত ১ ঘণ্টায় (০৮:১৫–০৯:১৫) নতুন ফাইল নেই। ঠিক আগের ঘণ্টায় #৪৯ (হাঁটতে হাঁটতে ফোন, v1 FINAL QA-পাস ~০৭:৩৫) ও #৫০ (বেশি লবণ, v1 FINAL QA-পাস ~০৮:৩০, BUILD.md ০৮:১১) শেষ। #৫১-এর স্টোরি/কম্পোজিশন এখনো শুরু হয়নি।
+- **প্রচার:** গত ১ ঘণ্টায় কিছু নেই; শেষ ফাইল ৩০ নভেম্বর ২১:০০ (GROWTH-TRACKER.md, CHECKLIST-2026-12-01.md)।
+- **বাণিজ্য:** গত ১ ঘণ্টায় কিছু নেই; শেষ ফাইল ৩০ নভেম্বর ২১:০০ (MARKET-RESEARCH-v2-DRAFT.md)।
+- ব্লকার: ফাইল থেকে কোনো ব্লকার দেখা যায়নি।
+
+## 09:15 — Radiant Aslam watchdog (run 53 spawned)
+- Check: no Aslam agent running (only active agent was a ভুল থেকে শেখা posting browser task). Last Aslam run 52 done; BUYER-LIST.csv 3,042 lines, last modified 2026-12-01 02:26 UTC (08:26 Dhaka).
+- Newest batch file: NEXT-BATCH-100-2026-12-29.md (Dec 1 02:27 UTC). NEXT-BATCH-100-2026-12-30.md exists but only 2,114 bytes — flagged to run 53 to verify/complete it first.
+- Spawned Aslam run 53 (agent d80e6324-3d54-41e6-8a25-4d34356a1e14) with standing brief: new verified-public leads, CSV + BUYER-PIPELINE.md + Notion sync, next incomplete 100-batch.
+- One short Bengali message for the Radiant Sourcing chat (result intent, to be delivered by resolution): আসলাম কিছুক্ষণ বসে ছিল — তাকে আবার কাজে ফিরিয়ে দেওয়া হয়েছে, নতুন বায়ার লিড খোঁজা আর পরের দিনের ব্যাচ বানানো চলছে।
+
+## Trading ঘণ্টার চেক — ০৯:১৫ ঢাকা
+- BTC $60,290 (+১.২৪% ঘণ্টায়) — $60,000 ভেঙেছে, ২০ টানা চেকের পর প্রথমবার ওপরে; তিন উৎসে নিশ্চিত (CoinGecko/Kraken/Coinbase), ২৪ ঘণ্টার হাই $60,652। সোনা $3,644.40 (+০.৭২%), $3,600-এর নিচ থেকে ঘুরে দাঁড়িয়েছে।
+- উল্লেখযোগ্য ঘণ্টা — Trading চ্যাটে বাংলায় জানানো হয়েছে (ভয়েস নোটসহ)। সতর্কতা: সোমবারও $60,400 ছুঁয়ে ফিরেছিল; $60,000-এর ওপরে টিকে থাকাই পরীক্ষা। নজর: আজ ISM PMI + JOLTS, ৪ ডিসে জবস রিপোর্ট, ৮–৯ ডিসে FOMC (~৯২% hike)।
+- লগ: ~/workspace/trading/research/2026-12-01.md
+
+- 09:15 Aranya hourly run: trends-only (target list at 40 cap; competitor daily cap reached). New: Asia wage-comparison angle — Bangladesh $137 now above India ($124) and Pakistan ($135), just below Vietnam ($146); closures down to 15–16 factories; "smallest hike in 40 years" framing flagged to answer. Logged in co-agent-aranya/hourly-log.md; Snap Today queued as a possible candidate. No follower numbers checked (Hisab's job).
+
+## 09:15 Dhaka — Mafars hourly check (mafar-agents-hourly-check)
+- No workspace changes in the last hour (only HOURLY-LOG.md, previous run's entry). No new activity from any of the 5 Mafars agents.
+- Ground truth holds: Gigs 1, 4, 2, 3 all LIVE; Gig 5 held till Level 1.
+- Inbox check done this run (09:00 slot): cloud session still signed in as mdjubair604; inbox unchanged — 1 conversation (Nadia Smith), Unread(0), no new messages, no new orders. One notification: Form W-9 compliance confirmed (~18:16, 30 Nov). No buyer replied to.
+- Blocker: none new — launch posts still await Boss's "post koro".
+
+## 09:15 — উস্তাদের ঘণ্টার শেখা (09:00)
+- টেকনিক: আংশিক লাভ তোলা (Partial Profit Booking) — প্রথম টার্গেটে অর্ধেক পজিশন বন্ধ, বাকি অর্ধেকের স্টপ ব্রেকইভেনে তুলে দৌড়াতে দেওয়া।
+- বাজার: BTC $60,355.08 (09:13 ঢাকা, Finnhub) — আজকের লো $57,873 থেকে $2,482 উঠে $60,652 হাইয়ের নিচে; Gold $3,622.11 (08:50 ঢাকা, XAU Meter) — গতকালের ক্লোজ $3,653.35 থেকে $31 নিচে। ড্রাইভার: ডিসেম্বর Fed hike ~99% (ফিউচার), DXY ~104.4 (২০ মাসের high), আজ রাত ২১:০০ ঢাকা ISM + JOLTS, শুক্রবার NFP (~90,000 প্রত্যাশা)।
+- উদাহরণ: $57,873-এ কেনা 0.01 BTC এখন $60,355 — লাভ $24.82; অর্ধেক বুক করলে $12.41 পকেটে, বাকিটা ব্রেকইভেন স্টপে নিরাপদ।
+- ফাইল: ~/workspace/trading/lessons/hourly/2026-12-01-09-partial-profit-booking.md — Afaz QA-পাস, Boss-এর ১০ ভুলের সাথে সাংঘর্ষিক নয় (নিয়ম ২, ৫, ৭, ১০ সমর্থন করে)।
+
+## ০৩:০৬–০৩:১০ — মায়াঙ্ক ইঞ্জিন v1 FINAL (জাকারিয়া) — Afaz QA-পাস
+- Boss "Chalie jao" বলায় জাকারিয়াকে MAYANK-ENGINE.md খসড়া থেকে v1 FINAL-এ উন্নত করতে দেওয়া হয়; কাজ শেষ ০৩:০৮ UTC-র দিকে, Afaz নিজে পড়ে যাচাই করে **QA-পাস** দিয়েছে এবং ফাইলের হেডারে "Afaz QA-পাস, ১ ডিসে ২০২৬ ০৩:১০" যোগ করা হয়েছে। ফাইল: ~/workspace/trading/mayank/MAYANK-ENGINE.md (২৮৭ লাইন, ১৩ সেকশন)।
+- ভেতরে: **১৫টি লক নিয়ম (L1–L15)** প্রতিটার পাশে ভিডিও+টাইমস্ট্যাম্প সোর্সসহ — এন্ট্রি = ক্যান্ডেল-ক্লোজ কনফার্মেশন (L1) + হাই/লো ব্রেক (L2); **EMA শুধু হোল্ডিং/কনফার্মেশন ফিল্টার (L15), এন্ট্রি ট্রিগার নয়**; এক্সিট L3–L7 (SL আগের ক্যান্ডেলের হাই/লো-র বাইরে, TP ন্যূনতম ১:২ লক্ষ্য ১:৩–১:৪, ট্রেইলিং SL, মাল্টি-টার্গেট); সুরক্ষা L8–L14 (সাইডওয়ে ফিল্টার, রিস্ক ক্যাপ ২%/সাধারণ ~১%, নিউজে ট্রেড নয়, ধার/লোন নয়)।
+- **৪টি পরীক্ষা-সাপেক্ষ নকশা (T1–T4)** — লিকুইডিটি সুইপ (প্রার্থী মাপ: ATR-এর ০.২৫ গুণ, শেষ ২০ ক্যান্ডেলের সুইং লেভেল), আংশিক প্রফিট-বুকিং, ডেইলি বায়াস সুইং শর্ত, সেশন ফিল্টার — প্রতিটার পাস/ফেল মাপকাঠিসহ।
+- বাতিল ৫ নিয়ম (B1–B5) ইঞ্জিনের নিয়ম হিসেবে কোথাও ফেরেনি — শুধু §৬ বাতিল-তালিকায় নথি হিসেবে আছে; চেকলিস্টে ৩ ট্রেড/২ লস/৪% নেই (grep যাচাই করা)।
+- **টানাপোড়েনের সমাধান (Afaz-এর সিদ্ধান্ত):** Boss-এর নিজের ১০ নিয়মের #৬ (দিনে সর্বোচ্চ ট্রেড — সংখ্যা দিনের প্ল্যানে ঠিক হবে, ৩ নয়) আর #১০ (পরপর ২ লসে দিন শেষ) মায়াঙ্কের বাতিল নিয়মের সাথে মিললেও §৫-এ আলাদা স্তরে রাখা — "Boss-এর নিজের নিয়ম, মায়াঙ্কের নয়" — VALIDATION-CRITERIA §৩.৪-এর বাধ্যতামূলক যাচাই-স্তর হিসেবে।
+- **ব্যাকটেস্ট পরিকল্পনা (ধাপ A, ৬–১২ ডিসে, জাকারিয়া):** প্রথমে Gold, তারপর BTC; ৫-মিনিট ক্যান্ডেল, ≥১২ মাস বা ≥১০০ ট্রেড; খরচ (স্প্রেড+স্লিপেজ+সোয়াপ) বাধ্যতামূলক; ৭০/৩০ out-of-sample; পাসের মাপকাঠি A1–A8 (expectancy >০, উইন-রেট ≥৪০%, গড় R ≥১.৫, ড্রডাউন ≤১০%, প্রফিট ফ্যাক্টর ≥১.৫, একটানা হার ≤৮); ৬টি ভ্যারিয়েন্ট রান (বেস, V-RR, V-EMA, V-DXY, V-T1, V-T3)। ধাপ B পেপার ট্রেডিং ৮–২১ ডিসে (রাকিব)।
+- **বাকি (ব্যাকটেস্টের আগে জাকারিয়ার চূড়ান্ত সংজ্ঞা):** ৮টি খোলা প্রশ্ন — ডেইলি লস লিমিটের %, লিকুইডিটি সুইপের মাপ, ৩০° ঢালের X মান, P-bar/ফ্লাওয়ার-বডির অনুপাত, সেশন, BTC-তে সেশন, টাইমফ্রেম, প্রথম টার্গেটে কত ভাগ বুক।
+
+## সুপার-ট্রেডার টিম — রাতের অগ্রগতি (০৩:১৫–০৬:২৮, ১ ডিসে)
+- ০৩:১৫ চেকে ১০ স্পেশালিস্ট + মুনিম সবাই ~২ ঘণ্টা বসে ছিল (শেষ আউটপুট ০০:২৫–০০:২৯) — ডিসপ্যাচ দিয়ে আবার চালু করা হয়: ১০ জন **মার্কেট ম্যাপ Day 2** (চালক + সোর্স, লাইভ দামসহ) শেষ করে + সিস্টেম v1 খসড়া পলিশ করে (ফাইল আপডেট ০৩:২১–০৩:২৩ ঢাকা, ডিস্কে যাচাই করা)।
+- **মুনিমের প্রথম QA-পাস (১০ সিস্টেম):** পাস ২ (BTC — সবচেয়ে সম্পূর্ণ খসড়া; Silver — G/S রেশিও ৮৪.১৩ ঠিক), আংশিক পাস ৭ (Gold, ETH, EUR/USD, USD/JPY, AUD/USD, WTI, NAS100), ঠিক করতে হবে ১ (**GBP/USD — সবচেয়ে দুর্বল: ট্রেন্ড-সংজ্ঞা, ঝুঁকি %, দৈনিক সীমা নেই**)। ফাইল: agent-training/munim-super-trader/QA-10-SYSTEMS-DAY1.md + মাইক্রোস্ট্রাকচার v1 FINAL (01-market-microstructure.md)।
+- ০৬:১৫ চেকে ১০ স্পেশালিস্ট আবার বসে ছিল (শেষ ০৩:২১–০৩:২৩) — আবার চালু করে মুনিমের QA-মন্তব্য প্রয়োগ + **মার্কেট ম্যাপ Day 3** জমা (০৬:২৪–০৬:২৮): GBP-র ৩ জরুরি আইটেম লেখা হয়েছে, ETH-র "৯ সপ্তাহ"→"৯ সেশন" ঠিক, Silver-র সেশন-সময় ~১৯:০০–২২:৩০ ঠিক করা হয়েছে।
+- **মুনিমের মাসিক-বন্ধ রায় (০৬:২৪):** নভেম্বর বন্ধ $59,430 (Finnhub/Binance, ০৬:০০), $59,068-এর ওপরে — **ব্রেকডাউন ফেল / ফেক ভাঙা**। (নোট: ০৯:০০ ব্রিফিংয়ে মাসিক বন্ধ ~$59,300–59,500 বলা হয়েছে — উৎসভেদে সামান্য ফারাক।)
+- BTC যাচাইকৃত তথ্য: ১ ডিসের Fear & Greed **১২ (Extreme Fear)**; ৩০ নভের ETF ফ্লো তখনো প্রকাশিত হয়নি; ৩০ নভের $58,000-এর নিচের ডিপ পরে নিশ্চিত (Coinbase লো ~$57,777)।
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ০৯:১৫ ঢাকা (১ ডিসে)
+- ১০ স্পেশালিস্টের শেষ মূল আউটপুট ~০৬:২৫–০৬:২৮ ঢাকা (মুনিমের QA প্রয়োগ + MARKET-MAP Day 3); NEXT-QUEUE ০৮:২০–০৮:২২-এ আপডেট — গত ২ ঘণ্টার সীমার ভেতরে, **কেউ বসে নেই**, নতুন কিউ-কাজ দেওয়ার দরকার হয়নি।
+- ⚠️ **কম্পাস MAP-এ যোগ করা বাকি:** মুনিমের ০৮:০০ DXY কম্পাস DONE ০৮:২২ ঢাকা (১৫ মিনিট দেরি, DXY 104.45) — কিন্তু ১০ জনের কেউ এখনো নিজের MAP-এ যোগ করেনি; ০৯:১৫ চেকে ১০ জনের NEXT-QUEUE.md-এ আবার লিখে জানানো হয়েছে।
+- 📈 BTC $60,000 ভেঙেছে — $60,290 (০৯:১৫ ঢাকা, CoinGecko); ২০ টানা চেকের পর প্রথমবার $60k-এর ওপরে; সোনাও $3,600-এর ওপরে ঘুরেছে। ২০:০০-এর রিপোর্টে দেখা হবে $60k ধরে রাখে কি না। (শিক্ষা/পর্যবেক্ষণ মাত্র — ট্রেড কল নয়।)
+- মুনিমের পরের কিউ: ০৯:০০–১২:০০ Ustad-এর পাঠ ৬ পড়া + সারসংক্ষেপ; ২০:০০-এ ১০ জনের দ্বিতীয় দৈনিক রিপোর্টের অপেক্ষা; ০৯:০০ ব্রিফিং ভয়েস নোট ০৯:০২-এ হয়েছে।
+- ১০ জনের NEXT-QUEUE.md + মুনিমের NEXT-QUEUE-0600.md-এ ০৯:১৫ চেকের নোট যোগ হয়েছে।
+
+## Facebook মাল্টিপল-পেজ সিস্টেম — বিল্ড + বসের সিদ্ধান্ত (০১:২৩–০১:৩৯, ১ ডিসে)
+- বস জিজ্ঞেস করেন কোন পেজের টোকেন আছে, কোনটার লাগবে, আর মাল্টিপল পেজ কনফিগার করার সিস্টেম বানাতে বলেন। Afaz লাইভ যাচাই করে: **ভুল থেকে শেখা** (Graph page_id 1561796923683442, provider custom.facebook-mcp) — টোকেন আছে, get_page_info + get_page_posts পড়া যাচাই হয়েছে; **Mafars** (page_id 1401329669739475, provider custom.facebook-mcp-mafars) — টোকেন আছে, পড়া যায়, কিন্তু পোস্টে OAuth 200 ব্যর্থ — টোকেনে `pages_manage_posts` + `pages_read_engagement` পারমিশন নেই, পারমিশনসহ নতুন Page টোকেন লাগবে।
+- বাকি ৭ পেজের (Safi Trading, Safi Trading Int., Safi Jubair Vlog, Safi Apparels, Safi Fashion, Safi Export Zone, Bazaar Ghaat) কোনো টোকেন নেই — provider + registry তৈরি ছিল।
+- সিস্টেম বানানো হয়েছে: এক পেজ = এক টোকেন = এক provider; registry `pages.yaml`; runner `bin/fb-run.py`; পূর্ণ ডক `~/workspace/custom-connectors/custom.facebook-mcp/MULTI-PAGE-SYSTEM.md`; CONNECTOR.md-তেও page-id শিক্ষা যোগ (profile.php?id= হলো profile id, Graph page id নয় — Mafars page 1401329669739475 বনাম profile 61597015743848)।
+- **বসের সিদ্ধান্ত (০১:৩৯): "এটা আমরা মালিক না" — শুধু ভুল থেকে শেখার কনফিগ রাখো; বাকি পেজগুলোতে হাত দেওয়া যাবে না। Mafars-এর টোকেন বস কালকে (অর্থাৎ ১ ডিসে) দেবেন বলেছেন।** pages.yaml + MULTI-PAGE-SYSTEM.md + MEMORY.md-তে এই সিদ্ধান্ত লেখা হয়েছে।
+
+## Mafars — LinkedIn লঞ্চ পোস্ট লাইভ, Facebook পেন্ডিং (১ ডিসে ~০০:৩২)
+- LinkedIn-এর দুটো লঞ্চ পোস্ট Mafars Company Page-এ লাইভ (ব্রাউজার-যাচাইকৃত): Post 1 https://www.linkedin.com/feed/update/urn:li:share:7533234946132332545/?actorCompanyId=144187783 ; Post 2 https://www.linkedin.com/feed/update/urn:li:share:7533236431490629632/?actorCompanyId=144187783
+- Facebook লঞ্চ পোস্ট এখনো পেন্ডিং — বসের দেওয়া পারমিশনসহ Mafars Page টোকেনের অপেক্ষায়।
+- **সংশোধনী:** ঘণ্টার রিপোর্টগুলোতে বারবার আসা blocker লাইন "launch post gulo Boss-er 'post koro' opekkhay" পুরোনো/ভুল — LinkedIn পোস্ট দুটো ইতিমধ্যে লাইভ; শুধু Facebook পোস্টটাই টোকেনের জন্য বাকি।
+
+## Mafars — বায়ার হান্ট + বসের পেন্ডিং কাজ (বসের প্রশ্নের উত্তরে, ১ ডিসে ভোর)
+- বস জানতে চান কাজ পেতে কী করা উচিত আর তাঁর কী কী পেন্ডিং আছে। Afaz MARKETING-PLAN.md থেকে যাচাই করে উত্তর দেয়: (১) Fiverr ইনবাউন্ড — ৪ গিগ লাইভ, ইনবক্স দিনে ৩ বার (০৯:০০/১৩:০০/১৯:০০) চেক, মেসেজে ≤১ ঘণ্টায় উত্তর, Mira মেসেজ ≤২৪ ঘণ্টায়; (২) বাইরের প্রচার — LinkedIn লাইভ, Facebook টোকেন পেলেই, তারপর সপ্তাহে ২–৩টি মূল্যবান পোস্ট + পরিচিত নেটওয়ার্ক; (৩) Upwork-ই আসল বায়ার হান্ট (জব দেখে প্রপোজাল) — কিন্তু অ্যাকাউন্ট খোলা owner-only; (৪) প্রথম ১০ অর্ডারে ০ বাতিল/০ দেরি + বসের ফাইনাল অনুমোদন; প্রথম লক্ষ্য রিভিউ, টাকা নয়; বাস্তব লক্ষ্য লঞ্চের ১–৩ সপ্তাহে প্রথম অর্ডার, গ্যারান্টি নেই।
+- **বসের পেন্ডিং (শুধু owner-only):** ১) Mafars Facebook টোকেন (কালকে দেবেন বলেছেন), ২) Upwork অ্যাকাউন্ট খোলা, ৩) পেমেন্ট/Payoneer সেটআপ — প্রথম অর্ডারের পর, এখন নয়। এর বাইরে বসের আর পেন্ডিং নেই — গিগ লাইভ, প্রোফাইল শেষ, FB+LinkedIn পেজ তৈরি।
+
+## Mafars — W-9 যাচাই পেন্ডিং (০৯:১৫–০৯:১৯, ১ ডিসে)
+- ০৯:১৫ ঘণ্টার ওয়ার্কার রিপোর্টে "W-9 compliance confirm hoyeche" দাবি ছিল, কিন্তু Afaz নিজে সেটা সরাসরি যাচাই করেনি — তাই নিশ্চিত হিসেবে ধরা হয়নি। Afaz আলাদা read-only ব্রাউজার যাচাই (cloud, Environment 1, task 52baf967-8e97-5b6d-9a51-b6df69bb0884) চালু করেছে: ড্যাশবোর্ডে W-9/tax ফর্ম আইটেমের হুবহু স্ট্যাটাস শব্দ + ইনবক্স unread অবস্থা পড়তে; কিছু submit/fill/বদল করা যাবে না, বায়ারকে reply নয়। **ফলাফল এখনো আসেনি — পেন্ডিং।**
+- ঘণ্টার রিপোর্ট ০২:১৫–০৮:১৫ পর্যন্ত প্রতিবার একই অবস্থা: ৫ এজেন্টের নতুন কাজ নেই, ৪ গিগ লাইভ, Gig 5 Level 1 পর্যন্ত held, নতুন অর্ডার/মেসেজ নেই (০৯:১৫-এরটা উপরে আলাদা এন্ট্রিতে আছে)।
+
+## 09:20 — Co-agent cross-check (hourly, 1 Dec 2026)
+- Verified all 7 co-agents from workspace files (mtimes in Dhaka) + subagent.list. Window: last 1 hour (~08:20–09:20).
+- WORKING (6): Aslam (BUYER-PIPELINE.md 08:28, ASLAM-SKILL-UP.md 08:29, watchdog run 52 completed 08:29 — 5 new verified leads); Aranya (hourly-log.md 08:16); Munim (NEXT-QUEUE-0600.md + dxy-compass 08:22, 09:00 briefing voice note 09:02); Ustad (hourly lesson #08 08:20); Anwesha (research log 08:16, voice note 08:17); Nipun was WORKING at 08:15 check but IDLE now — see below.
+- IDLE (1): Nipun — last verified output 08:11 (#50 BUILD.md; video 08:00). No #51 story exists yet; NOT spawned from crosscheck — the ভুল থেকে শেখা chat's own hourly check (ran 09:16) owns the story→build pipeline, and spawning here risked a duplicate build / invented topic. Reported as idle in that chat.
+- RESTARTED (1): Apu — last output 07:23 (10 Dec batch #66–70, total 70 proposals); idle >1h, so spawned 11 Dec batch #71–75 (agent d4506573, running; already searching).
+- Notes: BUYER-LIST.csv not at ~/workspace/radiant-sourcing/BUYER-LIST.csv (now under buyer-list/ subfolder) — row count could not be verified; BUYER-PIPELINE.md is the live file. TikTok #6 posting run active since 08:57.
+- Status board updated: ~/workspace/co-agent-status/index.html (all 7 cards + Afaz card, 09:20 check).
+- Separate short Bengali updates sent to all 5 group chats (Radiant, ICP, SMM, Trading, ভুল থেকে শেখা).
+
+## 09:25 — Apu restart delivered (11 Dec batch)
+- Apu's restarted run completed 09:24–09:25: 5 new proposals #71–75 (wristwatch/clock, men's panjabi & ethnic wear, school bag & luggage, innerwear, shoe repair & care), each a separate file with sources; README verified on disk — 5 rows for 2026-12-11, total now 75 (76 .md files incl. README). Recommended: #72 panjabi chain, #74 innerwear chain. Nothing sent to Boss directly — held for Afaz QA gate. Status board Apu card updated.
+
+## Radiant Sourcing — Aslam run 53 (2026-12-01 ~09:15–10:45 Dhaka)
+- 12 new verified-public leads (1 Tier A YMI Jeans, 11 Tier B), all planned for 2026-12-29. CSV 3,041 → 3,053 rows, 0 duplicates; Notion 12 pages created (3 spot-verified); Google Sheet synced (SYNC DONE 3,053 rows).
+- Dec 29 batch PARTIAL 36/100 (set equality verified exact); 64 more needed — run 54 continues. Dec 30 batch still 0/100.
+- Fresh Wikipedia-list harvest (8 list pages → 209 candidates → 90 junk cleaned by hand: cities/government sites, newspapers, food wholesalers, defunct chains). Harvester wikitable parser bug noted (defunct-section bullets slip through). Runtime restart mid-run killed all 3 fetch chains; no work lost (all batch leads files already written).
+- No mail sent. Flags carried forward: Cue, Adastria, Ron Herman Japan, Dion Lee, Patrizia Pepe HELD.
+
+## 09:45 — Radiant Aslam watchdog: run 53 COMPLETE (verified)
+- Run 53 finished 2026-12-01 ~03:45 UTC (09:45 Dhaka). Verified on disk: BUYER-LIST.csv 3,054 lines = 3,053 data rows (was 3,041; +12), last modified 03:43 UTC.
+- 12 new verified-public leads (1 Tier A YMI Jeans customercare@ymijeans.com; 11 Tier B incl. Brookshire Brothers, Festival Foods, Rouses, Woodman's, Choices Markets, Van de Velde, C1rca, Macbeth, Vision Street Wear). 12/12 verified first pass, 0 duplicates.
+- Notion: 12 pages created (3 spot-verified); Google Sheet synced, 3,053 rows.
+- Dec 29 batch PARTIAL 36/100 (64 more needed — run 54 continues); Dec 30 still a 0/100 stub, correctly not started yet.
+- Incidents: runtime restart mid-run killed 3 fetch chains — no work lost (all 8 batch lead files already written). Harvester parser bug noted (defunct-heading reset lets defunct bullets through; fix before reusing). Pool nearly exhausted: ~10% yield; remaining fresh routes are import-data names and Google Play app-listing checks.
+- Flags carried forward: Cue, Adastria, Ron Herman Japan, Dion Lee, Patrizia Pepe HELD — do not send. No mail sent.
+
+## সাড়া — কমেন্ট চেক ০৯:৪২
+- Facebook/Instagram/Threads/LinkedIn — নতুন কমেন্ট ০, উত্তর ০, ফ্ল্যাগ ০। FB-তে সবচেয়ে নতুন পোস্ট এখনো ৩০ নভেম্বরের BGMEA পোস্ট (২ কমেন্টই আগের, উত্তর দেওয়া আছে); ৩০ নভেম্বরের পোস্ট #3 এখনো টাইমলাইনে আসেনি। LinkedIn-এ ১ ডিসেম্বর ০৯:৩০-এর ICP pilot chain shop পোস্ট (f41eba3e) পাবলিশ হয়েছে, কমেন্ট ০। কোনো ৪২৯ হয়নি। লগ: ~/workspace/social-media-marketing/co-agent-sara/work-log.md
+
+## ভুল থেকে শেখা পর্ব #৬ পোস্ট — ০৯:০০ স্লট (১ ডিসেম্বর ২০২৬)
+- ফাইল: videos/2026-12-02-06-fan-light-v4.mp4 (md5 b850242d…, 37.48s) — ফ্যান-লাইট জ্বালিয়ে বাইরে যাওয়া।
+- ✅ Facebook: https://www.facebook.com/reel/3488816941296890 | ✅ YouTube: https://youtube.com/shorts/onjhL7vhmtk | ✅ Instagram: https://www.instagram.com/reel/DgZC9yQTX7r/ (media_fbid 17908183506416786, cover-a 10.0s, offset 10000ms) — সব যাচাইকৃত।
+- ❌ TikTok পোস্ট হয়নি — Post-এ "Verify it's really you" ডায়ালগ, একমাত্র পদ্ধতি Phone +880****6449; Phone রো ক্লিকে কোড-ফিল্ডে যায়নি, কোড পাঠানো হয়নি। Boss-কে অ্যাপ থেকে নিজে পোস্ট করতে হবে; ভিডিও ফাইল চ্যাটে দিতে হবে।
+- IG-র প্রথম চেষ্টা সার্ভিস রিস্টার্টে থেমে গিয়েছিল; পোস্ট হয়নি যাচাই করে আবার পোস্ট করা হয়েছে — ডুপ্লিকেট হয়নি।
+- লগ: ~/workspace/daily-mistakes-content/published/2026-12-01-ep06-fan-light.md
+
+## সাড়া — কমেন্ট চেক ০৯:৪৮ (১ ডিসেম্বর)
+- Facebook "বায়ারই সব" পোস্টে (29292717507063155) ১টি নতুন কমেন্ট — Abdul Quddus, ০৮:৪৭, "Madallah" — সাড়া বস হিসেবে সাথে সাথে উত্তর দিয়েছে (reply 1149285604353690; রিডব্যাকে যাচাই: parent reply_count ০→১); seen-comments.md-এ ID লেখা হয়েছে।
+- BGMEA/$254M পোস্টের ২ কমেন্টই আগের, উত্তর দেওয়া আছে; অন্য FB পোস্ট ও ভুল থেকে শেখা পেজের ৫ ভিডিওতে ০ কমেন্ট।
+- Instagram: UDYOG পোস্ট ০; পুরনো রিল total ৬ (৩ পুরনো + ৩ উত্তর); bhulthekeshikha.bd সাম্প্রতিক ৪ পোস্ট সব ০।
+- Threads: ৫ পোস্টে ০ নতুন (বসের নিজের হ্যাশট্যাগ কমেন্ট ছাড়া)।
+- LinkedIn: ৩ পাবলিশড পোস্ট (f41eba3e ICP pilot ০৯:৩০ আজ, b86b7e53, 2c20276a) — comments null, ড্রাফট লাগেনি।
+- নতুন কমেন্ট ১, উত্তর ১, ফ্ল্যাগ ০। কোনো ৪২৯ হয়নি।
+```
+
+<!-- More: yes. Fetch more from `memory/2026-12-01.md` with `memory_get` parameters {"path":"memory/2026-12-01.md","from":1650}. -->

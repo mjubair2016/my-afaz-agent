@@ -1,0 +1,28 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cat > /tmp/run51-conn-watch.sh << '"'"'EOF'"'"'
+#!/bin/bash
+# Run 51 connectivity watch: test VM egress every 15 min, exit early on recovery.
+LOG=/home/hatch/workspace/radiant-sourcing/run51-conn-watch.log
+echo "watch started $(date -u +%H:%M:%S) UTC" >> "$LOG"
+for i in 1 2 3 4 5 6 7 8; do
+  sleep 900
+  code=$(curl -sS -o /dev/null -w '"'"'%{http_code}'"'"' --max-time 12 https://example.com 2>/dev/null)
+  rc=$?
+  echo "$(date -u +%H:%M:%S) UTC test $i: http=$code rc=$rc" >> "$LOG"
+  if [ "$code" = "200" ]; then
+    echo "RECOVERED at $(date -u +%H:%M:%S) UTC after test $i" >> "$LOG"
+    echo "RECOVERED"
+    exit 0
+  fi
+done
+echo "STILL DEAD after 8 tests (~2h) at $(date -u +%H:%M:%S) UTC" >> "$LOG"
+echo "STILL DEAD after 8 tests"
+EOF
+chmod +x /tmp/run51-conn-watch.sh && nohup /tmp/run51-conn-watch.sh > /tmp/run51-conn-watch.out 2>&1 &
+echo "watch PID $! started; first test in ~15 min, log: ~/workspace/radiant-sourcing/run51-conn-watch.log"'
+
+'/bin/bash' '/tmp/run51-conn-watch.sh'
+
+'sleep' '900'
+
