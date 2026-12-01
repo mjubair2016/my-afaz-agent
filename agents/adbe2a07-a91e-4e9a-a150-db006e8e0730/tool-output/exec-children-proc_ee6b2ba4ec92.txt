@@ -1,0 +1,29 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup ./run35-fetch-chain2.sh > run35-fetch-chain2.out 2>&1 & echo "wave2 pid $!" && python3 -c "
+import json, glob
+tot=0; cands=0
+for f in sorted(glob.glob('"'"'run35-batch[E-F]*-leads.json'"'"')):
+    d=json.load(open(f)); tot+=len(d)
+    print(f, len(d))
+for f in sorted(glob.glob('"'"'run35-batch[E-F]*.json'"'"')):
+    if '"'"'-leads'"'"' not in f and '"'"'-notfound'"'"' not in f: cands+=len(json.load(open(f)))
+print('"'"'wave1 leads:'"'"', tot, '"'"'| wave1 candidates:'"'"', cands)
+"'
+
+'/bin/bash' './run35-fetch-chain2.sh'
+
+'python3' 'run35-fetch.py' 'run35-batchRT.json'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://etafashion.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://lewisstores.co.za'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://savagex.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://10days.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://polo.co.za'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://ortope.com.br/contact'
+
