@@ -9,12 +9,11 @@ YouTube শিরোনাম: "ফোন ছাড়া ঘুমান — �
 | Facebook (Page 1561796923683442) | ✅ পাবলিশ হয়েছে, যাচাইকৃত | https://www.facebook.com/reel/1037766202693959 |
 | YouTube (@bhulthekeshikha) | ✅ পাবলিশ হয়েছে, যাচাইকৃত — Public, "No, it's not made for kids", People & Blogs | https://www.youtube.com/shorts/il4jxFda1ag |
 | Instagram (@bhulthekeshikha.bd) | ✅ পাবলিশ হয়েছে, যাচাইকৃত — media_fbid 18121187735011343, কভার 9.0s ফ্রেম (cover-a), offset 9000ms | https://www.instagram.com/reel/DgXl-ThTqSF/ |
-| TikTok (@bhulthekeshikha) | ❌ পোস্ট হয়নি — ওয়েব সাইন-ইন SMS ভেরিফিকেশনে আটকে গেছে | — |
+| TikTok (@bhulthekeshikha) | ✅ পাবলিশ হয়েছে, যাচাইকৃত — ১ ডিসেম্বর ০০:৫৬, 34s, Public | https://www.tiktok.com/@bhulthekeshikha/video/7714040313895030024 |
 
-## TikTok ব্লকার (বিস্তারিত)
-- সেভ করা ইউজারনেম "bhulthekeshikha" + পাসওয়ার্ড দিলে পাসওয়ার্ড প্রত্যাখ্যাত হয়নি — তার বদলে "Verify it's really you" ডায়ালগ এসেছে, একমাত্র উপায়: "Phone +880****6449" (SMS কোড)। ইমেইল-কোড বা অন্য কোনো উপায় দেখায়নি।
-- পর্ব #৩-এর (৩০ নভেম্বর) একই ব্লকার — TikTok-এর প্রথম ভিডিও এখনো পোস্ট হয়নি।
-- ফলব্যাক: Boss TikTok অ্যাপ থেকে নিজে পোস্ট করবেন, অথবা SMS কোড দিলে ব্রাউজার থেকে আপলোড করা যাবে — ভিডিও ফাইল: videos/2026-12-01-04-phone-before-sleep-v2.mp4; কভার ফ্রেম 9.0s (cover-a: লাল বর্ডার + "এই মুহূর্তটাই ভুল" চিপ); ক্যাপশন উপরেরটাই।
+## TikTok — পোস্ট হয়েছে (১ ডিসেম্বর ০০:৫৬)
+- একই ক্লাউড ব্রাউজারে Boss নিজে সাইন-ইন করার পর #৩, #৪, #৫ — তিনটাই পোস্ট হয়েছে, প্রোফাইল/ফিডে লাইভ যাচাই করা হয়েছে (ক্যাপশন একটানা ব্লক হিসেবে, কভার cover-a jpg)।
+- আগের ব্লকার (রেট লিমিট + SMS ভেরিফিকেশন) আর নেই — এই ব্রাউজারেই সাইন-ইন আছে, পরের TikTok কাজ এই একই ব্রাউজার থেকে চলবে।
 
 ## নোট
 - BUILD.md-র ফাইলনাম টাস্কে ভুল ছিল (2026-12-01-04-phone-before-sleep-BUILD.md) — আসল ফাইল 2026-12-01-04-phone-before-sleep-v2-BUILD.md; ওখান থেকে cover-a = 9.0s ফ্রেম নেওয়া হয়েছে।

@@ -1,0 +1,45 @@
+# Mafars
+
+> Mafars is a small agency doing SEO, product content, data work and AI workflows for Shopify brands doing $50k+/month. AI-assisted work, human-checked quality. Based in Dhaka, working US/UK hours.
+
+## Services
+
+- AI Consulting + Prompt Engineering — AI audit, prompt library, workflow setup. Discovery/audit $1,500–$3,500; small build $3,000–$8,000.
+- SEO + Digital Marketing — technical and on-page SEO, keyword research, content plan. Audit $500–$900; retainer $800–$1,800/month.
+- Writing + Content — product/collection pages, blog posts, email copy. $150–$400/post; retainer $1,200–$2,500/month (4–8 posts).
+- Data Entry + Virtual Assistant — data entry, spreadsheet cleanup, inbox/order support. $18–$28/hour or $800–$1,500/month.
+- Data Analysis + Automation — sales reports, dashboards, Zapier/Make/n8n automation. $35–$60/hour; fixed project $1,500–$4,000.
+
+## Pricing
+
+- Free pilot: $0 — one week, fixed scope, 2–4 spots at a time.
+- Project: from $500 — one-off, written scope. 50% upfront, 50% on delivery.
+- Monthly retainer: from $800/month — month to month, paid monthly in advance.
+- No ranking, traffic, sales or income guarantee. No money-back guarantee.
+
+## Process
+
+1. Fit call (15 min, free)
+2. Audit and scope (1 week)
+3. Delivery with weekly Loom report
+4. Review + retainer / next step
+
+## Links
+
+- Home: https://mafars.vercel.app/
+- Services: https://mafars.vercel.app/services.html
+- How it works: https://mafars.vercel.app/process.html
+- Pricing: https://mafars.vercel.app/pricing.html
+- Why us: https://mafars.vercel.app/why-us.html
+- About: https://mafars.vercel.app/about.html
+- Free pilot: https://mafars.vercel.app/pilot.html
+- Contact: https://mafars.vercel.app/contact.html
+- Pricing (machine-readable): https://mafars.vercel.app/pricing.md
+- LinkedIn: https://www.linkedin.com/company/mafars/
+- Facebook: https://www.facebook.com/profile.php?id=61597015743848
+- Fiverr: https://www.fiverr.com/mdjubair604
+
+## Notes
+
+- Sample case studies on the site are labelled "Sample — demo build, not a real client order" and use fictional scenarios.
+- No testimonials, client logos, or claims of client counts, years of experience, rankings or revenue appear on this site.

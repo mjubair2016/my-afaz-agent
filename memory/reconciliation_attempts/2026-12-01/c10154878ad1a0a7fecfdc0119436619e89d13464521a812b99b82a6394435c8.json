@@ -1,0 +1,9 @@
+{
+  "attempted_day": "2026-12-01",
+  "claim_id": "maintenance:self_improvement_baseline_memory:phase-498928",
+  "memory_sha256": "c10154878ad1a0a7fecfdc0119436619e89d13464521a812b99b82a6394435c8",
+  "projection_state": "present",
+  "recorded_at": "2026-12-01T16:51:11.422326660+00:00",
+  "source": "quiet_baseline",
+  "version": 1
+}
