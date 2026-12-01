@@ -1,0 +1,26 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing/run27 && nohup python3 fetch_wave2.py > fetch2.log 2>&1 & echo started $!'
+
+'python3' 'fetch_wave2.py'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/1_home.html' '-w' '%{http_code}' 'https://noble-web.jp'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/1_contact.html' '-w' '%{http_code}' 'https://noble-web.jp/contact'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/4_home.html' '-w' '%{http_code}' 'https://lappartement.jp'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/4_contact.html' '-w' '%{http_code}' 'https://lappartement.jp/contact'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/4_privacy-policy.html' '-w' '%{http_code}' 'https://lappartement.jp/privacy-policy'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/5_home.html' '-w' '%{http_code}' 'https://letalon.jp'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/5_contact.html' '-w' '%{http_code}' 'https://letalon.jp/contact'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/5_privacy-policy.html' '-w' '%{http_code}' 'https://letalon.jp/privacy-policy'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/6_home.html' '-w' '%{http_code}' 'https://arpegestory.jp'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages2/6_contact.html' '-w' '%{http_code}' 'https://arpegestory.jp/contact'
+

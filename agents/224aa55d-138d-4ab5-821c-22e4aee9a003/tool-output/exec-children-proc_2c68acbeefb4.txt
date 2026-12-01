@@ -1,0 +1,6 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing/run27 && rm -f scrapling_results.jsonl && nohup ~/workspace/tools/scrapling-venv/bin/python scrapling_retry.py > scrapling.log 2>&1 & echo started $!'
+
+'/home/hatch/workspace/tools/scrapling-venv/bin/python' 'scrapling_retry.py'
+

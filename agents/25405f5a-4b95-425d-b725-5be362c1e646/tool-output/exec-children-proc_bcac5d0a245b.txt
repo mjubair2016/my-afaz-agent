@@ -1,0 +1,26 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && python3 -c "import json; print('"'"'HM:'"'"', len(json.load(open('"'"'run46-batchHM.json'"'"'))))" 2>&1; cat > /tmp/run46-fetch-chunk2.sh <<'"'"'EOS'"'"'
+#!/bin/bash
+cd /home/hatch/workspace/radiant-sourcing
+for t in HO HP HQ HR HS HT HU HV HW HX HY HZ IA IB IC ID IE IF IG IH II IJ IK IL; do
+  f="run46-batch$t.json"
+  if [ -f "$f" ]; then
+    n=$(python3 -c "import json;print(len(json.load(open('"'"'$f'"'"'))))")
+    if [ "$n" -gt 0 ]; then
+      echo "START $t ($n candidates) $(date +%H:%M:%S)" >> run46-fetch-chunk2.log
+      python3 run46-fetch.py "$f" > "run46-fetch-$t.log" 2>&1
+      echo "$t done: $(tail -1 run46-fetch-$t.log)" >> run46-fetch-chunk2.log
+    fi
+  fi
+done
+echo CHUNK2-DONE >> run46-fetch-chunk2.log
+EOS
+chmod +x /tmp/run46-fetch-chunk2.sh && nohup /tmp/run46-fetch-chunk2.sh > /dev/null 2>&1 & echo "launched pid $!"'
+
+'/bin/bash' '/tmp/run46-fetch-chunk2.sh'
+
+'python3' 'run46-fetch.py' 'run46-batchHO.json'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://lordandtaylor.com/contact-us'
+

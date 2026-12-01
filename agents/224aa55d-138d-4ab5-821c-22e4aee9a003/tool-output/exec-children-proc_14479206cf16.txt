@@ -1,0 +1,26 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing/run27 && nohup python3 fetch_parallel.py > fetch.log 2>&1 & echo started $!'
+
+'python3' 'fetch_parallel.py'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/1_home.html' '-w' '%{http_code}' 'https://uniqlo.com'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/1_contact.html' '-w' '%{http_code}' 'https://uniqlo.com/contact'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/1_contact-us.html' '-w' '%{http_code}' 'https://uniqlo.com/contact-us'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/1_privacy-policy.html' '-w' '%{http_code}' 'https://uniqlo.com/privacy-policy'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/1_company.html' '-w' '%{http_code}' 'https://uniqlo.com/company'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/1_imprint.html' '-w' '%{http_code}' 'https://uniqlo.com/imprint'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/2_home.html' '-w' '%{http_code}' 'https://gu-global.com'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/2_contact.html' '-w' '%{http_code}' 'https://gu-global.com/contact'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/2_contact-us.html' '-w' '%{http_code}' 'https://gu-global.com/contact-us'
+
+'curl' '-sSL' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '--max-time' '12' '-o' '/home/hatch/workspace/radiant-sourcing/run27/pages/2_privacy-policy.html' '-w' '%{http_code}' 'https://gu-global.com/privacy-policy'
+
