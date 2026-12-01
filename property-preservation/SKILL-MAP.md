@@ -2,7 +2,7 @@
 
 **Purpose:** measure every skill that can contribute to the PreserveDesk site, so the builder uses the best combination. Ordered by Boss 2026-11-30 21:54 (measure all UI, UX, Pro, motion and website-building coding skills, then build the full site with them).
 
-**Site:** 8-page static BPO firm site (Home, Services, How it works, Pricing, Why us, About, Free trial, Contact), dark green `#0b3d2e` + gold `#c9a227`, trust-focused, for US property-preservation vendors, live on free Vercel at `property-preservation-bpo.vercel.app`. Brand "PreserveDesk" is a placeholder; contact email `hello@preservedesk.com` is a placeholder. Prices are fixed: $5.50/order, +$1/additional bid, retainers $325/$525/$959, 1 free trial. No invented clients, testimonials, or numbers. No spending, no new accounts, no domain.
+**Site:** 8-page static BPO firm site (Home, Services, How it works, Pricing, Why us, About, Free trial, Contact), dark green `#0b3d2e` + gold `#c9a227`, trust-focused, for US property-preservation vendors, live on free Vercel at `preservedesk.vercel.app`. Brand "PreserveDesk" is a placeholder; contact email `hello@preservedesk.com` is a placeholder. Prices are fixed: $5.50/order, +$1/additional bid, retainers $325/$525/$959, 1 free trial. No invented clients, testimonials, or numbers. No spending, no new accounts, no domain.
 
 **Build state when mapped (2026-11-30 ~22:00):** `website/` has `index.html`, `styles.css`, `main.js`, `images/` (10 photos). 7 pages remain. Deploy via `deploy-site.py` (custom `vercel-deploy` connector, production).
 

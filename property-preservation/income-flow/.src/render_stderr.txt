@@ -1,0 +1,2 @@
+render_audit: using system chrome at /opt/meta-chromium/chrome
+render_audit: wrote PDF /home/hatch/workspace/property-preservation/income-flow/property-preservation-income-flow.pdf

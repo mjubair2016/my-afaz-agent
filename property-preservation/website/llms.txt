@@ -1,0 +1,18 @@
+# PreserveDesk
+
+> PreserveDesk is a property preservation back-office (BPO) team in Bangladesh working US hours for US property preservation vendors. Services: work-order processing, photo QC, PCRs and bid writing, invoicing and billing, portal updates, dispatch and SLA tracking. Pricing: $5.50 per work order (+$1 per additional bid); monthly retainers $325 (up to 50 orders), $525 (51–100 orders), $959 (full-time dedicated team). First work order free. No registration fee, ever.
+
+## Pages
+
+- [Home](https://preservedesk.vercel.app/)
+- [Services](https://preservedesk.vercel.app/services.html)
+- [How it works](https://preservedesk.vercel.app/process.html)
+- [Pricing](https://preservedesk.vercel.app/pricing.html)
+- [Why us](https://preservedesk.vercel.app/why-us.html)
+- [About](https://preservedesk.vercel.app/about.html)
+- [Free trial](https://preservedesk.vercel.app/trial.html)
+- [Contact](https://preservedesk.vercel.app/contact.html)
+
+## Pricing (machine-readable)
+
+- [Pricing](https://preservedesk.vercel.app/pricing.md)

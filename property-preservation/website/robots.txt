@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://property-preservation-bpo.vercel.app/sitemap.xml
+Sitemap: https://preservedesk.vercel.app/sitemap.xml

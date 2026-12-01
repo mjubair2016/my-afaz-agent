@@ -52,7 +52,7 @@ Note: the top domains are mostly European ISP/free-mail providers — this is an
 ## Company profile — facts extracted (Radiant_Sourcing_Ltd_Profile.pdf, 13 pages)
 Copied to `~/workspace/radiant-sourcing/Radiant_Sourcing_Ltd_Profile.pdf` (original untouched).
 - Company: **Radiant Sourcing Ltd.** — tagline "Beyond Sourcing – Building Partnership". **Founded 2024** (profile: "Company Profile Since 2024", "Founded in 2024").
-- Website: www.radiantsourcing.net — Email: info@radiantsourcing.net — Phones: +880 1970 796 449 / +880 1601 677 767.
+- Website: www.radiantsourcing.net — Email: info@radiantsourcing.net — Phones: +880-XXXX-XXXXXX / +880-XXXX-XXXXXX.
 - **No street address** appears anywhere in the profile.
 - Products: woven, knit, sweater, lingerie — men, women, kids.
 - Services (profile): competitive & spot price, design & development, sampling & manufacturing, QA & testing, compliances & certifications, global market sourcing, e-banking, swift commercial support.

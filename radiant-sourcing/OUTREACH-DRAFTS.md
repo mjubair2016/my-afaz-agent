@@ -4,7 +4,7 @@ For Afaz to show Jubayer first. Send only from Radiant's own Outlook once Jubaye
 
 ## Before sending — checklist
 - [x] Company profile attached: **Radiant_Sourcing_Ltd_Profile.pdf** (received from Jubayer 2026-11-28, copied into ~/workspace/radiant-sourcing/)
-- [x] Sender details confirmed by Jubayer 2026-11-28: sender Jahidul Hasan Jubayer, Sourcing Director. Use BOTH phone numbers in outreach (Jubayer said so 2026-11-28): official Radiant (Banglalink) +880 1970 796 449 and personal (Airtel) +880 1601 677 767.
+- [x] Sender details confirmed by Jubayer 2026-11-28: sender Jahidul Hasan Jubayer, Sourcing Director. Use BOTH phone numbers in outreach (Jubayer said so 2026-11-28): official Radiant (Banglalink) +880-XXXX-XXXXXX and personal (Airtel) +880-XXXX-XXXXXX.
 - [ ] Recipient's first name / company name filled in — never send with "[Company]" still in it
 - [ ] Subject line customised per buyer (see options in each draft)
 - [ ] Send in small batches (5–10 per day), not all at once — protects Radiant's domain from spam filters
@@ -13,13 +13,13 @@ For Afaz to show Jubayer first. Send only from Radiant's own Outlook once Jubaye
 ---
 
 ## Facts from the company profile (verified 2026-11-28 — from Radiant_Sourcing_Ltd_Profile.pdf, 13 pages)
-- Company: **Radiant Sourcing Ltd.**, founded **2024** — "Beyond Sourcing – Building Partnership". Website www.radiantsourcing.net, email info@radiantsourcing.net, phones +880 1970 796 449 / +880 1601 677 767. **No street address in the profile.**
+- Company: **Radiant Sourcing Ltd.**, founded **2024** — "Beyond Sourcing – Building Partnership". Website www.radiantsourcing.net, email info@radiantsourcing.net, phones +880-XXXX-XXXXXX / +880-XXXX-XXXXXX. **No street address in the profile.**
 - Sender: **Jahidul Hasan Jubayer, Sourcing Director** (profile team page). CEO: Md Mizanur Rahman. Chairman: Ibrahim Mia. Executive Director: Jahidul Hasan.
 - Products: woven, knit, sweater, lingerie — men, women, kids (mens, ladies, kids, boys, girls — every section). **NOT ladies-only.** Crazy Line is a ladies brand that orders ladies pants from Radiant, but Radiant can take any buyer's order in any department.
 - Manufacturing: capacity **1,000,000 pcs/month**; factories certified **BSCI, SEDEX, WRAP, OEKO-TEX, ACCORD, ALLIANCE**; in-house QA & compliance team; sample development center; flexible MOQ. Profile claims "100% on-time shipment record" (profile claim, not independently verified).
 - Clients listed in the profile: **Forever 21, Crazy Line, Red Tape, Styleko, Lucci, GEMO**.
 - Attachment for every mail: **Radiant_Sourcing_Ltd_Profile.pdf** (copy in ~/workspace/radiant-sourcing/).
-- Phones confirmed: official +880 1970 796 449 (Banglalink, for Radiant) and personal +880 1601 677 767 (Airtel) — use BOTH in outreach, per Jubayer. No street address to add (not in the profile).
+- Phones confirmed: official +880-XXXX-XXXXXX (Banglalink, for Radiant) and personal +880-XXXX-XXXXXX (Airtel) — use BOTH in outreach, per Jubayer. No street address to add (not in the profile).
 
 ---
 
@@ -45,7 +45,7 @@ For Afaz to show Jubayer first. Send only from Radiant's own Outlook once Jubaye
 > Kind regards,
 > Jahidul Hasan Jubayer
 > Sourcing Director, Radiant Sourcing Ltd.
-> +880 1970 796 449 / +880 1601 677 767 | info@radiantsourcing.net | www.radiantsourcing.net
+> +880-XXXX-XXXXXX / +880-XXXX-XXXXXX | info@radiantsourcing.net | www.radiantsourcing.net
 > Dhaka, Bangladesh
 
 **Attachment:** Radiant_Sourcing_Ltd_Profile.pdf (copy in ~/workspace/radiant-sourcing/)
@@ -69,7 +69,7 @@ For Afaz to show Jubayer first. Send only from Radiant's own Outlook once Jubaye
 > Kind regards,
 > Jahidul Hasan Jubayer
 > Sourcing Director, Radiant Sourcing Ltd.
-> +880 1970 796 449 / +880 1601 677 767 | info@radiantsourcing.net
+> +880-XXXX-XXXXXX / +880-XXXX-XXXXXX | info@radiantsourcing.net
 
 ---
 
@@ -88,7 +88,7 @@ For Afaz to show Jubayer first. Send only from Radiant's own Outlook once Jubaye
 > Kind regards,
 > Jahidul Hasan Jubayer
 > Sourcing Director, Radiant Sourcing Ltd.
-> +880 1970 796 449 / +880 1601 677 767 | info@radiantsourcing.net
+> +880-XXXX-XXXXXX / +880-XXXX-XXXXXX | info@radiantsourcing.net
 
 **Rule:** after Draft 3 with no reply, stop emailing that buyer for at least 3 months. Do not keep resending — it burns the domain and the relationship.
 
@@ -111,6 +111,6 @@ Use the same opening, shortened to fit a form or a LinkedIn message (under ~1,00
 ## Notes for Jubayer / Afaz
 - **Customer names REMOVED from all drafts (Boss, 2026-11-30):** no customer is mentioned by name in any outreach mail — the Crazy Line reference was removed from Drafts 1–5 and from the send scripts. Do NOT add any customer name back. But do NOT present Radiant as ladies-only: woven/knit/sweater, all sections (Jubayer correction, 2026-11-28).
 - Factory certifications (BSCI/SEDEX/WRAP/OEKO-TEX/ACCORD/ALLIANCE) and the 1,000,000 pcs/month capacity are now confirmed from the company profile and may be claimed in mails. Do not claim factory names or prices — those are not in the profile.
-- Sender details confirmed by Jubayer 2026-11-28: use BOTH phones in outreach — official +880 1970 796 449 (Banglalink) and personal +880 1601 677 767 (Airtel).
+- Sender details confirmed by Jubayer 2026-11-28: use BOTH phones in outreach — official +880-XXXX-XXXXXX (Banglalink) and personal +880-XXXX-XXXXXX (Airtel).
 - Verified email list: use **Verified-Buyer-Emails-2026-11-28.xlsx** — Sendable sheet first (505), then Risky role accounts (574). Never mail the Invalid sheet (22). See VERIFICATION-REPORT.md for the method and counts.
 - Personal-name emails found in filings (e.g. Fox, Golf) are **not** in these drafts as recipients — cold-emailing a named individual is not appropriate.

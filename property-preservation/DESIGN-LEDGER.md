@@ -114,6 +114,25 @@ fonts are not. Tokens in `website/styles.css` `:root` are authoritative.
   pay. charlie-motion-effects (#31) used as timing inspiration only
   (image reveal, tabs→panels n/a).
 
+## Logo system (2026-12-01)
+
+- Canonical assets in `website/images/logo/`: `logo.svg` (dark-bg lockup —
+  mark + "Preserve" white / "Desk" gold2), `logo-light.svg` (light-bg lockup —
+  "Preserve" green / "Desk" gold-dark), `logo-mark.svg` (mark only),
+  `favicon.svg` (mark), `apple-touch-icon.png` (180×180), `og-image.png`
+  (1200×630, dark-green, tagline "Photos are the product. We make them pay."
+  — verbatim site copy).
+- The mark is the pre-existing gold-tile + green-check (same geometry as the
+  old favicon/header mark, by design — continuity, not a new identity).
+- Placed: header + footer on all 8 pages use `logo-mark.svg` as an `<img>`
+  (wordmark stays real HTML text); favicon + apple-touch-icon links on all
+  pages; OG/Twitter image → `og-image.png` (+ width/height/alt); JSON-LD
+  `logo` on index. Old root `website/favicon.svg` removed.
+- Deploy verified live (2026-12-01): `dpl_9xvZiRtzH6aXnMcGmNKhGSWUwymM`
+  READY; all 8 pages + 6 logo assets HTTP 200.
+- Render note: OG/lockup PNGs were rendered with Liberation Serif (no Georgia
+  on this VM); real browsers render Georgia per the font stack.
+
 ## QA status (Stage 5)
 
 - Contrast recomputed after fixes (all text pairs ≥ 4.5:1).
@@ -130,4 +149,4 @@ fonts are not. Tokens in `website/styles.css` `:root` are authoritative.
   (dpl_6LYsKwcs8PawXo5dkAktcxmty749). All 14 URLs return HTTP 200:
   `/`, services, process, pricing, why-us, about, trial, contact,
   robots.txt, sitemap.xml (8 `<loc>`), favicon.svg, styles.css, main.js,
-  images/hero-house.jpg. Live base: https://property-preservation-bpo.vercel.app
+  images/hero-house.jpg. Live base: https://preservedesk.vercel.app

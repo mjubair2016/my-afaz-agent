@@ -1,0 +1,8 @@
+# Source 06 — Market size & NAMFS pricing (secondary, flag uncertainty)
+- Gitnux: https://gitnux.org/property-preservation-industry-statistics/ Updated Nov 22 2026; and https://gitnux.org/mortgage-field-services-industry-statistics/ Updated Nov 21 2026.
+  Claim: $1.5B mortgage field services revenue 2025 (2025 economic-impact analysis, estimate not official census); preservation ~50% => ~$750m. Same figure recycled on Axiobench/Statpit/Gaugius/Sigmadax — likely same underlying aggregator, NOT independent corroboration. Treat as ESTIMATE, low-medium confidence.
+  Also: >70% experienced vendors left since 2015, 10-15% work outside timeframes — attributed to NAMFS presentation (2024). DS News Nov 2022 corroborates direction: NAMFS survey resource loss upwards of 40% over prior 3 years, fees unchanged >10 years, fuel/labour forced exits.
+  Delinquency Q3 2026 4.42% +43bp YoY, 90+ days / foreclosure up 5th consecutive quarter — via Gitnux citing MBA, secondary.
+- NAMFS Pricing Sept 2026 PDF: https://irp.cdn-website.com/836ce7e7/files/uploaded/NAMFS+PP+Pricing+September+2026+Proposed.pdf
+  Modelled delivery cost Jan 2026: pre-service overhead $19.85/order ($5.98 tech/platforms, $1.88 insurance, $2.91 QC, $6.08 admin, $3.00 accelerated turnaround) + $7.95 mobilisation + $8.12 mileage = $35.92. Lockset modelled total $117.60; lockbox $80.72; padlock/hasp $65.20; boarding $140.21 (~$0.97/UI); dry winter $135.39; wet $336.86; radiant $467.52. Labour $33.98/hr. Services +4.3% to 35.1% cost increase, allowables static.
+- Fannie Mar 23 2026 inspection protocol change, $45 interior / $30 exterior inspection (RapidEye/Gitnux secondary).

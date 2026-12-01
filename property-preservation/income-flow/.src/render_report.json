@@ -1,0 +1,523 @@
+{
+  "ok": true,
+  "pdf": "/home/hatch/workspace/property-preservation/income-flow/property-preservation-income-flow.pdf",
+  "pages": 0,
+  "pngs": [],
+  "fonts": {
+    "missing": [],
+    "unused": [],
+    "used": [
+      "Noto Sans Bengali",
+      "Liberation Sans"
+    ],
+    "expected": [
+      "Noto Sans Bengali:400",
+      "Noto Sans Bengali:700",
+      "Liberation Sans:400",
+      "Liberation Sans:700"
+    ]
+  },
+  "overflow": [],
+  "text_floor": [
+    {
+      "index": 0,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 25,
+          "max_node_chars": 9,
+          "sample": "যাচাই করা"
+        },
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 44,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 9.5,
+          "chars": 120,
+          "max_node_chars": 22,
+          "sample": "আমাদের চূড়ান্ত রেট"
+        },
+        {
+          "pt": 10,
+          "chars": 98,
+          "max_node_chars": 98,
+          "sample": "তারিখ: ১ ডিসেম্বর ২০২৬  |  তৈরি: Afaz  |"
+        },
+        {
+          "pt": 11,
+          "chars": 1064,
+          "max_node_chars": 204,
+          "sample": "সবচেয়ে সৎ কথাটা আগে:"
+        },
+        {
+          "pt": 12,
+          "chars": 284,
+          "max_node_chars": 81,
+          "sample": "আমরা ফিল্ডের কাজ করি না — আমরা US-এর ছোট"
+        },
+        {
+          "pt": 13,
+          "chars": 83,
+          "max_node_chars": 83,
+          "sample": "PreserveDesk — বাংলাদেশ থেকে US ক্লায়েন"
+        },
+        {
+          "pt": 15,
+          "chars": 17,
+          "max_node_chars": 17,
+          "sample": "সারসংক্ষেপ — এক নজরে"
+        },
+        {
+          "pt": 17,
+          "chars": 16,
+          "max_node_chars": 5,
+          "sample": "$5.50"
+        },
+        {
+          "pt": 24,
+          "chars": 35,
+          "max_node_chars": 20,
+          "sample": "প্রপার্টি প্রিজারভেশন"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 46,
+          "max_node_chars": 14,
+          "sample": "যাচাই করা"
+        },
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 44,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 10,
+          "chars": 151,
+          "max_node_chars": 42,
+          "sample": "বাড়ির মালিক (মর্টগেজ সার্ভিসার, HUD/Fan"
+        },
+        {
+          "pt": 11,
+          "chars": 1277,
+          "max_node_chars": 189,
+          "sample": "প্রপার্টি প্রিজারভেশনে টাকা একটাই পথে চল"
+        },
+        {
+          "pt": 12,
+          "chars": 28,
+          "max_node_chars": 28,
+          "sample": "আমাদের জায়গাটা কোথায় — এক লাইনে"
+        },
+        {
+          "pt": 15,
+          "chars": 35,
+          "max_node_chars": 35,
+          "sample": "১. টাকার প্রবাহের মানচিত্র — কে কাকে পে "
+        },
+        {
+          "pt": 16,
+          "chars": 3,
+          "max_node_chars": 1,
+          "sample": "→"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 130,
+          "max_node_chars": 45,
+          "sample": "SECONDARY"
+        },
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 44,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 10.5,
+          "chars": 591,
+          "max_node_chars": 94,
+          "sample": "উৎস"
+        },
+        {
+          "pt": 11,
+          "chars": 754,
+          "max_node_chars": 91,
+          "sample": "নিচের টেবিলে শুধু সেগুলোই আছে যা সরাসরি "
+        },
+        {
+          "pt": 12,
+          "chars": 37,
+          "max_node_chars": 37,
+          "sample": "সবচেয়ে বড় ভুল বোঝাবুঝি — Allowable আয়"
+        },
+        {
+          "pt": 15,
+          "chars": 23,
+          "max_node_chars": 23,
+          "sample": "২. কে কত পে করে — যাচাই করা রেট"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 72,
+          "max_node_chars": 28,
+          "sample": "SECONDARY"
+        },
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 44,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 9.5,
+          "chars": 251,
+          "max_node_chars": 125,
+          "sample": "চিত্র ১ — ঋতু অনুযায়ী কাজের মিক্স (টেক্"
+        },
+        {
+          "pt": 10.5,
+          "chars": 586,
+          "max_node_chars": 52,
+          "sample": "সময়"
+        },
+        {
+          "pt": 11,
+          "chars": 240,
+          "max_node_chars": 135,
+          "sample": "ফিল্ডের কাজ ঋতুভিত্তিক — কিন্তু আমাদের ক"
+        },
+        {
+          "pt": 12,
+          "chars": 18,
+          "max_node_chars": 18,
+          "sample": "এর মানে আমাদের জন্য কী"
+        },
+        {
+          "pt": 15,
+          "chars": 25,
+          "max_node_chars": 25,
+          "sample": "৩. সিজন — কখন কাজ বাড়ে, কখন কমে"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 49,
+          "max_node_chars": 33,
+          "sample": "যাচাই করা"
+        },
+        {
+          "pt": 10.5,
+          "chars": 611,
+          "max_node_chars": 125,
+          "sample": "ধাপ"
+        },
+        {
+          "pt": 11,
+          "chars": 338,
+          "max_node_chars": 94,
+          "sample": "একটি আসল BPO চুক্তিতে (Galaxy BPO Master"
+        },
+        {
+          "pt": 12,
+          "chars": 32,
+          "max_node_chars": 32,
+          "sample": "সতর্কতা — pay-when-paid ও chargeback"
+        },
+        {
+          "pt": 15,
+          "chars": 43,
+          "max_node_chars": 43,
+          "sample": "৪. পেমেন্ট কীভাবে আসে — ইনভয়েস থেকে ব্য"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 87,
+          "max_node_chars": 37,
+          "sample": "যাচাই করা"
+        },
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 44,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 11,
+          "chars": 1100,
+          "max_node_chars": 196,
+          "sample": "সৎ উত্তর: কোনো সার্বজনীন নির্দিষ্ট তারিখ"
+        },
+        {
+          "pt": 12,
+          "chars": 30,
+          "max_node_chars": 30,
+          "sample": "বাংলাদেশ থেকে টাকা আনার অন্য পথগুলো"
+        },
+        {
+          "pt": 15,
+          "chars": 31,
+          "max_node_chars": 31,
+          "sample": "৫. সাবমিশন ডেট — কত তারিখে জমা দিতে হয়"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 16,
+          "max_node_chars": 8,
+          "sample": "ESTIMATE"
+        },
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 44,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 9.5,
+          "chars": 145,
+          "max_node_chars": 111,
+          "sample": "চিত্র ২ — মাসিক গ্রস রেভিনিউয়ের সিঁড়ি।"
+        },
+        {
+          "pt": 10.5,
+          "chars": 288,
+          "max_node_chars": 34,
+          "sample": "ধাপ"
+        },
+        {
+          "pt": 11,
+          "chars": 448,
+          "max_node_chars": 79,
+          "sample": "সব হিসাব"
+        },
+        {
+          "pt": 12,
+          "chars": 15,
+          "max_node_chars": 15,
+          "sample": "মিনিমামটা আসলে কী"
+        },
+        {
+          "pt": 15,
+          "chars": 41,
+          "max_node_chars": 41,
+          "sample": "৬. মিনিমাম রেভিনিউ — এই সিস্টেম দিয়ে কত"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "runs": [
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 44,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 9.5,
+          "chars": 157,
+          "max_node_chars": 130,
+          "sample": "চিত্র ৩ — ৬ মাসের উদাহরণ (Net 30)।"
+        },
+        {
+          "pt": 10.5,
+          "chars": 209,
+          "max_node_chars": 11,
+          "sample": "মাস"
+        },
+        {
+          "pt": 11,
+          "chars": 306,
+          "max_node_chars": 222,
+          "sample": "এটাই এই ব্যবসার সবচেয়ে গুরুত্বপূর্ণ ছবি"
+        },
+        {
+          "pt": 12,
+          "chars": 22,
+          "max_node_chars": 22,
+          "sample": "এই টেবিল থেকে তিনটি শিক্ষা"
+        },
+        {
+          "pt": 15,
+          "chars": 38,
+          "max_node_chars": 38,
+          "sample": "ক্যাশ-ফ্লো সময়রেখা — কাজের টাকা কখন হাত"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 27,
+          "max_node_chars": 27,
+          "sample": "যাচাই করা — BUDGET-3-MONTHS.md"
+        },
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 44,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 9.5,
+          "chars": 162,
+          "max_node_chars": 162,
+          "sample": "স্থানীয় খরচের ধারণা (৩০ নভে যাচাই): ঢাক"
+        },
+        {
+          "pt": 10.5,
+          "chars": 426,
+          "max_node_chars": 65,
+          "sample": "খাত"
+        },
+        {
+          "pt": 11,
+          "chars": 466,
+          "max_node_chars": 125,
+          "sample": "সিস্টেমটা Afaz চালায় — আপনার কাজ শুধু স"
+        },
+        {
+          "pt": 15,
+          "chars": 63,
+          "max_node_chars": 33,
+          "sample": "৭. কস্টিং — এই সিস্টেম চালাতে কী লাগে"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 23,
+          "max_node_chars": 23,
+          "sample": "যাচাই করা — ১ ডিসে ২০২৬ সার্চ"
+        },
+        {
+          "pt": 9,
+          "chars": 49,
+          "max_node_chars": 49,
+          "sample": "PreserveDesk — Property Preservation BPO"
+        },
+        {
+          "pt": 9.5,
+          "chars": 803,
+          "max_node_chars": 803,
+          "sample": "১. ATTOM ফোরক্লোজার ডেটা (২০২৫ + H1 ২০২৬"
+        },
+        {
+          "pt": 11,
+          "chars": 753,
+          "max_node_chars": 209,
+          "sample": "UK-তে \"void property\" সার্ভিস সত্যিই আছে"
+        },
+        {
+          "pt": 15,
+          "chars": 64,
+          "max_node_chars": 34,
+          "sample": "৯. ইউরোপ প্রসঙ্গে সৎ উত্তর"
+        }
+      ]
+    }
+  ],
+  "image_resolution": [
+    {
+      "index": 0,
+      "images": []
+    },
+    {
+      "index": 1,
+      "images": []
+    },
+    {
+      "index": 2,
+      "images": []
+    },
+    {
+      "index": 3,
+      "images": [
+        {
+          "rendered_w": 363.4,
+          "natural_w": 2000,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "images": []
+    },
+    {
+      "index": 5,
+      "images": []
+    },
+    {
+      "index": 6,
+      "images": [
+        {
+          "rendered_w": 363.4,
+          "natural_w": 2000,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "images": [
+        {
+          "rendered_w": 641.8,
+          "natural_w": 2000,
+          "src_head": "data:image/png;base64,iVBORw0KGgoAAAANSU"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "images": []
+    },
+    {
+      "index": 9,
+      "images": []
+    }
+  ],
+  "geometry": {
+    "failures": [],
+    "advisories": []
+  },
+  "gate_failures": [],
+  "advisories": []
+}
