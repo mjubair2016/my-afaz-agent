@@ -1,0 +1,10 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup bash run43-fetch-group1.sh > /dev/null 2>&1 & echo g1 $!; nohup bash run43-fetch-group2.sh > /dev/null 2>&1 & echo g2 $!; nohup bash run43-fetch-group3.sh > /dev/null 2>&1 & echo g3 $!; nohup bash run43-fetch-group4.sh > /dev/null 2>&1 & echo g4 $!; sleep 5; ls run43-batch*-leads.json 2>/dev/null | wc -l'
+
+'bash' 'run43-fetch-group1.sh'
+
+'python3' 'run43-fetch.py' 'run43-batchAA.json'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://demetrios.com/pages/contact-us'
+

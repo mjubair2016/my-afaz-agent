@@ -1,0 +1,569 @@
+{
+  "results": [
+    {
+      "citation_hash_id": "3249",
+      "excerpt": "Last Updated: Just now\nLast Crawl: Just now\nAUD/USD\nType: currency pair | Quote currency: USD\nInstrument: OANDA AUD/USD\n\nCurrent exchange rate:\nLatest exchange rate: 1 AUD = 0.66338 USD (as of 2026-11-30 00:00:00 UTC)\nQuote snapshot as of 2026-11-30 00:00:00 UTC:\nOpen: 0.66116 USD per AUD | High: 0.66404 USD per AUD | Low: 0.66085 USD per AUD | Previous close: 0.66152 USD per AUD | Reported change: 0.00186 USD per AUD | Reported change (%): 0.2812%\n\nRequested period: 2026-11-01 to 2026-11-30 (inclusive) (New York trading day)\nShown dates/periods: 2026-10-26 to 2026-11-30\nHistorical exchange rates (USD per AUD): 15 rows; daily middle sampled from 20 observations\nTrading day / candle period | Open | High | Low | Close\nStart fallback: weekly candle 2026-10-26 21:00:00 UTC | 0.70163 | 0.70681 | 0.69941 | 0.69982\n2026-11-02 | 0.70285 | 0.70345 | 0.69941 | 0.69982\n2026-11-04 | 0.69692 | 0.70223 | 0.69544 | 0.7006\n2026-11-06 | 0.69344 | 0.69424 | 0.68544 | 0.68668\n2026-11-09 | 0.68705 | 0.6931 | 0.68564 | 0.69262\n2026-11-10 | 0.6926 | 0.69305 | 0.68438 | 0.68662\n2026-11-12 | 0.6854 | 0.68597 | 0.67978 | 0.68084\n2026-11-13 | 0.6808 | 0.6815 | 0.67698 | 0.6773\n2026-11-16 | 0.67759 | 0.67804 | 0.67312 | 0.67368\n2026-11-18 | 0.67366 | 0.67418 | 0.67063 | 0.67128\n2026-11-20 | 0.66594 | 0.66824 | 0.66088 | 0.66198\n2026-11-23 | 0.66218 | 0.66587 | 0.65976 | 0.66284\n2026-11-24 | 0.66272 | 0.66562 | 0.66201 | 0.66404\n2026-11-27 | 0.66331 | 0.66818 | 0.66293 | 0.6648\n2026-11-30 | 0.66516 | 0.66553 | 0.66034 | 0.66066\n\nRecent daily rates (USD per AUD):\nTrading day (New York) | Open | High | Low | Close\n2026-11-26 | 0.66248 | 0.66492 | 0.66243 | 0.66351\n\nGeneral information (latest stored; not as of requested period):\n52-week low: 0.65367 USD per AUD (daily candle date: 2025-12-01) | 52-week high: 0.72777 USD per AUD (daily candle date: 2026-05-05)\nReturns from stored daily candles | 5 days: -0.33% | 1 month: -6.05% | 6 months: -8.04% | Year to date: -1% | 1 year: 0.96% | 10 years: -10.88%",
+      "sources": [
+        "MASE"
+      ],
+      "structured_entity": {
+        "candles": {
+          "daily": [
+            {
+              "close": 0.69982,
+              "high": 0.70345,
+              "low": 0.69941,
+              "open": 0.70285,
+              "timestamp": 1793570400,
+              "volume": 60773
+            },
+            {
+              "close": 0.69661,
+              "high": 0.70038,
+              "low": 0.6962,
+              "open": 0.69996,
+              "timestamp": 1793656800,
+              "volume": 67932
+            },
+            {
+              "close": 0.7006,
+              "high": 0.70223,
+              "low": 0.69544,
+              "open": 0.69692,
+              "timestamp": 1793743200,
+              "volume": 91927
+            },
+            {
+              "close": 0.693,
+              "high": 0.70246,
+              "low": 0.69244,
+              "open": 0.70054,
+              "timestamp": 1793829600,
+              "volume": 87194
+            },
+            {
+              "close": 0.68668,
+              "high": 0.69424,
+              "low": 0.68544,
+              "open": 0.69344,
+              "timestamp": 1793916000,
+              "volume": 104359
+            },
+            {
+              "close": 0.69262,
+              "high": 0.6931,
+              "low": 0.68564,
+              "open": 0.68705,
+              "timestamp": 1794175200,
+              "volume": 58985
+            },
+            {
+              "close": 0.68662,
+              "high": 0.69305,
+              "low": 0.68438,
+              "open": 0.6926,
+              "timestamp": 1794261600,
+              "volume": 61909
+            },
+            {
+              "close": 0.68478,
+              "high": 0.68854,
+              "low": 0.68437,
+              "open": 0.68683,
+              "timestamp": 1794348000,
+              "volume": 38765
+            },
+            {
+              "close": 0.68084,
+              "high": 0.68597,
+              "low": 0.67978,
+              "open": 0.6854,
+              "timestamp": 1794434400,
+              "volume": 61380
+            },
+            {
+              "close": 0.6773,
+              "high": 0.6815,
+              "low": 0.67698,
+              "open": 0.6808,
+              "timestamp": 1794520800,
+              "volume": 57099
+            },
+            {
+              "close": 0.67368,
+              "high": 0.67804,
+              "low": 0.67312,
+              "open": 0.67759,
+              "timestamp": 1794780000,
+              "volume": 62442
+            },
+            {
+              "close": 0.6734,
+              "high": 0.67496,
+              "low": 0.67201,
+              "open": 0.67384,
+              "timestamp": 1794866400,
+              "volume": 69284
+            },
+            {
+              "close": 0.67128,
+              "high": 0.67418,
+              "low": 0.67063,
+              "open": 0.67366,
+              "timestamp": 1794952800,
+              "volume": 69812
+            },
+            {
+              "close": 0.66592,
+              "high": 0.67206,
+              "low": 0.66538,
+              "open": 0.67141,
+              "timestamp": 1795039200,
+              "volume": 102522
+            },
+            {
+              "close": 0.66198,
+              "high": 0.66824,
+              "low": 0.66088,
+              "open": 0.66594,
+              "timestamp": 1795125600,
+              "volume": 119698
+            },
+            {
+              "close": 0.66284,
+              "high": 0.66587,
+              "low": 0.65976,
+              "open": 0.66218,
+              "timestamp": 1795384800,
+              "volume": 109838
+            },
+            {
+              "close": 0.66404,
+              "high": 0.66562,
+              "low": 0.66201,
+              "open": 0.66272,
+              "timestamp": 1795471200,
+              "volume": 84020
+            },
+            {
+              "close": 0.6628,
+              "high": 0.66648,
+              "low": 0.65588,
+              "open": 0.66398,
+              "timestamp": 1795557600,
+              "volume": 130512
+            },
+            {
+              "close": 0.66351,
+              "high": 0.66492,
+              "low": 0.66243,
+              "open": 0.66248,
+              "timestamp": 1795644000,
+              "volume": 51765
+            },
+            {
+              "close": 0.6648,
+              "high": 0.66818,
+              "low": 0.66293,
+              "open": 0.66331,
+              "timestamp": 1795730400,
+              "volume": 143369
+            },
+            {
+              "close": 0.66066,
+              "high": 0.66553,
+              "low": 0.66034,
+              "open": 0.66516,
+              "timestamp": 1795989600,
+              "volume": 38626
+            }
+          ],
+          "monthly": [],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": 0.72776997089386,
+            "52WeekHighDate": "2026/05/05",
+            "52WeekLow": 0.6536700129509,
+            "52WeekLowDate": "2025/12/01",
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": 0.00186,
+            "countryCode": "US",
+            "cryptoProfile": null,
+            "currency": "USD",
+            "currentPrice": 0.66338,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "oanda",
+            "finnhub_industry": null,
+            "fiveDayReturn": -0.33,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "OANDA": "AUD_USD",
+              "finnhubSymbol": "OANDA:AUD_USD"
+            },
+            "highPrice": 0.66404,
+            "ipoDate": null,
+            "key": "OANDA:AUD_USD",
+            "lastUpdatedAt": 1795996800,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": 0.66085,
+            "marketCap": null,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": -6.05,
+            "oneYearReturn": 0.96,
+            "openPrice": 0.66116,
+            "percentChange": 0.2812,
+            "previousClosedPrice": 0.66152,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": -8.04,
+            "symbol": "AUD/USD",
+            "tenYearReturn": -10.88,
+            "tickertype": "forex",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": -1
+          },
+          "domain": "ticker",
+          "kgid": 5300233679693362817,
+          "name": "AUD/USD"
+        },
+        "vertical": "finance"
+      },
+      "title": "AUD/USD (AUD/USD): Financial Market Data",
+      "url": "https://finnhub.io/?q=%22AUD%2FUSD%22",
+      "vertical_data": {
+        "candles": {
+          "daily": [
+            {
+              "close": 0.69982,
+              "high": 0.70345,
+              "low": 0.69941,
+              "open": 0.70285,
+              "timestamp": 1793570400,
+              "volume": 60773
+            },
+            {
+              "close": 0.69661,
+              "high": 0.70038,
+              "low": 0.6962,
+              "open": 0.69996,
+              "timestamp": 1793656800,
+              "volume": 67932
+            },
+            {
+              "close": 0.7006,
+              "high": 0.70223,
+              "low": 0.69544,
+              "open": 0.69692,
+              "timestamp": 1793743200,
+              "volume": 91927
+            },
+            {
+              "close": 0.693,
+              "high": 0.70246,
+              "low": 0.69244,
+              "open": 0.70054,
+              "timestamp": 1793829600,
+              "volume": 87194
+            },
+            {
+              "close": 0.68668,
+              "high": 0.69424,
+              "low": 0.68544,
+              "open": 0.69344,
+              "timestamp": 1793916000,
+              "volume": 104359
+            },
+            {
+              "close": 0.69262,
+              "high": 0.6931,
+              "low": 0.68564,
+              "open": 0.68705,
+              "timestamp": 1794175200,
+              "volume": 58985
+            },
+            {
+              "close": 0.68662,
+              "high": 0.69305,
+              "low": 0.68438,
+              "open": 0.6926,
+              "timestamp": 1794261600,
+              "volume": 61909
+            },
+            {
+              "close": 0.68478,
+              "high": 0.68854,
+              "low": 0.68437,
+              "open": 0.68683,
+              "timestamp": 1794348000,
+              "volume": 38765
+            },
+            {
+              "close": 0.68084,
+              "high": 0.68597,
+              "low": 0.67978,
+              "open": 0.6854,
+              "timestamp": 1794434400,
+              "volume": 61380
+            },
+            {
+              "close": 0.6773,
+              "high": 0.6815,
+              "low": 0.67698,
+              "open": 0.6808,
+              "timestamp": 1794520800,
+              "volume": 57099
+            },
+            {
+              "close": 0.67368,
+              "high": 0.67804,
+              "low": 0.67312,
+              "open": 0.67759,
+              "timestamp": 1794780000,
+              "volume": 62442
+            },
+            {
+              "close": 0.6734,
+              "high": 0.67496,
+              "low": 0.67201,
+              "open": 0.67384,
+              "timestamp": 1794866400,
+              "volume": 69284
+            },
+            {
+              "close": 0.67128,
+              "high": 0.67418,
+              "low": 0.67063,
+              "open": 0.67366,
+              "timestamp": 1794952800,
+              "volume": 69812
+            },
+            {
+              "close": 0.66592,
+              "high": 0.67206,
+              "low": 0.66538,
+              "open": 0.67141,
+              "timestamp": 1795039200,
+              "volume": 102522
+            },
+            {
+              "close": 0.66198,
+              "high": 0.66824,
+              "low": 0.66088,
+              "open": 0.66594,
+              "timestamp": 1795125600,
+              "volume": 119698
+            },
+            {
+              "close": 0.66284,
+              "high": 0.66587,
+              "low": 0.65976,
+              "open": 0.66218,
+              "timestamp": 1795384800,
+              "volume": 109838
+            },
+            {
+              "close": 0.66404,
+              "high": 0.66562,
+              "low": 0.66201,
+              "open": 0.66272,
+              "timestamp": 1795471200,
+              "volume": 84020
+            },
+            {
+              "close": 0.6628,
+              "high": 0.66648,
+              "low": 0.65588,
+              "open": 0.66398,
+              "timestamp": 1795557600,
+              "volume": 130512
+            },
+            {
+              "close": 0.66351,
+              "high": 0.66492,
+              "low": 0.66243,
+              "open": 0.66248,
+              "timestamp": 1795644000,
+              "volume": 51765
+            },
+            {
+              "close": 0.6648,
+              "high": 0.66818,
+              "low": 0.66293,
+              "open": 0.66331,
+              "timestamp": 1795730400,
+              "volume": 143369
+            },
+            {
+              "close": 0.66066,
+              "high": 0.66553,
+              "low": 0.66034,
+              "open": 0.66516,
+              "timestamp": 1795989600,
+              "volume": 38626
+            }
+          ],
+          "monthly": [],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": 0.72776997089386,
+            "52WeekHighDate": "2026/05/05",
+            "52WeekLow": 0.6536700129509,
+            "52WeekLowDate": "2025/12/01",
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": 0.00186,
+            "countryCode": "US",
+            "cryptoProfile": null,
+            "currency": "USD",
+            "currentPrice": 0.66338,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "oanda",
+            "finnhub_industry": null,
+            "fiveDayReturn": -0.33,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "OANDA": "AUD_USD",
+              "finnhubSymbol": "OANDA:AUD_USD"
+            },
+            "highPrice": 0.66404,
+            "ipoDate": null,
+            "key": "OANDA:AUD_USD",
+            "lastUpdatedAt": 1795996800,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": 0.66085,
+            "marketCap": null,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": -6.05,
+            "oneYearReturn": 0.96,
+            "openPrice": 0.66116,
+            "percentChange": 0.2812,
+            "previousClosedPrice": 0.66152,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": -8.04,
+            "symbol": "AUD/USD",
+            "tenYearReturn": -10.88,
+            "tickertype": "forex",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": -1
+          },
+          "domain": "ticker",
+          "kgid": 5300233679693362817,
+          "name": "AUD/USD"
+        },
+        "vertical": "finance"
+      }
+    },
+    {
+      "citation_hash_id": "4944",
+      "excerpt": "Last Updated: 1 day ago\nLast Crawl: 22 hours ago\nExplore **Australian Dollar to Dollar historical exchange rates** from 6 September 2017 to 30 November 2026.\n...\nLatest close**0.66140**30 November 2026\nPrevious close**0.66481**Previous trading day\n...\n| Year | Open | High | Low | Close | Change |\n| --- | --- | --- | --- | --- | --- |\n| **2026 YTD** | 0.66702 | 0.72773 | 0.65594 | 0.66140 | -0.84% |\n...\n## Monthly Australian Dollar to Dollar Exchange Rate History\nOpen each month to view daily open, high, low and closing rates.\n...\nDuring **November 2026**, AUD/USD opened at **0.70284** and closed at **0.66140**. The monthly average was **0.67732**. The highest rate was **0.70341** on 2 November 2026, while the lowest was **0.65594** on 25 November 2026.\n\n| Date | Open | High | Low | Close |\n| --- | --- | --- | --- | --- |\n| 30 Nov 2026 | 0.66473 | 0.66476 | 0.65948 | **0.66140** |\n| 27 Nov 2026 | 0.66358 | 0.66803 | 0.66295 | **0.66481** |\n| 26 Nov 2026 | 0.66266 | 0.66485 | 0.66247 | **0.66359** |\n| 25 Nov 2026 | 0.66336 | 0.66622 | 0.65594 | **0.66269** |\n| 24 Nov 2026 | 0.66293 | 0.66554 | 0.66206 | **0.66335** |\n| 23 Nov 2026 | 0.66406 | 0.66567 | 0.65995 | **0.66294** |\n| 20 Nov 2026 | 0.66551 | 0.66808 | 0.66098 | **0.66205** |\n...\n| 6 Nov 2026 | 0.69305 | 0.69418 | 0.68552 | **0.68667** |\n| 5 Nov 2026 | 0.70040 | 0.70245 | 0.69245 | **0.69305** |\n| 4 Nov 2026 | 0.69680 | 0.70215 | 0.69555 | **0.70041** |\n| 3 Nov 2026 | 0.69996 | 0.70035 | 0.69618 | **0.69680** |\n| 2 Nov 2026 | 0.70284 | 0.70341 | 0.69940 | **0.69995** |\n...\n| Date | Open | High | Low | Close |\n...\n| Date | Open | High | Low | Close |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "AUD to USD Historical Exchange Rates | Australian Dollar to Dollar History",
+      "url": "https://www.currencynews.co.uk/rates-history/australian-dollar-to-dollar_audusd"
+    },
+    {
+      "citation_hash_id": "a125",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 23 hours ago\nDaily history\n## Table of 1 Australian Dollar to US Dollar Exchange Rate\n180 days of Australian Dollar (AUD) to US Dollar (USD) historical data.\n...\n### November 2026\nAverage**0.6777** High**0.7034** Low**0.6559** Change **-5.90%**\n| Date | Open | Close | Low | High | Change | More info |\n...\n| Mon 30 Nov 2026 Mon 30/11/2026 | 0.6647 | **1 AUD = 0.6614 USD** | 0.6595 | 0.6648 | -0.50% | AUD/USD rate for 30/11/2026 |\n| Sun 29 Nov 2026 Sun 29/11/2026 | 0.6648 | **1 AUD = 0.6647 USD** | — | — | -0.02% | AUD/USD rate for 29/11/2026 |\n| Fri 27 Nov 2026 Fri 27/11/2026 | 0.6636 | **1 AUD = 0.6648 USD** | 0.6630 | 0.6680 | +0.19% | AUD/USD rate for 27/11/2026 |\n| Thu 26 Nov 2026 Thu 26/11/2026 | 0.6627 | **1 AUD = 0.6636 USD** | 0.6625 | 0.6648 | +0.14% | AUD/USD rate for 26/11/2026 |\n| Wed 25 Nov 2026 Wed 25/11/2026 | 0.6633 | **1 AUD = 0.6627 USD** | 0.6559 | 0.6662 | -0.10% | AUD/USD rate for 25/11/2026 |\n| Tue 24 Nov 2026 Tue 24/11/2026 | 0.6629 | **1 AUD = 0.6633 USD** | 0.6621 | 0.6655 | +0.06% | AUD/USD rate for 24/11/2026 |\n| Mon 23 Nov 2026 Mon 23/11/2026 | 0.6640 | **1 AUD = 0.6629 USD** | 0.6599 | 0.6657 | -0.16% | AUD/USD rate for 23/11/2026 |\n...\n| Fri 13 Nov 2026 Fri 13/11/2026 | 0.6807 | **1 AUD = 0.6774 USD** | 0.6770 | 0.6814 | -0.48% | AUD/USD rate for 13/11/2026 |\n| Date | Open | Close | Low | High | Change | More info |\n...\n| Thu 12 Nov 2026 Thu 12/11/2026 | 0.6843 | **1 AUD = 0.6807 USD** | 0.6798 | 0.6851 | -0.53% | AUD/USD rate for 12/11/2026 |\n| Wed 11 Nov 2026 Wed 11/11/2026 | 0.6870 | **1 AUD = 0.6843 USD** | 0.6840 | 0.6885 | -0.39% | AUD/USD rate for 11/11/2026 |\n...\n| Mon 2 Nov 2026 Mon 02/11/2026 | 0.7028 | **1 AUD = 0.6999 USD** | 0.6994 | 0.7034 | -0.41% | AUD/USD rate for 02/11/2026 |\n| Sun 1 Nov 2026 Sun 01/11/2026 | 0.7032 | **1 AUD = 0.7028 USD** | — | — | -0.04% | AUD/USD rate for 01/11/2026 |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Australian Dollar (AUD) to US Dollar (USD) exchange rate history",
+      "url": "https://www.exchangerates.org.uk/AUD-USD-exchange-rate-history.html"
+    },
+    {
+      "citation_hash_id": "2b2e",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 4 hours ago\n## US Dollar to Australian Dollar (USD/AUD) Exchange Rate History for 2026\n2026 US Dollar (USD) to Australian Dollar (AUD) historical data.\n...\n### November 2026\nAverage**1.4762** High**1.5245** Low**1.4216** Change **+6.27%**\n| Date | Open | Close | Low | High | Change | More info |\n...\n| Mon 30 Nov 2026 Mon 30/11/2026 | 1.5044 | **1 USD = 1.5119 AUD** | 1.5043 | 1.5164 | +0.50% | USD/AUD rate for 30/11/2026 |\n| Sun 29 Nov 2026 Sun 29/11/2026 | 1.5042 | **1 USD = 1.5044 AUD** | — | — | +0.02% | USD/AUD rate for 29/11/2026 |\n| Fri 27 Nov 2026 Fri 27/11/2026 | 1.5070 | **1 USD = 1.5042 AUD** | 1.4969 | 1.5084 | -0.18% | USD/AUD rate for 27/11/2026 |\n| Thu 26 Nov 2026 Thu 26/11/2026 | 1.5090 | **1 USD = 1.5070 AUD** | 1.5041 | 1.5095 | -0.14% | USD/AUD rate for 26/11/2026 |\n| Wed 25 Nov 2026 Wed 25/11/2026 | 1.5075 | **1 USD = 1.5090 AUD** | 1.5010 | 1.5245 | +0.10% | USD/AUD rate for 25/11/2026 |\n| Tue 24 Nov 2026 Tue 24/11/2026 | 1.5084 | **1 USD = 1.5075 AUD** | 1.5025 | 1.5104 | -0.06% | USD/AUD rate for 24/11/2026 |\n...\n| Fri 13 Nov 2026 Fri 13/11/2026 | 1.4691 | **1 USD = 1.4763 AUD** | 1.4675 | 1.4772 | +0.49% | USD/AUD rate for 13/11/2026 |\n| Date | Open | Close | Low | High | Change | More info |\n...\n| Thu 12 Nov 2026 Thu 12/11/2026 | 1.4614 | **1 USD = 1.4691 AUD** | 1.4597 | 1.4709 | +0.53% | USD/AUD rate for 12/11/2026 |\n| Wed 11 Nov 2026 Wed 11/11/2026 | 1.4557 | **1 USD = 1.4614 AUD** | 1.4525 | 1.4621 | +0.39% | USD/AUD rate for 11/11/2026 |\n...\n| Mon 2 Nov 2026 Mon 02/11/2026 | 1.4228 | **1 USD = 1.4287 AUD** | 1.4216 | 1.4298 | +0.41% | USD/AUD rate for 02/11/2026 |\n| Sun 1 Nov 2026 Sun 01/11/2026 | 1.4222 | **1 USD = 1.4228 AUD** | — | — | +0.04% | USD/AUD rate for 01/11/2026 |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "US Dollar to Australian Dollar History: 2026",
+      "url": "https://www.exchangerates.org.uk/USD-AUD-spot-exchange-rates-history-2026.html"
+    },
+    {
+      "citation_hash_id": "22bf",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 12 hours ago\n# AUDUSD  Australian dollar / United States dollar  forex\nMarket Open Nov 30, 2026 1:30:00 AM EST\n0.6638 USD -0.107% (-0.0007) 72,554\n## AUDUSD Historical Prices\n| Date   (UTC) | Open | High | Low | Close | Change | Volume | Change    Since |\n...\n| 2026-11-30 | 0.6647 | 0.6661 | 0.6624 | 0.6638 | -0.135% | 67,346 | 0.000% |\n| 2026-11-29 | 0.6647 | 0.6654 | 0.6638 | 0.6647 | +0.029% | 5,059 | -0.135% |\n| 2026-11-27 | 0.6635 | 0.6682 | 0.6627 | 0.6645 | +0.146% | 254,350 | -0.107% |\n| 2026-11-26 | 0.6626 | 0.6649 | 0.6232 | 0.6635 | +0.134% | 212,861 | +0.039% |\n| 2026-11-25 | 0.6633 | 0.6664 | 0.6556 | 0.6626 | -0.093% | 324,617 | +0.174% |\n| 2026-11-24 | 0.6629 | 0.6656 | 0.6618 | 0.6633 | +0.051% | 272,158 | +0.080% |\n| 2026-11-23 | 0.6640 | 0.6658 | 0.6595 | 0.6629 | -0.166% | 275,265 | +0.131% |\n| 2026-11-22 | 0.6620 | 0.6641 | 0.6614 | 0.6640 | +0.348% | 8,729 | -0.035% |\n| 2026-11-20 | 0.6654 | 0.6682 | 0.6607 | 0.6617 | -0.552% | 298,536 | +0.313% |\n| 2026-11-19 | 0.6712 | 0.6721 | 0.6630 | 0.6654 | -0.867% | 276,283 | -0.240% |\n...\n| 2026-11-12 | 0.6844 | 0.6851 | 0.6795 | 0.6806 | -0.542% | 233,799 | -2.474% |\n| 2026-11-11 | 0.6869 | 0.6885 | 0.6836 | 0.6844 | -0.357% | 195,772 | -3.003% |\n| 2026-11-10 | 0.6921 | 0.6930 | 0.6841 | 0.6868 | -0.766% | 215,837 | -3.349% |\n| 2026-11-09 | 0.6868 | 0.6931 | 0.6866 | 0.6921 | +0.769% | 226,703 | -4.089% |\n| 2026-11-08 | 0.6870 | 0.6872 | 0.6855 | 0.6868 | +0.092% | 6,863 | -3.352% |\n| 2026-11-06 | 0.6930 | 0.6942 | 0.6852 | 0.6862 | -0.983% | 268,397 | -3.263% |\n| 2026-11-05 | 0.7004 | 0.7025 | 0.6898 | 0.6930 | -1.054% | 242,409 | -4.214% |\n| 2026-11-04 | 0.6968 | 0.7022 | 0.6952 | 0.7004 | +0.517% | 227,678 | -5.223% |\n| Date   (UTC) | Open | High | Low | Close | Change | Volume | Change    Since |\n...\n| 2026-11-03 | 0.6999 | 0.7003 | 0.6955 | 0.6968 | -0.453% | 196,237 | -4.733% |\n| 2026-11-02 | 0.7028 | 0.7034 | 0.6989 | 0.6999 | -0.407% | 180,768 | -5.165% |\n| 2026-11-01 | 0.7024 | 0.7031 | 0.7015 | 0.7028 | -0.037% | 4,649 | -5.551% |\n...\n| Date   (UTC) | Open | High | Low | Close | Change | Volume | Change    Since |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "AUDUSD Historical Prices | ChartExchange",
+      "url": "https://chartexchange.com/symbol/forex-audusd/historical/"
+    },
+    {
+      "citation_hash_id": "81dd",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 1 day ago\n## Historical Data\n**AUDUSD\n...\n| Date | Open | High | Low | Close | Change (Pips) | Change (%) |\n...\n| Nov 30, 2026 00:00 | 0.66454 | 0.66479 | 0.65932 | 0.66112 | -34.2 | -0.52% |\n| Nov 29, 2026 00:00 | 0.66494 | 0.66522 | 0.66382 | 0.66472 | -2.2 | -0.03% |\n| Nov 27, 2026 00:00 | 0.66285 | 0.66818 | 0.6626 | 0.66476 | +19.1 | +0.29% |\n| Nov 26, 2026 00:00 | 0.66222 | 0.66492 | 0.66216 | 0.66346 | +12.4 | +0.19% |\n| Nov 25, 2026 00:00 | 0.66343 | 0.66644 | 0.6559 | 0.66281 | -6.2 | -0.09% |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "22.99 AUD to USD | Convert Australian Dollar to United States Dollar | Currency Converter",
+      "url": "https://www.myfxbook.com/forex-calculators/currency-converter/AUD-USD/22.994"
+    },
+    {
+      "citation_hash_id": "8fbf",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 3 days ago\n## Historical Data\n...\n| Date | Open | High | Low | Close | Change (Pips) | Change (%) |\n...\n| Nov 27, 2026 00:00 | 0.66355 | 0.66783 | 0.66292 | 0.66768 | +41.3 | +0.62% |\n| Nov 26, 2026 00:00 | 0.66222 | 0.66492 | 0.66216 | 0.66346 | +12.4 | +0.19% |\n| Nov 25, 2026 00:00 | 0.66343 | 0.66644 | 0.6559 | 0.66281 | -6.2 | -0.09% |\n| Nov 24, 2026 00:00 | 0.66241 | 0.66562 | 0.662 | 0.66404 | +16.3 | +0.25% |\n| Nov 23, 2026 00:00 | 0.66188 | 0.66585 | 0.65979 | 0.66283 | +9.5 | +0.14% |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "3,621.39 AUD to USD | Convert Australian Dollar to United States Dollar | Currency Converter",
+      "url": "https://www.myfxbook.com/forex-calculators/currency-converter/AUD-USD/3621.393"
+    },
+    {
+      "citation_hash_id": "47b3",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 22 hours ago\n## Australian Dollar to US Dollar (AUD/USD) Exchange Rate History for 2026\n2026 Australian Dollar (AUD) to US Dollar (USD) historical data.\n...\n### November 2026\nAverage**0.6777** High**0.7034** Low**0.6559** Change **-5.90%**\n| Date | Open | Close | Low | High | Change | More info |\n...\n| Mon 30 Nov 2026 Mon 30/11/2026 | 0.6647 | **1 AUD = 0.6614 USD** | 0.6595 | 0.6648 | -0.50% | AUD/USD rate for 30/11/2026 |\n| Sun 29 Nov 2026 Sun 29/11/2026 | 0.6648 | **1 AUD = 0.6647 USD** | — | — | -0.02% | AUD/USD rate for 29/11/2026 |\n| Fri 27 Nov 2026 Fri 27/11/2026 | 0.6636 | **1 AUD = 0.6648 USD** | 0.6630 | 0.6680 | +0.19% | AUD/USD rate for 27/11/2026 |\n| Thu 26 Nov 2026 Thu 26/11/2026 | 0.6627 | **1 AUD = 0.6636 USD** | 0.6625 | 0.6648 | +0.14% | AUD/USD rate for 26/11/2026 |\n| Wed 25 Nov 2026 Wed 25/11/2026 | 0.6633 | **1 AUD = 0.6627 USD** | 0.6559 | 0.6662 | -0.10% | AUD/USD rate for 25/11/2026 |\n| Tue 24 Nov 2026 Tue 24/11/2026 | 0.6629 | **1 AUD = 0.6633 USD** | 0.6621 | 0.6655 | +0.06% | AUD/USD rate for 24/11/2026 |\n| Mon 23 Nov 2026 Mon 23/11/2026 | 0.6640 | **1 AUD = 0.6629 USD** | 0.6599 | 0.6657 | -0.16% | AUD/USD rate for 23/11/2026 |\n...\n| Fri 13 Nov 2026 Fri 13/11/2026 | 0.6807 | **1 AUD = 0.6774 USD** | 0.6770 | 0.6814 | -0.48% | AUD/USD rate for 13/11/2026 |\n| Date | Open | Close | Low | High | Change | More info |\n...\n| Thu 12 Nov 2026 Thu 12/11/2026 | 0.6843 | **1 AUD = 0.6807 USD** | 0.6798 | 0.6851 | -0.53% | AUD/USD rate for 12/11/2026 |\n| Wed 11 Nov 2026 Wed 11/11/2026 | 0.6870 | **1 AUD = 0.6843 USD** | 0.6840 | 0.6885 | -0.39% | AUD/USD rate for 11/11/2026 |\n...\n| Mon 2 Nov 2026 Mon 02/11/2026 | 0.7028 | **1 AUD = 0.6999 USD** | 0.6994 | 0.7034 | -0.41% | AUD/USD rate for 02/11/2026 |\n| Sun 1 Nov 2026 Sun 01/11/2026 | 0.7032 | **1 AUD = 0.7028 USD** | — | — | -0.04% | AUD/USD rate for 01/11/2026 |",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Australian Dollar to US Dollar History: 2026",
+      "url": "https://www.exchangerates.org.uk/AUD-USD-spot-exchange-rates-history-2026.html"
+    }
+  ],
+  "search_engines": [
+    "MASE"
+  ],
+  "search_session_id": "952f785466944f639f96568122241ce0",
+  "tool": "web_search"
+}
