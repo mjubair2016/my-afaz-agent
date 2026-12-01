@@ -1,0 +1,42 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd /tmp && printf "PL\nPM\nPN\nPO\nPP\nPQ\n" > run47-chunk7.txt && printf "PR\nPS\nPT\nPU\nPV\nPW\n" > run47-chunk8.txt && printf "PX\nPY\nPZ\nRA\n" > run47-chunk9.txt && cd ~/workspace/radiant-sourcing && nohup bash /tmp/run47-fetch-chunk.sh /tmp/run47-chunk7.txt /tmp/run47-fetch-chunk7.log > /dev/null 2>&1 & nohup bash /tmp/run47-fetch-chunk.sh /tmp/run47-chunk8.txt /tmp/run47-fetch-chunk8.log > /dev/null 2>&1 & nohup bash /tmp/run47-fetch-chunk.sh /tmp/run47-chunk9.txt /tmp/run47-fetch-chunk9.log > /dev/null 2>&1 & sleep 5; ps aux | grep "[r]un47-fetch.py" | wc -l; grep -h "CHUNK DONE" /tmp/run47-fetch-chunk*.log | tail -3'
+
+'bash' '/tmp/run47-fetch-chunk.sh' '/tmp/run47-chunk8.txt' '/tmp/run47-fetch-chunk8.log'
+
+'bash' '/tmp/run47-fetch-chunk.sh' '/tmp/run47-chunk9.txt' '/tmp/run47-fetch-chunk9.log'
+
+'bash' '/tmp/run47-fetch-chunk.sh' '/tmp/run47-chunk7.txt' '/tmp/run47-fetch-chunk7.log'
+
+'python3' 'run47-fetch.py' 'run47-batchPX.json'
+
+'python3' 'run47-fetch.py' 'run47-batchPR.json'
+
+'python3' 'run47-fetch.py' 'run47-batchPL.json'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://wearfigs.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://mcjeans.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://8seconds.co.kr'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://mixxo.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://manyavar.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://manishmalhotra.com'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://taruntahiliani.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://healinghands.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://dagacci.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://winkscrubs.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://kalkifashion.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://aiiz.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://aurelia.in/contact'
+

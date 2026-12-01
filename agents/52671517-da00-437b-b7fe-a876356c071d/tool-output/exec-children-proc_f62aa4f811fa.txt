@@ -1,0 +1,6 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 send_batch_2026-12-01.py > send_2026-12-01.log 2>&1 & echo "launched pid $!" && sleep 20 && tail -5 send_2026-12-01.log'
+
+'python3' 'send_batch_2026-12-01.py'
+
