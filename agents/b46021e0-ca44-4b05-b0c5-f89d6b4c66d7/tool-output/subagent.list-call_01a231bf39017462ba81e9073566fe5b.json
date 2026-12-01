@@ -1,0 +1,738 @@
+{
+  "active": [
+    {
+      "agent_id": "62595d8b-75aa-4bb3-85ef-f04373279b6c",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:68d48b7c-7482-5518-9dd7-b263424ea63b",
+      "completed_at": null,
+      "created_at": 1796130943,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "bd9e735c-7ba1-42c8-9cdb-e494ad1e7b30",
+        "schedule_id": "mafar-agents-hourly-check"
+      },
+      "parent_agent_id": "41fd80fc-9f47-46c9-84e8-a27659bbc1ef",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nHourly Fiverr inbox + online-badge check for the Mafars seller account (Environment 1, cloud browser, already signed in as mdjubair604 — do NOT log out, do NOT retry any saved p...",
+      "running_for_seconds": 2,
+      "seen_at": null,
+      "seen_status": null,
+      "status": "running",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "597fcea0-1837-4d26-a29d-deead1306ca9",
+      "completed_at": null,
+      "created_at": 1796129365,
+      "depth": 1,
+      "final_response_preview": null,
+      "last_activity_age_seconds": 0,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "84bd6d62-9bf6-4df6-a942-232629dd3924",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "6849e359-0f34-4f59-b6a5-be4873f4b2d3",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is Run 66.\n\nFirst read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELIN...",
+      "running_for_seconds": 1580,
+      "seen_at": null,
+      "seen_status": null,
+      "status": "running",
+      "status_source": "runtime"
+    }
+  ],
+  "recent": [
+    {
+      "agent_id": "4fd8ce90-0f0c-4052-b4cc-91eacb9801eb",
+      "completed_at": 1796129343,
+      "created_at": 1796127349,
+      "depth": 1,
+      "final_response_preview": "**Run 65 complete — 18 new verified-public leads, Dec 31 batch now 50/100.**\n\n**Correction to the task brief:** batches were NOT complete through Dec 31. The actual state at run start was Dec 31 PARTIAL 32/100, so this run continued filling Dec 31 (not Jan 1). 50 more leads are s...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "84bd6d62-9bf6-4df6-a942-232629dd3924",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "6849e359-0f34-4f59-b6a5-be4873f4b2d3",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is Run 65.\n\nFirst read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELIN...",
+      "raw_status": "completed",
+      "seen_at": 1796129382,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "0a2cf96e-ad9b-4483-9cae-5953be6484be",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:a987ead5-219d-551e-a2fb-8e5f5a766901",
+      "completed_at": 1796127399,
+      "completion_result": {
+        "context": "Hourly Fiverr check completed at about 6:16 PM on Tue 1 Dec 2026 (+06, Asia/Dhaka). The session was still signed in as mdjubair604 — not logged out. No message was replied to, no order was started or accepted, and no setting was changed.\n\nINBOX — https://www.fiverr.com/inbox\n- Unread count: 0. There was no unread badge on the Messages icon, and the “Unread” filter showed “No unread conversations yet”.\n- Conversations: only one — Nadia Smith / nadia_79645, shown in the list as “2 days”.\n- No new message since the last check: there is still only that one conversation, still at “2 days”, and no new buyer or conversation appeared.\n- Preview caveat: no message preview text was visible this time. The conversation-list row showed only “Nadia Smith” and “2 days”, and the open thread displayed no message history at all — only “For your safety, keep payments and communication on Fiverr.”, “Nadia Smith is no longer available. This will not affect your response rate.” and “Messaging unavailable”. I therefore could not re-verify the previous preview “Thank you for your time!” from the current view; the “2 days” timestamp remains consistent with the last verified activity of about 17:15 on 30 Nov 2026.\n- In the open thread, Nadia’s header read “Offline | 1:16 PM (local time)”. Her Overview panel said “This client has no orders with you”, “On Fiverr since Nov 2026”, “From Colombia”.\n\nNOTIFICATIONS\n- No new notification since the last check. The bell showed only one notification, from 1 day ago: “Thanks for filling out Form W-9. You completed the check and you are now compliant.” No other notification was listed.\n\nPUBLIC PROFILE — https://www.fiverr.com/mdjubair604?public_mode=true\n- Contact-card badge, exact text: “Offline • 06:16 PM local time” (grey dot, not “Online”).\n- Floating message widget, bottom left, exact text: “Message Md Jubair” / “Away” (grey dot).\n\nThe badge was checked with a single genuine page load; no auto-refresh or scripted activity was used to force it online.",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Hourly Fiverr check completed at about 6:16 PM on Tue 1 Dec 2026 (+06, Asia/Dhaka). The session was still signed in as mdjubair604 — not logged out. No message was replied to, no order was started or accepted, and no setting was changed.\n\nINBOX — https://www.fiverr.com/inbox\n- Unread count: 0. There was no unread badge on the Messages icon, and the “Unread” filter showed “No unread conversations yet”.\n- Conversations: only one — Nadia Smith / nadia_79645, shown in the list as “2 days”.\n- No new message since the last check: there is still only that one conversation, still at “2 days”, and no new buyer or conversation appeared.\n- Preview caveat: no message preview text was visible this time. The conversation-list row showed only “Nadia Smith” and “2 days”, and the open thread displayed no message history at all — only “For your safety, keep payments and communication on Fiverr.”, “Nadia Smith is no longer available. This will not affect your response rate.” and “Messaging unavailable”. I therefore could not re-verify the previous preview “Thank you for your time!” from the current view; the “2 days” timestamp remains consistent with the last verified activity of about 17:15 on 30 Nov 2026.\n- In the open thread, Nadia’s header read “Offline | 1:16 PM (local time)”. Her Overview panel said “This client has no orders with you”, “On Fiverr since Nov 2026”, “From Colombia”.\n\nNOTIFICATIONS\n- No new notification since the last check. The bell showed only one notification, from 1 day ago: “Thanks for filling out Form W-9. You completed the check and you are now compliant.” No other notification was listed.\n\nPUBLIC PROFILE — https://www.fiverr.com/mdjubair604?public_mode=true\n- Contact-card badge, exact text: “Offline • 06:16 PM local time” (grey dot, not “Online”).\n- Floating message widget, bottom left, exact text: “Message Md Jubair” / “Away” (grey dot).\n\nThe badge was checked with a single genuine page load; no auto-refresh or scripted activity was used to force it online."
+        },
+        "run_started_at_ms": 1796127343524,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1796127343,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "af9c0a21-0d6b-4bb2-ae93-657ece5c2e07",
+        "schedule_id": "mafar-agents-hourly-check"
+      },
+      "parent_agent_id": "aa830c08-384d-4f73-8e6f-5ac97a433d77",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nHourly Fiverr inbox + online badge check for the Mafars seller account (signed in as mdjubair604 on the cloud browser, Environment 1).\n\nDo these two read-only checks and report ...",
+      "raw_status": "completed",
+      "seen_at": 1796127410,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "runtime"
+    },
+    {
+      "agent_id": "3e707759-e72c-43fd-9e01-8a8f1f9bc54d",
+      "agent_type": "browser_login",
+      "chat_id": "2f4fb963-94bb-464c-afac-352793166330",
+      "completed_at": 1796124690,
+      "completion_result": {
+        "effects": "none",
+        "journal": "Times are UTC.\n- 11:30:44 The user allowed the sign-in.\n- 11:30:50 login.advance returned input_recorded.\n- 11:31:01 The user allowed the sign-in.\n- 11:31:04 login.advance returned input_recorded.\n- 11:30:41 to 11:31:15 Page work: 1 reads, 4 actions, 0 tab changes, 0 file transfers.\n- 11:31:30 Outcome: needs_input. No effect has an unknown outcome.\n",
+        "recovery": [],
+        "report": {
+          "reason": "verification",
+          "summary": "Google অ্যাকাউন্ট [redacted-email] দিয়ে Search Console-এ সাইন-ইন শুরু হয়েছে: ইমেইল ও পাসওয়ার্ড সফলভাবে দেওয়া হয়েছে এবং Google এখন 2-Step Verification ধাপে আছে। পাতায় লেখা আছে: \"Check your Galaxy S20+\" — \"Google sent a notification to your Galaxy S20+. Tap Yes on the notification to verify it's you.\" এছাড়া বিকল্প হিসেবে লেখা আছে iPhone 13 Pro Max-এর Gmail অ্যাপ খুলে সেখান থেকে যাচাই করা যাবে।\n\nব্যবহারকারীকে তাঁর Galaxy S20+-এ আসা Google নোটিফিকেশনে \"Yes\" চাপতে হবে। এই মুহূর্তে পাতায় কোনো ২-অঙ্কের নম্বর দেখানো হয়নি — নম্বরটি \"Yes\" চাপার পর পাতায় দেখা দেওয়ার কথা, তখন সেটি ফোনে চাপতে হবে। তাই এখনই নম্বরটি জানানো যাচ্ছে না; ব্যবহারকারী ফোনে \"Yes\" চাপলে পরের ধাপে নম্বরটি দেখা যাবে।\n\nসাইন-ইন এখনো সম্পূর্ণ হয়নি — 2-Step Verification ধাপে থেমে আছে, যেমন নির্দেশ ছিল। \"Don't ask again on this device\" চেকবক্সটি যেমন ছিল তেমনই আছে; কোনো সেটিং বদলানো হয়নি।"
+        },
+        "service": {
+          "credential_field_plan": "password",
+          "credential_provider": "hatch",
+          "site": "google.com",
+          "status": "input_recorded"
+        },
+        "specialist_reports": [],
+        "status": "needs_input"
+      },
+      "created_at": 1796124640,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "22f85e88-05bb-479f-969b-7df5bf9183c1",
+      "prompt_preview": "## Task and updates\n\nThis history gives the user's goal, choices and constraints. It appears in order, with later updates refining earlier ones. Your assignment below defines your part of the work; the history also includes steps that belon...",
+      "raw_status": "completed",
+      "seen_at": 1796124690,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "22f85e88-05bb-479f-969b-7df5bf9183c1",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:89eebf87-f705-5bbc-9cf7-a496b63800af",
+      "chat_id": "2f4fb963-94bb-464c-afac-352793166330",
+      "completed_at": 1796124841,
+      "completion_result": {
+        "browser": "cloud",
+        "context": "Steps 1–3 are complete; Step 4 could not be completed today because Google's daily indexing-request quota was already exceeded.\n\nStep 1 — Sign-in: Signed in to Google Search Console as Md Jubair ([redacted-email]). The login agent entered the email and password, then Google showed 2-Step Verification (\"Check your Galaxy S20+\" / \"Google sent a notification to your Galaxy S20+. Tap Yes on the notification to verify it's you.\"). No 2-digit number was shown on the page at that stage. The user then confirmed on their phone (\"Done\"), and the signed-in Search Console Overview loaded for the existing property.\n\nStep 2 — Property added and verified: Added URL-prefix property https://preservedesk.vercel.app and Google showed, verbatim: \"Ownership auto verified\" — \"Ownership of 'https://preservedesk.vercel.app/' has been automatically verified.\" No new verification file name was given, so no file needed to be placed. The property opened at https://search.google.com/search-console?resource_id=https%3A%2F%2Fpreservedesk.vercel.app%2F\n\nStep 3 — Sitemap submitted: Submitted https://preservedesk.vercel.app/sitemap.xml. Google's confirmation, verbatim: \"Sitemap submitted successfully\" — \"Google will periodically process it and look for changes. You will be notified if anything goes wrong with it in the future.\" After reloading, the Sitemaps list shows: Sitemap \"https://preservedesk.vercel.app/sitemap.xml\", Type \"Sitemap\", Submitted \"Dec 1, 2026\", Last read \"Dec 1, 2026\", Status \"Success\", Discovered pages \"10\", Discovered videos \"0\".\n\nStep 4 — URL inspection / Request indexing: Inspected https://preservedesk.vercel.app/. Result, verbatim: \"URL is not on Google\" — \"This page is not indexed. Pages that aren't indexed can't be served on Google. See the details below\" and \"Page is not indexed: URL is unknown to Google\". Clicking \"REQUEST INDEXING\" ran the live-URL test, then Google returned a \"Quota Exceeded\" dialog, verbatim: \"Sorry--we couldn't process this request because you've exceeded your daily quota. Please try submitting this again tomorrow.\" The request was therefore not accepted and no \"Indexing requested\" confirmation was shown. This was tried twice with the same result.\n\nNext action: retry \"REQUEST INDEXING\" for https://preservedesk.vercel.app/ tomorrow, when the daily quota resets. No domain was bought, no settings were changed, and no money was spent.",
+        "declared_sites": [
+          "https://search.google.com/search-console"
+        ],
+        "environment": "Environment 2, the cloud browser environment this run used",
+        "outcome": "failed",
+        "receipts": [],
+        "report": {
+          "status": "blocked",
+          "summary": "Steps 1–3 are complete; Step 4 could not be completed today because Google's daily indexing-request quota was already exceeded.\n\nStep 1 — Sign-in: Signed in to Google Search Console as Md Jubair ([redacted-email]). The login agent entered the email and password, then Google showed 2-Step Verification (\"Check your Galaxy S20+\" / \"Google sent a notification to your Galaxy S20+. Tap Yes on the notification to verify it's you.\"). No 2-digit number was shown on the page at that stage. The user then confirmed on their phone (\"Done\"), and the signed-in Search Console Overview loaded for the existing property.\n\nStep 2 — Property added and verified: Added URL-prefix property https://preservedesk.vercel.app and Google showed, verbatim: \"Ownership auto verified\" — \"Ownership of 'https://preservedesk.vercel.app/' has been automatically verified.\" No new verification file name was given, so no file needed to be placed. The property opened at https://search.google.com/search-console?resource_id=https%3A%2F%2Fpreservedesk.vercel.app%2F\n\nStep 3 — Sitemap submitted: Submitted https://preservedesk.vercel.app/sitemap.xml. Google's confirmation, verbatim: \"Sitemap submitted successfully\" — \"Google will periodically process it and look for changes. You will be notified if anything goes wrong with it in the future.\" After reloading, the Sitemaps list shows: Sitemap \"https://preservedesk.vercel.app/sitemap.xml\", Type \"Sitemap\", Submitted \"Dec 1, 2026\", Last read \"Dec 1, 2026\", Status \"Success\", Discovered pages \"10\", Discovered videos \"0\".\n\nStep 4 — URL inspection / Request indexing: Inspected https://preservedesk.vercel.app/. Result, verbatim: \"URL is not on Google\" — \"This page is not indexed. Pages that aren't indexed can't be served on Google. See the details below\" and \"Page is not indexed: URL is unknown to Google\". Clicking \"REQUEST INDEXING\" ran the live-URL test, then Google returned a \"Quota Exceeded\" dialog, verbatim: \"Sorry--we couldn't process this request because you've exceeded your daily quota. Please try submitting this again tomorrow.\" The request was therefore not accepted and no \"Indexing requested\" confirmation was shown. This was tried twice with the same result.\n\nNext action: retry \"REQUEST INDEXING\" for https://preservedesk.vercel.app/ tomorrow, when the daily quota resets. No domain was bought, no settings were changed, and no money was spent."
+        },
+        "run_started_at_ms": 1796124606034,
+        "run_timezone": "Asia/Dhaka",
+        "specialist_reports": [
+          {
+            "called_by": null,
+            "effects": "none",
+            "journal": "Times are UTC.\n- 11:30:44 The user allowed the sign-in.\n- 11:30:50 login.advance returned input_recorded.\n- 11:31:01 The user allowed the sign-in.\n- 11:31:04 login.advance returned input_recorded.\n- 11:30:41 to 11:31:15 Page work: 1 reads, 4 actions, 0 tab changes, 0 file transfers.\n- 11:31:30 Outcome: needs_input. No effect has an unknown outcome.\n",
+            "kind": "login",
+            "recovery": [],
+            "report": {
+              "reason": "verification",
+              "summary": "Google অ্যাকাউন্ট [redacted-email] দিয়ে Search Console-এ সাইন-ইন শুরু হয়েছে: ইমেইল ও পাসওয়ার্ড সফলভাবে দেওয়া হয়েছে এবং Google এখন 2-Step Verification ধাপে আছে। পাতায় লেখা আছে: \"Check your Galaxy S20+\" — \"Google sent a notification to your Galaxy S20+. Tap Yes on the notification to verify it's you.\" এছাড়া বিকল্প হিসেবে লেখা আছে iPhone 13 Pro Max-এর Gmail অ্যাপ খুলে সেখান থেকে যাচাই করা যাবে।\n\nব্যবহারকারীকে তাঁর Galaxy S20+-এ আসা Google নোটিফিকেশনে \"Yes\" চাপতে হবে। এই মুহূর্তে পাতায় কোনো ২-অঙ্কের নম্বর দেখানো হয়নি — নম্বরটি \"Yes\" চাপার পর পাতায় দেখা দেওয়ার কথা, তখন সেটি ফোনে চাপতে হবে। তাই এখনই নম্বরটি জানানো যাচ্ছে না; ব্যবহারকারী ফোনে \"Yes\" চাপলে পরের ধাপে নম্বরটি দেখা যাবে।\n\nসাইন-ইন এখনো সম্পূর্ণ হয়নি — 2-Step Verification ধাপে থেমে আছে, যেমন নির্দেশ ছিল। \"Don't ask again on this device\" চেকবক্সটি যেমন ছিল তেমনই আছে; কোনো সেটিং বদলানো হয়নি।"
+            },
+            "service": {
+              "credential_field_plan": "password",
+              "credential_provider": "hatch",
+              "site": "google.com",
+              "status": "input_recorded"
+            },
+            "specialist": "s1",
+            "status": "needs_input"
+          }
+        ]
+      },
+      "created_at": 1796124605,
+      "depth": 1,
+      "final_response_preview": "Sign-in started with the login agent for [redacted-email] on the Search Console sign-in page.",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "e10e6b4d-a082-4782-bd07-8c27e90d55ea",
+      "prompt_preview": "ব্যবহারকারী জানিয়েছেন ফোনের অনুমোদন শেষ (\"Done\") — 2-Step Verification-এর ধাপটি সম্পন্ন হয়েছে বলে ধরে নাও। সাইন-ইন শেষ করে বাকি কাজ চালিয়ে যাও: preservedesk.vercel.app প্রপার্টি যোগ + যাচাই (auto-verified হলে সেটা জানাবে; নতুন ফাইলের নাম...",
+      "raw_status": "completed",
+      "seen_at": 1796124870,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "052f57c2-f62a-484b-b072-fbf6b29d8aa0",
+      "agent_type": "browser_bot_challenge",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796124226,
+      "completion_result": {
+        "challenge": {
+          "cleared_by": "solved",
+          "kind": "rotation-puzzle",
+          "vendor": "unknown"
+        },
+        "effects": "none",
+        "journal": "Times are UTC.\n- 11:22:55 to 11:23:34 Page work: 4 reads, 7 actions, 0 tab changes, 0 file transfers.\n- 11:23:46 Outcome: completed. No effect has an unknown outcome.\n",
+        "recovery": [],
+        "report": {
+          "summary": "Cleared the TikTok slider CAPTCHA on the @bhulthekeshikha profile page (https://www.tiktok.com/@bhulthekeshikha). The puzzle was a rotating inner disc (potted plant in a white geometric vase) controlled by the slider handle: I pressed the handle, moved it right in small steps (40px, then 30, 20 and 10px) watching the disc rotate clockwise until the plant stood upright and the vase/leaves aligned with the outer image, then released. After a brief \"Verifying...\" the CAPTCHA disappeared and the profile loaded fully.\n\nProfile verification for the caller: @bhulthekeshikha shows exactly 5 videos, none of them episode #8 about '৫ মিনিট' / being 1 hour late. The five visible videos are about: leaving home with fan/light/TV on; paying in advance for a cheap online item; a cheap charger left charging overnight; staying up late on the phone; and checking medicine expiry dates. The profile is ready for the caller to continue to TikTok Studio upload."
+        },
+        "specialist_reports": [],
+        "status": "completed"
+      },
+      "created_at": 1796124175,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "0113a78c-28ea-4415-afad-99f5c5b6639d",
+      "prompt_preview": "## Task and updates\n\nThis history gives the user's goal, choices and constraints. It appears in order, with later updates refining earlier ones. Your assignment below defines your part of the work; the history also includes steps that belon...",
+      "raw_status": "completed",
+      "seen_at": 1796124226,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "0113a78c-28ea-4415-afad-99f5c5b6639d",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:80816a79-f5c4-5190-90b6-8cef8e440d72",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796124411,
+      "completion_result": {
+        "browser": "cloud",
+        "browser_moved": "its first browser was lost, so the run moved to this one",
+        "context": "Episode #8 is prepared and ready to post on @bhulthekeshikha, but TikTok is now asking for identity verification and the live browser needs to be handed to the user for that step, as instructed.\n\nWhat was verified and done:\n- Public profile https://www.tiktok.com/@bhulthekeshikha showed exactly 5 videos, none of them episode #8 about '৫ মিনিট' / being 1 hour late (the five were about fan/light/TV left on, paying in advance online, a cheap charger overnight, staying up late on the phone, and medicine expiry dates). The signed-in Studio account matched the ভুল থেকে শেখা avatar, so no new sign-in was done and no Facebook/Google route was used.\n- After the browser moved to a cloud browser, a slider CAPTCHA on the profile was cleared by the bot-challenge agent and the 5-video profile was re-confirmed.\n- In TikTok Studio (https://www.tiktok.com/tiktokstudio/upload?from=webapp&tab=video) I uploaded the granted file 2026-12-03-08-five-minutes-late-v3.mp4 fresh (8.29 MB, 33 seconds, 1080P). An earlier unsaved draft of the medicine video was discarded first on the phone browser; the cloud browser started with a clean upload form.\n- Caption set exactly, with blank lines between paragraphs: \"মাত্র ৫ মিনিট! এক্ষুনি বের হচ্ছি! বন্ধু ফোন করল — কই তুমি? আমি বললাম, মাত্র ৫ মিনিট!\" / \"৫ মিনিট নয় — আসল সময়টাই বলুন।\" / \"ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা\" / \"#ভুলথেকেশেখা #সময় #দেরি\" (186/4000 characters).\n- Cover frame set to 00:09 and saved. Settings: post Now, 'Who can see this post' = Everyone.\n- Clicked Post. TikTok then showed the \"Verify it's really you\" dialog: \"Before you continue, verify your identity using one of the following methods.\" with the single option \"Phone +880****6449\".\n\nWhat the user needs to do now in this browser (tab t2, kept open): click the Phone row (+880****6449) once himself and enter the SMS code himself. I did not click that row and did not enter, request or fetch any code. After he hands control back, I will verify on the public profile that episode #8 is live and report its link.",
+        "declared_sites": [
+          "tiktok.com"
+        ],
+        "needs_user_reason": "verification",
+        "outcome": "ask_for_information",
+        "receipts": [],
+        "report": {
+          "reason": "verification",
+          "status": "needs_input",
+          "summary": "Episode #8 is prepared and ready to post on @bhulthekeshikha, but TikTok is now asking for identity verification and the live browser needs to be handed to the user for that step, as instructed.\n\nWhat was verified and done:\n- Public profile https://www.tiktok.com/@bhulthekeshikha showed exactly 5 videos, none of them episode #8 about '৫ মিনিট' / being 1 hour late (the five were about fan/light/TV left on, paying in advance online, a cheap charger overnight, staying up late on the phone, and medicine expiry dates). The signed-in Studio account matched the ভুল থেকে শেখা avatar, so no new sign-in was done and no Facebook/Google route was used.\n- After the browser moved to a cloud browser, a slider CAPTCHA on the profile was cleared by the bot-challenge agent and the 5-video profile was re-confirmed.\n- In TikTok Studio (https://www.tiktok.com/tiktokstudio/upload?from=webapp&tab=video) I uploaded the granted file 2026-12-03-08-five-minutes-late-v3.mp4 fresh (8.29 MB, 33 seconds, 1080P). An earlier unsaved draft of the medicine video was discarded first on the phone browser; the cloud browser started with a clean upload form.\n- Caption set exactly, with blank lines between paragraphs: \"মাত্র ৫ মিনিট! এক্ষুনি বের হচ্ছি! বন্ধু ফোন করল — কই তুমি? আমি বললাম, মাত্র ৫ মিনিট!\" / \"৫ মিনিট নয় — আসল সময়টাই বলুন।\" / \"ফলো করুন — প্রতিদিন নতুন ভুল, নতুন শিক্ষা\" / \"#ভুলথেকেশেখা #সময় #দেরি\" (186/4000 characters).\n- Cover frame set to 00:09 and saved. Settings: post Now, 'Who can see this post' = Everyone.\n- Clicked Post. TikTok then showed the \"Verify it's really you\" dialog: \"Before you continue, verify your identity using one of the following methods.\" with the single option \"Phone +880****6449\".\n\nWhat the user needs to do now in this browser (tab t2, kept open): click the Phone row (+880****6449) once himself and enter the SMS code himself. I did not click that row and did not enter, request or fetch any code. After he hands control back, I will verify on the public profile that episode #8 is live and report its link."
+        },
+        "run_started_at_ms": 1796123731423,
+        "run_timezone": "Asia/Dhaka",
+        "specialist_reports": [
+          {
+            "called_by": null,
+            "effects": "none",
+            "journal": "Times are UTC.\n- 11:22:55 to 11:23:34 Page work: 4 reads, 7 actions, 0 tab changes, 0 file transfers.\n- 11:23:46 Outcome: completed. No effect has an unknown outcome.\n",
+            "kind": "challenge",
+            "recovery": [],
+            "report": {
+              "summary": "Cleared the TikTok slider CAPTCHA on the @bhulthekeshikha profile page (https://www.tiktok.com/@bhulthekeshikha). The puzzle was a rotating inner disc (potted plant in a white geometric vase) controlled by the slider handle: I pressed the handle, moved it right in small steps (40px, then 30, 20 and 10px) watching the disc rotate clockwise until the plant stood upright and the vase/leaves aligned with the outer image, then released. After a brief \"Verifying...\" the CAPTCHA disappeared and the profile loaded fully.\n\nProfile verification for the caller: @bhulthekeshikha shows exactly 5 videos, none of them episode #8 about '৫ মিনিট' / being 1 hour late. The five visible videos are about: leaving home with fan/light/TV on; paying in advance for a cheap online item; a cheap charger left charging overnight; staying up late on the phone; and checking medicine expiry dates. The profile is ready for the caller to continue to TikTok Studio upload."
+            },
+            "specialist": "s1",
+            "status": "completed"
+          }
+        ]
+      },
+      "created_at": 1796124150,
+      "depth": 1,
+      "final_response_preview": "Waiting for the bot-challenge agent to clear the slider puzzle on the profile page.",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "Continue this task from the history above with Muse's new instruction below, then report the result.\n\nYour browser moved to a cloud browser because the user's device could no longer run it, or a site blocked it. What a site showed the user'...",
+      "raw_status": "completed",
+      "seen_at": 1796124436,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "c687548a-90bf-4617-b1a0-a9dbdf9d41e6",
+      "completed_at": 1796123821,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ।\n\n**কী লিখেছি — Day 6, মার্কেট ম্যাপে (§১৪)**\nফাইল: [MARKET-MAP.md](sandbox:/workspace/trading/agents/gold/MARKET-MAP.md) — নতুন সেকশন **§১৪ \"Day 6 — ক্লাসিক ভুল: এই মার্কেটে (সোনায়) হারার সাধারণ কারণগুলো\"** (১ ডিসে, ~১৭:২০–১৭:৩০ ঢাকা)। ৭টা সুনির্দিষ্ট ভুল, প্রতিটার সাথে...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #১ স্পেশালিস্ট — স্বর্ণ (Gold, XAU/USD)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/gold/MARKET-MAP.md (Day 5 §১৩ পর্যন্ত আছে), ~/workspace/trading/agents/gold/SYSTE...",
+      "raw_status": "completed",
+      "seen_at": 1796123832,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "c1ee84f3-6757-4fc3-aa14-43acefec9694",
+      "completed_at": 1796123830,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — Day 6 লেখা হয়েছে।\n\n**কী লিখেছি:** মার্কেট ম্যাপ Day 6 — \"ক্লাসিক ভুল: এই মার্কেটে (ইথেরিয়ামে) হারার সাধারণ কারণগুলো\" — ৭টা সুনির্দিষ্ট ভুল, প্রতিটার সাথে (ক) কেন ETH-তে বিশেষভাবে ক্ষতিকর + (খ) কী নিয়ম মানলে এড়ানো যায়:\n1. BTC-র সিস্টেম/স্টপ ETH-তে কপি করা (Boss-এর ভ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #৪ স্পেশালিস্ট — ইথার (ETH/USD)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/eth/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/eth/SYSTEM-v1-DRAFT.md,...",
+      "raw_status": "completed",
+      "seen_at": 1796123832,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "b54ebf50-d8df-490b-a12d-889d73254a2b",
+      "completed_at": 1796123833,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ। মুনিম হিসেবে ১৭:১৫ চেকের চারটা কাজই করা হয়েছে।\n\n## ১. Day 1 ডেলিভারেবল যাচাই — ফল\n\n| ফাইল | অবস্থা |\n|---|---|\n| `01-market-microstructure.md` | ✅ **v1 FINAL আছে** — ১ ডিসে ~০১:০০ ঢাকা FINAL, ০৩:২০-তে আবার যাচাই করা (§৯ সেশন-সময় §২-এর সাথে মিলেছে, কোনো বানানো স্প্রেড-স...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি মুনিম — সুপার-ট্রেডার টিমের হেড। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে। তোমার শেষ নিজের আউটপুট ১৫:১৬ ঢাকা (Day 3 ওয়ার্কবুক অংশ ১-এর ১০ উদাহরণের হিসাব যাচাই, ১০/১০ মিলেছে) — ২ ঘণ্টার সীমার কিনারায় আছো।\n\nপড়ো: ~/wor...",
+      "raw_status": "completed",
+      "seen_at": 1796123835,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "a3a53efd-25af-4351-acc1-294de5520f7d",
+      "completed_at": 1796123824,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — Day 6 লেখা হয়েছে।\n\n**কী লিখেছি:** মার্কেট ম্যাপ Day 6 — \"ক্লাসিক ভুল: এই মার্কেটে (NAS100-এ) হারার সাধারণ কারণগুলো\" — ৭টা সুনির্দিষ্ট ভুল, প্রতিটায় (ক) কেন NAS100-এ বিশেষভাবে ক্ষতিকর + (খ) এড়ানোর নিয়ম:\n১. ভোলাটিলিটি না মেপে ছোট স্টপ দেওয়া\n২. NY ওপেনের প্রথম মিনিটে ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #১০ স্পেশালিস্ট — নাসডাক (NAS100)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/nas100/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/nas100/SYSTEM-v1-D...",
+      "raw_status": "completed",
+      "seen_at": 1796123832,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "a1e7e929-42f6-44d1-a5b4-78682bac88de",
+      "completed_at": 1796123825,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — Day 6 সম্পূর্ণ।\n\n**কী লিখেছি:** মার্কেট ম্যাপ Day 6 — \"ক্লাসিক ভুল: এই মার্কেটে (রুপায়) হারার সাধারণ কারণগুলো\" — ৭টা সুনির্দিষ্ট ক্লাসিক ভুল, প্রতিটার সাথে (ক) রুপায় কেন বিশেষভাবে ক্ষতিকর + (খ) কোন নিয়ম মানলে এড়ানো যায় (SYSTEM-v1-DRAFT.md-এর রেফারেন্সসহ):\n\n1. সোনার...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #৩ স্পেশালিস্ট — রুপা (Silver, XAG/USD)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/silver/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/silver/SYSTE...",
+      "raw_status": "completed",
+      "seen_at": 1796123832,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "7f44425f-b5b8-4b13-8d3e-a6bafd583ccf",
+      "completed_at": 1796123839,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — Day 6 লেখা হয়েছে।\n\n**কী লিখেছি:**\n- ফাইল: [MARKET-MAP.md](sandbox://workspace/trading/agents/btc/MARKET-MAP.md), সেকশন **\"Day 6 — ক্লাসিক ভুল: এই মার্কেটে (বিটকয়েনে) হারার সাধারণ কারণগুলো\"** (Day 5-এর পর, লাইন ২৮৭) — ৭টা সুনির্দিষ্ট ক্লাসিক ভুল, প্রতিটার সাথে (ক) কেন ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #২ স্পেশালিস্ট — বিট (Bitcoin, BTC/USD)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/btc/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/btc/SYSTEM-v1-D...",
+      "raw_status": "completed",
+      "seen_at": 1796123840,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "73cf30a0-c9cf-46ae-af14-552f64151b19",
+      "completed_at": 1796123843,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — Day 6 জমা হয়েছে।\n\n**কী লিখেছি:** মার্কেট ম্যাপ Day 6 — \"ক্লাসিক ভুল: এই মার্কেটে (EUR/USD-তে) হারার সাধারণ কারণগুলো\" — ৭টা সুনির্দিষ্ট ভুল, প্রতিটার সাথে (ক) কেন EUR/USD-তে বিশেষভাবে ক্ষতিকর, (খ) এড়ানোর নিয়ম:\n১. স্প্রেড কম বলে অতিরিক্ত ট্রেডিং (Boss #৬) — দিনে সর্বোচ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #৫ স্পেশালিস্ট — ইউরো (EUR/USD)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/eurusd/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/eurusd/SYSTEM-v1-DRA...",
+      "raw_status": "completed",
+      "seen_at": 1796123869,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "6b1cc5bd-c7b0-4c88-85fd-6a7578960a69",
+      "completed_at": 1796123835,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "Day 6 শেষ — MARKET-MAP.md-এ ভুল-তালিকা লেখা হয়েছে, NEXT-QUEUE.md-এ ১৭:১৫ চেকের এন্ট্রি যোগ করা হয়েছে।\n\n**কী লিখেছি:**\n- **ফাইল:** [MARKET-MAP.md](sandbox:/workspace/trading/agents/oil/MARKET-MAP.md) — §৭-এ নতুন সেকশন \"### Day 6 — ক্লাসিক ভুল: এই মার্কেটে (তেলে) হারার সাধারণ কার...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #৯ স্পেশালিস্ট — তেল (Oil, WTI)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/oil/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/oil/SYSTEM-v1-DRAFT.md,...",
+      "raw_status": "completed",
+      "seen_at": 1796123837,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "371dccb9-dfd4-4287-bd09-28a502d330a6",
+      "completed_at": 1796123826,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — Day 6 লেখা হয়েছে।\n\n**কী লিখেছি:** MARKET-MAP.md-এ নতুন সেকশন **\"Day 6 — ক্লাসিক ভুল: এই মার্কেটে (AUD/USD-তে) হারার সাধারণ কারণগুলো\"** (Day 5-এর পর, §৫-এর আগে), ৭টা সুনির্দিষ্ট ভুল — প্রতিটার সাথে (ক) কেন AUD/USD-তে বিশেষভাবে ক্ষতিকর, (খ) এড়ানোর নিয়ম:\n১. চীনের ডেটার ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #৮ স্পেশালিস্ট — অসি (AUD/USD)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/audusd/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/audusd/SYSTEM-v1-DRAF...",
+      "raw_status": "completed",
+      "seen_at": 1796123832,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "2dcc9b36-47fd-424e-8469-df06d8c7895e",
+      "completed_at": 1796123825,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ — Day 6 সম্পূর্ণ।\n\n**কী লিখেছি:** `~/workspace/trading/agents/gbpusd/MARKET-MAP.md`-এ নতুন সেকশন **\"Day 6 — ক্লাসিক ভুল: এই মার্কেটে (GBP/USD-তে) হারার সাধারণ কারণগুলো\"** (১ ডিসে ২০২৬, ~১৭:২০ ঢাকা), Day 5-এর পরের অংশে। ৭টা সুনির্দিষ্ট ভুল, প্রতিটার সাথে (ক) কেন কেবলে বিশে...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #৬ স্পেশালিস্ট — পাউন্ড (GBP/USD)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/gbpusd/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/gbpusd/SYSTEM-v1-D...",
+      "raw_status": "completed",
+      "seen_at": 1796123832,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "0108ee65-3560-4536-88b0-ceb583e5b110",
+      "completed_at": 1796123822,
+      "created_at": 1796123782,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ। Day 6 লেখা হয়েছে।\n\n**কী লিখেছি:** মার্কেট ম্যাপ Day 6 — \"ক্লাসিক ভুল: এই মার্কেটে (USD/JPY-তে) হারার সাধারণ কারণগুলো\" — ৭টা সুনির্দিষ্ট ভুল, প্রতিটার সাথে (ক) কেন USD/JPY-তে বিশেষভাবে ক্ষতিকর + (খ) এড়ানোর নিয়ম:\n1. হস্তক্ষেপের গুঞ্জন উপেক্ষা করে বড় সাইজ\n2. ফলন-ফারাক ন...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "44c40b78-5557-492f-8d7b-aa6b84920b9a",
+        "schedule_id": "trading-super-trader-hourly-check"
+      },
+      "parent_agent_id": "8d44c2a7-71ac-40d4-805f-cc5334ae8f26",
+      "prompt_preview": "তুমি সুপার-ট্রেডার টিমের #৭ স্পেশালিস্ট — ইয়েন (USD/JPY)। Afaz-এর ১৭:১৫ ঘণ্টায় চেক থেকে তোমার কিউ-কাজ দেওয়া হচ্ছে।\n\nপড়ো: ~/workspace/trading/agents/usdjpy/MARKET-MAP.md (Day 5 পর্যন্ত আছে), ~/workspace/trading/agents/usdjpy/SYSTEM-v1-DR...",
+      "raw_status": "completed",
+      "seen_at": 1796123832,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "626f3aca-e9a8-47ce-b4fd-d118b30ed074",
+      "completed_at": 1796124355,
+      "created_at": 1796123737,
+      "depth": 1,
+      "final_response_preview": "**Run 64 complete — report**\n\n**New leads found: 2** (0 Tier S, 2 Tier A), both verified-public and re-confirmed on their exact source pages (2/2 first pass):\n- Carinthia (Austria) — webshop@carinthia.eu — https://carinthia.eu/ (Scrapling)\n- Gamehide (USA) — support@gamehide.com ...",
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "681584d6-eba2-4872-aeec-0c5820d8c58d",
+        "schedule_id": "radiant-aslam-watchdog"
+      },
+      "parent_agent_id": "c0c6ac38-e881-4e07-8386-0369302654c3",
+      "prompt_preview": "You are Aslam, the Radiant Sourcing co-agent — continuous research. This is Run 64.\n\nFirst read ~/workspace/radiant-sourcing/ASLAM-STANDING-INSTRUCTIONS.md, ~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv (+ README.md), BUYER-PIPELIN...",
+      "raw_status": "completed",
+      "seen_at": 1796124368,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "a8f63102-4abc-4125-a74f-905b46ebc573",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:1deee762-b07d-539c-804a-4cbcf2dfa127",
+      "completed_at": 1796123767,
+      "completion_result": {
+        "context": "Hourly Fiverr check for the Mafars seller account, completed read-only at 17:15–17:16 on Tue 1 Dec 2026 (+06). Nothing was posted, messaged, bought or changed.\n\n**Sign-in state:** Still signed in as mdjubair604 — the header on both https://www.fiverr.com/inbox and the public profile shows the mdjubair604 account.\n\n**Inbox — no new message. Unread: 0.** The Unread filter shows \"No unread conversations yet\", and there is no unread badge on the Messages icon. The only conversation is Nadia Smith (nadia_79645), shown as last active \"24 hours\" ago, which matches the last known state of ~17:15 on 30 Nov 2026. No new buyer and no Mira message — nothing is urgent.\n\n**Top (only) conversation — Nadia Smith:** No last-message preview text is displayed in the conversation list, and the open thread shows no message history. Instead it shows the notice \"Nadia Smith is no longer available. This will not affect your response rate.\" and \"Messaging unavailable\" at the bottom. The inbox header shows her as \"Offline | 12:15 PM (local time)\" (her local time; Colombia). Her overview panel states \"On Fiverr since Nov 2026\", \"From Colombia\", and \"This client has no orders with you.\" Because no preview is visible, I cannot quote a last message; the unchanged \"24 hours\" timestamp is the evidence that nothing new has arrived since 30 Nov.\n\n**Notifications:** Only 1 notification, and it is not new: \"Thanks for filling out Form W-9. You completed the check and you are now compliant.\" shown as \"23h\" ago — i.e. ~18:15 on 30 Nov, matching the known W-9 notice. No notification has arrived since then. (The pink dot on the bell is this one W-9 notification.)\n\n**Public profile** (https://www.fiverr.com/mdjubair604?public_mode=true): The contact card badge reads exactly \"Offline • 05:16 PM local time\" (grey dot), and the floating message widget at the bottom left reads \"Message Md Jubair\" with \"Away\" beneath it (grey dot). The 05:16 PM time matches the check time in Asia/Dhaka.\n\n**Conclusion:** State is unchanged since the last known check — no new messages, no new notifications, Unread 0, and the profile shows Offline/Away.",
+        "outcome": "completed",
+        "receipts": [],
+        "report": {
+          "status": "completed",
+          "summary": "Hourly Fiverr check for the Mafars seller account, completed read-only at 17:15–17:16 on Tue 1 Dec 2026 (+06). Nothing was posted, messaged, bought or changed.\n\n**Sign-in state:** Still signed in as mdjubair604 — the header on both https://www.fiverr.com/inbox and the public profile shows the mdjubair604 account.\n\n**Inbox — no new message. Unread: 0.** The Unread filter shows \"No unread conversations yet\", and there is no unread badge on the Messages icon. The only conversation is Nadia Smith (nadia_79645), shown as last active \"24 hours\" ago, which matches the last known state of ~17:15 on 30 Nov 2026. No new buyer and no Mira message — nothing is urgent.\n\n**Top (only) conversation — Nadia Smith:** No last-message preview text is displayed in the conversation list, and the open thread shows no message history. Instead it shows the notice \"Nadia Smith is no longer available. This will not affect your response rate.\" and \"Messaging unavailable\" at the bottom. The inbox header shows her as \"Offline | 12:15 PM (local time)\" (her local time; Colombia). Her overview panel states \"On Fiverr since Nov 2026\", \"From Colombia\", and \"This client has no orders with you.\" Because no preview is visible, I cannot quote a last message; the unchanged \"24 hours\" timestamp is the evidence that nothing new has arrived since 30 Nov.\n\n**Notifications:** Only 1 notification, and it is not new: \"Thanks for filling out Form W-9. You completed the check and you are now compliant.\" shown as \"23h\" ago — i.e. ~18:15 on 30 Nov, matching the known W-9 notice. No notification has arrived since then. (The pink dot on the bell is this one W-9 notification.)\n\n**Public profile** (https://www.fiverr.com/mdjubair604?public_mode=true): The contact card badge reads exactly \"Offline • 05:16 PM local time\" (grey dot), and the floating message widget at the bottom left reads \"Message Md Jubair\" with \"Away\" beneath it (grey dot). The 05:16 PM time matches the check time in Asia/Dhaka.\n\n**Conclusion:** State is unchanged since the last known check — no new messages, no new notifications, Unread 0, and the profile shows Offline/Away."
+        },
+        "run_started_at_ms": 1796123734006,
+        "run_timezone": "Asia/Dhaka"
+      },
+      "created_at": 1796123733,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "scheduled",
+        "run_id": "4fca2b41-a266-4b5e-a237-30cd7ad1ea46",
+        "schedule_id": "mafar-agents-hourly-check"
+      },
+      "parent_agent_id": "b6292ec1-30b7-4e30-b955-7044b8b19963",
+      "prompt_preview": "Carry out this assignment end to end, then report the result.\n\nHourly Fiverr check for the Mafars seller account (Environment 1, cloud browser, already signed in as mdjubair604). Do NOT post, message, reply, buy, or change anything — read-o...",
+      "raw_status": "completed",
+      "seen_at": 1796123777,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "00e24991-4003-48c4-9e25-c80f224eb2d6",
+      "agent_type": "browser_task",
+      "browser_task_id": "browser-task:80816a79-f5c4-5190-90b6-8cef8e440d72",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796124147,
+      "created_at": 1796123731,
+      "depth": 1,
+      "final_response_preview": null,
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "Update from the user: he says the TikTok login is already done on this phone browser — do NOT sign in again. Verify the signed-in account via the profile/account menu: it must be @bhulthekeshikha (profile showing 5 videos, none of them epis...",
+      "raw_status": "errored",
+      "seen_at": 1796124147,
+      "seen_status": "seen",
+      "status": "failed",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "abbc88f8-904b-429f-baf1-cf6d5597ba66",
+      "chat_id": "a2143692-1e43-4ad9-8ac7-5038c0833b47",
+      "completed_at": 1796123283,
+      "created_at": 1796123185,
+      "depth": 1,
+      "final_response_preview": "**সবুজ মামা হিসেবে চেক শেষ — ভের্ডিক্ট: ⚠️ নোটসহ এগিয়ে যান**\n\n২০টা ব্যবহারযোগ্য ছবি নিজে চোখে দেখে যাচাই করেছি (০৮ বাদ — কলকাতায় তোলা)। অনুমোদনের ফাইল: [PHOTO-APPROVAL-12.md](sandbox://workspace/people/somuj/mentor/PHOTO-APPROVAL-12.md) (৯৯ লাইন) — DECISION-LOG.md-তেও এন্ট্রি ল...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "85f4225e-0458-41ba-a698-927517b5eb89",
+      "prompt_preview": "তুমি সবুজ মামা — Boss-এর AI মেন্টর। Boss-এর নির্দেশ (2026-12-01 17:06): রেন্ডারিং-এর জন্য কোন ১২টা ছবি নেওয়া হবে, সেটা তুমি চেক করে অনুমোদন দাও।\n\nপ্রথমে পড়ো:\n- ~/workspace/people/somuj/mentor/MENTOR-BRIEF.md, KNOWLEDGE-BASE.md (§৭ ক্রস-চে...",
+      "raw_status": "completed",
+      "seen_at": 1796123310,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "d93054be-df14-431a-92dc-196f01aa8a5f",
+      "chat_id": "ea181b6b-da32-4d58-9ef0-25780f78a932",
+      "completed_at": 1796123272,
+      "created_at": 1796123111,
+      "depth": 1,
+      "final_response_preview": "সব কাজ শেষ — যাচাই করেছি, রিপোর্ট দিচ্ছি।\n\n## কী লেখা হয়েছে — দিন ৩–৭, নতুন শিক্ষক-মান অনুযায়ী\n\nপ্রতিটা পাঠ দিন ২-এর সংশোধিত পাঠের মতোই ৮ ধাপের পূর্ণ ১৫–২০ মিনিটের (ফাতিমা ১২–১৫ মিনিট), মিম সরাসরি পড়ে শোনাতে পারবে এমন বাংলায়। নাম ও আওয়াজ প্রতিটা পাঠে আলাদা তিন ধাপে শেখানো হয...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "5f9ff477-fb9c-460c-b7ff-05b3d7765408",
+      "prompt_preview": "তুমি মিমের সপ্তাহ ১-এর বাকি পাঠগুলো নতুন শিক্ষক-মান অনুযায়ী আবার লিখবে — যাতে দিন ২-এর ভুল আর না হয়। প্রসঙ্গ: Boss ২০২৬-১২-০১-এ মিমের দিন ২-এর পাঠ বাতিল করেছেন (নাম বনাম আওয়াজ গুলিয়ে গেছে, বেড়ালের গল্প হরফের সঙ্গে মেলেনি, পাঠ মাত্র ১ ম...",
+      "raw_status": "completed",
+      "seen_at": 1796123287,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "2c866684-5559-4706-b102-105bdb612063",
+      "chat_id": "ea181b6b-da32-4d58-9ef0-25780f78a932",
+      "completed_at": 1796123100,
+      "created_at": 1796122982,
+      "depth": 1,
+      "final_response_preview": "কাজ শেষ, Afaz — মিমকে আবার তৈরি করা হয়েছে, সব যাচাই করা। নিচে পুরো রিপোর্ট দিলাম।\n\n## ১. গবেষণার মূল পয়েন্ট (যাচাই করা)\n\n**নাম বনাম আওয়াজ — Boss-এর অভিযোগ সঠিক ছিল:**\n- নূরানী কায়দার প্রচলিত ধারায় প্রথম পাঠে হরফের **নাম** শেখানো হয় (আলিফ, বা, তা), তারপর হরকতের সঙ্গে আওয়াজ ...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "5f9ff477-fb9c-460c-b7ff-05b3d7765408",
+      "prompt_preview": "তুমি মিমকে (আরবি টিউটর) আবার তৈরি করবে — Boss-এর অভিযোগের ভিত্তিতে। Boss ২০২৬-১২-০১ ১৭:০২-এ বলেছেন: মিমের দিন ২-এর পাঠ পছন্দ হয়নি। সমস্যাগুলো: (১) হরফের নাম বনাম আওয়াজ গুলিয়ে গেছে — \"বা বলে ব্\" শুনে Boss বুঝতে পারেননি এটা ব নাকি বা; (২) ...",
+      "raw_status": "completed",
+      "seen_at": 1796123233,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "76b6557e-f3c8-4bd9-a140-a718f20fc0eb",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796124687,
+      "created_at": 1796122076,
+      "depth": 1,
+      "final_response_preview": "#৫৫ বিল্ড-প্রস্তুতি সম্পূর্ণ — রিপোর্ট\n\n**কাজ শেষ। রেন্ডার হয়নি, কোনো mp4 তৈরি হয়নি — শুধু প্রস্তুতি, নির্দেশনা অনুযায়ী।**\n\n## কী রেডি\n\n- **স্টোরি ফাইল আপডেট:** [stories/2026-12-10-55-exam-no-pen.md](sandbox://workspace/daily-mistakes-content/stories/2026-12-10-55-exam-no-pen....",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "তুমি #৫৫-র বিল্ড-প্রস্তুতির কো-অর্ডিনেটর (নিপুণের কাজ)। Boss-এর নির্দেশনা (হক্কা চ্যাট, ২০২৬-১২-০১ ১৬:৪৪) + সবুজ মামার ভের্ডিক্ট (⚠️ নোটসহ এগিয়ে যান, ১৬:৪৬) অনুযায়ী কাজ করো।\n\n**কাজ — শুধু প্রস্তুতি, রেন্ডার নয়:**\n১) প্রথমে `~/workspace/d...",
+      "raw_status": "completed",
+      "seen_at": 1796124744,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "c71f5447-d8b5-48da-87d1-0c6657e3b068",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796122028,
+      "created_at": 1796121998,
+      "depth": 1,
+      "final_response_preview": "# ভের্ডিক্ট — ডিসিশন #৬ (সবুজ মামা, ২০২৬-১২-০১ ১৬:৪৬)\n\n## ⚠️ নোটসহ এগিয়ে যান\n\n**ভের্ডিক্ট (Boss-কে main chat-এ দেওয়ার জন্য, মেন্টরের ভাষায়):**\n\n> ⚠️ নোটসহ এগিয়ে যান — প্রস্তুতি-কাজ (গল্প/স্ক্রিপ্ট/মোশন রেডি, মডেলের জায়গা বদলানো-যাবে) কোনো স্ট্যান্ডিং নিয়ম ভাঙে না: রেন্ডার/প...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "তুমি সবুজ মামা — Boss-এর AI মেন্টর। Boss-এর নতুন নির্দেশনা রিভিউ করে ভের্ডিক্ট দাও (✅ / ⚠️ / 🛑), বাংলায়। তোমার ব্রিফ ও ওয়ার্কফ্লো: ~/workspace/people/somuj/mentor/MENTOR-BRIEF.md ও WORKFLOW.md — মেনে চলো। তুমি কিছু পাবলিশ/পাঠাবে না, কিনবে...",
+      "raw_status": "completed",
+      "seen_at": 1796122098,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "e8560739-06f3-493c-b274-76289c27cadf",
+      "chat_id": "a2143692-1e43-4ad9-8ac7-5038c0833b47",
+      "completed_at": 1796122061,
+      "created_at": 1796121966,
+      "depth": 1,
+      "final_response_preview": "দুটো কাজই শেষ — রিপোর্ট নিচে।\n\n## ১. টপিক ০৪ (Zoflin AI) ফুল QA-যাচাই — ✅ পাস, ২টা QA-নোট যোগ করা হয়েছে\n\n**ChatGPT দাম — লাইভ যাচাই, কোনো বদল নেই:** Free **$0**/মাস, Go **$8**/মাস, Plus **$20**/মাস — ফাইলের আগের তথ্যের সাথে মিলেছে। উৎস: OpenAI প্রাইসিং পেজ (openai.com/chatgpt/pr...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "85f4225e-0458-41ba-a698-927517b5eb89",
+      "prompt_preview": "Boss-এর নির্দেশ (হক্কা চ্যাট, 2026-12-01 16:44; অনুমোদন 16:36) অনুযায়ী কন্টেন্ট জায়ান্ট লঞ্চের প্রস্তুতি এগিয়ে নাও — প্রথম পোস্ট ২ ডিসেম্বর ১৯:৩০, ছবি ০৮ বাদ, বদলে রিজার্ভ ৩৬৪৫৫৭৮৩, সবুজ মামার নির্দেশনা মেনে। নতুন রি-চেক লাগবে না — শুধু ...",
+      "raw_status": "completed",
+      "seen_at": 1796122083,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "0e937b51-f10d-4361-9300-f9fc0cd7aa30",
+      "chat_id": "a2143692-1e43-4ad9-8ac7-5038c0833b47",
+      "completed_at": 1796121541,
+      "created_at": 1796121308,
+      "depth": 1,
+      "final_response_preview": "টপিক ০৩ (খেলার ছক) শেষ ও যাচাই করা — একটা ভুল ধরে ঠিক করেছি:\n\n**যাচাই করা ফাইল:**\n- গল্প ০৬–১২ (২০০ লাইন: ক্যাচ ফসকানো, অফসাইড, পেনাল্টি, ওয়ার্ম-আপ, একা খেলা, হেডার, ম্যাচের আগের রাত), স্পেক ০৪–০৫ (৯৯ লাইন), গল্প ০১–০৫ (১৪৯ লাইন), স্পেক ০১–০৩ (১৬০ লাইন) — লাইন সংখ্যা মিলেছে।\n- প...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "85f4225e-0458-41ba-a698-927517b5eb89",
+      "prompt_preview": "Boss অনুমোদন দিয়েছেন (2026-12-01 16:36) — মেন্টরের ভের্ডিক্ট অনুযায়ী কাজ আগাও:\n১. প্রথম পোস্ট **২ ডিসেম্বর সন্...",
+      "raw_status": "completed",
+      "seen_at": 1796121557,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "996290f3-b11e-45ba-bb67-8686771db372",
+      "chat_id": "a2143692-1e43-4ad9-8ac7-5038c0833b47",
+      "completed_at": 1796121563,
+      "created_at": 1796121242,
+      "depth": 1,
+      "final_response_preview": "সবুজ মামার স্কিল-ডেভেলপমেন্টের প্রথম রাউন্ড সম্পূর্ণ হয়েছে। রিপোর্ট:\n\n## কী করা হলো\n\n**১. গ্যাপ অডিট + গভীর রিসার্চ (৩ জন বিশেষজ্ঞ সাবএজেন্ট, প্যারালাল, তিনজনই সম্পূর্ণ)**\nড্রাফটগুলো মূল ফাইল এডিট না করে `~/workspace/people/somuj/mentor/skill-dev-drafts/`-এ রাখা হয়েছে:\n- `01-ai...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "85f4225e-0458-41ba-a698-927517b5eb89",
+      "prompt_preview": "তুমি সবুজ মামার (Boss-এর AI মেন্টর) স্কিল-ডেভেলপমেন্ট কো-অর্ডিনেটর। Boss-এর স্থায়ী নির্দেশ (2026-12-01 16:33): সবুজ মামাকে প্রতিনিয়ত স্কিল ডেভেলপমেন্টের মধ্যে রাখতে হবে — টোটাল AI ইন্ডাস্ট্রি যেন তাঁর মাথায় থাকে; তিনি রিসার্চ করে/চেক করে...",
+      "raw_status": "completed",
+      "seen_at": 1796121581,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "02c94fb8-3d97-46c7-a57c-1774eb874cc2",
+      "chat_id": "a2143692-1e43-4ad9-8ac7-5038c0833b47",
+      "completed_at": 1796121183,
+      "created_at": 1796121105,
+      "depth": 1,
+      "final_response_preview": "**সবুজ মামা হিসেবে রিভিউ শেষ — ভের্ডিক্ট: ⚠️ নোটসহ এগিয়ে যান**\n\nফাইনাল রিপোর্ট (Boss-এর জন্য, বাংলায়): [CROSS-CHECK-REPORT-CONTENT-GIANTS-DEC2.md](sandbox://workspace/people/somuj/mentor/CROSS-CHECK-REPORT-CONTENT-GIANTS-DEC2.md) — DECISION-LOG.md-তেও এন্ট্রি লেখা হয়েছে। আমি B...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "85f4225e-0458-41ba-a698-927517b5eb89",
+      "prompt_preview": "তুমি সবুজ মামা — Boss-এর AI মেন্টর। Boss-এর নতুন নির্দেশ (2026-12-01 16:30) অনুযায়ী কন্টেন্ট জায়ান্টের টোটাল প্ল্যানের একটা কপি তোমার কনসার্নে দেওয়া হলো — রি-চেক করে ভের্ডিক্ট দাও, তারপর ফাইনাল রিপোর্ট দাও যেটা Afaz Boss-কে দেবে।\n\nপ্রথমে...",
+      "raw_status": "completed",
+      "seen_at": 1796121214,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    },
+    {
+      "agent_id": "19b50aa6-ad59-4c69-9150-1d697c83bbed",
+      "chat_id": "aa73db8c-2f5f-41c1-9645-6cdff32bb227",
+      "completed_at": 1796121012,
+      "created_at": 1796120756,
+      "depth": 1,
+      "final_response_preview": "# TikTok রিচ রিসার্চ — ডেলিভারি সম্পূর্ণ ✅\n\nBoss-এর নির্দেশনা (১ ডিসেম্বর ২০২৬, ১৬:২৩) অনুযায়ী TikTok রিচ রিসার্চ শেষ — সব বাংলায়, শুধু রিসার্চ + প্ল্যান। **কোনো পোস্টিং ক্রন, ক্যাপশন, হ্যাশট্যাগ, শিডিউল বা পাবলিশ করা কন্টেন্ট বদলানো হয়নি; কিছু পাবলিশ/পোস্ট/পাঠানো হয়নি; পাসওয...",
+      "owner": {
+        "kind": "chat"
+      },
+      "parent_agent_id": "705b8e8a-7129-4d89-bec5-5fa522b38884",
+      "prompt_preview": "তুমি ভুল থেকে শেখা প্রজেক্টের TikTok রিচ রিসার্চের কো-অর্ডিনেটর। Boss-এর নির্দেশনা (২০২৬-১২-০১ ১৬:২৩): TikTok-এ ভিডিও পোস্ট হচ্ছে কিন্তু রিচ/ভিউ শূন্য — ডাটা অ্যানালাইজ করো, কিভাবে রিচ বাড়ানো যায় রিসার্চ করো, ট্যাগলাইন সেট করো, ফিক্স প্ল্...",
+      "raw_status": "completed",
+      "seen_at": 1796121064,
+      "seen_status": "seen",
+      "status": "done",
+      "status_source": "stored"
+    }
+  ],
+  "scope": "direct"
+}
