@@ -1,0 +1,43 @@
+---
+display_name: "Property Preservation team"
+summary: "Boss's new US property-preservation BPO venture, run from Bangladesh on a night shift; team of AI co-agents ready 2026-11-30, commercial from 1 December."
+---
+
+# Property Preservation team
+
+## Purpose
+- Boss's new commercial project (Idea Box IDEA-009): a US property-preservation service run from Bangladesh, serving US customers and generating income. Boss worked in US property preservation 2–3 years ago and now wants the program run from Bangladesh.
+- Entry is BPO-first, field later: US field crews work days and take photos; the Dhaka night team (20:00–04:00) organises the photos, does QC, writes bids and submits to the portal, so the US office finds the work done in the morning.
+- The single final plan (PLAN-FINAL.md) was done on 2026-11-30 at about 16:07, superseding the earlier draft plans: price $5–$6 per order or $325 a month starter, trial 1 free order with no portal access, team of 8 roles starting with 5 core. It awaits Boss's approval — 9 decisions in §12.
+- Boss ordered acceleration on 2026-11-30 at 16:25: the long-term plan is too slow — the team is to be ready today (30 November) and commercial from tomorrow (1 December).
+- Team size is Afaz's decision by market analysis: 5 core today, then 10 when volume passes 400+ work orders a week, then 20 at 1,000+ a week. Income doubles only if volume doubles — at a $5.50 average, 20 minutes per order, 5 processors is about $12,100 a month gross and 20 is about $48,400, estimates only, no guarantee.
+- Budget (Boss's correction, 2026-11-30 at about 17:00): the work is done by Afaz's AI co-agents, so there is no human salary — the first-3-months cash budget is about ৳0 (salary ৳0, setup ৳0). A human team would have cost about ৳6,90,000–7,20,000. US-side items (LLC, EIN and the rest) come only at Phase 5, in 3–6 months, under separate approval.
+- Income target set by Boss on 2026-11-30 at about 17:11: if a human earns $100 a day, the team must earn $500 a day — and find the path to $1,000 a day. Honest maths (ACCOUNTS-AND-1000-DAY-PLAN.md): at $5.50 an order, $500 a day is about 91 orders a day (about 637 a week) and $1,000 a day is about 182 a day (about 1,274 a week) — about 13 clients at 100 orders a week each. The Phase 3 target (2–3 clients, 50–100 orders a week) gives only about $40–$80 a day gross. The edge over humans: 24/7 operation, no fatigue, parallel agents, same-day turnaround, scorecard-driven volume.
+
+## Members
+- Jubayer (the user): founder; decides the plan, price, trial, outreach approval and budget.
+- Afaz, the assistant: manages the program and is the final QA gate before anything goes to a client.
+- Five core AI co-agent roles (role names as given; no individual names): গবেষক, সন্ধান, সমন্বয়, চোখ, কণ্ঠ.
+- The wider team is 8 roles; honest readiness on 2026-11-30 was partially ready — 3 roles ready, 5 partial.
+- Boss's friend in the US (no name given): may handle the US-side items; a US requirements summary was made for him (US-REQUIREMENTS-SUMMARY.md) — LLC, EIN, US bank, $1m GL/E&O/auto insurance, background check, licences, field work, national portal applications — needed only at Phase 5 (3–6 months), under separate approval; nothing needed now (BPO-first, Phase 0–2). Boss's passport and signature will still be needed for LLC/EIN/bank, and processing from Bangladesh must be disclosed to the client and agreed upfront.
+
+## Dynamics
+- 10-step workflow: work-order receipt → read → photo sorting → photo QC → bid + PCR → second QC → Afaz final gate → client submission → invoice → follow-up. Shift Dhaka 20:00–04:00 covers the full US Eastern working day.
+- Dry run on 2026-11-30 — sample work order SAMPLE-2026-001 with 4 deliberate errors: PASSED at about 17:10 (Afaz QA-read the full report). All 4 planted errors were caught (missing bathroom after-photo, one photo's date stamp unreadable, a back before-photo from the wrong angle, debris volume in CY not written); bid allowables were all correct ($140 for lines 1–3; $210–$235 with grass; $310–$335 with debris, provisional); BPO invoice maths matched (1 × $5.50 = $5.50). The bid was correctly NOT FINAL (Florida grass exact rate and debris CY unconfirmed) and the field invoice is HELD. The team is ready CONDITIONALLY for 1 real trial order on 1 December (1 free work order, no portal access, Google Docs, Afaz gate, one at a time) — NOT ready for volume or live portal work.
+- No client contact, no spending and no publishing before Boss's approval.
+- Boss's own experience from 2–3 years ago (what he did, which company or platform) is still missing — it is needed for the training pack and the pitch.
+- Accounts: Upwork, Fiverr, LinkedIn and a domain are to be opened by Afaz's team only after Boss's approval — not opened yet. National portals (Safeguard Vendor Web/Photo Direct, MCS Vendor360, Cyprexx, PPW, Pruvan, RepairBase/XactPRM) come from the US client — the team cannot apply directly.
+
+## Themes
+- The Bangladesh night-shift BPO model: Feuern (Dhaka/Chattogram) has done this since 2020 — 20,000+ orders at $1–$8.50 per order; EPPS, Tetradot and American IT Centre work the same way.
+- Market research: ATTOM 2025 filings 367,460 (+14% on the year before), REOs 46,439 (+27%), still 87% below the 2010 peak.
+- BPO first, field later; volume-gated scaling (5 → 10 → 20); payment arrives 30–60 days after the work, so cash must be held ahead — which is why the ৳0 AI-agent budget matters.
+
+## Open threads
+- [x] Dry run on 2026-11-30 — sample work order with 4 deliberate errors; PASSED at about 17:10, all 4 errors caught, bid allowables correct, invoice maths matched; team ready CONDITIONALLY for 1 real trial order on 1 December.
+- [ ] Boss's 5 decisions for launch (2026-11-30): approve the plan, price ($5–$6 per order or $325 a month starter), trial (1 free order, no portal access), outreach approval, team plus 3-month budget.
+- [ ] Final BPO rate decision — still pending from Boss (2026-11-30).
+- [ ] Commercial outreach from 1 December, once Boss approves — no client contact before approval.
+- [ ] Boss's own 2–3-year-ago property-preservation experience details — still missing; needed for training and pitch.
+- [ ] US-side requirements summary for Boss's friend in the US (LLC, EIN, US bank, $1m GL/E&O/auto insurance, background check, licences, field work, national portal applications) — needed only at Phase 5 (3–6 months), under separate approval; nothing needed now (BPO-first, Phase 0–2).
+- [x] First-3-months budget clarified 2026-11-30 — about ৳0 cash, since Afaz's AI co-agents do the work and take no salary (Boss's correction).

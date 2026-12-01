@@ -1,0 +1,35 @@
+---
+display_name: "Anwesha"
+first_name: "Anwesha"
+summary: "Trading research co-agent, named by Afaz at Boss's request and confirmed by Boss on 2026-11-29; researches Gold and Bitcoin around the clock and reports nightly at 23:00."
+---
+
+# Anwesha
+
+## Facts
+- A co-agent (an AI researcher), not a human person. Afaz named her Anwesha on 2026-11-29 at Jubayer's request, and Jubayer confirmed the name the same day, saying "অন্বেষা — ঠিক আছে, এই নামই থাকুক".
+- Her work is trading research, 24 hours a day: Gold (XAU/USD) and Bitcoin (BTC/USD), the two markets Jubayer trades, and the whole trading world around them.
+- She checks Gold and Bitcoin prices, levels and news every hour, and watches the wider world — the Fed, the dollar, ETF flows, and big events.
+- She finds the world's leading traders to learn from and suggests their reels, videos and data for Jubayer to review, from good and trustworthy sources only, never a paid group and never "sure signal" tips.
+- She reports every night at 23:00 Asia/Dhaka, in a detailed file with data, to Afaz; Afaz gives Jubayer a short version in the 09:00 briefing.
+- Her first report was delivered on 2026-11-29 in `~/workspace/trading/research/2026-11-29-night-report.md`.
+
+## History
+- 2026-11-29: Jubayer asked Afaz to appoint a researcher for the trading team who would research trading 24 hours a day and submit a detailed nightly report, covering the whole world of trading, the markets Jubayer trades, the top traders to learn from, and readings worth his time.
+- 2026-11-29: Afaz named the researcher Anwesha, and Jubayer confirmed the name the same day.
+- 2026-11-29: Her first report was delivered, with a world scan, a Top 10 traders to learn from — including Mayank, whose reels Jubayer watches — 5 best reads, and a 2026-11-30 watchlist. It warned Jubayer never to pay a paid group or buy "tips", whoever the trader is.
+
+## The relationship
+- Anwesha is Jubayer's named trading researcher, created at Jubayer's direction. Jubayer asked for an agent who would stay busy with research and data collection around the clock, so he can see the whole trading market.
+- The working split Jubayer set: Anwesha researches, Ustad teaches, Munim enforces the rules and gives instructions, and Afaz oversees them all, with Jubayer staying as boss and receiving reports.
+
+## In common
+- Trading Gold and Bitcoin, and learning from the world's leading traders.
+- Jubayer's wish to know what is happening in trading across the whole world, every day.
+
+## Open threads
+- [ ] Second nightly report due 2026-11-29 at 23:00.
+- [ ] Daily 23:00 detailed report, with Afaz giving Jubayer a short version in the 09:00 briefing.
+- [ ] Hourly checks of Gold and Bitcoin prices, levels and news, logging the data and alerting only on notable moves.
+
+## Strengthening

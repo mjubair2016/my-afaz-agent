@@ -1,0 +1,37 @@
+---
+display_name: "Radiant Sourcing team"
+summary: "The user's Radiant Sourcing work circle; Afaz sends the outreach and Aslam collects buyer data, with a daily 21:00 meeting in the Radiant chat."
+---
+
+# Radiant Sourcing team
+
+## Purpose
+- Radiant Sourcing is Jubayer's foreign buying office, where he is sourcing director. The team exists to find buyers and win orders: Radiant has a good office setup, a merchandising team and good factories, and the bottleneck is buyers — only 1 buyer currently, Crazy Line of Israel, ordering ladies pants.
+- The circle carries the daily outreach operation: 100 mails a day from 2026-11-29, spaced through the day and completed by 21:00, with a daily 21:00 meeting in the Radiant chat.
+- Jubayer put Radiant in this team's hands on 2026-11-28 so it runs on autopilot and he can focus on other work.
+
+## Members
+- [Aslam](../people/aslam.md): co-agent, collects and prepares buyer data and builds the daily batches.
+- Jubayer (the user): sourcing director of Radiant Sourcing.
+- Afaz, the assistant: Jubayer appointed him Radiant's sourcing manager; he sends the outreach mails from Aslam's data and watches the inbox for replies and bounces. (Not the human friend Afaz of the same name.)
+- Radiant's partners and merchandising team: named in the evidence only as partners and a merchandising team, with no individual names given.
+
+## Dynamics
+- Roles are fixed by Jubayer: Aslam collects buyer data, Afaz sends the mails from that data.
+- Radiant talk happens only in the Radiant chat, never in the main chat; a separate chat and folder exist for Radiant for that reason.
+- Jubayer meets the team every day at 21:00 Asia/Dhaka in the Radiant chat for Aslam's daily report and discussion of that day's sourcing and sending.
+- Work in the Radiant buyer sourcing folder in Notion is never held waiting for Jubayer's approval: Aslam keeps entering work there continuously, even if approval cannot be given in time.
+- All buyer mails are tracked in one master list, `~/workspace/radiant-sourcing/buyer-list/BUYER-LIST.csv` (one row per email, with Status), which Aslam's new leads are appended to and Afaz updates as mails are sent, bounce, or get replies; the Notion "Radiant Buyer List" database mirrors it.
+
+## Themes
+- Buyer outreach at volume: 100 mails a day, verified Sendable addresses only, spaced out, with bounce checks after the first 20 and a pause if Hostinger blocks or the bounce rate jumps.
+- The single current buyer, Crazy Line (Israel): 2 styles shipped 2026-11-27, 1 style pending shipment 2026-11-29, new development ongoing.
+- Replies and bounces arrive in the Hostinger inbox (jubair@radiantsourcing.net), not Outlook; Afaz informs Jubayer immediately on any reply or bounce, not just at the 21:00 report.
+- Excluded buyers: Galeria Karstadt Kaufhof and Belk were both dropped permanently by Jubayer on 2026-11-29 and must not be mailed — Galeria was on hold for insolvency, Belk lists Bangladesh as a restricted production country. The 2026-11-30 batch was re-fixed to exactly 100 with a replacement lead, and Aslam was put on research 24 hours a day to keep adding leads and build the 2026-12-01 batch.
+
+## Open threads
+- [ ] 100 outreach mails a day from 2026-11-29, completed by 21:00 each day.
+- [ ] Daily 21:00 meeting and Aslam's report in the Radiant chat, first run 2026-11-29 at 21:00.
+- [ ] Ernsting's family mail bounced on 2026-11-28 ("Recipient address rejected: Access denied"); find an alternative sourcing contact before resending to them.
+- [ ] Galeria Karstadt Kaufhof and Belk are dropped permanently — do not send to either.
+- [ ] 2026-11-30 batch of exactly 100 ready; Aslam to keep researching 24 hours a day and build the 2026-12-01 batch.

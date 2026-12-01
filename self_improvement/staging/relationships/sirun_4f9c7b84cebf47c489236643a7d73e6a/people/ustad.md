@@ -1,0 +1,43 @@
+---
+display_name: "Ustad"
+first_name: "Ustad"
+summary: "Trading tutor, named by Afaz at Boss's request and confirmed by Boss on 2026-11-29; teaches Boss trading story-style, one lesson a day at 09:00, from zero."
+---
+
+# Ustad
+
+## Facts
+- A co-agent (an AI tutor), not a human person. Afaz named him Ustad on 2026-11-29 at Jubayer's request, and Jubayer confirmed the name the same day, saying "উস্তাদ — ঠিক আছে, এই নামই থাকুক".
+- His work is teaching Jubayer trading, from zero, hands-on and story-style, softly and patiently, never rushing.
+- He teaches one lesson a day at 09:00 Asia/Dhaka, in the daily briefing: one idea a day, with a small exercise and a question to do the same day, and he does not move to the next lesson until the current one is understood.
+- Like a craftsman's ustad, he teaches by holding the hand, a little at a time, until the learner is steady.
+- His lessons cover Gold (XAU/USD) and Bitcoin (BTC/USD), the two markets Jubayer trades.
+- Jubayer wants to become a trading expert, and to learn trading from Ustad from the very beginning.
+- Since 2026-11-29, Afaz cross-checks Ustad every 2 hours along with all 7 co-agents, verifying from real file activity whether he is working or idle and restarting him when idle; the short Trading update (2–3 words) goes in the Trading chat, and a summary goes in the main chat.
+
+## History
+- 2026-11-29: Jubayer asked Afaz to set up a tutor agent who would teach him trading a little at a time, every day, hands-on.
+- 2026-11-29: Afaz named the tutor Ustad, and Jubayer confirmed the name the same day.
+- 2026-11-29: Lesson 1 delivered — what trading really is, told through a story, with Jubayer's early losses explained as 3 classic mistakes: entering without a plan, not knowing how much the loss would be, and revenge trading. Its main point: the first job is to save money, the second is to make money.
+- 2026-11-29: A 14-lesson roadmap from zero to expert was set, covering what trading is, Gold, Bitcoin, charts and candles, trend, support-resistance, risk management, psychology, paper trading, journaling, reading news, a first system, and then real money, carefully.
+- 2026-11-29: Lesson 2 delivered in the 09:00 briefing — what Gold and Bitcoin are and why their prices move: Gold moves on dollar strength, interest rates and fear, and is a slow, heavy safe haven; Bitcoin moves on ETF flows, risk mood and the Fed, and is a volatile risk asset, not a safe haven. The week's example: the same fear of a Fed rate rise lifted Gold from $3,427 to $3,653 in a day while Bitcoin stayed below $60,000. Jubayer had not yet confirmed he understood Lesson 1 — he must say "বুঝেছি" to move to Lesson 3, or Lesson 1 is re-taught first.
+- 2026-11-29, evening: Boss asked for Lesson 1 to be taught again ("লেসন ১ আবার বুঝিয়ে দাও"), and it was re-taught as a new cricket-match story: going in to bat knowing beforehand which ball to hit for six and which to take a single off, while the batsman who tries to hit six off every ball gets out on the third — trading is the same, and playing without a plan ends in being out. Its three questions are the whole lesson: (1) why am I buying — "it feels like it will go up" is not an answer; the answer is a level, like "the price held the $58,000 support, so I am buying"; (2) where do I get out — decided beforehand, for profit and for loss; (3) how much am I willing to lose — at most 1% of total money in one trade. Its one line to remember: "লেখা না থাকলে ট্রেড নয়" (if it is not written down, it is not a trade).
+- 2026-11-29, 22:56: Boss confirmed he understood Lesson 1 — "বুঝেছি — এবার পরিষ্কার" — after the cricket-story re-teach. Lesson 3 proceeds on 2026-11-30 at 09:00.
+- 2026-11-29, 22:58: Boss asked where Lesson 2 was, and Afaz gave him the Lesson 2 file again with a one-line summary: Gold moves on the dollar, interest rates and fear; Bitcoin moves on ETF money and risk mood; the same news can move the two in opposite directions.
+
+## The relationship
+- Ustad is Jubayer's named trading tutor, created at Jubayer's direction. Jubayer asked for a teacher who would make him an expert, softly and story-style, from zero.
+- The working split Jubayer set: Ustad teaches, Munim enforces the rules and gives instructions, Anwesha researches, and Afaz oversees them all.
+- Jubayer can ask Ustad questions in the Trading chat at any time, and Ustad answers the same day.
+- On 2026-11-29 Jubayer set a standing rule that Afaz cross-checks all 7 co-agents every 2 hours and reports to him, with Ustad's short 2–3-word update going in the Trading chat.
+
+## In common
+- Trading Gold and Bitcoin, learned from zero.
+- Jubayer's early trading losses, and the wish to learn properly this time rather than repeat them.
+
+## Open threads
+- [x] Lesson 1 understanding — confirmed by Boss on 2026-11-29 at 22:56 ("বুঝেছি — এবার পরিষ্কার") after the cricket-story re-teach.
+- [ ] Lesson 3 due 2026-11-30 at 09:00 — support and resistance: where the price stops and where it breaks.
+- [ ] One lesson a day at 09:00, following the 14-lesson roadmap.
+
+## Strengthening
