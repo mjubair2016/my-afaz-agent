@@ -1,0 +1,18 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && sed '"'"'s/run55-play-notfound.json/run56-play47-notfound.json/; s/run56-apple-leads.json/run58-apple-leads.json/; s/run56-apple-notfound.json/run58-apple-notfound.json/; s/Run 56 — Apple/Run 58 — Apple/; s/APPLE: leads/APPLE: leads/'"'"' run56-apple.py > run58-apple.py && python3 -m py_compile run58-apple.py && echo COMPILE-OK && nohup python3 run58-apple.py > run58-apple.log 2>&1 & echo "launched pid $!"'
+
+'python3' 'run58-apple.py'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Omar%20Effendi&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Gran%20Chapur&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Grand%20Way&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Designer%20Depot&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Les%20Ailes%20de%20la%20Mode&entity=software&limit=5'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://itunes.apple.com/search?term=Me%20Salve&entity=software&limit=5'
+

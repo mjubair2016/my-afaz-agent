@@ -1,0 +1,45 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd /home/hatch/workspace/radiant-sourcing && cat > run31-chain4.sh <<'"'"'EOF'"'"'
+#!/bin/bash
+# Run 31 — fetch the two missed wave-2 batches AR + AS (one at a time).
+cd /home/hatch/workspace/radiant-sourcing
+for t in AR AS; do
+  echo "=== starting batch $t $(date -u +%H:%M:%S) ===" >> run31-chain4.log
+  python3 -u run31-fetch.py run31-batch$t.json > run31-batch$t.log 2>&1
+  echo "=== batch $t done $(date -u +%H:%M:%S) ===" >> run31-chain4.log
+done
+echo "ALL DONE $(date -u +%H:%M:%S)" >> run31-chain4.log
+EOF
+chmod +x run31-chain4.sh && nohup bash run31-chain4.sh > run31-chain4.out 2>&1 &
+sleep 2
+echo "chain4 launched"'
+
+'bash' 'run31-chain4.sh'
+
+'python3' '-u' 'run31-fetch.py' 'run31-batchAR.json'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://seibu.co.id'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://eigeradventure.com'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://zoya.co.id'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://rabbani.co.id/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://moc.co.id/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://matahari.com/contact-us'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://minimal.co.id/contact-us'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://dianpelangi.com/contact-us'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://centro.co.id/contact-us'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://nevada.co.id/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://theexecutive.co.id/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://yongkikomaladi.com/contact-us'
+

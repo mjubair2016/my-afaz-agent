@@ -1,0 +1,40 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && chmod +x run31-chain2.sh && nohup bash run31-chain2.sh > run31-chain2.out 2>&1 & echo "chain2 launched pid $!"; sleep 45; cat run31-chain2.log; python3 -c "
+import json, glob
+tot = sum(len(json.load(open(f))) for f in glob.glob('"'"'run31-batch*-leads.json'"'"'))
+print('"'"'TOTAL LEADS SO FAR:'"'"', tot)
+"'
+
+'bash' 'run31-chain2.sh'
+
+'python3' '-u' 'run31-fetch.py' 'run31-batchAT.json'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://peachjohn.co.jp/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://cecilmcbee.jp/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://matsuya.com/pages/privacy-policy'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://energie.it'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://right-on.co.jp/contact-us'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://mac-house.co.jp/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://meltinpot.com'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://missselfridge.com'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://cacharel.jp/privacy-policy'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://freemantporter.com/pages/contact-us'
+
+'/home/hatch/workspace/tools/scrapling-venv/bin/python' '-c' 'from scrapling.fetchers import Fetcher
+f = Fetcher.get('"'"'https://kastane.jp/'"'"', stealthy_headers=True, network='"'"'live'"'"')
+print(f.status)
+print(f.html_content or '"'"''"'"')
+'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://letempsdescerises.com/contact-us'
+

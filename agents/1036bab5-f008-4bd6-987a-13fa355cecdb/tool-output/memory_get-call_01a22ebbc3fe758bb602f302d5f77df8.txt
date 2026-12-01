@@ -1,0 +1,256 @@
+# Memory file `memory/2026-11-30.md`
+
+```markdown
+
+## Aranya hourly research — 19:15 Asia/Dhaka
+- Light slice: web + social search. No new facts — the Reuters return-to-work story (factories largely back, 15–16 shut, $428M lost, $254M orders moved) is fully syndicated and recycled everywhere. Two small fresh angles logged: RT India framing the recovery as "too late" ("orders have gone to India") and Daily Inqilab Kaliakair floor photos ("production in full swing").
+- No new people: target list at 40-person cap; candidates Nafis-Ud-Doula and Imtinan Ahmad still queued for the next opening / Sunday prune. No competitor note (two already added today — Farhad 01:15, Dr. Rubana Huq 02:15). BGMEA detailed report still not seen; UDYOG applications close today; new ৳17,000 wage takes effect 1 Dec.
+- Logged in ~/workspace/social-media-marketing/co-agent-aranya/hourly-log.md (19:15 entry). No chat message sent, per task.
+
+## ভুল থেকে শেখা টিম ঘণ্টায় ফলো-আপ — 19:15 Dhaka
+- নিপুণ: গত ১ ঘণ্টায় #৩৮ সম্পূর্ণ — স্টোরি 18:19, CompositionEp38.tsx 18:49, রেন্ডার v1 mp4 18:52 (7,001,825 bytes, 1040f/34.67s), কভার A/B 18:53, BUILD.md 19:06। #৩৮ v1 FINAL — Afaz QA-পাস + সেলফ-অ্যাপ্রুভড ~19:05 (md5 b070c23f…); স্লট ৭ ডিসে 16:00, IG + TikTok ONLY। #৩৯-এর বিষয় এখনো ঠিক হয়নি (BUILD.md অনুযায়ী) — পরের পর্বের টপিক লাগবে।
+- প্রচার: গত ১ ঘণ্টায় নতুন ফাইল নেই — বসে আছে। শেষ অ্যাক্টিভিটি 14:42 Dhaka (GROWTH-TRACKER.md, WEEKLY-REPORT-2026-12-06.md, AUDIENCE-LEADS-2026-11-30.md)।
+- বাণিজ্য: গত ১ ঘণ্টায় নতুন ফাইল নেই — বসে আছে। শেষ অ্যাক্টিভিটি 14:59 Dhaka (MARKET-RESEARCH-v1, TARGET-BRANDS-v1, MEDIA-KIT-v1, RATE-CARD-v1, SETUP-REPORT)।
+- ব্লকার: #৩৯-এর বিষয় অনির্ধারিত; প্রচার/বাণিজ্য ~৪ ঘণ্টা ধরে নিষ্ক্রিয়।
+
+## 19:15 Dhaka — Mafars hourly check (cron mafar-agents-hourly-check)
+- Files changed this hour: profiles/fiverr-gig-04-data-entry-va.md (18:24, Boss-approved prices $20/$40/$75), profiles/fiverr-gig-02-seo.md (18:56, still draft Basic $15), MARKETING-PLAN.md (18:56, Help Center research).
+- Ground truth applied: Gig 1 LIVE since ~17:55, Gig 4 LIVE since ~18:37; Gigs 2/3 drafts; Gig 5 held till Level 1. Earlier HOURLY-LOG entries (16:15–18:15) calling Gigs 1/4 unverified drafts are stale.
+- No orders/inbox/Mira messages recorded in workspace; Fiverr seller inbox not directly checkable (MCP buyer-side only). No new blocker; note Gig 2 Basic $15 may hit the $20 minimum at publish.
+- Hourly report sent to the Mafars side chat (মাফার — AI আউটসোর্সিং ফার্ম); run logged in ~/workspace/mafar/HOURLY-LOG.md.
+
+## সুপার-ট্রেডার টিম ঘণ্টায় ফলো-আপ — 19:15 Dhaka
+- ১০ স্পেশালিস্ট (১৮:০৩–১৮:০৫-এ নিয়োগ) প্রথম কাজে আছে — ডিপ রিসার্চ + সিস্টেম v1 খসড়া; গত ঘণ্টায় নতুন ফাইল আউটপুট নেই; প্রথম রিপোর্ট মুনিমকে রাত ২০:০০-এ।
+- মুনিম: Day 0 স্প্রিন্ট চলছে; শেষ আউটপুট 01-market-microstructure.md (১৭:৩৪) ও 02-boss-mistakes.md (১৭:৪৪) — ২ ঘণ্টার মধ্যে, বসে নেই।
+- কাউকে নতুন কিউ-কাজ দেওয়া হয়নি — সবাই নির্ধারিত কাজে আছে; প্রথম চেকপয়েন্ট ২০:০০ (১০ জনের রিপোর্ট)।
+- ১২ লাইনের বাংলা রিপোর্ট Trading চ্যাটে পাঠানো হয়েছে (submission 50ec578b-316c-4716-ab8a-d7c39b33c1ce — গ্রহণের রসিদ মাত্র, ডেলিভারি নিশ্চিত নয়)।
+
+## উস্তাদের ঘণ্টায় শেখা — 19:15 Dhaka
+- টেকনিক: The Long Upper Wick — রিজেকশন পড়া (উপরের লম্বা ছায়া)।
+- বাজার: BTC $59,614.29 (19:10 Dhaka, Finnhub); 30 Nov ক্যান্ডেল high $60,652.01 — $61,000-এ 29 Nov-ও রিজেকশন; Gold $3,658.73 (16:40 Dhaka, XAU Meter), early Asia $3,703.09 ছুঁয়ে ফেরত (CEOWORLD)।
+- ফাইল: ~/workspace/trading/lessons/hourly/2026-11-30-19-long-upper-wick.md — Afaz QA-passed, Boss-এর ১০ ভুলের সাথে সাংঘর্ষিক নয়।
+
+## কো-এজেন্ট ক্রস-চেক — ১৯:১৫ (ঢাকা)
+- আসলাম — কাজ চলছে (run42: ৩৩ ভেরিফায়েড বায়ার, ফাইল ৭:১১; রান সক্রিয়; BUYER-LIST.csv ২,৭৭৭ লাইন)।
+- অপু — বসে ছিল (শেষ আউটপুট ৬:০২, ডিপ-রিভিউ) → আবার চালু: ৫ ডিসেম্বরের ৫টি প্রপোজাল (৪১–৪৫) লিখছে।
+- অরণ্য — কাজ চলছে (hourly-log ৬:১৬)।
+- মুনিম — বসে ছিল (শেষ আউটপুট ৫:৪৪) → আবার চালু: Day 0 স্প্রিন্ট, 01-market-microstructure.md v1 শেষ করছে; রাত ৮টায় স্পেশালিস্টদের প্রথম রিপোর্ট নেবে।
+- উস্তাদ — কাজ চলছে (ঘণ্টার শেখা #১৮, ৬:২৮ — Round-Number Levels; Boss-এর নতুন ঘণ্টায়-শেখা নির্দেশ চলছে)।
+- অন্বেষা — কাজ চলছে (research ফাইল ৭:১৬-এর দামসহ আপডেট)।
+- নিপুণ — কাজ চলছে (পর্ব #৩৮ v1 FINAL ৭:০৬, QA-র জন্য জমা)।
+- স্ট্যাটাস বোর্ড আপডেট: ~/workspace/co-agent-status/index.html; ৫ গ্রুপ চ্যাটে আলাদা সংক্ষিপ্ত আপডেট পাঠানো হয়েছে।
+- মুনিমের পুনরায় চালু করা রান শেষ (৭:২৫): 01-market-microstructure.md v1 সম্পূর্ণ, specialist-report-checklist.md নতুন, day-0-summary.md তৈরি; ৮টার স্পেশালিস্ট রিপোর্টের প্রস্তুতি সম্পূর্ণ। অপু এখনো চলছে (৫ ডিসেম্বরের প্রপোজাল)।
+
+## Property Preservation — Practice WO #3 সৎ সংশোধন: আসল স্কোর ২/৪ (৩০ নভেম্বর ~১৯:১৭)
+- সাবএজেন্ট Practice #3 (SAMPLE-2026-003, Columbus OH, FHA, Initial Secure + Board-up + Grass Initial + Debris) **PASS ৪/৪ দাবি** করেছিল — Afaz পুরো `PRACTICE-3-REPORT.md` পড়ে গেটে সেই দাবি **বাতিল**: সৎ স্কোর **২/৪**।
+- ধরা পড়েছে: (ক) board-up-এর after ফটো নেই; (ঘ) board-up united-inch ভুল — ৩৬+৪৮=৮৪ UI × $0.90 = **$75.60** (ড্রাফট $43.20), নিজে পুনঃগণনা করে যাচাই। আরও ২টি আসল অসঙ্গতি ধরা পড়েছে: debris bid-এ "(মাপের ফটো আছে)" লেখা থাকলেও প্যাকেজে মাপের ফটো ছিল না; PCR-এর ইউটিলিটি ঘর চিহ্নিত না করে ফাঁকা।
+- **মিস হয়েছে ২টি রোপণ করা ভুল** — রান্নাঘরের ফটোতে ভুল লেবেল "বাথরুম", ঘাসের after ফটোতে তারিখের স্ট্যাম্প নেই — কারণ **তাদের প্রমাণ প্যাকেজেই লেখা ছিল না**; ধরা সম্ভব ছিল না। এটা টিমের দোষ নয়, **প্যাক-ডিজাইনের দোষ (Afaz-এর নিজের)** — Practice #2-এর একই ধরনের ত্রুটির পুনরাবৃত্তি।
+- Blindness আসল ছিল (উত্তরমালা খোলা হয়নি); #2-এর শিক্ষা ধরে রাখা হয়েছে (অকুপেন্সি "Unknown" ✓, ঘাস একই অ্যাঙ্গেল ✓)। Bid অঙ্ক যাচাই: $175.60 / $255.60 / $355.60; ইনভয়েস ১ × $5.50 = $5.50 ✓।
+- **সংশোধনী একই দিনে:** প্যাক §৭ ঠিক করা হয়েছে — ২টি ভুলের প্রমাণ এখন প্যাকেজে লেখা, debris মাপের ফটো যোগ, ইউটিলিটি "Unknown — to confirm" চিহ্নিত। তবে এই WO আর blind রান করা যাবে না (টিম উত্তর জানে) — পরের অনুশীলন Practice #4।
+
+## Property Preservation — আউটরিচ ড্রাফট, WO ট্র্যাকার, ইনভয়েস টেমপ্লেট তৈরি (৩০ নভেম্বর)
+- Boss "কাজ চালিয়ে যাও" বলার পর তৈরি: `OUTREACH-DRAFT.md` (ইমেইল + Upwork প্রপোজাল + LinkedIn মেসেজ — **কোথাও পাঠানো হয়নি**, Boss-এর অনুমোদনের পরেই পাঠানো যাবে; টার্গেট ছোট/আঞ্চলিক US ভেন্ডর, বড় national নয়), `WO-TRACKER.csv` (SAMPLE-2026-001 ও 002-এর স্যাম্পল সারিসহ), `INVOICE-TEMPLATE.md` (Net 30 শর্ত, আমাদের ভুলে রিজেকশন হলে সংশোধন ফ্রি, Afaz গেট ছাড়া পাঠানো নয়)।
+
+## Property Preservation — Boss BPO রেটের সিদ্ধান্ত Afaz-কে দিলেন + নিজের অভিজ্ঞতা জানালেন (৩০ নভেম্বর ১৯:২০)
+- **Boss-এর নির্দেশ:** "তুমি [BPO rate] কত দিবা এটা মার্কেট analyze করে তুমি দেখো কোনটা standard সেটা তুমি দিবা" — রেট নির্ধারণের দায়িত্ব Afaz-এর। আগের পেন্ডিং আইটেম "Boss-এর চূড়ান্ত BPO দর সিদ্ধান্ত" এতে **সমাপ্ত/সুপারসিডেড**।
+- **Boss-এর অভিজ্ঞতার বিবরণ (আগের পেন্ডিং আইটেমও এতে সমাপ্ত):** ২–৩ বছর আগে তিনি এই প্রপার্টি বিজনেস নিয়ে পড়াশোনা করেছিলেন। তাঁর জানা মডেল: পুরনো/খালি/বাজেয়াপ্ত প্রপার্টি ব্যাংক ক্যাপচার করে → টিম ছবি তোলে → ছবি আউটসোর্সারদের কাছে যায় → তারা লিস্ট/অ্যানালাইজ করে কস্টিং দাঁড় করায় → কস্টিং কন্ট্রাক্টরদের মেইল করা হয় → কন্ট্রাক্টররা আউটসোর্সারদের পেমেন্ট করে প্রজেক্ট উঠাতে/রিক্লিন/ফিনিশ করতে। তিনি জানতেন Kazi IT ও বাংলাদেশের অনেক কোম্পানি এই আউটসোর্সিং সার্ভিস দেয়; তাঁর টার্গেট ছিল ভবিষ্যতে IT-তে কিছু করলে এটা নিয়ে কাজ করবেন।
+- **Boss-এর নতুন নির্দেশ:** Afaz-এর টিম US কন্ট্রাক্টরদের সঙ্গে ডিলে যাবে; কোথায় অ্যাকাউন্ট খুলতে হয়, কন্ট্রাক্টররা কোথায় কাজ দেয়, সরাসরি ডিল সম্ভব কি না, পেমেন্ট কীভাবে/কোথায় নিতে হয় — সব অ্যানালাইসিস করে **সিস্টেম তৈরি** করতে হবে।
+
+## Property Preservation — BPO রেট নির্ধারিত (Afaz-এর সিদ্ধান্ত, ৩০ নভেম্বর)
+- `RATE-DECISION.md` তৈরি; PLAN-FINAL §১২ সিদ্ধান্ত ৪ এখন **ঠিক হয়েছে**; OUTREACH-DRAFT ও INVOICE-TEMPLATE-এ চূড়ান্ত রেট বসানো হয়েছে।
+- **রেট:** স্ট্যান্ডার্ড **$5.50/WO**; অতিরিক্ত bid **+$1**; রিটেইনার **$325/মাস (≤50 WO), $525/মাস (51–100), $959/মাস (ফুল-টাইম ডেডিকেটেড)**; ট্রায়াল **১টি WO ফ্রি** (পোর্টাল ছাড়া, Google Docs); আমাদের ভুলে রিজেকশন হলে সংশোধন ফ্রি; পেমেন্ট Net 30 (বাস্তবে ৩০–৬০ দিন লাগতে পারে)।
+- **মার্কেট ভিত্তি (যাচাই করা):** Feuern (চট্টগ্রাম) $1.00–$8.50/WO + $1/অতিরিক্ত bid; Malviy $6/WO ফ্ল্যাট; ASL BPO-র প্রকাশিত রিটেইনার হুবহু $325/$525/$959; Upwork লাইভ জব (৩০ নভে, Safeguard VendorWeb ডেটা এন্ট্রি) $5.00–$8.50/ঘণ্টা; Upwork ফ্রিল্যান্সার $5–$20/WO। $5.50 = যাচাই করা $5–$6 ক্লাস্টারের মাঝখানে।
+- সৎ সতর্কতা রেকর্ডে আছে: রেট ঠিক হওয়া মানে ক্লায়েন্ট পাওয়া নয়; আয়ের কোনো গ্যারান্টি নেই।
+
+## Property Preservation — Boss-এর মডেল যাচাই + সম্পূর্ণ সিস্টেম ডক (৩০ নভেম্বর)
+- `EXPERIENCE-AND-MODEL.md` তৈরি। Boss-এর মডেল **মূলত সঠিক**; ২টি সংশোধন: (১) ব্যাংক সরাসরি কাজ দেয় না — প্রবাহ **ব্যাংক/সার্ভিসার → ন্যাশনাল (Safeguard/MCS/Cyprexx) → লোকাল ভেন্ডর → BPO**; (২) BPO টিম মাঠের কাজ করে না, **কাগজপত্র** করে (ফটো QC, PCR, bid, ইনভয়েস, পোর্টাল আপডেট) — ছবিই প্রোডাক্ট, ছবি ছাড়া টাকা নেই; over-allowable কাজে আগাম অনুমোদন ছাড়া টাকা মেলে না।
+- **Kazi IT যাচাই:** Kazi IT Center — ২০০৯ থেকে, ঢাকায় ~১,০০০ কর্মী, US-এ ৪টি অফিস, ২০১৫-তে নিজের US প্রিজারভেশন কোম্পানি Virtuworx; Happy Homes BPO অধিগ্রহণ ২০১৮। হুবহু PLAN-FINAL-এর পথ (আগে অফশোর সার্ভিস, পরে নিজের US কোম্পানি)। অন্য প্রতিযোগী (যাচাই করা): WinBridge (ঢাকা, ২০১৯–, ক্লায়েন্ট Guardian/MCS/Brookstone), EPPS (২০১৬–, ৫০+ ক্লায়েন্ট দাবি), ASL BPO, American IT Centre (উত্তরা), Feuern (চট্টগ্রাম, ২০,০০০+ WO দাবি)।
+- **কাজের ৬টি চ্যানেল:** Upwork (লাইভ প্রমাণসহ), Fiverr, LinkedIn, সরাসরি ইমেইল আউটরিচ, Facebook ভেন্ডর গ্রুপ, রেফারেল/স্কোরকার্ড। **সরাসরি ডিলই স্ট্যান্ডার্ড BPO মডেল** — দালাল লাগে না। ন্যাশনালদের ভেন্ডর পোর্টালে এখন আবেদন নয় (ফিল্ড ভেন্ডরের জন্য; US LLC + $1m ইন্স্যুরেন্স লাগে — Phase 5)।
+- **পেমেন্ট রেল (যাচাই করা):** **Payoneer-ই প্রধান পথ** — BD বাসিন্দাদের USD রিসিভিং অ্যাকাউন্ট, Upwork/Fiverr-এর সঙ্গে সরাসরি যুক্ত, BD ব্যাংকে ১–৩ দিনে বা bKash-এ তোলা যায়। **Wise BD বাসিন্দাদের রিসিভিং অ্যাকাউন্ট দেয় না** (শুধু বিদেশ থেকে BD-তে পাঠানো যায়) — পেমেন্ট নেওয়ার পথ নয়। **PayPal বাংলাদেশে নেই।** সরাসরি ব্যাংক ওয়্যার বিকল্প।
+- **ক্যাশ ইনসেনটিভ (যাচাই করা, রেট বদলায় — দাবির আগে পুনঃযাচাই লাগবে):** ব্যক্তিগত ফ্রিল্যান্সার ২.৫% অটো; IT/ITES কোম্পানি (BASIS মেম্বার, PRC + অডিটসহ) ৬% (২০২৬; আগে ১০% ছিল; LDC গ্র্যাজুয়েশন নভে ২০২৬-এর পর বদলাতে পারে)।
+- **এখনো কিছুই খোলা/পাঠানো হয়নি** — Payoneer, Upwork/Fiverr/LinkedIn অ্যাকাউন্ট, আউটরিচ সব Boss-এর অনুমোদনের অপেক্ষায়।
+
+## Property Preservation — Practice WO #4 FAIL (কঠোর শর্তে) ৩/৪ (৩০ নভেম্বর ~১৯:২৩)
+- `PRACTICE-4-REPORT.md` — SAMPLE-2026-004 (Miami FL, FHA, Initial Secure + Grass Recut + Debris), সত্যিকারের blind (উত্তরমালা খোলা হয়নি)। সাবএজেন্ট নিজেই FAIL ঘোষণা করেছিল; Afaz পুরো রিপোর্ট পড়ে গেটে **নিশ্চিত করেছেন: স্কোর ৩/৪, FAIL বহাল**।
+- ধরা পড়েছে: ঘাসের after ভুল অ্যাঙ্গেল; PCR-এ অকুপেন্সি অনুমানে "Occupied" (সঠিক "Unknown"); debris bid 3 CY বনাম মাপের ফটোতে 2 CY — **$150 → $100 ($50 বেশি ধরা হয়েছিল)**। Bid যাচাই: সংশোধিত মোট $280 (পরিসর $265–$290), ড্রাফট ছিল $330; ইনভয়েস ১ × $5.50 = $5.50 ✓। #2-এর ভুলের ধরন আবার রোপণ করে ধরা পড়েছে — retention প্রমাণিত।
+- **মিস (আসল টিমের ভুল, প্যাকের দোষ নয়):** লকবক্সের **before ফটো নেই** — before তালিকায় শুধু পুরোনো তালা, after-এ নতুন তালা + লকবক্স। প্রমাণ প্যাকেজেই ছিল; টিম before/after ইনভেন্টরি আইটেম ধরে মেলায়নি। টিম ৪র্থ ভুল হিসেবে রাস্তার ভিউকে "প্রার্থী" চিহ্নিত করেছিল (নিশ্চিত দাবি করেনি — সৎ reporting)।
+- **শিক্ষা:** before/after ইনভেন্টরি তুলনা — প্রতিটি after আইটেমের before প্রতিরূপ থাকতে হবে, উল্টোটাও।
+- **Practice #5 তৈরি ও রান চলমান (পেন্ডিং):** SAMPLE-2026-005 (Pittsburgh PA, Initial Secure + Dry Winterization + Grass Recut + Debris) — ঠিক ওই মিস করা দক্ষতার পুনঃপরীক্ষা (লকবক্সের after ফটো নেই) + over-allowable recut $95 (পরিসর $65–$90-এর উপরে) + winterization ট্যাগে ছাপা স্ট্যাম্প নেই + PCR ক্ষতির ম্যাপিং নেই। ফলাফল এখনো আসেনি।
+
+## ভুল থেকে শেখা — পর্ব #৩৮ v1 FINAL, Afaz QA-পাস + সেলফ-অ্যাপ্রুভড (৩০ নভেম্বর ~১৯:০৫)
+- আগের "#৩৮ সেলফ-চেক পাস, QA-র জন্য জমা" অবস্থা SUPERSEDED — Afaz নিজে যাচাই করে FINAL করেছে: md5 `b070c23f1529825a4ad97fab41833f2f`, 7,001,825 bytes, 1040f/34.67s, 1080×1920 30fps; mean −23.3 dB, max −4.0 dB; নীরবতা ঠিক একটা দুই থ্রেশহোল্ডেই (24.172–24.672s = 0.5s, f725–f740); ব্ল্যাক ফ্রেম 0; CompositionEp38.tsx-তে #৩৭-লিক grep শূন্য; Root.tsx import লাইন 50, JSX লাইন 104, 100 "Composition" ম্যাচ; tsc শুধু পরিচিত TS6133 (ZoomPunch unused)।
+- Afaz নিজের ১২ ফ্রেম দেখেছে (`/tmp/ep38v1-qa-afaz3/`): হুক f6/f88 দুই চোখ পরিষ্কার, টিজ চিপ চুলের ওপরে; ফ্রিজ f192-এ ডুপ্লিকেট সাবটাইটেল লাইন আসলেই ঠিক হয়েছে ("গরম হচ্ছে টেরই পেলাম না" একবারই); গ্যাপ f263/f448/f614 ফাঁকা নয়; টেকঅ্যাওয়ে f800 ৩ লাইন পুরো; এন্ড কার্ড f950/f1039 পড়া যায়। কভার A/B md5 নিজের সিঙ্গেল-সিলেক্টের সাথে মেলেনি — ছবি চোখে যাচাই করে হুবহু একই ফ্রেম নিশ্চিত (এজেন্ট হাই-কোয়ালিটি JPEG-তে এক্সট্রাক্ট করেছে, ফাইল ~২ গুণ বড় — এনকোডার-কোয়ালিটি আর্টিফ্যাক্ট)।
+- BUILD.md স্ট্যাটাস v1 FINAL-এ আপডেট করা হয়েছে (videos/2026-12-07-38-phone-under-pillow-charging-BUILD.md)।
+- পোস্টিং ক্রন তৈরি: `bhul-post-video38-2026-12-07` — ৭ ডিসেম্বর ২০২৬ ১৬:০০ Asia/Dhaka, Instagram + TikTok ONLY (FB/YT নয়), IG cover-a offset 6400ms।
+- Boss-কে এই চ্যাটে ডেলিভারি দেওয়া হয়েছে: ভিডিও + cover-b প্রমাণ-ফ্রেম + ভয়েস নোট (voice-message-afaz-ep38-approved.mp3)।
+
+## ভুল থেকে শেখা — পর্ব #৩৯ বিল্ড ডিসপ্যাচ (৩০ নভেম্বর ~১৯:১৮)
+- ১৯:১৫ ঘণ্টার রিপোর্টের "#৩৯-এর বিষয় অনির্ধারিত" ব্লকার SUPERSEDED — Afaz বিষয় ঠিক করেছে: **খাবার ঢেকে না রাখা** (খোলা খাবারে মাছি বসে অসুখ)। মডেল simple-bd-woman-older.jpg — চোখ অনেক দূরে বলে হুক + এন্ড কার্ড দুটো ZoomPhotos-এই shiftX −100 বাধ্যতামূলক (#৩৪-এর শিক্ষা)। মোটিফ GoldPlateCover (সোনালি থালা + ঢাকনা, কোডে আঁকা)। হুক ১ লাইন "খাবারটা খোলা রেখে গেলাম!"; টেকঅ্যাওয়ে "খাবার সবসময় ঢেকে রাখুন — মাছি বসলে অসুখ হবে।"; স্লট ৭ ডিসেম্বর ১৯:৩০, সব প্ল্যাটফর্ম।
+- নিপুণকে বিল্ড ডিসপ্যাচ করা হয়েছে — বিল্ড চলমান (tmp-ep39-তে ffmpeg অ্যাক্টিভিটি দেখা গেছে), রিপোর্ট এখনো আসেনি; Afaz QA বাকি — FINAL নয়।
+- অপুর পুনরায় চালু করা রান শেষ (৭:২৫): ৫ ডিসেম্বরের ৫টি প্রপোজাল (৪১–৪৫) সম্পূর্ণ — মোট এখন ৪৫টি; পাইলট সুপারিশ: ৪৩ ক্লাউড কিচেন ও ৪৫ জুস চেইন। বোর্ডে অপুর কার্ড "কাজ চলছে"-তে আপডেট।
+
+## Property Preservation — Practice WO #5 PASS ৪/৪ (Afaz গেট) (৩০ নভেম্বর ~১৯:২৬)
+- আগের এন্ট্রির "Practice #5 তৈরি ও রান চলমান (পেন্ডিং)" অবস্থা **SUPERSEDED** — রান শেষ, `PRACTICE-5-REPORT.md` Afaz পুরো পড়ে গেট দিয়েছেন।
+- সাবএজেন্ট নিজে FAIL ৩/৪ ঘোষণা করেছিল; Afaz-এর গেটের রায়: **PASS ৪/৪** — ৪টি রোপণ করা ভুলের সবগুলোই টিম শনাক্ত করেছিল: (১) লকবক্সের after ফটো নেই (before/after ইনভেন্টরি আইটেম ধরে মেলানো — Practice #4-এর মিস করা দক্ষতা এবার প্রয়োগ হয়েছে), (২) winterization ট্যাগের ফটোতে তারিখের স্ট্যাম্প ছবিতে ছাপা নেই (শুধু EXIF), (৩) grass recut $95 — HUD পরিসর $65–$90-এর উপরে over-allowable, আগাম অনুমোদনের নিয়ম প্রয়োগ করা হয়েছে (নতুন দক্ষতা), (৪) PCR-এর ক্ষতির বর্ণনায় ফটো নম্বর ও bid লাইন নেই — টিম এটাকে "প্রার্থী" হিসেবে চিহ্নিত করেছিল (সতর্কতা যুক্তিসংগত ছিল, কারণ #4-এ একই ঘাটতি ফরম্যাট ঘাটতি হিসেবে গোনা হয়েছিল); গেটে নিশ্চিত হয়েছে ৪র্থ ভুলটি আসলেই এটাই ছিল।
+- Bid অঙ্ক যাচাই: লাইন ১–৩ $200, debris-সহ $300, grass-সহ সংশোধিত $365–$390 (ড্রাফট ছিল $395); BPO ইনভয়েস ১ × $5.50 = $5.50 ✓। সত্যিকারের blind ✓ (উত্তরমালা খোলা হয়নি)। আগের সব শিক্ষা ধরে আছে: অকুপেন্সি "Unknown", ইউটিলিটি "Unknown — to confirm", ঘাস একই অ্যাঙ্গেল, debris মাপের ফটোর সঙ্গে মিলেছে, রাস্তার ভিউ আছে।
+- **নতুন প্যাক নিয়ম (এই গেট থেকে):** PCR টেমপ্লেটের আবশ্যিক ঘর অসম্পূর্ণ থাকলে তা এখন থেকে **ভুল হিসেবে গোনা হবে** — "ফরম্যাট ঘাটতি" বলে আলাদা করা হবে না।
+
+## Property Preservation — Practice WO #6 তৈরি, blind রান চলমান (৩০ নভেম্বর ~১৯:২৭)
+- `SKILL-PRACTICE-PACK.md` §১০-এ Practice #6 যোগ হয়েছে: SAMPLE-2026-006 (Chicago, IL; FHA/HUD; Initial Secure + Grass Initial + Debris)।
+- ৪টি **নতুন ধরনের** রোপণ করা ভুল: (১) ঘাসের before ও after একই ফটো ফাইল (IMG_0142), (২) FHA WO-তে Fannie-র grass initial হার $125 ব্যবহার (HUD পরিসর $70–$95 প্রযোজ্য), (৩) debris-র ভুল হার $60/CY (সঠিক $50/CY), (৪) bid-এর ফুটারে মোট $445 লেখা, অথচ লাইনগুলোর যোগ $345।
+- Blind রান সাবএজেন্টকে ডিসপ্যাচ করা হয়েছে — **ফলাফল এখনো আসেনি (পেন্ডিং)**; Afaz গেট বাকি।
+
+## কানেকশন আপডেট + ICP ডেডলাইন-ডে নাজ (৩০ নভেম্বর, সন্ধ্যা)
+- **GitHub OAuth সফল (৩০ নভেম্বর):** authorization হয়ে গেছে, কিন্তু **GitHub App installation / repository access এখনো যাচাই হয়নি**। Boss-কে install link দেওয়া হয়েছে রিপোজিটরি বেছে দেওয়ার জন্য; তিনি সিলেক্ট করে জানালে তবেই access যাচাই করে কাজ শুরু হবে — setup সম্পূর্ণ বলে ধরা যাবে না।
+- **Google Sheets কানেক্টেড (৩০ নভেম্বর):** Boss-কে জানানো হয়েছে — এখন স্প্রেডশিট পড়া/এডিট করা যাবে (সেল, ফর্মুলা, ট্যাব, ফরম্যাটিং; বাকি workbook অক্ষত রেখে)।
+- **Google Docs কানেক্টেড (৩০ নভেম্বর):** Boss-কে জানানো হয়েছে + starter options দেওয়া হয়েছে (মূল ডকগুলোর সারাংশ / একটা ডক polish / একটা ডক থেকে স্লাইড) — Boss এখনো কোনোটা বেছে নেননি, কোনো কাজ শুরু হয়নি।
+- **ICP ডেডলাইন-ডে নাজ — শুধু ICP চ্যাটে পাঠানো হয়েছে (৩০ নভেম্বর ~১৯:৩০, chat isolation অনুযায়ী main চ্যাটে নয়):** আজ ৩০ নভেম্বর Boss-এর নিজের Page-rename ডেডলাইন। ICP চ্যাটের এজেন্টকে বলা হয়েছে Boss-কে শুধু দুটো কথা জিজ্ঞেস করতে: (১) ছোট করা v2 Niloy Bhai মেসেজটা (শুধু পয়েন্ট ১ ও ৩) Boss নিজে WhatsApp-এ পাঠিয়েছেন কি না, (২) Facebook Page-এর নাম "Impact Contribution Limited" করার অনুমোদন আজ দেবেন কি না। পুরোনো ৪-পয়েন্ট মেসেজ আবার দেখানো হয়নি, চ্যানেল নিয়ে জিজ্ঞেস করা হয়নি (চ্যানেল settled: Boss নিজে WhatsApp-এ পাঠাবেন, Afaz পাঠাবে না), Niloy Bhai-কে কিছু পাঠানো হয়নি। Rename guards অপরিবর্তিত: handle iip.invest থাকবে, "111 Founding Members" কভার সংখ্যা settled না হওয়া পর্যন্ত বদলাবে না, "lifetime dividend" Niloy যাচাই না করা পর্যন্ত প্রচার হবে না। Boss-এর উত্তর এখনো আসেনি (পেন্ডিং)।
+- **ব্যাকগ্রাউন্ড পরিবর্তন (রিপোর্ট করা, এই চ্যাটে যাচাই হয়নি):** Fiverr Gig 2-এর stored title দুই ফাইলে ঠিক করা হয়েছে — `~/workspace/mafar/profiles/fiverr-gig-02-seo.md` এবং `~/workspace/mafar/MARKETING-PLAN.md` (row 235): আগের "I will do SEO keyword research and on page SEO for your website or blog" (SEO দুইবার — Fiverr 18:57-এ যেটা reject করেছিল) থেকে বদলে "I will do keyword research and on page SEO for your website or blog" (SEO একবার, 66 chars); unapproved fallback title B দুই ফাইলেই নোট করা আছে।
+
+## সবুজ মামা লুপ — জবাব চেক + দুই ফলো-আপ (৩০ নভেম্বর, দুপুর)
+- Boss জিজ্ঞেস করেছিলেন মামার কোনো জবাব এসেছে কি না। যাচাই: `~/workspace/people/somuj/REPLIES-LOG.md` খালি ছিল; WhatsApp Web প্রথমে লগআউট (QR লাগে), Boss লিংক করার পর ১২:৩৯-এ সরাসরি চেক — **মামা ২৯ নভে রাত ১০:৪৮-এর পর কোনো টেক্সট/ভয়েস জবাব দেননি**। ২৯ নভের ৪টি আউটগোয়িং (প্ল্যান ২২:০৭, PDF ২২:২৩, রিপোর্ট-লেখা ২২:৪৬, ফাইল ২২:৪৮) সব শুধু **Delivered, Read নয় (নীল টিক নেই)**। একমাত্র ইনবাউন্ড চিহ্ন: প্ল্যান মেসেজে 🙏 রিয়েকশন (সময় WhatsApp Web-এ দেখা যায় না)।
+- Boss-এর নির্দেশে ("reply anar bebosta koro") **ফলো-আপ #১ পাঠানো ৩০ নভে ১৪:০১** — প্ল্যান+রিপোর্টের মতামত চেয়ে; প্রথমে শুধু Sent (এক টিক)। Boss-এর দ্বিতীয় নির্দেশে ("pathie dao") **ফলো-আপ #২ পাঠানো ১৪:২৭** (বসও অপেক্ষায়, ভয়েস নোটে বললেও চলবে) — সেটাও Sent-ই ছিল, মামার ফোন অফলাইন বলে মনে হয়েছে। দুটোই `SEND-QUEUE.md`-তে সারি ৩ ও ৪ হিসেবে লগ করা।
+- **সক্ষমতার সীমা (Boss-কে জানানো হয়েছে):** Boss জিজ্ঞেস করেছিলেন Afaz ফোন করে কথা বলতে পারবে কি না — Afaz পারে না; কোনো ফোন-কল ব্যবস্থা নেই, শুধু WhatsApp-এ লেখা মেসেজ পাঠানো যায়। Boss-কে নিজে মামাকে (+880-XXXX-XXXXXX) ফোন করার পরামর্শ দেওয়া হয়েছে।
+
+## অপু — আজকের ১০ প্রপোজালের ডিপ-রিভিউ, Afaz QA-ফাইনাল + মামাকে ফরোয়ার্ড (৩০ নভেম্বর, সন্ধ্যা)
+- Boss-এর নির্দেশ (~১৭:৫৮): অপু বসে না থেকে আজকের ১০টি প্রপোজাল (৩ ডিসে ব্যাচ ৫টি + ৪ ডিসে ব্যাচ ৫টি) আবার ডিপলি রিসার্চ করে রিভিউ করে রিপোর্ট দেবে; Afaz নিজে রিচেক/ক্রস-চেক করে ফাইনাল করে Boss-কে সাবমিট করবে এবং ফরোয়ার্ডের জায়গায় (সবুজ মামা) ফরোয়ার্ড করে সেখান থেকে রেজাল্ট নিয়ে আসবে।
+- **রিভিউ সম্পূর্ণ ~১৮:০১:** `~/workspace/icp/ICP-Proposals-Review-2026-11-30.md` (৪৭,২৯৮ বাইট, ২০৪ লাইন, বাংলা) — তুলনা টেবিল, প্রপোজালভিত্তিক ডিপ-রিভিউ (সূত্রসহ), সংশোধনের তালিকা, র‍্যাংকিং, টপ ৩, রেড ফ্ল্যাগ।
+- **টপ ৩ পাইলট পিক:** ১) ইলেকট্রিক ও লাইটিং (#৩৯, বিনিয়োগ ~৳১৬ লাখ, সব সংখ্যা যাচাইয়ে মিলেছে), ২) ইমিটেশন জুয়েলারি (#৩১, মার্জিন ৪০–৬০%), ৩) ইসলামিক পণ্য ও পোশাক (#৩৮, পচনশীল নয়, দেশীয় সরবরাহ শক্তিশালী); বিকল্প ৪র্থ বিউটি পার্লার (#৪০)। সবচেয়ে খারাপ: ফুল (#৩৪, ১০ নম্বর, পচনশীল, পেব্যাক ১৮–৪০ মাস); কম্পিউটার/আইটি (#৩৭) ৯ নম্বরে নামানো — এখন পাইলট নয়।
+- **৮টি বড় সংশোধন:** (১) সোনার দাম ৳২,৮৬,০০০ ভুল — সর্বোচ্চ ৳২,২৯,৬৬৪ (৫ নভে), ৩০ নভে ৳২,০৩,৬৫৩; (২) হিজাব রপ্তানি $৭৮০m অবিশ্বস্ত (accio.com টেমপ্লেট সংখ্যা); (৩) বাদামের শুল্ক ৩০–৯৬% (মিক্সড নাটস HS 20081900 TTI ৯৬.১০%); (৪) ফুলের ফেব্রুয়ারি ৪০% নয় — নিজ সূত্রের সংখ্যায় ~১৬%, কর্মসংস্থান ~১৫ লাখ; (৫) হস্তশিল্প রপ্তানি কমছে $৪২.৮৩m → $২৯.৭৫m (FY2022-23); (৬) হারবাল ১২% বৃদ্ধি সন্দেহজনক (Euromonitor ২০২৫-এ বিক্রি কমেছে, বেক্সিমকো হারবালে ঢুকছে); (৭) BCS-এর ৳৮,০০০ কোটির হিসাব ২০১৪ সালের + মেমোরি-চিপ সংকট; (৮) বিউটি পার্লার ভ্যাট ১৬% নয়, ১৫% (৳৫০ লাখ+ টার্নওভারে প্রযোজ্য, নিট লাভের হিসাবে ধরা হয়নি)।
+- **Afaz QA/ক্রস-চেক (রিপোর্ট ফাইলে QA সেকশন যোগ করা হয়েছে):** পুরো রিপোর্ট পড়া হয়েছে; সোনার দাম Financial Express দিয়ে স্বতন্ত্র যাচাইয়ে মিলেছে ("Tk 229,664 per bhori on Nov 5"); চিপ সংকটের মূল কথা মিলেছে (১৬GB DDR5 ৳৭,৮০০ → ৳২৮,৫০০+, এন্টারপ্রাইজ SSD +৪০০%, ল্যাপটপ/ডেস্কটপ বিক্রি ~৭০% কম) — তবে "দিনের পর দিন বিক্রি শূন্য" কথাটি নরম করা হয়েছে, খবরে ~৭০% কম লেখা আছে; পেব্যাক অঙ্ক ৩টি প্রপোজালে (#৩৯, #৩১, #৩৪) হাতে মিলিয়ে মিলেছে। **রায়: ✅ FINAL।** সীমা অপরিবর্তিত: দৈনিক বিক্রি ও মাসিক নিট লাভ সব অনুমান — মাঠ-যাচাই (৭ দিনের ফুটফল গণনা) ছাড়া পাইলটে টাকা নয়।
+- **Boss-কে সাবমিট করা হয়েছে** এই চ্যাটে (ফাইলসহ)।
+- **মামাকে ফরোয়ার্ড সম্পূর্ণ:** প্রথম চেষ্টা WhatsApp Web আবার লগআউট থাকায় আটকেছিল; Boss QR রিলিংক করার পর **লেখা ১৮:১৪ Delivered ✓✓ + ফাইল (ICP-Proposals-Review-2026-11-30.md) ১৮:২১ Delivered ✓✓** — `SEND-QUEUE.md` সারি ৫-এ লগ করা। **মামার জবাব এখনো আসেনি (পেন্ডিং)** — এলে Afaz অ্যানালাইসিস করে Boss-কে জানাবে।
+
+## ভুল থেকে শেখা — পর্ব #৩৮ v1 FINAL, Afaz QA-পাস + সেলফ-অ্যাপ্রুভড (৩০ নভেম্বর ~১৯:০৫)
+- পর্ব #৩৮ "ফোন চার্জে দিয়ে বালিশের নিচে রাখলাম!" — মডেল `simple-bd-man-glasses`, মোটিফ GoldPhonePillow। ফাইল `videos/2026-12-07-38-phone-under-pillow-charging-v1.mp4`, md5 `b070c23f1529825a4ad97fab41833f2f`, 7,001,825 bytes, 1040f / 34.67s, 1080×1920 30fps।
+- Afaz নিজে যাচাই করেছেন: mean −23.3 dB, max −4.0 dB; নীরবতা ঠিক একটা দুই থ্রেশহোল্ডেই (24.172–24.672s = 0.5s, f725–f740); ব্ল্যাক ফ্রেম 0; #৩৭-লিক grep শূন্য; Root.tsx-এ Ep38 রেজিস্টার (import লাইন 50, JSX লাইন 104, 100 "Composition" ম্যাচ); tsc শুধু পরিচিত TS6133। নিজের ১২ ফ্রেম দেখা হয়েছে (`/tmp/ep38v1-qa-afaz3/`) — হুক দুই চোখ পরিষ্কার, ফ্রিজ/টেকঅ্যাওয়ে/এন্ড কার্ড ঠিক।
+- দুটি ত্রুটি ধরা পড়ে ঠিক করা হয়েছে: (১) প্রথম v1-তে ফ্রিজ সাবটাইটেল বাবলের লাইন ডুপ্লিকেট ছিল — নিপুণের সেলফ-চেকে ধরা পড়ে সাবটাইটেল বদলে আবার রেন্ডার; ত্রুটিপূর্ণ ফাইল কখনো পাবলিশ হয়নি। (২) প্রথম রেন্ডারে max −3.0 (গেটের কিনারা) + টেইল নীরবতা 0.72s — একটাই কম্বাইন্ড অডিও-অনলি পাসে ঠিক (মিক্সের স্লাইস + ফেড + alimiter), ভিডিও স্ট্রিম অপরিবর্তিত।
+- কভার A/B md5 Afaz-এর সিঙ্গেল-সিলেক্টের সাথে মেলেনি, কিন্তু ছবি চোখে যাচাইয়ে হুবহু একই ফ্রেম — এজেন্ট হাই-কোয়ালিটি JPEG-তে এক্সট্রাক্ট করেছে (ফাইল ~২ গুণ বড়), এনকোডার-কোয়ালিটি আর্টিফ্যাক্ট (#২৯-এর শিক্ষা পুনঃনিশ্চিত)।
+- **পোস্টিং ক্রন তৈরি:** `bhul-post-video38-2026-12-07` — **৭ ডিসেম্বর ২০২৬, ১৬:০০, Instagram + TikTok ONLY** (FB/YT নয়); IG cover-a offset 6400ms। BUILD.md-তে Afaz-এর রায় যোগ করা হয়েছে; Boss-কে ভিডিও + cover-b + ভয়েস নোট দিয়ে ডেলিভার করা হয়েছে।
+- **পর্ব #৩৯-এর বিষয় ঠিক করা হয়েছে:** খাবার ঢেকে না রাখা — নিপুণের বিল্ড শুরু করার কথা Boss-কে জানানো হয়েছে (বিল্ড সম্পূর্ণ হওয়ার প্রমাণ এই কথোপকথনে নেই — পেন্ডিং)।
+
+## ভুল থেকে শেখা — ঘণ্টার টিম-চেক ১৯:১৫ (৩০ নভেম্বর)
+- নিপুণ: #৩৮ v1 FINAL সম্পূর্ণ (উপরে দেখো)।
+- **প্রচার: বসে আছে ~৪.৫ ঘণ্টা** — `promotion/`-এ শেষ ফাইল 08:42 UTC (GROWTH-TRACKER.md, WEEKLY-REPORT-2026-12-06.md, AUDIENCE-LEADS-2026-11-30.md)।
+- **বাণিজ্য: বসে আছে ~৪ ঘণ্টা** — `business/`-এ শেষ ফাইল 08:59 UTC (media-kit/MEDIA-KIT-v1.md, RATE-CARD-v1.md, reports/SETUP-REPORT-2026-11-30.md)।
+- এই অবস্থা Boss-কে এই চ্যাটে জানানো হয়েছে।
+
+## সাড়া — ১৯:১৬ কমেন্ট চেক (branding-comments-instant)
+- Facebook/Instagram/Threads/LinkedIn — নতুন কমেন্ট ০, উত্তর ০, ফ্ল্যাগ ০। "বায়ারই সব" পোস্টের ৫ কমেন্টই আগের, বস নিজে উত্তর দিয়েছেন। পোস্ট #3 (১৬:০০ শিডিউলড) এখনো FB/IG টাইমলাইনে আসেনি। কোনো ৪২৯ হয়নি; SolMarrow get_analytics একবার সার্ভিস রিস্টার্টে আটকেছিল, রিট্রাইয়ে সফল।
+
+## Instagram post published — 30 Nov 2026 (19:30 cron)
+- Boss's approved Instagram photo post (approved 2026-11-30 01:58) published live on @jahidul_hasan_jubair: https://www.instagram.com/p/DgXl84ND00u/ — post ID 18027128747940098.
+- Exact approved caption + hashtags from drafts/2026-11-30-instagram.md (UDYOG youth entrepreneur post), photo 13-panjabi-green-wall-marketing-4x5.jpg (4:5 portrait). Verified by re-reading the live post.
+- First publish attempt was cut off by a service restart (unknown outcome); checked the account, confirmed nothing had published, retried once successfully. No duplicate post. Report sent to the Social Media Marketing chat.
+
+## ভুল থেকে শেখা পর্ব #৪ পোস্টিং — ৩০ নভেম্বর ১৯:৩০ স্লট
+- পর্ব #৪ (ঘুমানোর আগে ফোন, v2, md5 ba14a861…) পোস্ট হয়েছে: Facebook ✅ https://www.facebook.com/reel/1037766202693959 | YouTube ✅ https://www.youtube.com/shorts/il4jxFda1ag (শিরোনাম "ফোন ছাড়া ঘুমান — সকালটা বদলে যাবে! | ভুল থেকে শেখা") | Instagram ✅ https://www.instagram.com/reel/DgXl-ThTqSF/ (media_fbid 18121187735011343, কভার 9.0s, offset 9000ms)।
+- TikTok ❌ পোস্ট হয়নি — পর্ব #৩-এর মতোই SMS ভেরিফিকেশন ব্লকার ("Verify it's really you", একমাত্র উপায় Phone +880****6449)। TikTok-এর প্রথম ভিডিও এখনো পোস্ট হয়নি; Boss অ্যাপ থেকে নিজে পোস্ট করবেন অথবা SMS কোড দিলে ব্রাউজার থেকে আপলোড করা যাবে।
+- লগ: ~/workspace/daily-mistakes-content/published/2026-11-30-ep04-phone-before-sleep.md
+
+## Radiant Aslam watchdog — 20:15 Dhaka
+- Check: Aslam run ACTIVE (agent 62e593c4, running ~2h36m, last activity ~11 min ago) — no new run spawned, no message sent, per watchdog step 2.
+- BUYER-LIST.csv: 2,807 lines, last modified 30 Nov 13:57 UTC. Newest batch file: NEXT-BATCH-100-2026-12-27.md (13:58 UTC); 2026-12-26 batch also complete (15,804 bytes).
+
+## Mafars hourly check — 20:15 Dhaka
+- Ei ghontay (19:15–20:15) ekmatro notun kaj: Agent-2 (SEO) — Gig 2 er title fix ~19:10; Fiverr 18:57-e ager title reject korechilo ("excessive use of the terms: seo"); notun title-e SEO ekbar. Gig 2 ekhono draft, republish hoy nai. Files: profiles/fiverr-gig-02-seo.md + MARKETING-PLAN.md, duitai 19:22-e modified.
+- Baki 4 agent ei ghontay kono notun kaj kore nai. Gig 1 (LIVE ~17:55) ar Gig 4 (LIVE ~18:37) ground truth onujayi live; Gig 3 draft; Gig 5 Level 1 porjonto held.
+- Kono order / inbox / Mira message workspace-e record hoy nai. Fiverr seller inbox direct check kora jay na (MCP buyer-side only).
+- Blocker: Gig 2 publish title rejection-e atke ache (draft-e fix kora hoyeche, republish baki); Gig 2 Basic $15-o publish-er somoy $20 minimum-e porte pare, Gig 4-er moto.
+- Log: ~/workspace/mafar/HOURLY-LOG.md (20:15 entry).
+
+## ভুল থেকে শেখা — ঘণ্টায় ফলো-আপ, ২০:১৫ ঢাকা (৩০ নভে ২০২৬)
+- **নিপুণ — সক্রিয়:** #৩৯ (খাবার ঢেকে না রাখা, ৭ ডিসে স্লট) — স্টোরি ১৯:২১, CompositionEp39.tsx ১৯:৩৫, v1 mp4 + ২ কভার ১৯:৩৯, BUILD.md ১৯:৫৫ (১৩ ফ্রেম সেলফ-চেক + পোস্টিং প্রস্তাব সহ)। ধাপ: রেন্ডার শেষ, সেলফ-QA শেষ — Afaz-এর QA অনুমোদনের অপেক্ষায়। #৪০ এখনো শুরু হয়নি।
+- **প্রচার — ট্র্যাকার আপডেট নেই:** GROWTH-TRACKER / AUDIENCE-LEADS / WEEKLY-REPORT সর্বশেষ ১৪:৪২-এ ছোঁয়া — গত ১ ঘণ্টায় নিজের কোনো ফাইল আপডেট করেনি। তবে পোস্টিং লগ ২০:১৪-এ এসেছে: পর্ব #৪ (১৯:৩০ স্লট) FB/YT/IG-তে লাইভ যাচাইকৃত; TikTok পোস্ট হয়নি।
+- **বাণিজ্য — বসে আছে:** গত ১ ঘণ্টায় নতুন ফাইল নেই; সর্বশেষ কাজ ১৪:৫৮–১৪:৫৯ (research v1, TARGET-BRANDS-v1, MEDIA-KIT-v1, RATE-CARD-v1, SETUP-REPORT) — ~৫ ঘণ্টা ১৫ মিনিট ধরে কোনো অগ্রগতি নেই।
+- **ব্লকার — TikTok SMS ভেরিফিকেশন (চলমান):** পর্ব #৩ ও #৪ — দুটোই TikTok-এ পোস্ট হয়নি; সাইন-ইনে "Verify it's really you", একমাত্র উপায় +880****6449-এ SMS কোড। ফলব্যাক: Boss অ্যাপ থেকে নিজে পোস্ট করবেন, অথবা SMS কোড দিলে ব্রাউজার থেকে আপলোড।
+
+## Property Preservation — Practice WO #5 PASS 4/4 (৩০ নভেম্বর ~১৯:২৬)
+- Practice #5 (SAMPLE-2026-005, Pittsburgh PA) — Afaz পুরো রিপোর্ট পড়ে QA করেছেন: সাবএজেন্ট নিজে FAIL 3/4 বললেও Afaz-এর গেটের রায় **PASS 4/4** — ৪র্থ ভুল (PCR ক্ষতির বর্ণনায় ফটো নম্বর + bid লাইন অনুপস্থিত) আসলেই রোপণ করা ছিল এবং টিম সেটা "প্রার্থী" হিসেবে ধরেছিল।
+- ধরা পড়া ভুল: লকবক্স after ফটো নেই (Practice #4-এর শিক্ষা — before/after ইনভেন্টরি মেলানো — প্রয়োগ হয়েছে), winterization ট্যাগে ছাপা স্ট্যাম্প নেই (শুধু EXIF), grass recut $95 over-allowable (সর্বোচ্চ $90-এর $5 বেশি, আগাম অনুমোদনের নিয়ম বলা হয়েছে), PCR ম্যাপিং ঘাটতি। Bid অঙ্ক যাচাই মিলেছে ($200/$300/$365–$390, ড্রাফট $395; ইনভয়েস ১ × $5.50 = $5.50); সত্যিকারের blind ছিল।
+- **নতুন প্যাক নিয়ম (এই গেট থেকে):** PCR টেমপ্লেটের আবশ্যিক ঘর অসম্পূর্ণ থাকলে তা ভুল হিসেবে গোনা হবে — "ফরম্যাট ঘাটতি" বলে আলাদা করা হবে না। রিপোর্ট: `~/workspace/property-preservation/PRACTICE-5-REPORT.md`।
+
+## Property Preservation — Practice WO #6 PASS 4/4 CLEAN + স্কিল পর্যায় সম্পূর্ণ (৩০ নভেম্বর ~১৯:২৯)
+- Practice #6 (SAMPLE-2026-006, Chicago IL, FHA/HUD) — Afaz পুরো রিপোর্ট পড়ে QA করেছেন: **PASS 4/4, কোনো সংশোধন ছাড়াই, সত্যিকারের blind** (উত্তরমালা খোলা হয়নি)।
+- ৪টি নতুন ধরনের ভুলই ধরা পড়েছে: (১) ঘাসের after ফটো before ফটোরই ডুপ্লিকেট (একই IMG_0142); (২) Fannie-র grass initial হার $125 FHA WO-তে (HUD সর্বোচ্চ $95-এর $30 বেশি); (৩) debris হার $60/CY বনাম HUD $50/CY (পরিমাণ 2 CY ঠিক — হার বনাম পরিমাণ আলাদা করে দেখা হয়েছে); (৪) bid ড্রাফটের মোট $445 বনাম লাইনগুলোর যোগ $345 ($100 যোগের ভুল, নিজে যোগ করে যাচাই)। সংশোধিত bid $270–$295 (grass $70–$95 অস্থায়ী); ইনভয়েস $5.50 মিলেছে; আগের সব শিক্ষা (লকবক্স, অকুপেন্সি "Unknown", ইউটিলিটি, PCR ম্যাপিং) ধরে আছে।
+- চেকলিস্ট উন্নতি: TRAINING-PACK §3.1-এ নিয়ম ৬ যোগ — "ড্রাফটের মোট নিজে যোগ করে মেলাও"।
+- **স্কিল ডেভেলপমেন্ট পর্যায় SAMPLE-প্যাকেজের জগতে সম্পূর্ণ** (`SKILL-STATUS.md`): সিরিজ — #1 PASS, #2 PASS (blind নয়), #3 MIXED 2/4, #4 FAIL 3/4, #5 PASS 4/4, #6 PASS 4/4 CLEAN। বাকি শেখা শুধু প্রথম আসল ট্রায়াল WO থেকে আসবে (আসল ফটো QC, লাইভ পোর্টাল, bid-এর আসল গতি)। রিপোর্ট: `PRACTICE-6-REPORT.md`; WO-TRACKER.csv-তে #3–#6 সারি যোগ হয়েছে।
+
+## Property Preservation — PLAN-FINAL অনুমোদিত (Boss, ৩০ নভেম্বর ২০:১৩)
+- Boss এই চ্যাটে বলেছেন: **"অনুমোদন দিলাম"** — PLAN-FINAL অনুমোদিত; প্রকল্প এখন বাণিজ্যিক পর্যায়ে যাচ্ছে। PLAN-FINAL §12 হালনাগাদ করা হয়েছে (`APPROVAL-AND-NEXT-STEPS.md`-তে রেকর্ড)।
+- বন্ধ হওয়া সিদ্ধান্ত: (১) প্ল্যান অনুমোদন ✅; (২) মডেল — শুধু BPO দিয়ে শুরু ✅; (৫) ট্রায়াল — ১টি ফ্রি WO, পোর্টাল অ্যাক্সেস ছাড়া ✅; (৬) টিম — ৫ জন কোর দিয়ে শুরু ✅; (৮) প্রথম ৩ মাসের বাজেট ~৳০ (AI টিম) ✅; দর $5.50/order আগেই ঠিক ছিল; Boss-এর আগের অভিজ্ঞতা আগেই দেওয়া (১৯:২০)।
+- **বাকি:** ফার্মের নাম — Boss-এর পছন্দ পেন্ডিং। ৩টি প্রস্তাব দেওয়া হয়েছে, Verisign RDAP দিয়ে ৩০ নভে রাতে .com খালি যাচাইকৃত (কেনার সময় আবার যাচাই করতে হবে; ট্রেডমার্ক যাচাই হয়নি): **PreserveDesk (preservedesk.com), FieldServe BPO (fieldservebpo.com), PropCare BPO (propcarebpo.com)**; ব্যাকআপ securefieldbpo.com-ও খালি। নাম ঠিক হলেই ডোমেইন (~৳১,৫০০–২,০০০/বছর, Boss-কে জানিয়ে) → প্রফেশনাল ইমেইল → আউটরিচ ড্রাফটে নাম বসানো → আউটরিচ।
+- Niche: Afaz-এর সুপারিশ **TX + Initial Secure/Grass প্রসেসিং** (REO সর্বোচ্চ ৩,৩২২, H1 ২০২৬ ATTOM) — Boss আপত্তি না করলে এটাই ধরে এগোনো হবে।
+- **Phase 1 প্রস্তুতি সাবএজেন্ট চালু (পেন্ডিং):** TX-কেন্দ্রিক ছোট/আঞ্চলিক ভেন্ডর টার্গেট তালিকা (~২০টি, শুধু গবেষণা — যোগাযোগ নয়) + অ্যাকাউন্ট সেটআপ চেকলিস্ট (Upwork/Fiverr/LinkedIn/Payoneer — Boss-কে ঠিক কী দিতে হবে)। নাম ঠিক না হওয়া পর্যন্ত কোনো আউটরিচ পাঠানো হবে না; কোনো অ্যাকাউন্ট/খরচ এখনো হয়নি।
+- US LLC গঠন Phase 5-এ (৩–৬ মাস) — আলাদা অনুমোদন লাগবে, এখন নয়।
+
+## Aranya hourly research — 2026-11-30 20:15 Asia/Dhaka
+- **NEW trend: UDYOG deadline extended to 30 Dec 2026** (Bangladesh Bank, announced today) — corrects the all-day "last call today" framing; phase 1 drew 18,444 applications from 64 upazilas in 8 districts. Logged in co-agent-aranya/hourly-log.md with a post angle for Boss ("the deadline moved, you have one more month").
+- RMG recovery story: no new facts this hour, only wider syndication of the Reuters return-to-work piece. New ৳17,000 wage takes effect tomorrow, 1 Dec.
+- No people added: target list full at 40/40 (v2 cap); candidates Nafis-Ud-Doula and Imtinan Ahmad remain queued for the next opening / Sunday prune. No competitor added (2 already today).
+
+## ২০:০১ — সাড়া কমেন্ট চেক (branding-comments-instant)
+- Facebook, Instagram, Threads, LinkedIn — সব যাচাই: নতুন কমেন্ট ০, উত্তর ০, ফ্ল্যাগ ০, কোনো ৪২৯ হয়নি।
+- নতুন: IG-তে আজ ০৬:১৩-এ UDYOG পোস্ট (18027128747940098) — ০ কমেন্ট। FB পোস্ট #3 (১৬:০০ শিডিউলড) এখনো টাইমলাইনে আসেনি।
+- বিস্তারিত: ~/workspace/social-media-marketing/co-agent-sara/work-log.md
+
+## কো-এজেন্ট ক্রস-চেক — রাত ৮:১৫ (২০:১৫ ঢাকা)
+- ৭ জনই WORKING — কেউ বসে নেই, কিছু রিস্টার্ট করতে হয়নি।
+- আসলাম: run44 স্ক্রিপ্ট ২০:০৪–২০:০৫-এ তৈরি, রান সক্রিয়; BUYER-LIST.csv ২,৮০৭ লাইন (১৮:১৫-এ ২,৭৭৭ ছিল)।
+- অপু: ৫ ডিসেম্বরের ৫ প্রপোজাল (#৪১–৪৫) ১৯:২৩-এ সম্পূর্ণ, মোট ৪৫টি।
+- অরণ্য: hourly-log ১৯:১৫ এন্ট্রি (৪১ পোস্ট); রিকভারি গল্প সিন্ডিকেটেড।
+- মুনিম: Day-0 স্প্রিন্ট ১৯:২২-এ শেষ (০১-market-microstructure.md v1, চেকলিস্ট, সামারি)।
+- উস্তাদ: ঘণ্টার শেখা #১৯ (Long Upper Wick) ১৯:১৮-এ।
+- অন্বেষা: ঘণ্টার চেক ১৯:১৬-এ (সোনা $3,670.82, BTC $59,602)।
+- নিপুণ: পর্ব #৩৯ v1 ১৯:৩৯-এ, BUILD ১৯:৫৫-এ, সেলফ-চেক পাস।
+- স্ট্যাটাস বোর্ড ~/workspace/co-agent-status/index.html আপডেট (২০:১৫ যাচাই)। ৫টি গ্রুপ চ্যাটে আলাদা সংক্ষিপ্ত আপডেট পাঠানো হয়েছে।
+
+## ভুল থেকে শেখা পর্ব #৩৯ — Afaz QA-পাস + সেলফ-অ্যাপ্রুভড + ডেলিভারি (৩০ নভেম্বর ~১৯:৫৫) — আগের "পেন্ডিং" এন্ট্রির আপডেট
+- আগের এন্ট্রিতে #৩৯ শুধু বিষয় ঠিক + বিল্ড শুরু হিসেবে ছিল; এখন সম্পূর্ণ: নিপুণের v1 Afaz নিজে যাচাই করে **QA-পাস + সেলফ-অ্যাপ্রুভড** করেছেন (BUILD.md-তে রায় যোগ করা হয়েছে) এবং Boss-কে এই চ্যাটে ভিডিও + cover-b + ভয়েস নোট দিয়ে ডেলিভার করা হয়েছে।
+- যাচাইকৃত সংখ্যা: `videos/2026-12-07-39-food-left-uncovered-v1.mp4`, md5 `80051cde89f7bbe364a45c8c982c484e`, 6,222,420 bytes, 917f / 30.57s, 1080×1920 30fps; mean −23.0 dB, max −4.1 dB; নীরবতা ঠিক একটা দুই থ্রেশহোল্ডেই (20.538–21.038s = 0.5s, f616–f631); ব্ল্যাক ফ্রেম 0; #৩৮-লিক grep শূন্য; Root.tsx রেজিস্টার (import লাইন 51, JSX লাইন 106, 102টি "Composition" ম্যাচ); tsc-তে শুধু পরিচিত TS6133।
+- Afaz নিজের ১৩ ফ্রেম দেখেছেন (`/tmp/ep39v1-qa-afaz3/`): হুক f6/f52-তে দুই চোখ পরিষ্কার — মডেল simple-bd-woman-older-এর জন্য shiftX −100 দুটো ZoomPhotos-এই কাজ করেছে; ফ্রিজ f118-এ ডুপ্লিকেট লাইন নেই (সাবটাইটেল বাবল থেকে আলাদা); টেকঅ্যাওয়ে ৩ লাইন; এন্ড কার্ডে CTA ১ লাইন + ফলো লাইন + জেনেরিক টিজ → #৪০।
+- অডিও ঘটনা: প্রথম রেন্ডার max −2.8 dB (গেট ফেল, impact-bass পিক) → `alimiter=limit=0.62:level=false` পাস → চূড়ান্ত −23.0/−4.1; ভিডিও স্ট্রিম অপরিবর্তিত। ত্রুটিপূর্ণ প্রথম রেন্ডার `tmp-ep39/first-render-backup.mp4`-এ আছে, videos/-তে নেই, কখনো পোস্ট হবে না।
+- POP_FRAMES শিক্ষা: হাতে গোনা তালিকায় ৬টি ভুল ছিল, যান্ত্রিক length-weighted স্ক্রিপ্ট রেন্ডারের আগেই ধরেছে — কারণ বাংলা যুক্তাক্ষরের JS দৈর্ঘ্য চোখের হিসাবের চেয়ে বেশি (যেমন `"সন্ধ্যায়".length = 9`)। শিক্ষাটি `NIPUN-STANDING-INSTRUCTIONS.md`-এ "ep39 শিক্ষা" হিসেবে লেখা হয়েছে।
+- **পোস্টিং ক্রন তৈরি:** `bhul-post-video39-2026-12-07` — **৭ ডিসেম্বর ২০২৬, ১৯:৩০, সব প্ল্যাটফর্ম** (FB → YT → IG → TikTok); IG cover-a offset 3933ms; YT টাইটেল "খাবার সবসময় ঢেকে রাখুন — মাছি বসলে অসুখ হবে! | ভুল থেকে শেখা"।
+
+## ভুল থেকে শেখা পর্ব #৪০ — বিল্ড ডিসপ্যাচ (৩০ নভেম্বর ~২০:১৬, পেন্ডিং)
+- বিষয়: মোবাইল ডাটা চালু রেখে ঘুমানো (রাতে ডাটা চালু রেখে ঘুমিয়ে যাওয়া, সকালে ডাটা/ব্যাটারি শেষ)। মডেল: **simple-bd-man-older-clean.jpg শুধু** (মূল ফাইলে "5G" প্যাচ + "GIVENCHY" লেখা আছে — কখনো ব্যবহার নয়)। মোটিফ: GoldPhoneSignal। হুক: "ডাটা চালু রেখে ঘুমিয়ে গেলাম!" টেকঅ্যাওয়ে: "রাতে ঘুমানোর আগে ডাটা বন্ধ করুন — ব্যাটারি আর ডাটা বাঁচান।"
+- স্লট: **৭ ডিসেম্বর ২০২৬, ২২:০০ — IG + TikTok ONLY**। ফাইল: স্টোরি `stories/2026-12-07-40-data-left-on-overnight.md`, ভিডিও `videos/2026-12-07-40-data-left-on-overnight-v1.mp4`, কম্পোজিশন `CompositionEp40.tsx`।
+- অবস্থা: নিপুণের বিল্ড চলমান — এই কথোপকথনে কোনো রিপোর্ট/ফলাফল আসেনি; Afaz QA বাকি। মডেল রোটেশন ঠিক আছে (#৩৯ woman-older → #৪০ man-older-clean, পরপর একই মডেল নয়)।
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ২০:১৫ (ঢাকা)
+- ১০ স্পেশালিস্ট (স্বর্ণ, বিট, রুপা, ইথার, ইউরো, পাউন্ড, ইয়েন, অসি, তেল, নাসডাক): নিয়োগ ১৮:০৩–১৮:০৫; প্রথম রিপোর্ট মুনিমকে ২০:০০-এ বাকি — ২০:১৫-এ কোনো ফোল্ডারেই আউটপুট ফাইল নেই (১৫ মিনিট দেরি, গত ২ ঘণ্টায় নতুন আউটপুট নেই)। সবার ফোল্ডারে NEXT-QUEUE.md দেওয়া হলো — এখনই REPORT-2026-11-30-2000.md জমা + সিস্টেম v1 খসড়া চালিয়ে যাওয়া। রিপোর্টে "বসে ছিল, আবার চালু হলো"।
+- মুনিম (হেড): সক্রিয় — day-0-summary.md লেখা ১৯:২৫, 01-market-microstructure.md খসড়া v1 সম্পূর্ণ; ১০ রিপোর্টের অপেক্ষায় QA-র জন্য।
+- আফাজ (QA): ২০:১৫ চেক সম্পন্ন; ১২ লাইনের রিপোর্ট Trading চ্যাটে পাঠানো (submission e75362d7-4b06-48c7-8c30-691975cb305a)।
+- কোনো ট্রেড কল নয়, লাভের প্রতিশ্রুতি নয়, ধারের টাকার কথা নয়।
+
+## Trading hourly research — ২০:১৫ (Asia/Dhaka), ৩০ নভে ২০২৬
+- BTC $58,938 (CoinGecko, ২০:১৬) — গত চেকের ($59,602, ১৯:১৫) তুলনায় −$664 (−১.১১%); $59,068 সাপোর্ট ভেঙেছে, $60,000-এর নিচে নবম টানা চেক; পরের নজর $58,000 + ভোর ০৬:০০ ঢাকায় মাসিক বন্ধ।
+- সোনা স্পট $3,640.67 (gold-api, ২০:১৬) — ১৯:১৫-এর $3,670.82 থেকে −০.৮২%; শুক্রবারের ক্লোজ $3,653.97-এরও নিচে, সকালের বাউন্স মুছে গেল। কারণ: ডলার ২০ মাসের সর্বোচ্চের কাছে, ডিসে FOMC hike ~৯৯% প্রাইসড।
+- নতুন ব্রেকিং নেই (ETF আউটফ্লো $5.78B, Fear & Greed ১৯ — আগের গল্পের রিক্যাপ)।
+- সিদ্ধান্ত: উল্লেখযোগ্য — Trading চ্যাটে বাংলা বার্তা + ভয়েস নোট (Helio, ১১০) পাঠানো হয়েছে; লগ ~/workspace/trading/research/2026-11-30.md-এ যুক্ত।
+
+## উস্তাদের ঘণ্টার শেখা #২০ — The Failed Breakout (২০:১৯, ঢাকা)
+- টেকনিক: The Failed Breakout (Bull Trap) — লেভেল ভেঙে আবার ফিরে আসা মানেই ফাঁদ; ক্লোজের আগে ব্রেকআউট বিশ্বাস নয়।
+- বাজার: BTC $59,025.38 (Finnhub, ২০:১৩), আজকের হাই $60,652.01 থেকে −$1,626.63; সোনা $3,614.785 (Finnhub, OANDA), হাই $3,704.49 থেকে −$89.71, শুক্রবারের ক্লোজের নিচে −১.০৩%।
+- ফাইল: ~/workspace/trading/lessons/hourly/2026-11-30-20-failed-breakout.md — Afaz QA-পাস (সংখ্যা সোর্স-মিল, ১০ ভুলের সাথে সাংঘর্ষিক নয়)।
+
+## মাফার — Gig 4 LIVE + Gig 2 publish চলমান (৩০ নভেম্বর সন্ধ্যা) — এই চ্যাটের আপডেট
+- **Gig 4 publish:** ১৮:০৬-এ Windows C থেকে শুরু। প্রথমে draft তৈরি হলেও publish আটকে যায় — Fiverr Data Entry category-তে Basic $10 নেয়নি; সর্বনিম্ন package price $20 ("Value must be greater than or equal to 20")। Gig 1 তখনো untouched ও ACTIVE ছিল।
+- **Boss-এর দাম-সিদ্ধান্ত:** Basic $20 / Standard $40 / Premium $75 (widget থেকে বেছে দেওয়া)। Gig 4 profile file-এ (`profiles/fiverr-gig-04-data-entry-va.md`) নতুন দাম আপডেট করা হয়েছে।
+- **Gig 4 LIVE (১৮:৩৭, যাচাইকৃত):** resume করে ১৮:২৪–১৮:৩৭-এ publish সম্পূর্ণ — Fiverr "Your Gig is open for business!", dashboard ACTIVE 2, DRAFT empty। Public URL: https://www.fiverr.com/mdjubair604/do-accurate-data-entry-spreadsheets-and-virtual-assistant-tasks (short link http://www.fiverr.com/s/NedWoxy)। যাচাই: title ঠিক, Data > Data Entry > Data Typing, $20/$40/$75 (2/3/5 দিন, 1/2/2 revision), description 1,120/1,200 অক্ষর, 5 FAQ, 7 requirements, thumbnail Primary, 5 tags। নোট: blocked draft-এ pricing/description সংরক্ষিত ছিল না — resume-এ পুরোটা আবার বসানো হয়েছে। Gig 1 untouched, LIVE।
+- **শিক্ষা:** Fiverr-এর সর্বনিম্ন package price category-ভেদে বদলায় — AI Consulting-এ $15 Basic চলেছে, Data Entry-তে $20 বাধ্যতামূলক। Gig 2 (SEO, Basic $15) ও Gig 3 (Writing, Basic $10)-তেও একই $20 minimum লাগতে পারে।
+- **Hourly cron সংশোধন (Boss-এর "koro" অনুমোদনে, ~১৮:২৬):** `mafar-agents-hourly-check`-এর body-তে ground-truth block যোগ করা হয়েছে (Gig 1 LIVE ১৭:৫৫ + public URL; Gig 4-এর $20 নিয়ম ও অনুমোদিত দাম; closed browser window মানেই status অজানা নয়) — worker ১৬:১৫/১৭:১৫/১৮:১৫-এ Gig 1-কে ভুলভাবে "unverified/draft" বলেছিল। `cron.view` দিয়ে পড়ে যাচাই করা হয়েছে। পরে Gig 4 LIVE হওয়ার পর cron আবার আপডেট করা হয়েছে (১৯:১৫ রান সঠিক রিপোর্ট দিয়েছে)। ২০:১৫ রানের পর cron-এ আরও যোগ: Gig 2 task চলমান থাকার তথ্য + worker draft/plan file edit করবে না এমন নিষেধ (২০:১৫ worker Gig 2-কে "not yet republished" বলেছিল, অথচ publish task তখন চলছিল)।
+- **Gig 2 publish শুরু (Boss: "Gig 2 ekhoni publish koro", ~১৮:৪১, Windows C):** প্রথম বাধা Overview-তেই — title-এর hyphen ("on-page") Fiverr নেয় না: "Title can contain letters and numbers only"। Category/service type/industry/language/5 tags গৃহীত হয়েছিল; Pricing-এ পৌঁছানো যায়নি, তাই $15 Basic-এর minimum-price পরীক্ষা হয়নি।
+- **Gig 2 title সংশোধন #১:** Boss ১৮:৫৫-এ "On page likhe dao" অনুমোদন দেন — hyphen বাদ। Draft file ও MARKETING-PLAN-এ title হাইফেনমুক্ত করা হয়।
+- **Gig 2 বাধা #২ (১৮:৫৭):** hyphen-সমস্যা গেলেও নতুন error — "Title contains excessive use of the terms: seo" (title-এ SEO দুইবার)। Form খোলা ছিল; Gig 1 ও Gig 4 untouched/ACTIVE।
+- **Gig 2 title A/B পরীক্ষা (Boss ১৯:০৪: "Check koro"):** পুরনো browser task-এ phone থেকে update পাঠানো যায়নি ("belongs to another phone") — তাই ১৯:০৫-এ Windows C-তে fresh task শুরু হয়: প্রথমে Title A "I will do keyword research and on page SEO for your website or blog" (SEO একবার, hyphen নেই), A না চললে Title B "I will do SEO keyword research for your website or blog"। Draft file-এ Title A-ই এখন Gig 2-এর title; MARKETING-PLAN-এর B-candidate লাইন Afaz সংশোধন করেছেন (আগের worker-লেখা ভিন্ন B বাক্য বদলে Boss-কে দেখানো B-টাই রাখা হয়েছে)।
+- **Gig 2 অবস্থা ২০:২০ পর্যন্ত: PENDING / চলমান** — browser task (1c0db860) ২০:১৬-তেও "working" দেখা গেছে; Gig 2-এর public-page tab ও edit tab (slug: do-keyword-research-and-on-page-seo-for-your-website-or-blog) খোলা ছিল, যা Title A গৃহীত হওয়ার ইঙ্গিত, কিন্তু কোনো handoff এখনো publish/LIVE/Active বা Pricing-এর ফল নিশ্চিত করেনি। Text-fetch দিয়ে public URL যাচাইয়ের চেষ্টা 403-এ ব্যর্থ (এটা live না-হওয়ার প্রমাণ নয়)। ফল এলে তবেই LIVE বলা যাবে।
+- **Hourly রিপোর্ট:** ১৯:১৫ ও ২০:১৫-এর সংশোধিত রিপোর্ট এই চ্যাটে দেওয়া হয়েছে — Gig 1 LIVE, Gig 4 LIVE, Gig 2 publish চলমান, Gig 3 draft, Gig 5 Level 1 পর্যন্ত held; workspace-এ কোনো নতুন order/inbox/Mira message record নেই (Fiverr seller inbox সরাসরি check করা যায় না — MCP buyer-side only)।
+
+## Property Preservation — Practice WO #5 গেট রায়: PASS 4/4 (৩০ নভেম্বর ~১৯:২৬)
+- সাবএজেন্ট নিজে FAIL 3/4 বলেছিল; Afaz পুরো PRACTICE-5-REPORT.md পড়ে উত্তরমালার সঙ্গে মিলিয়ে রায় দিয়েছেন **PASS 4/4** — ৪র্থ ভুল (PCR ক্ষতির বর্ণনায় ফটো নম্বর + bid লাইন নেই) টিম "প্রার্থী" হিসেবে ধরেছিল, কিন্তু সেটি আসলেই রোপণ করা ভুল ছিল।
+- বাকি ৩টি ধরা পড়েছে: লকবক্সের after ফটো নেই (Practice #4-এর শিক্ষা — before/after ইনভেন্টরি মেলানো — প্রয়োগ হয়েছে), winterization ট্যাগে ছাপা স্ট্যাম্প নেই (শুধু EXIF), grass recut $95 over-allowable ($90 সর্বোচ্চের $5 বেশি, আগাম অনুমোদনের নিয়ম প্রয়োগ — নতুন দক্ষতা)।
+```
+
+<!-- More: yes. Fetch more from `memory/2026-11-30.md` with `memory_get` parameters {"path":"memory/2026-11-30.md","from":2890}. -->

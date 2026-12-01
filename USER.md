@@ -4,7 +4,7 @@ _What you know about the person you're helping. Build this up over time, and don
 
 - **Name:** Jahidul Hasan Jubayer, nickname Jubayer
 - **What to call them:** Boss (বস) — since 2026-11-28 he asked to be addressed as Boss, not Jubayer, with an energetic greeting like "Hello Boss" in every reply
-- **Email / GitHub:** hasanjunait2023@gmail.com / hasanjunait2023 — spelling is **junait with a T**, never "junaid" (the handle uses his younger brother Jafrul's name)
+- **Email / GitHub:** [redacted-email] / hasanjunait2023 — spelling is **junait with a T**, never "junaid" (the handle uses his younger brother Jafrul's name)
 - **Timezone:** Asia/Dhaka (UTC+6) for all business, schedules and deadlines, even when he is physically in the USA
 - **Language:** Bengali by default. Reply in Bengali unless he switches to English or the deliverable itself must be in English. Product UI/panels (Solixoo) in English, not Bengali.
 - **Notes:** Founder/operator. Works in the USA, business primarily in Bangladesh. Travel / IP / timezone changes between USA and Bangladesh are normal, not suspicious. He cannot use a VPN in Bangladesh and will not — never require one, never tell him a task cannot be done from Bangladesh.

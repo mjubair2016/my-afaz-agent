@@ -1,0 +1,64 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd /home/hatch/workspace/radiant-sourcing && nohup bash run31-chain3.sh > run31-chain3.out 2>&1 & echo "chain3 launched pid $!"; sleep 5; python3 - <<'"'"'EOF'"'"'
+import json, glob
+# Build re-fetch list: all "not-found" companies (status not-found only) with
+# their domains, joined back from the candidate batch files.
+cand = {}
+for f in glob.glob("run31-batch[A-Z][A-Z].json"):
+    for it in json.load(open(f, encoding="utf-8")):
+        cand[(it["company"], it["country"])] = it
+refetch = []
+missing = 0
+for f in sorted(glob.glob("run31-batch*-notfound.json")):
+    for r in json.load(open(f)):
+        if r["status"] != "not-found":
+            continue
+        key = (r["company"], r["country"])
+        if key in cand:
+            refetch.append(cand[key])
+        else:
+            missing += 1
+# dedupe by (company, domain)
+seen = set(); out = []
+for it in refetch:
+    k = (it["company"].lower(), it["domain"].lower())
+    if k in seen: continue
+    seen.add(k); out.append(it)
+print(f"not-found entries: {len(refetch)} (missing domain join: {missing}); unique re-fetch candidates: {len(out)}")
+# split into chunks of 80 for resumability
+import math
+for i in range(0, len(out), 80):
+    tag = f"R{i//80+1}"
+    json.dump(out[i:i+80], open(f"run31-refetch{tag}.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print(f"run31-refetch{tag}.json: {len(out[i:i+80])} candidates")
+EOF'
+
+'bash' 'run31-chain3.sh'
+
+'python3' '-u' 'run31-fetch.py' 'run31-batchBB.json'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://claudiepierlot.com'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://bonobojeans.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://jules.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://brice.fr/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://camaieu.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://cache-cache.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://pimkie.com/pages/privacy-policy'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://burton-london.com/privacy-policy'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://petit-bateau.com/contact'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://breal.com/pages/contact-us'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://morgan.com/privacy-policy'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://derhy.com/pages/privacy-policy'
+
