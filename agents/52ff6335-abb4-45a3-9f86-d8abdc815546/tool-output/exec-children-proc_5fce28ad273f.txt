@@ -1,0 +1,7 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/trading/mayank/data && /home/hatch/workspace/trading/mayank/.venv/bin/python btc_dl_tf.py > /tmp/btc_dl_tf.log 2>&1 &
+echo "started pid $!"; date -d 2026-03-08 +%A; date -d 2026-11-01 +%A; date -d 2026-03-01 +%A; date -d 2026-12-18 +%A; date -d 2026-02-13 +%A'
+
+'/home/hatch/workspace/trading/mayank/.venv/bin/python' 'btc_dl_tf.py'
+
