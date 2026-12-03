@@ -1,0 +1,295 @@
+# Memory file `memory/2026-12-03.md`
+
+```markdown
+
+## 11:15 — Radiant Aslam watchdog (cron radiant-aslam-watchdog)
+- Check: Aslam Run 119 ACTIVE (agent 947b9cc1, running ~12 min, last activity 17s ago). Run 118 finished 11:02 Dhaka.
+- BUYER-LIST.csv: 4,267 lines (4,265 rows + header at Run 118 end; Run 119 already appended 2), last modified 11:15 Dhaka. Newest batch file: NEXT-BATCH-100-2027-01-10.md (Jan 10 batch 48/100 at Run 118 end).
+- Action: none — per watchdog rule, active run means stay silent, no spawn, no message.
+
+## Aranya hourly research — 11:15 Asia/Dhaka
+- Trends: (1) Corporate Treasurer (3 Dec) frames Tk 17,000 wage as "steadying the supply chain" — buyer-facing post angle; (2) logistics coping — airfreight, MJL warehouses near Ctg port, AmeriBangla US-cotton warehouse delayed; (3) rest already logged. 11:30 wage-board 5th meeting not yet held — no outcome this hour.
+- People: 0 added — target list at 40 cap; no new connectable people surfaced.
+- Competitors: none this hour — today's quota of 2 already used (Ganapathi 00:15, Mahmud Hasan Khan 01:15); queue unchanged (Shafik R. Bhuiyan, Mohiuddin Chowdhury, Mohiuddin Rubel, Fazlee Shamim Ehsan).
+- Logged in ~/workspace/social-media-marketing/co-agent-aranya/hourly-log.md (12th entry today).
+
+## 11:15 — ভুল থেকে শেখা টিম ঘণ্টায় ফলো-আপ (cron bhul-team-hourly-check)
+- যাচাই (ফাইল mtime, শেষ ১ ঘণ্টা ১০:১৫–১১:১৫ ঢাকা): তিন এজেন্টের কারো কোনো নতুন/সংশোধিত ফাইল নেই — videos/, remotion-project/src/CompositionEp*.tsx, stories/, promotion/, business/ সব খালি। শেষ ৩ ঘণ্টাতেও কোনো অ্যাক্টিভিটি নেই।
+- নিপুণ — বসে আছে। শেষ কাজ #৫৫ (ভিডিও/স্টোরি/কম্পোজিশন, ২ ডিসে ~০৮:১০ ঢাকা)। #৫৬-র কোনো স্টোরি/কম্পোজিশন/tmp-ep56 নেই — #৫৬ স্টোরি এখনো আসেনি।
+- প্রচার — বসে আছে। শেষ ফাইল GROWTH-TRACKER.md + CHECKLIST-2026-12-01.md, ১ ডিসে ~০৩:০০ ঢাকা। published/-এ শেষ লগ ep16-caption.txt, আজ ০৮:৫৬ ঢাকা (গত ১ ঘণ্টার বাইরে)।
+- বাণিজ্য — বসে আছে। শেষ ফাইল MEDIA-KIT-v2/RATE-CARD-v2/JANUARY-SHORTLIST-2027, ১ ডিসে ~১৩:১৩ ঢাকা। ডিসেম্বরে পিচিং নেই — জানুয়ারি আউটরিচ পর্যন্ত অপেক্ষা।
+- ব্লকার: #৫৬ স্টোরি না আসায় নিপুণ আটকে; #১৪/#১৫ TikTok ফোন ভেরিফিকেশনে আটকে (Boss-এর কোড লাগবে)।
+- কোনো রেন্ডার/Node প্রসেস চলছে না।
+
+## 11:15 Dhaka — Mafars hourly check (mafar-agents-hourly-check)
+- No file changed in the last hour except HOURLY-LOG.md; the 5 first market-research reports (delivered 02:49–02:50, due 17:00 today) stand delivered, Afaz QA-verified.
+- Inbox check (11:15–11:16, cloud browser, signed in as mdjubair604): Unread 0, no new messages/orders/Mira; only conversation Nadia Smith (nadia_79645), last message "Hi, I checked your service and your work sample, which I like." Thread still shows "Nadia Smith is no longer available" / "Messaging unavailable" (since 2 Dec 14:15, not new).
+- Notifications: none new since 10:15 (identity-verified notice 8h, Kickstart promo 1d); W-9 item "Complete your W-9 form" (2d, read) — W-9 still NOT required per verified 1 Dec declaration.
+- Online badge 11:16: "Offline • 11:16 AM local time" (grey dot), widget "Message Md Jubair / Away".
+- Dashboard: 8/12, no active orders, $0 earned in Dec, identity banner gone (verification done).
+- Blockers unchanged: FB launch post awaits Boss's Mafars Page token; LinkedIn photo choice + business email + Calendly await Boss.
+
+## 11:15 — ঘণ্টায় রিকমেন্ডেশন (boss-hourly-recommendation)
+- যাচাই: ফাইল/লগ দেখে (ঢাকা ১০:১৫–১১:১৫)। বদলেছে: Radiant (Run 115–119 সম্পূর্ণ, CSV ৪,২৪৯ → ৪,২৬৬ সারি, +১৭; ১০ জানুয়ারির ব্যাচ ৪৯/১০০; Run 120 চলছে — MEMORY.md ~১১:১৬ আপডেট + নিজের wc -l যাচাইকৃত; fetch pool প্রায় শেষ, live-browser retry-ই এখন ভরসা; ২ ডিসের ১০০-মেইলের ব্যাচ এখনো যায়নি), Branding (অরণ্য ১১:১৫ — Corporate Treasurer-এ ১৭,০০০ টাকার মজুরিকে "সাপ্লাই চেইন স্থির করা" অ্যাঙ্গেল; ১১:৩০ মজুরি-বোর্ড সভা এখনো হয়নি), Trading টিম (মুনিম রিস্টার্ট-রান সম্পূর্ণ ১০:২৩ — পাঠ ৭ সারসংক্ষেপ; বাজার ১০:১৫ চেক অনুযায়ী রুটিন, সোনা $3,664.50, BTC $59,227; ১১:১৫-র চেক লগে আসেনি), ড্যাশবোর্ড (১০:৫২ রিফ্রেশ)।
+- পরিবর্তন নেই: ভুল থেকে শেখা (নিপুণ #৫৬ গল্পের অপেক্ষায়), ICP, কন্টেন্ট জায়ান্ট, মাফার, Radiant Events, PreserveDesk, মেয়েদের শিক্ষা, Solixoo/Agentic OS/Second Brain, Rosui Ghor।
+- TikTok লগইন কার্ডের নতুন খবর নেই (১০:২২ পর্যন্ত জমা হয়নি) — তাই এই ঘণ্টায় পুনরাবৃত্তি নয়।
+- রিকমেন্ডেশন মেইন চ্যাটে দেওয়ার জন্য তৈরি (রেজোলিউশনের মাধ্যমে)।
+
+## 11:15 — Trading ঘণ্টার চেক (trading-hourly-research)
+- **রিপোর্টযোগ্য ঘণ্টা।** সোনা $3,651.70 (১০:১৫-র $3,664.50 থেকে −$12.80, −০.৩৫%) — R1 $3,660.54 ও শুক্রবারের ক্লোজ $3,653.97 দুটোই আবার হারিয়েছে (Coinbase XAU $3,652.71, দুই ফিডেই ক্লোজের নিচে)। BTC $58,598 (১০:১৫-র $59,227 থেকে −$629, −১.০৬%) — নতুন ২৪ ঘণ্টার লো $58,445.00, $58,500 ট্রায়াঙ্গেল ফ্লোরের নিচে (Kraken $58,489.20 / Coinbase $58,483.28)। ২৪ ঘণ্টায় BTC −2.45%, ভলিউম ~$26.15B। Fear & Greed ১৩, Extreme Fear।
+- চালক একই: ETF মঙ্গলবার $314M আউটফ্লো, ফেড ৯ ডিসে ২৫ bps hike ~৯২%, DXY ~105, ১০-বছরের ইল্ড >৫%। নতুন একক ব্রেকিং নেই।
+- লগ: ~/workspace/trading/research/2026-12-03.md-এ ১১:১৫ চেক যোগ করা হয়েছে। Trading চ্যাটে (aee7d204…) বাংলা বার্তা + ভয়েস নোট (~/workspace/trading/voice-notes/trading-1115-2026-12-03.mp3) পাঠানো হয়েছে।
+- নজরে: আজ সন্ধ্যায় ISM সার্ভিসেস (২১:০০) + Jobless Claims (২০:৩০), ৪ ডিসে জবস রিপোর্ট; BTC $58,500 ফেরে কি না / $58,000-এর দিকে যায় কি না; সোনা $3,653.97 ফেরে কি না।
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ১১:১৫ ঢাকা
+- ১০ স্পেশালিস্ট বসে ছিল (শেষ আউটপুট ০৮:১৫ লেভেল রিফ্রেশ, ০৮:২১–০৮:২২ ঢাকা, ~৩ ঘণ্টা আগে) — ১০ জনকেই আবার চালু করা হয়েছে: DXY কম্পাস MAP-এ যোগ + Day 3 রিস্ক-ম্যাথ প্রয়োগ (`RISK-MATH-APPLICATION-2026-12-03.md`) + ২০:০০ রিপোর্টের প্রস্তুতি।
+- মুনিম সক্রিয় — পাঠ ৭-এর সারসংক্ষেপ + ১০:১৫ লাইভ স্ন্যাপশট DONE ১০:২২ ঢাকা (সোনা $3,664.85, BTC $59,148, DXY 105.033, Fear & Greed 13)।
+- ১২ লাইনের রিপোর্ট Trading চ্যাটে পাঠানো হয়েছে; চেক-এন্ট্রি NEXT-QUEUE-0600.md-তে যোগ করা হয়েছে।
+
+## তেল (Oil WTI) — ১১:৩০ ঢাকা, কিউ-কাজে পুনরায় চালু
+- ০৮:১৫ লেভেল রিফ্রেশের পর নিষ্ক্রিয় ছিল; ১১:১৭-র কিউ-কাজে পুনরায় চালু।
+- MARKET-MAP.md-এ §৯ যোগ: DXY 104.85, দিনের সর্বোচ্চ 104.90 (২১ মাসের সর্বোচ্চ, Reuters, ক্রল ০৮:২১ ঢাকা); WTI $৮৭.১৪ (০৮:১৮ ঢাকা, kinzan.io); EIA আসল ফল +৩.২৮৮M (প্রত্যাশা +০.৩৬৩M)।
+- নতুন ফাইল `~/workspace/trading/agents/oil/RISK-MATH-APPLICATION-2026-12-03.md`: Day 3 রিস্ক ম্যাথ (expectancy + R-multiple) WTI-র S/R লেভেল ও ATR $৩.৯৫ দিয়ে প্রয়োগ; পাসের মাপকাঠি — গড় জয় ≥ ১.৫R এবং expectancy > ০R; ৪০%+২R = +০.২R বনাম ৭০%+০.৫R = +০.০৫R তুলনা; ডেমো $1,000-এ ১% ঝুঁকি = $১০, স্ট্যান্ডার্ড লটে ১R ঝুঁকি $৩,৯৫০ — অসম্ভব, শুধু ভগ্নাংশ সাইজ। কোনো ট্রেড কল নয়।
+- আজকের দৈনিক রিপোর্ট ২০:০০ ঢাকায় দিতে হবে; দামের স্ন্যাপশট ১৯:৩০ ঢাকার পর।
+
+## ১১:১৫ ঘণ্টার রিকমেন্ডেশন — Afaz QA-সংশোধন (বড়)
+- ওয়ার্কারের Trading দাবি ভুল ছিল ("১১:১৫-র চেক এখনো লগে আসেনি") — রিসার্চ ফাইল line 141–151-এ ১১:১৫ চেক আছে: BTC −১.০৬%, নতুন ২৪ঘ লো $58,445.00, $58,500 ট্রায়াঙ্গেল ফ্লোরের নিচে (Kraken $58,489.20 / Coinbase $58,483.28); সোনা R1 $3,660.54 ও শুক্রবারের ক্লোজ $3,653.97 দুটোই হারিয়েছে ($3,651.70)। "রিপোর্টযোগ্য ঘণ্টা" — Trading চ্যাটে বার্তা + ভয়েস নোট গেছে। সংশোধিত সংখ্যায় Boss-কে দেওয়া হয়েছে।
+- Branding অ্যাঙ্গেল যাচাইকৃত: অরণ্যের hourly-log line 1315 — The Corporate Treasurer (৩ ডিসে) ৳17,000-কে "steadying the supply chain" হিসেবে ফ্রেম করেছে; "Boss use" নোটে বায়ার-মুখী ছোট ইংরেজি পোস্টের কথা আছে।
+- Radiant যাচাইকৃত: MEMORY.md ১১:১৬ আপডেট — ৪,২৬৬ সারি, Run 120 চলছে, Jan 10 ব্যাচ ৪৯/১০০, ২ ডিসের ব্যাচ এখনো যায়নি।
+- ড্যাশবোর্ড: ওয়ার্কারের "১০:৫২-তে রিফ্রেশ" ভুল সময় — আসল ১০:৪৫ রিফ্রেশ (বিল্ড নিশ্চিত ১১:০৬); ১০:৫২ ছিল দর্পণের wc-সময়। সংশোধন করে দেওয়া হয়েছে।
+
+## 11:15 — Ustad hourly lesson #65 (trading-ustad-hourly-learning)
+- Technique: **Pyramiding — add only to winners** (add after 1R, stop to breakeven first, half size, fresh signal only). File: ~/workspace/trading/lessons/hourly/2026-12-03-11-add-only-to-winners-pyramiding.md
+- Market at 11:13 Dhaka: BTC $58,698 (Finnhub, Binance) — down $581.06 (−0.98%) vs 10:13, new day low $58,517, $1,302 below $60,000; Gold $3,652.02 (Finnhub OANDA) — down $13.03 (−0.36%) vs 10:13, holding above $3,600. Ratio 16.07 oz. Fear & Greed 13 (Extreme Fear). Claims today 19:30 Dhaka, NFP tomorrow 19:30.
+- Afaz verification: all maths checked (1R $58,779.06, +$116.21 = 1.16R, add risk $27.91, worst case −$27.91, wrong-way total risk $235.81 = 2.36%); no clash with Boss's 10 mistakes; technique new (lesson #08 is the opposite — don't average down; #09 banks profit but never adds).
+
+## ড্যাশবোর্ড ১০:৪৫ রিফ্রেশ — Afaz QA + Space-এডিট সম্পূর্ণ (১১:০৬)
+- দর্পণের ডেটা-প্যাক `~/workspace/dashboard/DASHBOARD-DATA-2026-12-03.md` ১০:৪৫-তে আপডেট (৮টি বদল; ড্রাফট `DASHBOARD-LOG.md`-তে)। Afaz QA করে Space (বস ড্যাশবোর্ড, slug bs-ddyaashbordd) এডিট ছেড়েছে; বিল্ডার যাচাইয়ে নিশ্চিত: "শেষ আপডেট" ১০:৪৫ তিন জায়গায় (সাইডবার/হিরো/ফুটার), করণীয়-তালিকা ১১ আইটেম, Radiant Run 118 সক্রিয় + CSV ৪,২৬৩ সারি, কোনো বায়ার নাম/ইমেইল নেই (grep ০), ব্যাজ সব স্তরে ৮/৮/৩ অপরিবর্তিত, NEXUS লেআউটে বদল নেই। Boss-কে কার্ড + ভয়েস নোটে জানানো হয়েছে।
+- **Afaz-এর QA-সংশোধন (দর্পণের খসড়ার ৩টি দাবি বাদ/বদল):** (১) "#১৬ ভিডিও v1 FINAL প্রস্তুত" — ফাইলে প্রমাণ মেলেনি (শুধু ep16-caption.txt, ০৮:৫৬); ড্যাশবোর্ডে "ক্যাপশন রেডি, ভিডিও ফাইলে যাচাই হয়নি, ১৩:০০ স্লটের লক্ষ্য" লেখা হয়েছে। (২) অরণ্যের "নভেম্বরে ~২,০০০ শ্রমিক ছাঁটাই" — hourly-log-এ মেলেনি (শুধু FE-র ৮০০+ ছাঁটাই, স্বতন্ত্রভাবে যাচাই হয়নি); ওই সংখ্যা বাদ। (৩) কো-এজেন্ট গণনা খসড়ায় "৬ কাজে, ১ বসে" ভুল ছিল (একই খসড়ায় নিপুণ বসে) — যাচাইকৃত ৫ জন কাজে, ২ জন বসে (অপু কাজ শেষ; নিপুণ #৫৬ গল্পের অপেক্ষায়) বসানো হয়েছে।
+- এই রিফ্রেশে বসা অন্য বদল: Radiant Runs 115 (১০:১৬) / 116 (~১০:৩০) / 117 (~১০:৫০) সম্পূর্ণ, Jan 10 ব্যাচ ৪৬/১০০, Fetch pool প্রায় শেষ সতর্কতা; Trading-এ মুনিম রিস্টার্ট-সম্পূর্ণ ১০:২৩; ভুল থেকে শেখা #১৪/#১৫-র দুটো ড্রাফটই গেছে (নতুন আপলোড + Boss-এর কোড লাগবে); Branding-এ নতুন TikTok সাইন-ইন ব্লকার (আইটেম ১১) + LinkedIn ০৯:৩০ পোস্ট যাচাই হয়নি।
+- পরের রিফ্রেশ ১১:৪৫ — তখন ১১:৩০ মজুরি বোর্ড সভা, #১৬-র ১৩:০০ স্লটের প্রস্তুতি, Run 118-র ফল ও LinkedIn ০৯:৩০-র প্রমাণ দেখা হবে (বাকি/অপেক্ষমাণ)।
+
+## হক্কা ১১:১৫ সুইপ (co-agent-crosscheck-2h)
+- আসলাম WORKING — Run 119 সম্পূর্ণ ১১:১৬-এ (+১ লিড Panafoto, Tier B); CSV ৪,২৬৭ লাইন (৪,২৬৬ সারি), ০ ডুপ্লিকেট; ১০ জানুয়ারি ব্যাচ ৪৯/১০০; Run 120 সক্রিয় (পাইপলাইন অনুযায়ী)।
+- অপু IDLE (কাজ শেষ) — শেষ প্রপোজাল ২ ডিসে ২১:২২-এ; মোট ১০৫; পরের ব্যাচ ১৮ ডিসেম্বর; স্পন করা হয়নি।
+- অরণ্য WORKING — ঘণ্টার লগ ১১:১৫-এ (মজুরি-বৃদ্ধির আন্তর্জাতিক ফ্রেমিং, লজিস্টিকস; ১১:৩০ মজুরি বোর্ড সভা নজরে)। ব্র্যান্ডিং TikTok পোস্টিং Boss-এর সাইন-ইনের অপেক্ষায় (মালিক-শুধু)।
+- মুনিম WORKING — শেষ আউটপুট ১০:২৩-এ (পাঠ ৭ সারসংক্ষেপ); পরের কিউ ২০:০০ দৈনিক রিপোর্ট।
+- উস্তাদ WORKING — শেখা #১০ ১০:১৯-এ; ০৯:০০ ব্রিফিং ০৯:০১-এ।
+- অন্বেষা WORKING — ঘণ্টার চেক ১০:১৫-এ (সোনা $3,664.50, R1-র ওপরে ৩য় ঘণ্টা; BTC $59,227; Fear & Greed ১৩)।
+- নিপুণ IDLE (কাজ নেই) — শেষ আউটপুট #১৬ ক্যাপশন ০৮:৫৬-এ; #১৬ v1 FINAL ১৩:০০ স্লটের জন্য তৈরি; #৫৬-র গল্পের অপেক্ষায়; #১৪/#১৫ TikTok Boss-এর কোডের অপেক্ষায় (পরিবর্তন নেই)।
+- এরর-ফিক্স: নতুন এরর নেই, কাউকে রিস্টার্ট করতে হয়নি। ২ ডিসের ১০০-মেইল ব্যাচ এখনো অপাঠানো — আজ পাঠাতে হবে।
+- স্ট্যাটাস বোর্ড (৭ কার্ডে ১১:১৫ এন্ট্রি), WATCHDOG-LOG, OPEN-ITEMS আপডেট; ৫ গ্রুপ চ্যাট + হক্কা চ্যাটবক্সে আপডেট পাঠানো হয়েছে। ভাষা-ফ্ল্যাগ: কোনো ইংরেজি আপডেট ধরা পড়েনি।
+- ১১:১৫ চেকের রিস্টার্ট সম্পূর্ণ ১১:২১ ঢাকা — ১০/১০ স্পেশালিস্টের RISK-MATH-APPLICATION ফাইল ডিস্কে যাচাইকৃত; DXY কম্পাস সবার MAP-এ যোগ হয়েছে। ছোট নোট: BTC S2-তে ~$৫ ফারাক, পাউন্ডের QA-৩ জিনিস মুনিমের অনুমোদনের অপেক্ষায়।
+
+## 11:29 — Aranya daily Instagram follows (cron branding-aranya-daily-follows)
+- 5 pending handles resolved + verified (profile lookup): @markedium.bd, @thefrontpagebd, @marketingmaverick.in, @macroglide, @dhakatribune.
+- First follow attempt (@markedium.bd) returned HTTP 429 "Daily Limit Reached" — daily limit of 5 follows already reached. STOPPED immediately per hard-limit rule; no retries, no other accounts.
+- Followed today: 0. Pending remains 21 (next 5 queued for tomorrow: the 5 above).
+- target-people.md history updated with the 429 note.
+
+## ১১:৪৫ — বস ড্যাশবোর্ড ঘণ্টায় রিফ্রেশ (দর্পণ, দিনের তৃতীয় রান)
+- সোর্স: ~/memory/2026-12-03.md (১,৫৮৪ লাইন), হক্কা WATCHDOG-LOG + OPEN-ITEMS (১১:১৫ সুইপ), co-agent-status বোর্ড (১১:১৫), BUYER-LIST.csv নিজে wc করে যাচাই (৪,২৭৮ লাইন = ৪,২৭৭ সারি) + BUYER-PIPELINE.md (Run 118–120) + NEXT-BATCH-100-2027-01-10.md (৬০/১০০) + trading/research/2026-12-03.md (১১:১৫ চেক) + অরণ্যের hourly-log (১১:১৫) + mtime-যাচাই।
+- ডেটা-প্যাক আপডেট: `~/workspace/dashboard/DASHBOARD-DATA-2026-12-03.md` — "শেষ আপডেট" ১০:৪৫ → **১১:৪৫**; লগ: `~/workspace/dashboard/DASHBOARD-LOG.md`-এ ৭টি বদলের ড্রাফট — Afaz QA করে Space-এ এডিট করবেন (দর্পণ নিজে artifact.edit করেনি)।
+- বড় পরিবর্তন 🚩: Radiant Run 118 সম্পূর্ণ ১১:০২ (+২), Run 119 সম্পূর্ণ ১১:১৬ (+১), Run 120 সম্পূর্ণ ~১১:৩১ (+১১ — ৬ Tier A + ৫ Tier B); CSV ৪,২৭৭ সারি, Jan 10 ব্যাচ ৬০/১০০, Run 121 সক্রিয়; Trading ১১:১৫ চেক — সোনা $3,651.70 (R1 + শুক্রবারের ক্লোজ দুটোই হারিয়েছে), BTC $58,598 (নতুন ২৪ঘ লো $58,445.00, $58,500 ফ্লোরের নিচে), রিপোর্টযোগ্য ঘণ্টা; GSC রিট্রাই আজ ~১১:০৭ আবার "Quota Exceeded"।
+- সংশোধন: কো-এজেন্ট গণনা "৬ কাজে, ১ বসে" ভুল ছিল — যাচাইকৃত ৫ কাজে, ২ বসে (Afaz QA ১১:০৬-এ Space-এ ঠিক করেছেন); #১৬ ক্যাপশন রেডি, ভিডিও ফাইলে যাচাই হয়নি; #১৭ v2 বোর্ডে লেখা, ফাইলে যাচাই হয়নি। Branding: অরণ্যের ১১:১৫ ট্রেন্ড (Corporate Treasurer — ৳১৭,০০০ "steadying the supply chain"); IG ফলো ১১:২৯ — ৪২৯, আজ ফলো ০, পেন্ডিং ২১; ১১:৩০ মজুরি বোর্ড সভার ফল এখনো লগে আসেনি — যাচাই হয়নি; LinkedIn ০৯:৩০ পোস্টের প্রমাণ এখনো নেই।
+- ব্যাজ অপরিবর্তিত ৮/৮/৩; করণীয় ১১ আইটেম অপরিবর্তিত। পরের রিফ্রেশ ১২:৪৫।
+
+## ১১:৪৫ ড্যাশবোর্ড রিফ্রেশ — Afaz QA + এডিট ছাড়া হয়েছে (বিল্ড চলছে)
+- দর্পণের ড্রাফট যাচাই: Radiant (Run 118–120, CSV ৪,২৭৭, Jan 10 ৬০/১০০, Run 121 সক্রিয়) ✓; Trading ১১:১৫ চেক (সোনা $3,651.70, BTC $58,598, লো $58,445) ✓ — রিসার্চ ফাইল line 141–151 থেকে যাচাই।
+- **সংশোধন ৩টি:** (১) উস্তাদের পাঠের নম্বর (#৬৫) বাদ — শুধু শিরোনাম + সময় ("Pyramiding (add only to winners)", ১১:১৫); ফাইল `2026-12-03-11-add-only-to-winners-pyramiding.md` যাচাইকৃত। (২) WTI $87.14 + DXY 104.85 বাদ — রিসার্চ ফাইলে নেই (DXY ~105 লেখা; WTI ট্র্যাকই হয় না)। (৩) GSC রিট্রাই "~১১:০৭ Quota Exceeded" বাদ — স্বতন্ত্র সোর্স নেই (PP ওয়ার্কস্পেসে ফাইল নেই, ক্রন রান নেই, শুধু দর্পণের নিজের সারাংশ-লাইন); PP কার্ড এই ঘণ্টায় অপরিবর্তিত।
+- **যাচাইকৃত অন্তর্ভুক্তি:** ১০ স্পেশালিস্ট রিস্টার্ট ১১:২১ (ডেইলি লগ ১১:১৫-চেক এন্ট্রি — ১০/১০ RISK-MATH-APPLICATION ফাইল ডিস্কে যাচাইকৃত, DXY কম্পাস সবার MAP-এ); IG ফলো ৪২৯ (১১:২৯ এন্ট্রি — ৫ হ্যান্ডেল যাচাইকৃত, প্রথম ফলোতেই 429, আজ ০, পেন্ডিং ২১)।
+
+## ১১:৫২ — ১১:৪৫ ড্যাশবোর্ড QA-সংশোধনের প্রমাণ-সংশোধন (Afaz)
+- **সংশোধন (আগের এন্ট্রির #২ দাবি আংশিক ভুল ছিল):** WTI $87.14 ও DXY 104.85 বানানো সংখ্যা নয় — তেল-স্পেশালিস্টের ফাইলে যাচাইকৃত: MARKET-MAP.md §৯-এ DXY 104.85 (দিনের সর্বোচ্চ 104.90, ২১ মাসের সর্বোচ্চ, Reuters, ক্রল ০৮:২১ ঢাকা) ও WTI $৮৭.১৪ (০৮:১৮ ঢাকা, kinzan.io); নতুন ফাইল `~/workspace/trading/agents/oil/RISK-MATH-APPLICATION-2026-12-03.md`। ড্যাশবোর্ড থেকে বাদ দেওয়ার আসল কারণ শুধু এটাই ছিল — সংখ্যাগুলো অন্বেষার ১১:১৫ রিসার্চ-চেকে ছিল না, সকালের (০৮:১৮–০৮:২১) স্ন্যাপশট ছিল। ভবিষ্যতে ব্যবহার হলে উৎস+সময়সহ লিখতে হবে, ১১:১৫-র মান হিসেবে নয়।
+- **সংশোধন (আগের এন্ট্রির #১):** উস্তাদের পাঠের নম্বর #৬৫ আসলে সঠিক — পাঠের নিজের লগ-এন্ট্রি (১১:১৫, ফাইল `2026-12-03-11-add-only-to-winners-pyramiding.md`) #৬৫ নিশ্চিত করে, Afaz সব অঙ্ক যাচাই করেছে (1R $58,779.06, +$116.21 = 1.16R, add risk $27.91, wrong-way মোট ঝুঁকি $235.81 = 2.36%)। ড্যাশবোর্ড-এডিটে নম্বর বাদ দেওয়া হয়েছিল সতর্কতাবশত — দর্পণের #৬৫ দাবি ভুল ছিল না।
+- **অবস্থা অপরিবর্তিত:** ১১:৪৫ ড্যাশবোর্ড-এডিটের বিল্ড ১১:৫২ পর্যন্ত সম্পূর্ণ/বিল্ডার-যাচাইকৃত হয়নি — "বিল্ড চলছে"-ই বহাল, সম্পূর্ণ বলে দাবি করা যাবে না। GSC রিট্রাই "~১১:০৭ Quota Exceeded" দাবির স্বতন্ত্র সোর্স এখনো মেলেনি — বাদ থাকাই বহাল।
+
+## Verified extraction — 05:51 UTC (run sirun_103e7732641e450ab8c68e5dba21e1c2)
+
+- [event|medium] On 3 Dec 2026, ভুল থেকে শেখা episode #16 ("চায়ে চিনি") posting was blocked awaiting Boss's Allow on the Instagram approval card, which had been waiting since 08:56 Dhaka; posting proceeds once he allows it.
+  - claim: b8db63ee931d0077a5d8058cdc267249
+  - quote: "কার্ডটা সকাল ০৮:৫৬ থেকে অপেক্ষায় আছে — ভিডিও "চায়ে চিনি" — Allow করলেই পোস্টিং এগোবে, বস — অনুমোদনটা দিলেই আমি বাকিটা দেখছি, ইনশাআল্লাহ।"
+  - sources: message:assistant-msg-9ff22f7c-85f5-0f74-a396-806eb0108b84, message:assistant-msg-d017dfcd-e6ea-4f0d-9d58-8544a4a316c7
+- [event|medium] On 3 Dec 2026 the hourly trading lesson taught pyramiding: add only to a winning trade, and only after at least 1R profit is banked, the stop is moved to breakeven first, and in half size or less, with a fresh signal required; adding to a losing trade to average down is the opposite and fastest way to blow an account.
+  - claim: 18b58f6b9de8a6c92e2a7a530f112f83
+  - quote: "লসে যাওয়া ট্রেডে যোগ করে "এভারেজ ডাউন" করা — অ্যাকাউন্ট ওড়ানোর সবচেয়ে দ্রুত পথ। প্রফেশনালরা ঠিক উল্টোটা করে: শুধু জেতা ট্রেডেই যোগ করে — তাও কমপক্ষে **১R** লাভ ব্যাংক করার পর, স্টপ **ব্রেকইভেনে** তুলে, আর **অর্ধেক সাইজে**।"
+  - sources: message:assistant-msg-9c5eb026-1cac-8bb9-c9d0-33142932f7ec, message:assistant-msg-4ea8c886-2959-4568-b3d4-5d8580aff30c, message:assistant-msg-54f3e70c-585c-4322-9824-9e3ecfc7c374
+- [fact|low] On 3 Dec 2026 no Instagram follows were made for Boss's personal branding because the daily follow limit was already reached; 21 handles remain pending, with the next 5 queued for tomorrow: @markedium.bd, @thefrontpagebd, @marketingmaverick.in, @macroglide, @dhakatribune.
+  - claim: d91dff4ce0696aabfc684ca43065f943
+  - quote: "আগামীকালের জন্য ৫ জন তৈরি আছে — @markedium.bd, @thefrontpagebd, @marketingmaverick.in, @macroglide, @dhakatribune। মোট ২১ জন এখনো পেন্ডিং আছে বস, কাল আবার চেষ্টা করবো ইনশাআল্লাহ।"
+  - sources: message:assistant-msg-5c0e6658-3149-0dff-6446-57106801454a, message:assistant-msg-146f1b4b-3d53-4556-ae0f-6113b7018def
+
+## ১২:১২ — মেমরি ফ্লাশ (এই চ্যাট, ভুল থেকে শেখা TikTok #১৪/#১৫)
+- **#১৫ Instagram LIVE (সংশোধন/সম্পূর্ণ):** পর্ব #১৫ "বন্ধুকে টাকা ধার দেওয়া" IG-তে পাবলিশ ও যাচাইকৃত — https://www.instagram.com/reel/DgdLyT6Twba/ (media 18080725430758507, cover-a 8.0s offset, ক্যাপশন হুবহু, Public)। ২ ডিসে ২২:০০ স্লটের কাজ, রিপোর্ট এই চ্যাটে ৩ ডিসে ~০১:০৪।
+- **#১৫ TikTok হয়নি — ৮ম বার একই ব্লকার:** আপলোড ১০০% তৈরি (cover-a, ক্যাপশন হুবহু, Everyone, Now) কিন্তু Post-এর পর "Verify it's really you" ফোন-ভেরিফিকেশন ডায়ালগে (+880****6449) আটকে; কোনো কোড পাঠানো/বসানো হয়নি। পরে (৩ ডিসে ০৭:১৭ যাচাই) ক্রনের ব্রাউজার উইন্ডো বন্ধ, ড্রাফটও গেছে — নতুন আপলোড লাগবে। লগ: `published/2026-12-02-ep15-money-lent-friend.md` (Afaz ০৭:১৮-এ উইন্ডো-বন্ধের নোট যোগ করেছে)।
+- **#১৫ লগে সংশোধন:** ওই ফাইলের পুরনো লাইন "#১৩/#১৪-ও এখনো বাকি" ভুল ছিল — Afaz ঠিক করেছে: #১৩ TikTok লাইভ হয়েছে ২ ডিসে ২১:৪১-এ; শুধু #১৪ বাকি।
+- **#১৪ TikTok নতুন আপলোড (এই চ্যাটে, Boss-এর কথায়):** Boss "Tiktok card dao" ও "Login kore dei tomake" বলায় ৩ ডিসে ০২:৪৪–০২:৪৮ নতুন আপলোড — ভিডিও ১০০%, ক্যাপশন হুবহু ২৩৩ অক্ষর, কভার ~৬.৯s, Now/Everyone, "No issues found", Post ক্লিকের পর যাচাই-ডায়ালগ খোলা হয়েছিল। **কিন্তু Boss যাচাই না করায় সেই উইন্ডোও বন্ধ (০৭:১৭ যাচাই: কোনো ব্রাউজার উইন্ডো খোলা নেই), ড্রাফট গেছে — আবার নতুন আপলোড লাগবে।** লগ: `published/2026-12-02-ep14-price-not-asked.md`।
+- **ফাইলনাম সংশোধন:** #১৪-র আসল ভিডিও ফাইল `videos/2026-12-01-14-price-not-asked-v2.mp4` — `2026-12-02-14-...` নামে কোনো ফাইল নেই (ব্রাউজার আপলোডে এই ভুল ধরা পড়ে)।
+- **লগইন বনাম যাচাই — Boss-কে স্পষ্ট করা হয়েছে:** Boss জিজ্ঞেস করেছিলেন লগইন ইস্যু আছে কি না / আপলোডে কী লাগে। উত্তর (যাচাইকৃত): সেভ করা @bhulthekeshikha লগইন ঠিকঠাক চলে, সাইন-ইন হয়েই আছে — **লগইন সমস্যা নয়; একমাত্র ব্লকার ফোন-ভেরিফিকেশনের কোড, যেটা owner-only, Boss-কেই করতে হবে।** আপলোডের জন্য ভিডিও/ক্যাপশন/কভার সব তৈরি।
+- **বর্তমান অবস্থা (১২:১২ পর্যন্ত):** #১৪ ও #১৫ দুটোরই TikTok পেন্ডিং — Boss ফ্রি হয়ে জানালে দুটোই নতুন করে আপলোড করা হবে বলে এই চ্যাটে জানানো হয়েছে; Boss-এর সেই সংকেত এখনো আসেনি, নতুন আপলোড শুরু হয়নি।
+
+## LinkedIn retry 3 Dec — NOT scheduled (12:12 Dhaka)
+- Job `branding-linkedin-retry-2026-12-03` (scheduled 06:05 Dhaka) actually ran ~12:12 Dhaka — runtime delay. By then the 09:30 slot had passed ~2h40m; SolMarrow cannot schedule in the past, so the 3 Dec LinkedIn post (Founder story part 2, "LESSONS" template) was NOT scheduled. No instant publish (standing rule).
+- Mentor gate passed (✅ APPROVED, 2026-12-03-APPROVAL.md, 2 Dec ~23:20); SolMarrow 429 limit had reset (list_workspaces/list_accounts/create_media_upload all worked).
+- Template image uploaded to SolMarrow media library: media_id 38e0935d-6274-47e0-afd5-d767dd86a334 (noksha-v8-li-lessons-4x5.jpg, 201405 bytes). Ready to schedule once Boss picks a new slot.
+- Verified via list_posts: no 3 Dec LinkedIn post exists in SolMarrow (latest: 2 Dec 09:30 published, id 12ec236f-c188-44d1-9d7f-0203b442f26d). No duplicate risk.
+- Reported in Social Media Marketing chat (submission e99baed5-12d9-4b4e-a60b-3ab77c06fb0b) as a prepared item for Boss: new slot today, or move the post. Draft file updated with the retry outcome (no post_id).
+- Note: scheduler time tag said 06:05 Dhaka but VM clock + SolMarrow server time (presigned URL X-Amz-Date 06:11 UTC) + a concurrent MEMORY.md edit stamped ~12:05 Dhaka all agree the run truly executed ~12:05–12:12 Dhaka. The 06:05 tag did not match execution time.
+
+## ০৮:১৬ — সাড়া কমেন্ট চেক (branding-comments-instant)
+- Facebook Founder Story পোস্টে ১টি নতুন কমেন্ট — Moniruzzaman Khan Alam (জাফরগঞ্জের স্মৃতি, ০৮:০৬) — সাড়া সাথে সাথে উত্তর দিয়েছে (reply 1134817699176527, রিডব্যাকে reply_count ০→১ যাচাই)। প্রথম লেখার কল সার্ভিস রিস্টার্টে আটকে যায়, একবার রিট্রাই — ডাবল নয়।
+- বাকি সব: FB ব্যক্তিগত পোস্ট/রিল, ৫ পেজ (ভুল থেকে শেখা + কন্টেন্ট জায়ান্ট ৪), Instagram (২ অ্যাকাউন্ট), Threads, LinkedIn (SolMarrow ৪২৯ সেরে গেছে) — নতুন কমেন্ট ০, ফ্ল্যাগ ০, ৪২৯ হয়নি।
+
+## Radiant watchdog — 12:15 Dhaka
+- Aslam Run 123 ACTIVE (agent f0325691, running, last activity ~1s at check; started ~12:05). No spawn needed, stayed silent per standing rule.
+- Verified: BUYER-LIST.csv 4,283 lines incl. header = 4,282 data rows, last modified 12:05 Dhaka (Run 122 complete); newest batch NEXT-BATCH-100-2027-01-10.md (Jan 10 batch 65/100 per Run 122 handover). Jan 9 batch 100/100 complete.
+
+## Aranya hourly research — 12:15
+- New trend logged: Daily Star (3 Dec) "Bangladesh must now compete on capability, not cost" — Tk 17,000 ($138) wage erases the cheap-labour edge vs Vietnam/Indonesia/Pakistan; Boss angle: capability-era post.
+- New detail: 397 factories could not operate Tuesday, 84 shut under 'no work, no pay' (Daily Voice of Asia).
+- Wage-board 5th meeting (11:30 today) outcome not yet visible in web checks as of 12:15 — watch next hour.
+- No people added (target list at 40-person cap); no competitor added (today's 1–2 quota already used: Ganapathi 00:15, Mahmud Hasan Khan 01:15).
+
+## ভুল থেকে শেখা — ঘণ্টায় ফলো-আপ (১২:১৫, ঢাকা)
+- নিপুণ — বসে আছে। গত ১ ঘণ্টায় videos/stories/Composition-এ নতুন/সংশোধিত ফাইল নেই। শেষ কাজ: #৫৫ BUILD.md (২ ডিসে ০৮:১০ ঢাকা)। #৫৬-র স্টোরি/কম্পোজিশন এখনো নেই — বানানোর কিছু নেই।
+- প্রচার — #১৬ পোস্টিং চালাচ্ছে। পোস্টিং লগ `published/2026-12-03-ep16-too-much-sugar-tea.md` আপডেট ১২:১২ ঢাকা (গত ১ ঘণ্টায় একমাত্র বদলানো ফাইল)। IG লাইভ (reel DgedMMjTaoA, ~০৮:৫৬); FB+YT ব্রাউজার টাস্ক চলছে; TikTok এখনো শুরু হয়নি।
+- বাণিজ্য — বসে আছে। গত ১ ঘণ্টায় business/-এ নতুন ফাইল নেই; শেষ কাজ ১ ডিসে ১৩:১৩ ঢাকা (MEDIA-KIT-v2, RATE-CARD-v2, JANUARY-SHORTLIST-2027)।
+- ব্লকার: #৫৬-র স্টোরি না আসায় নিপুণ আটকে; #১৬-র FB/YT/TikTok এখনো বাকি।
+
+## সুপার-ট্রেডার ঘণ্টায় চেক — ১২:১৫ ঢাকা
+- ✅ কেউ বসে নেই — ১০/১০ স্পেশালিস্ট সক্রিয়, শেষ আউটপুট ১১:১৯–১১:২১ ঢাকা (RISK-MATH-APPLICATION-2026-12-03.md + MAP-এ DXY কম্পাস 104.85); মুনিম সক্রিয় (NEXT-QUEUE আপডেট ১১:২১)। নতুন কিউ দেওয়ার দরকার হয়নি।
+- বাজার (১১:১৫ চেক): সোনা $3,651.70 — R1 $3,660.54 ও শুক্রবারের ক্লোজ $3,653.97 দুটোই হারিয়েছে; BTC $58,598 — নতুন ২৪ঘ লো $58,445, $58,500 ফ্লোরের নিচে; Fear & Greed ১৩। উস্তাদের পাঠ #১১ (pyramiding) ১১:১৯-এ জমা।
+- ১২ লাইনের রিপোর্ট Trading চ্যাটে পাঠানো হয়েছে। পরের কিউ: ২০:০০ দৈনিক রিপোর্ট (১৯:৩০-এ কিউ চালু), সন্ধ্যায় ISM + Jobless Claims।
+
+## 12:15 Dhaka — Mafars hourly check (mafar-agents-hourly-check)
+- Files: nothing changed in ~/workspace/mafar/ in the last hour except HOURLY-LOG.md (11:15 entry). The 5 first market-research reports (delivered 2 Dec 20:49–20:50, due 17:00 today) stand delivered; agents on market research/trend scan/skill-building per Decision #29.
+- Inbox (live browser, signed in as mdjubair604, 12:15–12:16): Unread 0; only conversation Nadia Smith (nadia_79645), "3 days"; no new messages, no new orders, no Mira message. Thread pane showed only "Nadia Smith is no longer available" / "Messaging unavailable", no message history displayed this run.
+- Online badge (12:16): "Offline • 12:16 PM local time" (grey dot); widget "Message Md Jubair / Away" — still not reflecting the live session.
+- Gigs: all 4 live (Gig 5 held till Level 1). Blockers unchanged: FB launch post awaits Boss's Mafars Page token; LinkedIn photo choice + business email + Calendly await Boss.
+
+## ১২:১৫ — ঘণ্টায় রিকমেন্ডেশন (boss-hourly-recommendation)
+- যাচাই: ফাইল/লগ দেখে (ঢাকা ১১:১৫–১২:১৫)। বদলেছে: Radiant (Run ১২০ ~১১:৩১ +১১, Run ১২১ ~১২:০৫ +৪, Run ১২২ +১ — CSV নিজে wc করে যাচাই: ৪,২৮৩ লাইন = ৪,২৮২ সারি, ১১:১৫-র ৪,২৬৬ থেকে +১৬; ১০ জানুয়ারির ব্যাচ ৪৯ → ৬৫/১০০; fetch pool কার্যত শেষ — Run ১২২-এ ১৩ fresh থেকে মাত্র ১; ২ ডিসের ১০০-মেইলের ব্যাচ এখনো যায়নি), Branding (LinkedIn retry ~১২:১২ — ০৯:৩০ স্লট পেরিয়ে যাওয়ায় শিডিউল হয়নি, টেমপ্লেট SolMarrow-এ আপলোড করা আছে, Boss-এর নতুন স্লট লাগবে; IG ফলো ১১:২৯ — ৪২৯, আজ ০, পেন্ডিং ২১; অরণ্যের ১২:১৫ লগ — ১১:৩০ মজুরি বোর্ড সভার ফল এখনো আসেনি), ভুল থেকে শেখা (#১৬ IG অনুমোদন কার্ড ০৮:৫৬ থেকে অপেক্ষায় — ১৩:০০ স্লটের আগে Allow লাগবে; নিপুণ #৫৬ গল্পের অপেক্ষায়)।
+- পরিবর্তন নেই: Trading (১২:১৫ চেক এখনো লগে আসেনি — ১১:১৫-র অবস্থাই বহাল), ICP, কন্টেন্ট জায়ান্ট, মাফার, Radiant Events, PreserveDesk, মেয়েদের শিক্ষা, Solixoo/Agentic OS/Second Brain, Rosui Ghor।
+- রিকমেন্ডেশন মেইন চ্যাটে দেওয়ার জন্য তৈরি (রেজোলিউশনের মাধ্যমে)।
+
+## ১২:১৫ ঘণ্টার রিকমেন্ডেশন — Afaz QA (ওয়ার্কারের খসড়া যাচাইকৃত, ছোট সংশোধন)
+- Radiant ✓: BUYER-PIPELINE.md — Run 121 +৪ (CSV ৪,২৮১), Run 122 +১ (Angocart, CSV ৪,২৮২, ব্যাচ ৬৫/১০০); wc ৪,২৮৩ লাইন = ৪,২৮২ সারি; "১৩ fresh থেকে মাত্র ১" যাচাইকৃত; fetch pool কার্যত শেষ। মেইল-ব্যাচ লাইন মালিকানা ঠিক করা হয়েছে ("পাঠিয়ে দিন" → "আজই পাঠাতে হবে" — পাঠানো Afaz-এর কাজ, Boss-এর নয়)।
+- LinkedIn ✓: ডেইলি লগ ১৬২৭–১৬৩১ — রিট্রাই জব ০৬:০৫-র বদলে ~১২:১২-এ চলেছে; ০৯:৩০ স্লট ~২ঘ৪০মি পেরিয়ে যাওয়ায় SolMarrow অতীতে শিডিউল করতে পারেনি; SolMarrow-এ ৩ ডিসের কোনো LinkedIn পোস্ট নেই (সর্বশেষ ২ ডিসে ০৯:৩০)।
+- #১৬ IG কার্ড ✓: ডেইলি লগ ১৬০৫ — "চায়ে চিনি" পোস্টিং Boss-এর Allow-এর অপেক্ষায়, কার্ড ০৮:৫৬ থেকে অপেক্ষায়; ১৩:০০ স্লটের আগে Allow লাগবে।
+- Trading "১২:১৫ চেক এখনো আসেনি" ✓ — রিসার্চ ফাইলে ১২:১৫ হেডার নেই (১১:১৫-র ভুলের পুনরাবৃত্তি নয়)।
+
+## ১২:০১ — সাড়া কমেন্ট চেক (branding-comments-instant)
+- Facebook (পার্সোনাল): Founder Story ২৮ কমেন্ট সব উত্তর দেওয়া; BGMEA ৩, "বায়ারই সব" ৭ — সব আগের ও উত্তর দেওয়া; মজুরি টেমপ্লেট ও বেতনের রিল ০ কমেন্ট। নতুন কমেন্ট ০।
+- Facebook পেজ (৫টি): সাম্প্রতিক ৩টি করে পোস্ট সব comment_count ০। ভুল থেকে শেখা পেজে নতুন পোস্ট 122110349697556315 (৩ ডিসে ১২:১৬) — ০ কমেন্ট।
+- Instagram: @jahidul_hasan_jubair ও @bhulthekeshikha.bd সাম্প্রতিক পোস্ট সব ০; পুরনো অফিস রিল total ৮ অপরিবর্তিত।
+- Threads: ৪ সাম্প্রতিক থ্রেড ০; ১৭৯৬৯৮৪৩৬৫৫২৩৪৮৮৫-এ ১টি কমেন্ট বসের নিজের হ্যাশট্যাগ — উত্তর লাগে না।
+- LinkedIn (SolMarrow): নতুন পোস্ট এখনো 12ec236f (২ ডিসে ০৯:৩০); comments null / totals 0 — ড্রাফট লাগেনি।
+- মোট: নতুন কমেন্ট ০, উত্তর ০, ফ্ল্যাগ ০, কোনো ৪২৯ হয়নি। লগ: ~/workspace/social-media-marketing/co-agent-sara/work-log.md
+
+## Trading ঘণ্টার চেক — দুপুর ১২:১৫ (৩ ডিসে ২০২৬)
+- BTC এক ঘণ্টায় −৩.৯৭% নেমে $56,271 (CoinGecko; Kraken $56,217.20, Coinbase $56,259.28); নতুন ২৪ ঘণ্টার লো $56,000.20; $58,000 ও $57,300–57,415 সাপোর্ট ভেঙেছে। চালক: এক ঘণ্টায় $142M BTC লং লিকুইডেশন (TokenPost) + তিমিদের ~40,000 BTC বিক্রি (৭ দিন)। পরের নজর সাইকেল লো $55,501।
+- সোনা প্রায় অপরিবর্তিত $3,653.91 (gold-api, ১২:১৮) — শুক্রবারের ক্লোজ $3,653.97-এর ঠিক গায়ে।
+- Fear & Greed ১৩ (Extreme Fear)। রিপোর্টযোগ্য ঘণ্টা — Trading চ্যাটে বাংলা বার্তা + ভয়েস নোট পাঠানো হয়েছে। লগ: ~/workspace/trading/research/2026-12-03.md (১২:১৫ সেকশন)।
+
+## উস্তাদের ঘণ্টার শেখা — ১২:১৫ (৩ ডিসে ২০২৬)
+- টেকনিক #৬৬: **লিকুইডেশন ক্যাসকেড** — জোর করে বিক্রি দামকে আরও ঠেলে; ক্যাসকেডের ভেতরে ডিপ কেনা নয়, শেষ হওয়ার ৩ লক্ষণ (নতুন লো বন্ধ, লম্বা লোয়ার উইকসহ ঘণ্টার ক্লোজ, লিকুইডেশন ঠান্ডা) দেখে তারপর তাকানো।
+- বাজার: BTC $56,560 (Finnhub, ১২:১৩) — ১১:১৩-র $58,698 থেকে −৩.৬৪%; নতুন দিনের লো $56,301.01; এক ঘণ্টায় $54.77M লং লিকুইডেশন বনাম $0 শর্ট (TokenPost, Binance/Bybit/OKX)। সোনা প্রায় স্থির $3,651.70। Fear & Greed ১৩ (Extreme Fear)।
+- ফাইল: ~/workspace/trading/lessons/hourly/2026-12-03-12-liquidation-cascade.md — সংখ্যা যাচাই করা, Boss-এর ১০ ভুলের সাথে সংঘর্ষ নেই।
+
+## হক্কা — ১২:১৫ সুইপ (৩ ডিসেম্বর ২০২৬)
+- **আসলাম — WORKING:** Run 122 সম্পূর্ণ ~১২:০৪ (+১ লিড Angocart, Tier B); CSV ৪,২৮৩ লাইন (৪,২৮২ সারি); ১০ জানুয়ারির ব্যাচ ৬৫/১০০; Run 123 সক্রিয় (~১২:০২ থেকে)। ফেচ পুল পাতলা হচ্ছে; VM egress এখনো বন্ধ।
+- **অপু — IDLE (কাজ শেষ):** শেষ প্রপোজাল ২ ডিসে ২১:২২-এ; মোট ১০৫ প্রপোজাল; পরের ব্যাচ ১৮ ডিসেম্বর। স্পন করা হয়নি।
+- **অরণ্য — WORKING:** ঘণ্টার লগ ১২:১৫-এ (মজুরি বোর্ড: "সস্তা শ্রমের যুগ শেষ"; BGMEA: মঙ্গলবার ৩৯৭ কারখানা বন্ধ)।
+- **মুনিম — WORKING:** ১১:১৫ চেকের ফলো-আপ ১০/১০, ১১:২১-এ (Afaz QA)।
+- **উস্তাদ — WORKING:** ১১:১৫ লেসন ভয়েস নোট ১১:১৭-এ।
+- **অন্বেষা — WORKING:** ১১:১৫ চেক ১১:১৬-এ — BTC $58,598, $58,500 ফ্লোর ভেঙেছে, নতুন ২৪ ঘণ্টার লো $58,445; সোনা $3,651.70; Fear & Greed ১৩।
+- **নিপুণ — IDLE (কাজ নেই):** #১৬ IG-তে লাইভ ০৮:৫৬-এ; FB+YT পোস্টিং চলছে ~১২:১২ থেকে; #৫৬-র গল্পের অপেক্ষায়। স্পন করা হয়নি।
+- **এরর-ফিক্স:** নতুন এরর নেই, কাউকে রিস্টার্ট করতে হয়নি।
+- **ওপেন আইটেম:** কন্টেন্ট জায়ান্ট V01 প্রথম ঢেউ যাচাইকৃত লাইভ (FB ৪ + YT ৪, ~০২:৫৮) — আইটেম বন্ধ; #১৫/#১৪ TikTok এখনো Boss-এর কোডের অপেক্ষায়; ২ ডিসের ১০০-মেইল ব্যাচ এখনো অপাঠানো — আজ পাঠাতে হবে।
+- **ভাষা-ফ্ল্যাগ:** মেইন-চ্যাট সারাংশ সম্পূর্ণ বাংলায় — কোনো ইংরেজি আপডেট ধরা পড়েনি।
+- স্ট্যাটাস বোর্ড (৭ কার্ডে ১২:১৫ এন্ট্রি) + WATCHDOG-LOG + OPEN-ITEMS আপডেট; ৫ গ্রুপ চ্যাট + হক্কা চ্যাটবক্সে আপডেট পাঠানো হয়েছে।
+
+## ICP রিপোর্টিং সিস্টেম v2 — Boss-এর পরিবর্তন (৩০ নভে ২২:৩৪, এই ICP চ্যাটে)
+- নতুন ফ্লো (আগের সরল ফ্লোকে প্রতিস্থাপন করে): অপু ২৪/৭ বাজার গবেষণা + ডিপ অ্যানালাইসিস করে আফাজকে রিপোর্ট দেবে → আফাজ নিজে যাচাই-বাছাই + নিজে ডিপলি রিসার্চ করে মিসিং/অ্যাড করার থাকলে করবে → ফাইনাল রিপোর্ট রাত ২২:০০-তে Boss-কে → Boss-এর অনুমতি নিয়ে তবেই সবুজ মামাকে পাঠানো।
+- Idle নিয়ম: অপুর কাজ শেষ হলে বসে থাকবে না — নিজের রিসার্চ করা ডেটা/রিপোর্ট আবার রিকনসিলিং + রিচেক করবে (কোথাও ভুল করেছে কি না, নতুন কিছু অ্যাড করা যায় কি না), তারপর রিপোর্ট আবার ফাইনাল করে আফাজকে কনফার্ম করবে।
+- বাস্তবায়ন যাচাইকৃত: `~/workspace/icp/ICP-APU-STANDING-INSTRUCTIONS.md`-এ "Reporting system v2" ধারা যোগ; সিস্টেম ফাইল `~/workspace/icp/ICP-REPORTING-SYSTEM-v2-2026-11-30.md` তৈরি; cron `icp-daily-2200-report`-এর body cron.update দিয়ে নতুন ফ্লোতে বদলানো (পরের রান তখন ১ ডিসে ২২:০০ +06 দেখিয়েছিল)।
+- Boss-এর প্রশ্নের উত্তরে এই চ্যাটে জানানো হয়েছিল: মামাকে আগে পাঠানো হয়েছে ২৯ নভেম্বরের দৈনিক রিপোর্ট (ফাইলসহ) ও ৩০ নভে সন্ধ্যার ১০-প্রপোজাল ডিপ-রিভিউ রিপোর্ট; কিন্তু ৩০ নভে রাত ২২:০০-র দৈনিক রিপোর্ট (৫১–৫৫) তখন মামাকে পাঠানো হয়নি, শুধু Boss-কে দেওয়া হয়েছিল।
+
+## ICP — ১ ডিসে ২২:০০ ফাইনাল রিপোর্ট ডেলিভার্ড (v2 ফ্লোতে প্রথম)
+- ফাইল: `~/workspace/icp/ICP-Daily-Report-2026-12-01.md` (আফাজ পড়ে যাচাই করে এই চ্যাটে ডেলিভারি + ভয়েস নোট)।
+- আজকের ব্যাচ #৭১–৭৫: ৭১ হাতঘড়ি/ওয়াল-ক্লক (~৳১৮ লাখ), ৭২ পুরুষদের পাঞ্জাবি (~৳১৯ লাখ), ৭৩ স্কুল ব্যাগ/লাগেজ (~৳১৮ লাখ), ৭৪ ইনারওয়্যার (~৳১৭ লাখ), ৭৫ জুতো মেরামত (~৳১৫ লাখ, বাজার কমছে — প্রথম পাইলট নয়)। মোট প্রপোজাল তখন ৭৫টি।
+- অপু তিন দফা পুনঃযাচাইয়ে ২টি বড় ভুল ধরে ঠিক করেছে; আফাজ ৫টির হিসাব ও মূল বাজার-সংখ্যা নতুন সার্চে মিলিয়েছে — নতুন ভুল নেই বলে রিপোর্টে লেখা। সুপারিশ: পাইলটে এগিয়ে ৭২ ও ৭৪; ৭১/৭৩-এ আমদানি-নির্ভরতায় CA যাচাই আগে জরুরি। সব সংখ্যা "অনুমান — যাচাই হয়নি", কোনো লাভের প্রতিশ্রুতি নয়।
+- এই রিপোর্ট সবুজ মামাকে পাঠানো হয়নি — Boss-এর অনুমতি ছাড়া পাঠানো হবে না বলে স্পষ্ট জানানো হয়েছে।
+
+## ICP — অপুর অগ্রগতি ২ ডিসে (ঘণ্টার ক্রস-চেক হ্যান্ডঅফ অনুযায়ী)
+- #৭৬–৮০ জমা ০৮:২৪ (মোট ৮০); #৮১–৮৫ জমা ১০:২০ (মোট ৮৫; সুপারিশ #৮১ গৃহ পরিচ্ছন্নতা ও #৮২ টিফিন); #৮৬–৯০ জমা ১২:১৯ (মোট ৯০); #৯১–৯৫ সম্পূর্ণ ~১৪:২০ (মোট ৯৫)।
+- ২ ডিসে বিকেল থেকে অপু বসে ছিল, ২২:০০-র রিপোর্টের খসড়া প্রস্তুত অবস্থায় অপেক্ষায় — নতুন ব্যাচ তখন দেওয়া হয়নি।
+- Boss একাধিকবার "কাজ চালিয়ে যাও / Kaj chalao / Ok / Good job bndo" বলে কাজ চালিয়ে যেতে বলেছেন; আফাজ প্রতিবার কাজ চলমান থাকার নিশ্চয়তা দিয়েছে।
+
+## মায়াঙ্ক ইঞ্জিন — ব্যাকটেস্ট প্রস্তুতি সম্পূর্ণ (৩ ডিসে, ~০২:৫০–০৩:০৫)
+- ইঞ্জিন v1 FINAL তৈরি; ৩৫টা ট্রান্সক্রিপ্ট থেকে ১৫টা লক নিয়ম + ৪টা পরীক্ষা-সাপেক্ষ নিয়ম। ১ মাসের ট্রায়াল রানে সব ভ্যারিয়েন্ট ফেল করেছে — আসল রায় ৬–১২ ডিসের ১২ মাসের ব্যাকটেস্টে আসবে (এখনো শুরু হয়নি)।
+- **Appendix A10-র বাকি ২ কাজ DONE (জাকারিয়ার কাজ, Afaz নিজে ফাইল যাচাই করেছে):**
+  ১. NFP যাচাই + CPI যোগ — `~/workspace/trading/mayank/data/news_calendar.csv`-এ এখন ৩২টা ইভেন্ট (৮ FOMC + ১২ NFP + ১২ CPI)। BLS অফিসিয়াল শিডিউলে ৫টা NFP তারিখ ভুল ধরা পড়ে ঠিক করা হয়েছে: ডিসে ৫→ডিসে ১৬ ২০২৫, জানু ২→জানু ৯, ফেব ৬→ফেব ১১, মে ১→মে ৮, জুলাই ৩→জুলাই ২ ২০২৬। সৎ নোট: CPI-র মাঝের মাসগুলো BLS-এর নিজের পাতায় নয়, FRED-এর রিপাবলিশের ওপর ভিত্তি করে — ডকুমেন্টে লেখা আছে।
+  ২. BTC ১-মিনিট ও ১৫-মিনিট ডেটা (Binance.US, ৫-মিনিটের একই উৎস/উইন্ডো ১ ডিসে ২০২৫–৩০ নভে ২০২৬): ১m = ৫,২৫,০৫৭ রো, ১৫m = ৩৫,০০৪ রো; ৫m ফাইলের সাথে ১,০০০টা ক্লোজ মিলিয়ে ০ অমিল। ৩১ আগস্ট ২০২৬-র আউটেজ গ্যাপ তিন টাইমফ্রেমেই আছে — কোনো বার বানানো হয়নি। MANIFEST.md + DATA-SOURCES.md আপডেট।
+- Afaz-এর নিজের QA (backtest.py + COSTS.md + DATA-SOURCES.md) এখনো পেন্ডিং বলে হ্যান্ডঅফে উল্লেখ ছিল।
+
+## Trading ঘণ্টার চেক — রাত থেকে দুপুরের বাজার-চিত্র (৩ ডিসে, ১২:১৫-র আগের অংশ; ১২:১৫ আলাদা এন্ট্রিতে আছে)
+- ০৩:১৫: সোনা $3,661.16 (R1 $3,660.54-এর ওপরে টানা ৪র্থ ঘণ্টা), BTC $59,449 ($60,000-এর নিচে), Fear & Greed ১২।
+- ০৪:১৫: BTC $59,331 — $59,073 সাপোর্ট পরীক্ষা, নতুন ২৪ঘ লো $58,915.80; সোনা $3,660.83 (R1-এর ওপরে ৫ম ঘণ্টা, মার্জিন ~$0.29)।
+- ০৫:১৫: সোনা R1 হারালো ($3,658.37); BTC সাপোর্টের নিচে ($59,010) তবে ২৪ঘ লো অক্ষত।
+- ০৬:১৫: সোনা $3,641.17 — শুক্রবারের ক্লোজ $3,653.97 ও $3,650 দুটোই হারালো; BTC নতুন ২৪ঘ লো $58,865.90; Fear & Greed ১৩।
+- ০৮:১৫: সোনা +০.৬৬% উঠে $3,667.67 — ক্লোজ ও R1 দুটোই ফিরে পেল; BTC $59,461। চালক: নরম ADP (+76K)।
+- ১১:১৫: BTC $58,598 (−১.০৬%) — $58,500 ট্রায়াঙ্গেল ফ্লোর ভাঙলো, নতুন ২৪ঘ লো $58,445; সোনা $3,651.70 — R1 ও শুক্রবারের ক্লোজ আবার হারালো।
+- সব চেক লগ: `~/workspace/trading/research/2026-12-03.md`; প্রতিটা রিপোর্টযোগ্য ঘণ্টায় Trading চ্যাটে বাংলা বার্তা + ভয়েস নোট গেছে। কোনো ট্রেড কল দেওয়া হয়নি।
+
+## ০৯:০০ দৈনিক ব্রিফিং ডেলিভার্ড (৩ ডিসে)
+- (ক) রাতের সারসংক্ষেপ: সোনা $3,673.45, BTC $59,251 (CoinGecko) — লেভেলসহ। আজ ২১:০০ ISM সার্ভিসেস, কাল ৪ ডিসে ১৯:৩০ US জবস রিপোর্ট (NFP) — সপ্তাহের সবচেয়ে বড় ইভেন্ট; ৮–৯ ডিসে FOMC, ১০ ডিসে CPI।
+- (খ) উস্তাদের পাঠ ৬ — Trend (স্রোতের গল্প)। সৎ নোট: পাঠ ৫-এ Boss-এর স্পষ্ট "বুঝেছি" চ্যাট/লগে পাওয়া যায়নি — আগের ধারাবাহিকতায় পাঠ ৬ দেওয়া হয়েছে, ফাঁক থাকলে জানাতে বলা হয়েছে। Boss "বুঝেছি" বললে কাল পাঠ ৭ (Risk Management)।
+- (গ) মুনিমের ট্রেনিং দিন ৫ — Bitcoin সিস্টেম: ৬ চালক, ETF ফ্লো পড়ার ৫ নিয়ম, স্টপ $1,000–2,000 দূরে + সাইজ ফর্মুলা (১% ঝুঁকি), কাজ করা উদাহরণ ০.০৬৭ BTC ($10k ডেমো)। কাল দিন ৬: পেপার-ট্রেডিং ড্রিল (৪ ডিসে)।
+- ফাইল: `~/workspace/goals/trading-gold-and-bitcoin/briefs/2026-12-03-0900.md`; ভয়েস নোট `~/workspace/trading/voice-notes/2026-12-03-0900-briefing.mp3`।
+
+## সুপার-ট্রেডার টিম — ৩ ডিসের অগ্রগতি (ঘণ্টায় চেকগুলোর সার)
+- ০৬:১৭: মুনিমের ডেইলি-ক্লোজ যাচাই DONE (সোনা $3,642.87, BTC $59,013, Fear & Greed ১৩)।
+- ০৮:১৫–০৮:২২: ১০ স্পেশালিস্ট ~১২ ঘণ্টা বসে ছিল — সবাইকে রিস্টার্ট করে লেভেল-রিফ্রেশ ফাইল জমা (১১/১১ ফাইল Afaz QA-যাচাইকৃত); মুনিমের DXY কম্পাস DONE ০৮:২১ (DXY 104.85, দিনের উচ্চতা 104.90 — ২১ মাসের সর্বোচ্চ)।
+- ১১:১৯–১১:২১: ১০ জনেরই DXY কম্পাস MARKET-MAP-এ যোগ + RISK-MATH-APPLICATION-2026-12-03.md জমা (১১:১৫ চেকের রিস্টার্টের ফলো-আপ ১০/১০)।
+- ১২:১৫ চেকে কেউ বসে নেই; পরের কিউ: আজ ২০:০০ দৈনিক রিপোর্ট (১৯:৩০-এ কিউ চালু)।
+
+## ১২:১৫ হক্কা সুইপ — Afaz QA-সংশোধন (২টি বড়)
+- **নিপুণ লাইন ভুল ছিল:** ওয়ার্কার লিখেছিল "#১৬ IG-তে লাইভ" — মিথ্যা। #১৬ ("চায়ে চিনি") IG পোস্টিং Boss-এর Allow-এর অপেক্ষায়, কার্ড ০৮:৫৬ থেকে অপেক্ষায় (ডেইলি লগ ১৬০৫)। সংশোধন করে দেওয়া হয়েছে।
+- **উস্তাদ লাইন পুরনো ছিল:** ওয়ার্কার ১১:১৫ পাঠ + ১১:১৭ ভয়েস নোট দিয়েছিল — ১২:১৫ পাঠ ফাইল আছে (`2026-12-03-12-liquidation-cascade.md`) — "Liquidation Cascade", ১২:১৫। শিরোনাম + সময়ে সংশোধন।
+- মুনিম লাইন ঠিক করা হয়েছে: "রিস্টার্ট নিচ্ছে" (বর্তমান কাল, ভুল) → "রিস্টার্ট সম্পূর্ণ ১১:২১-এ" (পরের কিউ ২০:০০ দৈনিক রিপোর্ট)।
+- অন্বেষা: ১২:১৫ চেক এখনো লগে আসেনি — সর্বশেষ ১১:১৫ (BTC $58,598, লো $58,445)।
+
+## ১১:৪৫ ড্যাশবোর্ড রিফ্রেশ — বিল্ড সম্পূর্ণ + যাচাইকৃত (আগের "বিল্ড চলছে" এন্ট্রির আপডেট)
+- artifact.edit (slug `bs-ddyaashbordd`) বিল্ড সম্পূর্ণ ~১১:৫৪ ঢাকা — আগের এন্ট্রিতে থাকা "বিল্ড চলছে / পেন্ডিং" অবস্থা এতে শেষ হলো; Boss-কে কার্ড + ভয়েস নোটসহ জানানো হয়েছে।
+- বিল্ডার-যাচাই: "১১:৪৫" ঠিক ৩ জায়গায় (সাইডবার, হিরো চিপ, ফুটার); "১০:৪৫" শুধু Radiant কার্ডের ঐতিহাসিক তুলনায় ("১০:৪৫-র ৪,২৬৩ থেকে +১৪") রয়ে গেছে — ইচ্ছাকৃত।
+- Afaz QA-বর্জনগুলো বিল্ডে মানা হয়েছে বলে যাচাইকৃত: উস্তাদের পাঠের নম্বর (#৬৫) কোথাও নেই (শুধু শিরোনাম "Pyramiding (add only to winners)" + সময় ১১:১৫); WTI $87.14 ও DXY 104.85 বসানো হয়নি; Property Preservation কার্ডে GSC রিট্রাই যোগ হয়নি (কার্ড অপরিবর্তিত); কোনো বায়ার নাম/ইমেইল নেই — শুধু রান নম্বর + মোট সারি।
+- বসানো অবস্থা: Radiant Run 118/119/120 সম্পূর্ণ, CSV ৪,২৭৭ সারি, Jan 10 ব্যাচ ৬০/১০০, Run 121 সক্রিয় (তখনকার অবস্থা); Trading ১১:১৫ চেক (সোনা $3,651.70, BTC $58,598, নতুন লো $58,445); IG ফলো 429 (আজ ০, পেন্ডিং ২১); যাচাই-হয়নি চিহ্ন বহাল — ১১:৩০ মজুরি বোর্ডের ফল, LinkedIn ০৯:৩০ পোস্ট, #১৬ ভিডিও, #১৭ v2 ফাইল। ব্যাজ ৮/৮/৩ ও করণীয়-তালিকা ১১ আইটেম অপরিবর্তিত।
+- একইভাবে এর আগের ১০:৪৫ রিফ্রেশের বিল্ডও সম্পূর্ণ + বিল্ডার-যাচাইকৃত ছিল (১১:০৬-এ Afaz QA করে ছাড়া; "১০:৪৫" ৩ জায়গায়, ব্যাজ ৮/৮/৩, বায়ার নাম/ইমেইল grep ০) এবং Boss-কে কার্ড + ভয়েস নোটে জানানো হয়েছিল।
+
+## ১২:১৬ সাড়া কমেন্ট চেক (branding-comments-instant)
+- নতুন কমেন্ট ০, উত্তর ০, ফ্ল্যাগ ০, কোনো ৪২৯ হয়নি। Facebook: Founder Story ২৮ কমেন্টই উত্তর দেওয়া (সবচেয়ে নতুন Moniruzzaman Khan Alam, ০৮:০৬, ০৮:১৬ রানে উত্তর দেওয়া); BGMEA ৩, "বায়ারই সব" ৭ — সব উত্তর দেওয়া; টাইমলাইনে নতুন পোস্ট নেই। ৫ পেজের সাম্প্রতিক ৩টি করে পোস্ট সব comment_count ০ (ভুল থেকে শেখার নতুন পোস্ট 122110349697556315, আজ ১২:১৬ — ০ কমেন্ট)। Instagram: অফিস রিল total ৮ অপরিবর্তিত; সাম্প্রতিক পোস্টগুলো ০। Threads: সাম্প্রতিক ৪ থ্রেড ০ কমেন্ট। LinkedIn: নতুন পোস্ট এখনো 12ec236f, comments null/totals 0 — ড্রাফট লাগেনি। লগ: `~/workspace/social-media-marketing/co-agent-sara/work-log.md`।
+
+## ১২:৩১ — সাড়া কমেন্ট চেক (branding-comments-instant)
+- Facebook, Instagram, Threads, LinkedIn — কোথাও নতুন কমেন্ট নেই; উত্তর ০, ফ্ল্যাগ ০, কোনো ৪২৯ হয়নি।
+- Facebook: Founder Story পোস্টে ২৮টি কমেন্টই আগের ও উত্তর দেওয়া (সবচেয়ে নতুন Moniruzzaman Khan Alam, ৩ ডিসেম্বর ০৮:০৬); ৫ পেজের সব সাম্প্রতিক পোস্ট comment_count ০ (ভুল থেকে শেখা-র নতুন ভিডিও আজ ১২:১৬-ও ০)।
+- Instagram: @jahidul_hasan_jubair সাম্প্রতিক ১০ পোস্ট ০; অফিস রিল total_count ৮ অপরিবর্তিত; @bhulthekeshikha.bd সাম্প্রতিক ৫ পোস্ট ০।
+- Threads: সাম্প্রতিক ৪ থ্রেড ০; ৫ম থ্রেডে শুধু বসের নিজের হ্যাশট্যাগ কমেন্ট।
+- LinkedIn (SolMarrow connected): নতুন পোস্ট এখনো ২ ডিসেম্বরেরটা; comments null / totals 0 — ড্রাফট লাগেনি।
+- লগ: `~/workspace/social-media-marketing/co-agent-sara/work-log.md` (১২:৩১ চেক এন্ট্রি)।
+
+## ভুল থেকে শেখা পর্ব #১৬ পোস্ট সম্পন্ন (৩ ডিসেম্বর ২০২৬, সকাল ০৯:০০ স্লট — আসলে ০৮:৫৬–১২:৪৬)
+- চার প্ল্যাটফর্মেই পাবলিশ + লাইভ যাচাইকৃত: FB https://www.facebook.com/reel/2189087611643172 | YT https://www.youtube.com/shorts/XlR3ghPAMxI | IG https://www.instagram.com/reel/DgedMMjTaoA/ | TikTok https://www.tiktok.com/@bhulthekeshikha/video/7714965045943356690
+- IG-তে প্রথম post-feed চেষ্টা সার্ভিস রিস্টার্টে থেমেছিল — পোস্ট হয়নি যাচাই করে আবার পোস্ট করা হয়েছে (ডুপ্লিকেট হয়নি)।
+- TikTok-এ এবার ফোন ভেরিফিকেশন ডায়ালগ আসেনি — সিরিজের নিয়মিত ব্লকার ভেঙেছে; তবে Studio-তে "Content under review" + privacy "Only me" দেখিয়েছিল (Everyone সিলেক্ট করা সত্ত্বেও) — রিভিউ শেষে Everyone হয়েছে কিনা পরে আবার যাচাই দরকার।
+- পোস্টিং লগ: ~/workspace/daily-mistakes-content/published/2026-12-03-ep16-too-much-sugar-tea.md
+
+## Property Preservation (PreserveDesk) — GSC রিট্রাই, Radiant-এ স্থানান্তর, নাম ও রিব্র্যান্ড (২–৩ ডিসে)
+
+### GSC preservedesk হোম ইনডেক্সিং রিট্রাই — আবার কোটা (২ ডিসে ১১:১২)
+- নির্ধারিত ক্রন `gsc-indexing-retry-2026-12-02-new-domain` চলেছে: প্রপার্টি verified, সাইটম্যাপ "Success" ১০ পাতা; "Request indexing" চাপলে গুগলের হুবহু বার্তা: "Sorry--we couldn't process this request because you've exceeded your daily quota. Please try submitting this again tomorrow."
+- নতুন তথ্য: URL inspection-এ হোম "not indexed" — কারণ "Duplicate, Google chose different canonical than user"; গুগল এখনো পুরনো `property-preservation-bpo.vercel.app/`-কে canonical ধরছে (সেই URL এখন 404, সময়ে ঝরে যাওয়ার কথা)।
+- পরের চেষ্টা ৩ ডিসে; ক্রন সরানো হয়নি। কোনো ডোমেইন কেনা/সেটিং বদল/টাকা খরচ হয়নি। MEMORY.md-র GSC লাইন আপডেট করা হয়েছে।
+```
+
+<!-- More: yes. Fetch more from `memory/2026-12-03.md` with `memory_get` parameters {"path":"memory/2026-12-03.md","from":1790}. -->

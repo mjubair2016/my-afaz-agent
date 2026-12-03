@@ -1,0 +1,61 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; python3 -c "
+import json
+cands=[
+ ('"'"'Fertile Mind Pty Ltd'"'"','"'"'Australia'"'"','"'"'fertilemind.com.au'"'"'),
+ ('"'"'Momzelle'"'"','"'"'Canada'"'"','"'"'momzelle.com'"'"'),
+ ('"'"'Spyder Active Sports Inc.'"'"','"'"'USA'"'"','"'"'spyder.com'"'"'),
+ ('"'"'Polo Ralph Lauren Corporation'"'"','"'"'USA'"'"','"'"'ralphlauren.com'"'"'),
+ ('"'"'Tommy Hilfiger USA Inc.'"'"','"'"'USA'"'"','"'"'tommy.com'"'"'),
+ ('"'"'Skechers USA Inc.'"'"','"'"'USA'"'"','"'"'skechers.com'"'"'),
+ ('"'"'Genesco'"'"','"'"'USA'"'"','"'"'genesco.com'"'"'),
+ ('"'"'Jockey International Inc.'"'"','"'"'USA'"'"','"'"'jockey.com'"'"'),
+ ('"'"'Perry Ellis International'"'"','"'"'USA'"'"','"'"'pery.com'"'"'),
+ ('"'"'The Donna Karan Company'"'"','"'"'USA'"'"','"'"'dkny.com'"'"'),
+ ('"'"'Nautica Enterprises'"'"','"'"'USA'"'"','"'"'nautica.com'"'"'),
+ ('"'"'FUBU'"'"','"'"'USA'"'"','"'"'fubu.com'"'"'),
+ ('"'"'Belldini'"'"','"'"'USA'"'"','"'"'belldini.com'"'"'),
+ (\"Preggers n'"'"' Proud\",'"'"'USA'"'"','"'"'preggersnproud.com'"'"'),
+ ('"'"'Carole Hochman'"'"','"'"'USA'"'"','"'"'carolehochman.com'"'"'),
+ ('"'"'Watersun Swimwear'"'"','"'"'Australia'"'"','"'"'watersun.com'"'"'),
+ ('"'"'Dollardays International'"'"','"'"'USA'"'"','"'"'dollardays.com'"'"'),
+ ('"'"'LaLeLi Fashion'"'"','"'"'Turkey'"'"','"'"'laleli.eu'"'"'),
+ ('"'"'Rocky Shoes & Boots, Inc.'"'"','"'"'USA'"'"','"'"'rockyboots.com'"'"'),
+ ('"'"'Billabong USA'"'"','"'"'USA'"'"','"'"'billabong.com'"'"'),
+ ('"'"'Kenneth Cole'"'"','"'"'USA'"'"','"'"'kennethcole.com'"'"'),
+ ('"'"'G-III Apparel Group Ltd.'"'"','"'"'USA'"'"','"'"'g-iii.com'"'"'),
+ ('"'"'London Fog Industries Inc.'"'"','"'"'USA'"'"','"'"'londonfog.com'"'"'),
+ ('"'"'Fossil'"'"','"'"'USA'"'"','"'"'fossil.com'"'"'),
+ ('"'"'Canali USA Inc.'"'"','"'"'USA'"'"','"'"'canali.com'"'"'),
+ ('"'"'Dolce & Gabbana USA'"'"','"'"'USA'"'"','"'"'dolcegabbana.com'"'"'),
+ ('"'"'Haggar Outerwear'"'"','"'"'USA'"'"','"'"'haggar.com'"'"'),
+ ('"'"'Jerzees Activewear'"'"','"'"'USA'"'"','"'"'jerzees.com'"'"'),
+ ('"'"'www.ujenawholesale.com'"'"','"'"'USA'"'"','"'"'ujenawholesale.com'"'"'),
+ ('"'"'Matterhorn Fashion Wholesale'"'"','"'"'USA'"'"','"'"'matterhorn-wholesale.com'"'"'),
+ ('"'"'cut2medesigns.com'"'"','"'"'USA'"'"','"'"'cut2medesigns.com'"'"'),
+ ('"'"'SHOENET.com'"'"','"'"'USA'"'"','"'"'shoenet.com'"'"'),
+]
+json.dump([{'"'"'company'"'"':c,'"'"'country'"'"':co,'"'"'domain'"'"':d} for c,co,d in cands], open('"'"'/tmp/run77-phase2.json'"'"','"'"'w'"'"'), indent=1)
+print(len(cands))
+" && rm -f /tmp/run77-phase2-results.jsonl && nohup python3 /tmp/run77_fetch2.py /tmp/run77-phase2.json /tmp/run77-phase2-results.jsonl > /tmp/run77-phase2.log 2>&1 &
+echo started'
+
+'python3' '/tmp/run77_fetch2.py' '/tmp/run77-phase2.json' '/tmp/run77-phase2-results.jsonl'
+
+'curl' '-sL' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36' 'https://fertilemind.com.au'
+
+'curl' '-sL' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36' 'https://momzelle.com'
+
+'curl' '-sL' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36' 'https://spyder.com'
+
+'curl' '-sL' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36' 'https://ralphlauren.com'
+
+'curl' '-sL' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36' 'https://tommy.com'
+
+'curl' '-sL' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36' 'https://genesco.com'
+
+'curl' '-sL' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36' 'https://jockey.com'
+
+'curl' '-sL' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36' 'https://skechers.com'
+
