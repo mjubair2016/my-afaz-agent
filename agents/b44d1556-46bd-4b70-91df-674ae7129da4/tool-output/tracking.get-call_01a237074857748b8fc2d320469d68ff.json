@@ -1,0 +1,1193 @@
+{
+  "associations": [
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/daily/branding-aranya-daily-follows__daily@11:29:24.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-aranya-daily-follows",
+        "path": "workspace/goals/social-media-branding/crons/daily/branding-aranya-daily-follows__daily@11:29:24.md",
+        "title": "branding-aranya-daily-follows__daily@11:29:24.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-aranya-daily-follows",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/daily/branding-boss-daily-reminder__daily@09:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-boss-daily-reminder",
+        "path": "workspace/goals/social-media-branding/crons/daily/branding-boss-daily-reminder__daily@09:00:00.md",
+        "title": "branding-boss-daily-reminder__daily@09:00:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-boss-daily-reminder",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/daily/branding-daily-2300-posts__daily@23:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-daily-2300-posts",
+        "path": "workspace/goals/social-media-branding/crons/daily/branding-daily-2300-posts__daily@23:00:00.md",
+        "title": "branding-daily-2300-posts__daily@23:00:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-daily-2300-posts",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/daily/branding-measurement-daily__daily@21:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-measurement-daily",
+        "path": "workspace/goals/social-media-branding/crons/daily/branding-measurement-daily__daily@21:00:00.md",
+        "title": "branding-measurement-daily__daily@21:00:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-measurement-daily",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/daily/branding-setu-daily-midnight-report__daily@00:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-setu-daily-midnight-report",
+        "path": "workspace/goals/social-media-branding/crons/daily/branding-setu-daily-midnight-report__daily@00:00:00.md",
+        "title": "branding-setu-daily-midnight-report__daily@00:00:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-setu-daily-midnight-report",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/hourly/branding-setu-hourly__interval@1h.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-setu-hourly",
+        "path": "workspace/goals/social-media-branding/crons/hourly/branding-setu-hourly__interval@1h.md",
+        "title": "branding-setu-hourly__interval@1h.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-setu-hourly",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/minutely/branding-comments-instant__interval@15m.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-comments-instant",
+        "path": "workspace/goals/social-media-branding/crons/minutely/branding-comments-instant__interval@15m.md",
+        "title": "branding-comments-instant__interval@15m.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-comments-instant",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-alo-whatsapp-forward-2026-11-30__runonce@2026-11-30T21:25:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-alo-whatsapp-forward-2026-11-30",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-alo-whatsapp-forward-2026-11-30__runonce@2026-11-30T21:25:00.md",
+        "title": "branding-alo-whatsapp-forward-2026-11-30__runonce@2026-11-30T21:25:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-alo-whatsapp-forward-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-linkedin-retry-2026-12-02__runonce@2026-12-02T06:05:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-linkedin-retry-2026-12-02",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-linkedin-retry-2026-12-02__runonce@2026-12-02T06:05:00.md",
+        "title": "branding-linkedin-retry-2026-12-02__runonce@2026-12-02T06:05:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-linkedin-retry-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-facebook-2026-11-30__runonce@2026-11-30T20:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-facebook-2026-11-30",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-facebook-2026-11-30__runonce@2026-11-30T20:30:00.md",
+        "title": "branding-post-facebook-2026-11-30__runonce@2026-11-30T20:30:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-facebook-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-facebook-2026-12-01__runonce@2026-12-01T20:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-facebook-2026-12-01",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-facebook-2026-12-01__runonce@2026-12-01T20:30:00.md",
+        "title": "branding-post-facebook-2026-12-01__runonce@2026-12-01T20:30:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-facebook-2026-12-01",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-facebook-2026-12-02__runonce@2026-12-02T20:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-facebook-2026-12-02",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-facebook-2026-12-02__runonce@2026-12-02T20:30:00.md",
+        "title": "branding-post-facebook-2026-12-02__runonce@2026-12-02T20:30:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-facebook-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-instagram-2026-11-30__runonce@2026-11-30T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-instagram-2026-11-30",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-instagram-2026-11-30__runonce@2026-11-30T19:30:00.md",
+        "title": "branding-post-instagram-2026-11-30__runonce@2026-11-30T19:30:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-instagram-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-instagram-2026-12-01__runonce@2026-12-01T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-instagram-2026-12-01",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-instagram-2026-12-01__runonce@2026-12-01T19:30:00.md",
+        "title": "branding-post-instagram-2026-12-01__runonce@2026-12-01T19:30:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-instagram-2026-12-01",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-instagram-2026-12-02__runonce@2026-12-02T19:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-instagram-2026-12-02",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-instagram-2026-12-02__runonce@2026-12-02T19:30:00.md",
+        "title": "branding-post-instagram-2026-12-02__runonce@2026-12-02T19:30:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-instagram-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-linkedin-2026-11-30__runonce@2026-11-30T09:30:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-linkedin-2026-11-30",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-linkedin-2026-11-30__runonce@2026-11-30T09:30:00.md",
+        "title": "branding-post-linkedin-2026-11-30__runonce@2026-11-30T09:30:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-linkedin-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-threads-2026-11-30__runonce@2026-11-30T21:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-threads-2026-11-30",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-threads-2026-11-30__runonce@2026-11-30T21:00:00.md",
+        "title": "branding-post-threads-2026-11-30__runonce@2026-11-30T21:00:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-threads-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-threads-2026-12-01__runonce@2026-12-01T21:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-threads-2026-12-01",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-threads-2026-12-01__runonce@2026-12-01T21:00:00.md",
+        "title": "branding-post-threads-2026-12-01__runonce@2026-12-01T21:00:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-threads-2026-12-01",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-post-threads-2026-12-02__runonce@2026-12-02T21:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-post-threads-2026-12-02",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-post-threads-2026-12-02__runonce@2026-12-02T21:00:00.md",
+        "title": "branding-post-threads-2026-12-02__runonce@2026-12-02T21:00:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-post-threads-2026-12-02",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/runonce/branding-verify-linkedin-2026-11-30__runonce@2026-11-30T12:35:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-verify-linkedin-2026-11-30",
+        "path": "workspace/goals/social-media-branding/crons/runonce/branding-verify-linkedin-2026-11-30__runonce@2026-11-30T12:35:00.md",
+        "title": "branding-verify-linkedin-2026-11-30__runonce@2026-11-30T12:35:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-verify-linkedin-2026-11-30",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/social-media-branding/crons/weekly/branding-weekly-scorecard__weekly@Sun-21:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "branding-weekly-scorecard",
+        "path": "workspace/goals/social-media-branding/crons/weekly/branding-weekly-scorecard__weekly@Sun-21:00:00.md",
+        "title": "branding-weekly-scorecard__weekly@Sun-21:00:00.md"
+      },
+      "goal_id": "goal_5fae3f8b157f",
+      "target_id": "branding-weekly-scorecard",
+      "updated_at": ""
+    }
+  ],
+  "briefings": [],
+  "goal": {
+    "attention_kind": "new_information",
+    "attention_updated_at": "2026-12-02 13:17:47.264+00",
+    "created_at": "2026-11-29T00:46:55Z",
+    "current_state": "19:15 research logged 3 fresh trends — labour-cost comparison, owner cost-pressure framing in Bengali, and BKMEA's non-unrest export factors — with no new people (list full at 40).",
+    "description": "Manage Boss's personal branding across Facebook, Instagram, LinkedIn, Threads, Twitter and TikTok, with daily 23:00 drafts, comment replies checked at 10:00, and a daily TikTok video ready for Boss to post. X and TikTok stay Boss's to post from Afaz's drafts and videos, while Facebook, Instagram, LinkedIn and Threads are automated. Co-agent Aranya researches trends and target people hourly, prepares follow lists, and reports at midnight, growing Instagram by 5 follows a day.",
+    "emoji": "🎯",
+    "goal_id": "goal_5fae3f8b157f",
+    "icon_generation_status": "ready",
+    "last_activity_at": "2026-12-02T13:17:47Z",
+    "momentum": "",
+    "momentum_status": "on_track",
+    "pushable": true,
+    "slug": "social-media-branding",
+    "sort_order": 9,
+    "source": "assistant_tracking",
+    "status": "active",
+    "title": "Social media branding",
+    "updated_at": "2026-12-02T13:17:47Z"
+  },
+  "ok": true,
+  "recent_briefing": null,
+  "suggestions": [],
+  "updates": [
+    {
+      "created_at": "2026-12-02T13:17:47Z",
+      "current_state": "19:15 hourly research done: 3 fresh trends logged, no new people (list full at 40).",
+      "description": "Aranya's 19:15 hourly run found three fresh angles: a per-T-shirt labour-cost comparison across Asian exporters, the owner-side cost-pressure framing spreading in Bengali, and BKMEA's added non-unrest factors behind the export dip.",
+      "effective_at": "2026-12-02T13:17:47Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 19:15",
+      "update_id": "goal_update_d010c7dc4037",
+      "updated_at": "2026-12-02T13:17:47Z"
+    },
+    {
+      "created_at": "2026-12-02T13:02:23Z",
+      "current_state": "১৮:৪৬ চেকে Founder Story পোস্টের ১টি নতুন কমেন্টের উত্তর দেওয়া হয়েছে; অন্য সব প্ল্যাটফর্মে নতুন কমেন্ট নেই।",
+      "description": "সাড়া Ashikur Rahman-এর নতুন কমেন্টের উত্তর দিয়েছে; Facebook, Instagram, Threads ও LinkedIn-এর বাকি সব পোস্টে নতুন কমেন্ট পাওয়া যায়নি।",
+      "effective_at": "2026-12-02T13:02:23Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "কমেন্ট চেক ১৮:৪৬ — ১টি নতুন কমেন্টের উত্তর",
+      "update_id": "goal_update_dc80bf041aec",
+      "updated_at": "2026-12-02T13:02:23Z"
+    },
+    {
+      "created_at": "2026-12-02T12:16:50Z",
+      "current_state": "Hourly trend check done: a fake wage-gazette graphic is circulating, and US export demand stayed strong in November.",
+      "description": "Aranya's 18:15 research found a fake \"Garments Workers Gazette\" graphic claiming a 50% wage rise — the real gazette is still unissued and the approved figure stays Tk 17,000 — plus fresh EPB detail showing US shipments grew 3.93% in November despite the unrest.",
+      "effective_at": "2026-12-02T12:16:50Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Hourly trend check: fake gazette graphic spotted, US demand held up",
+      "update_id": "goal_update_0b8e32580ac8",
+      "updated_at": "2026-12-02T12:16:50Z"
+    },
+    {
+      "created_at": "2026-12-02T11:16:25Z",
+      "current_state": "Hourly trend check found three fresh, usable angles for Boss's posts.",
+      "description": "November RMG exports fell only 0.40% despite a month of unrest, a FashionUnited explainer is carrying the order-shift story into international trade press, and the next wage revision is not expected until 2029.",
+      "effective_at": "2026-12-02T11:16:25Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 17:15",
+      "update_id": "goal_update_883088f443e3",
+      "updated_at": "2026-12-02T11:16:25Z"
+    },
+    {
+      "created_at": "2026-12-02T13:12:36Z",
+      "current_state": "No Facebook post without Boss checking the content in this chat and confirming.",
+      "description": "Boss ruled approval-card 'allow' is not enough — content must be shown in-chat and confirmed before any Facebook post.",
+      "effective_at": "2026-12-02T10:50:42Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Facebook in-chat approval gate",
+      "update_id": "goal_update_0d7385ff9469",
+      "updated_at": "2026-12-02T13:12:36Z"
+    },
+    {
+      "created_at": "2026-12-02T10:50:29Z",
+      "current_state": "১৬:৩১ চেকে ১টি নতুন কমেন্টে উত্তর দেওয়া হয়েছে; অন্য প্ল্যাটফর্মে নতুন কমেন্ট নেই।",
+      "description": "সাড়া Facebook-এ Nirjon Kalam-এর \"Congratulation\" কমেন্টের উত্তর দিয়েছে, আর Instagram, Threads ও LinkedIn-এ কোনো নতুন কমেন্ট পায়নি।",
+      "effective_at": "2026-12-02T10:50:29Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "কমেন্ট রিপ্লাই — ১৬:৩১ চেক",
+      "update_id": "goal_update_336c07c8807d",
+      "updated_at": "2026-12-02T10:50:29Z"
+    },
+    {
+      "created_at": "2026-12-02T13:12:36Z",
+      "current_state": "Boss approved V1–V4 and cancelled the 2 weak carousel slides.",
+      "description": "V1-V4 yes, 2 weak slides cancelled — IG carousel now 4 slides / 3 checks, V5/V6 still pending.",
+      "effective_at": "2026-12-02T10:49:57Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "V1–V4 approved, weak slides cancelled",
+      "update_id": "goal_update_86a7a1732fdc",
+      "updated_at": "2026-12-02T13:12:36Z"
+    },
+    {
+      "created_at": "2026-12-02T13:12:36Z",
+      "current_state": "Boss ordered a dedicated Template Agent and banned plain photos on social media — only template-form edited content will post.",
+      "description": "Boss asked for business-strategic unique templates using his face, a dedicated agent to build templates for personal branding and all projects, and template content on every page/platform; then ruled no simple photo will go on any social media from now on.",
+      "effective_at": "2026-12-02T10:27:02Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Template-only branding rule set",
+      "update_id": "goal_update_40e70167952f",
+      "updated_at": "2026-12-02T13:12:36Z"
+    },
+    {
+      "created_at": "2026-12-02T10:16:43Z",
+      "current_state": "16:15 hourly research logged: H&M says Bangladesh is still a key sourcing market, plus new order-shift detail.",
+      "description": "Aranya's hourly check found H&M's own statement pushing back on the order-shift panic and fresh detail on where orders moved, with no new people added since the target list is full.",
+      "effective_at": "2026-12-02T10:16:43Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 16:15",
+      "update_id": "goal_update_3372a17a28ae",
+      "updated_at": "2026-12-02T10:16:43Z"
+    },
+    {
+      "created_at": "2026-12-02T10:04:39Z",
+      "current_state": "১৬:০১ চেকে ১টি নতুন কমেন্টের উত্তর দেওয়া হয়েছে; বাকি সব প্ল্যাটফর্মে নতুন কমেন্ট নেই।",
+      "description": "Sara checked Facebook, Instagram, Threads and LinkedIn and replied to one new comment from MD Rifat Ahammed on the BGMEA post, verified by readback.",
+      "effective_at": "2026-12-02T10:04:39Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Sara 16:01 comment check — 1 reply sent",
+      "update_id": "goal_update_ed420e964da0",
+      "updated_at": "2026-12-02T10:04:39Z"
+    },
+    {
+      "created_at": "2026-12-02T09:55:05Z",
+      "current_state": "Sara replied to 2 new Facebook comments this check; no buyer inquiries or spam.",
+      "description": "Two new comments from MD Rifat Ahammed were answered warmly in Boss's voice — one on the Founder Story post and one on the \"বায়ারই সব\" post — and both replies were verified live.",
+      "effective_at": "2026-12-02T09:55:05Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Sara answered 2 new comments",
+      "update_id": "goal_update_20393c734d35",
+      "updated_at": "2026-12-02T09:55:05Z"
+    },
+    {
+      "created_at": "2026-12-02T09:05:41Z",
+      "current_state": "15:01 comment check done — 1 new Facebook comment replied to, no other new comments anywhere.",
+      "description": "Sara's 15:01 check found one new comment on the Founder Story post and replied warmly as Boss; Facebook, Instagram, Threads and LinkedIn showed no other new comments.",
+      "effective_at": "2026-12-02T09:05:41Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Comment check 15:01 — 1 new comment replied",
+      "update_id": "goal_update_d969d0f13721",
+      "updated_at": "2026-12-02T09:05:41Z"
+    },
+    {
+      "created_at": "2026-12-02T08:17:26Z",
+      "current_state": "Hourly trend check done: three fresh angles logged, one new buying-house candidate queued.",
+      "description": "Aranya's 14:15 research found a verified voice framing November's exports as resilience, a cotton-yarn bond facility relief, and a top-5 garment giants list, each with a ready post angle for Boss; the target list stays capped at 40 so nothing was added.",
+      "effective_at": "2026-12-02T08:17:26Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 14:15 trends logged",
+      "update_id": "goal_update_b1cb080ae436",
+      "updated_at": "2026-12-02T08:17:26Z"
+    },
+    {
+      "created_at": "2026-12-02T06:17:58Z",
+      "current_state": "১২:০১ চেকে ১টি নতুন কমেন্টের উত্তর দেওয়া হয়েছে; বাকি সব প্ল্যাটফর্মে নতুন কমেন্ট নেই।",
+      "description": "সাড়া Founder Story পোস্টে জামাল হোসেনের নতুন কমেন্টের সাথে সাথে উত্তর দিয়েছে; Facebook, Instagram, Threads ও LinkedIn-এ আর কোনো নতুন কমেন্ট পাওয়া যায়নি।",
+      "effective_at": "2026-12-02T06:17:58Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "কমেন্ট রিপ্লাই চেক — ১২:০১",
+      "update_id": "goal_update_38ab234cf2e0",
+      "updated_at": "2026-12-02T06:17:58Z"
+    },
+    {
+      "created_at": "2026-12-02T06:16:32Z",
+      "current_state": "12:15 hourly research logged: buyers are now paying more for the wage hike and H&M confirmed Bangladesh stays a key sourcing market.",
+      "description": "Aranya's 12:15 hourly slice found three fresh, usable trends — buyers agreeing to slightly higher prices with real cost figures, H&M's costing-tool commitment, and the automation squeeze on SMEs — and logged them with ready post angles.",
+      "effective_at": "2026-12-02T06:16:32Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 12:15 trends logged",
+      "update_id": "goal_update_0fefaee800cf",
+      "updated_at": "2026-12-02T06:16:32Z"
+    },
+    {
+      "created_at": "2026-12-02T05:40:13Z",
+      "current_state": "Founder Story পোস্টে Nazmul Hasan-এর নতুন কমেন্টে বসের ভাষায় সাথে সাথে উত্তর দেওয়া হয়েছে; অন্য প্ল্যাটফর্মে নতুন কমেন্ট নেই।",
+      "description": "১৫ মিনিটের চেকে Facebook, Instagram, Threads ও LinkedIn দেখা হয়েছে — Nazmul Hasan-এর \"❤️\" কমেন্টে উষ্ণ উত্তর গেছে, বাকি সব প্ল্যাটফর্মে নতুন কমেন্ট ছিল না।",
+      "effective_at": "2026-12-02T05:40:13Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "নতুন কমেন্টে সাথে সাথে উত্তর — Nazmul Hasan",
+      "update_id": "goal_update_7275c4390469",
+      "updated_at": "2026-12-02T05:40:13Z"
+    },
+    {
+      "created_at": "2026-12-02T05:33:32Z",
+      "current_state": "আজ ৫ জনকে Instagram-এ ফলো করা হয়েছে; ডেইলি লিমিট পূর্ণ, ২১ জন পেন্ডিং।",
+      "description": "আজ @zohiruddinmdbabar, @leftovergarmentsbangladesh, @garments_manufacturer_bd, @quality_sourcing_bd ও @saiforien-কে ফলো করা হয়েছে; আর ২১ জন বাকি, যাদের মধ্যে যাচাইকৃত IG হ্যান্ডেল আছে ৫ জনের, তারা আগামীকালের লাইনে থাকবে।",
+      "effective_at": "2026-12-02T05:33:32Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "আজকের Instagram ফলো — ৫ জন",
+      "update_id": "goal_update_1341a5b86f15",
+      "updated_at": "2026-12-02T05:33:32Z"
+    },
+    {
+      "created_at": "2026-12-02T05:12:10Z",
+      "current_state": "১টি নতুন কমেন্টে সাথে সাথে উত্তর দেওয়া হয়েছে; অন্য প্ল্যাটফর্মে নতুন কমেন্ট নেই।",
+      "description": "সাড়ার ১১:১১ চেকে Facebook Founder Story পোস্টে Sohel Rana-র নতুন কমেন্টে বসের ভাষায় উষ্ণ উত্তর দেওয়া হয়েছে এবং রিডব্যাকে যাচাই করা হয়েছে; Instagram, Threads ও LinkedIn-এ নতুন কমেন্ট পাওয়া যায়নি।",
+      "effective_at": "2026-12-02T05:12:10Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "কমেন্ট চেক ১১:১১ — ১টি নতুন কমেন্টে উত্তর",
+      "update_id": "goal_update_ab8179feedff",
+      "updated_at": "2026-12-02T05:12:10Z"
+    },
+    {
+      "created_at": "2026-12-02T04:17:20Z",
+      "current_state": "Aranya's 10:15 hourly research logged: 3 fresh RMG trends with post angles, no new people added (list at its 40-person cap).",
+      "description": "This hour's research found the wage rise costs 15–25 cents per shirt, workers returning to factories in Narayanganj, and workers asking for grade-wise pay details — each logged with a ready post angle for Boss.",
+      "effective_at": "2026-12-02T04:17:20Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 10:15 trends logged",
+      "update_id": "goal_update_834b80ec12e8",
+      "updated_at": "2026-12-02T04:17:20Z"
+    },
+    {
+      "created_at": "2026-12-02T03:25:04Z",
+      "current_state": "New comment on the Founder Story post replied to within minutes; all other platforms clear.",
+      "description": "Sara's 09:16 check found one new Facebook comment (a well-wisher's prayer on the Founder Story post) and replied warmly in Boss's voice, verified in a readback; no new comments on Instagram, Threads, LinkedIn or the ভুল থেকে শেখা page.",
+      "effective_at": "2026-12-02T03:25:04Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Comment reply — Founder Story post",
+      "update_id": "goal_update_472edc7bf49b",
+      "updated_at": "2026-12-02T03:25:04Z"
+    },
+    {
+      "created_at": "2026-12-02T03:20:46Z",
+      "current_state": "New comment on the Founder Story post answered within minutes; no other new comments anywhere.",
+      "description": "Sara's 09:01 check found one new Facebook comment from Nurul Amin Selim Khan and replied warmly in Boss's voice, verified by readback; Instagram, Threads, LinkedIn and the ভুল থেকে শেখা page had no new comments.",
+      "effective_at": "2026-12-02T03:20:46Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Comment reply — Founder Story post",
+      "update_id": "goal_update_906af32759d8",
+      "updated_at": "2026-12-02T03:20:46Z"
+    },
+    {
+      "created_at": "2026-12-02T03:18:25Z",
+      "current_state": "Fresh November export data found: RMG dipped just 0.40% while overall exports rose, and net RMG exports grew 11.2% in Q1.",
+      "description": "Aranya's 09:15 research run found the EPB November export figures and a strong value-addition angle for Boss's next posts, with no new people added since the target list is full.",
+      "effective_at": "2026-12-02T03:18:25Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — November export data",
+      "update_id": "goal_update_57514d4b0b0e",
+      "updated_at": "2026-12-02T03:18:25Z"
+    },
+    {
+      "created_at": "2026-12-02T02:59:15Z",
+      "current_state": "আজকের X ড্রাফট ও TikTok ভিডিও দুটোই তৈরি — রিমাইন্ডার পাঠানোর জন্য প্রস্তুত।",
+      "description": "২ ডিসেম্বরের X পোস্টের লেখা ও TikTok ভিডিও যাচাই করা হয়েছে; দুটোই পাওয়া গেছে, তাই Boss-কে পাঠানোর রিমাইন্ডার তৈরি করা হয়েছে।",
+      "effective_at": "2026-12-02T02:59:15Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "আজকের X ও TikTok রিমাইন্ডার প্রস্তুত",
+      "update_id": "goal_update_bd112bba03c1",
+      "updated_at": "2026-12-02T02:59:15Z"
+    },
+    {
+      "created_at": "2026-12-02T00:24:22Z",
+      "current_state": "2 Dec LinkedIn post scheduled for 09:30 Dhaka after the overnight limit reset.",
+      "description": "The retry worked: the LinkedIn leadership post is now scheduled in SolMarrow for 09:30 today, with the approved photo attached and the Mentor's approval in place.",
+      "effective_at": "2026-12-02T00:24:22Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "LinkedIn 2 Dec post scheduled",
+      "update_id": "goal_update_32c75c8476fe",
+      "updated_at": "2026-12-02T00:24:22Z"
+    },
+    {
+      "created_at": "2026-12-01T21:18:51Z",
+      "current_state": "Aranya's 03:15 hourly research logged three fresh RMG trend details; target list stays full at 40.",
+      "description": "This hour's check found knitwear exports down 7.5% month-on-month in November, non-garment exports growing fast (pharma up 39%), and concrete factory-level loss figures from the recovery story.",
+      "effective_at": "2026-12-01T21:18:51Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 03:15 trends logged",
+      "update_id": "goal_update_cfe5e8ec6b0c",
+      "updated_at": "2026-12-01T21:18:51Z"
+    },
+    {
+      "created_at": "2026-12-01T19:17:41Z",
+      "current_state": "Hourly trend check done: BOESL is recruiting skilled operators to Jordan, and the \"India gains ground\" narrative is spreading — both logged with post angles.",
+      "description": "Aranya's 01:15 hourly research found two fresh angles: BOESL's official recruitment of skilled Bangladeshi machine operators for Jordan, and Indian social posts amplifying the order-shift story — both logged with how Boss can use them, and the wage gazette is still unissued.",
+      "effective_at": "2026-12-01T19:17:41Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 01:15 trends logged",
+      "update_id": "goal_update_ffb101480478",
+      "updated_at": "2026-12-01T19:17:41Z"
+    },
+    {
+      "created_at": "2026-12-01T18:54:33Z",
+      "current_state": "১টি নতুন কমেন্টের উত্তর দেওয়া হয়েছে; অন্য প্ল্যাটফর্মে নতুন কমেন্ট নেই।",
+      "description": "Sara checked Facebook, Instagram and Threads at 00:46 — one new comment on the Founder Story post got an instant warm reply as Boss, and no new comments appeared anywhere else.",
+      "effective_at": "2026-12-01T18:54:33Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Instant comment reply — 1 new comment answered",
+      "update_id": "goal_update_b6771fae44e1",
+      "updated_at": "2026-12-01T18:54:33Z"
+    },
+    {
+      "created_at": "2026-12-01T18:18:00Z",
+      "current_state": "Hourly trend check done: fresh export and wage-cost news logged, two senior RMG voices added to the competitor list.",
+      "description": "Aranya's 00:15 check found November RMG exports down only 0.4% despite the unrest, owners seeking low-interest loans for the new wage bills, and a tech-driven restructuring wave; Mohiuddin Rubel and Rajiv Kamrul Huq were added as senior voices to learn from.",
+      "effective_at": "2026-12-01T18:18:00Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly check — 2 Dec 00:15",
+      "update_id": "goal_update_1520cd30cbda",
+      "updated_at": "2026-12-01T18:18:00Z"
+    },
+    {
+      "created_at": "2026-12-01T18:03:14Z",
+      "current_state": "অরণ্যর ১ ডিসেম্বরের রিপোর্ট বসকে পাঠানো হয়েছে — ভয়েস নোটসহ, টপ-১০ কানেক্ট লিস্ট অনুমোদনের অপেক্ষায়।",
+      "description": "অরণ্য ১ ডিসেম্বরে ২৪ রাউন্ড রিসার্চ করেছে; ফলোয়ার FB ৩,৫৯৫ (+১), IG ২০৬, Threads ২৫, TikTok ৩০৭; আগামীকালের মডেল ও টপ-১০ লিস্ট তৈরি।",
+      "effective_at": "2026-12-01T18:03:14Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "অরণ্য দৈনিক রাত ১২টার রিপোর্ট — ১ ডিসেম্বর",
+      "update_id": "goal_update_a4f31ed18eee",
+      "updated_at": "2026-12-01T18:03:14Z"
+    },
+    {
+      "created_at": "2026-12-01T17:58:54Z",
+      "current_state": "New Facebook comment answered instantly; LinkedIn check blocked by SolMarrow daily limit until 06:00.",
+      "description": "Sara replied right away to Mukhlesur Rahman's new comment on the Founder Story post, in Boss's voice; Instagram and Threads had no new comments, and the LinkedIn check could not run because SolMarrow's daily limit was reached.",
+      "effective_at": "2026-12-01T17:58:54Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Instant comment reply — Founder Story post",
+      "update_id": "goal_update_624eff89407d",
+      "updated_at": "2026-12-01T17:58:54Z"
+    },
+    {
+      "created_at": "2026-12-01T20:24:52Z",
+      "current_state": "TikTok silent-video complaint raised; mentor approval now required before posting.",
+      "description": "Boss flagged the ready TikTok video as silent and instructed Afaz to take mentor approval before posting on social media.",
+      "effective_at": "2026-12-01T17:54:15Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Mentor approval required before social posts",
+      "update_id": "goal_update_096a859166ba",
+      "updated_at": "2026-12-01T20:24:52Z"
+    },
+    {
+      "created_at": "2026-12-01T17:44:59Z",
+      "current_state": "Sara replied to 3 new Facebook comments on the Founder Story post; LinkedIn check blocked by SolMarrow's daily limit until midnight UTC.",
+      "description": "Sara answered three new comments on Boss's Founder Story post tonight, including one that had failed in the previous check. One reply went out twice after a service restart hid the first post, and LinkedIn could not be checked because SolMarrow hit its daily limit.",
+      "effective_at": "2026-12-01T17:44:59Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Sara replied to 3 new Facebook comments",
+      "update_id": "goal_update_a91de6a1bba2",
+      "updated_at": "2026-12-01T17:44:59Z"
+    },
+    {
+      "created_at": "2026-12-01T17:43:58Z",
+      "current_state": "2 Dec posts ready; LinkedIn scheduling failed on SolMarrow's daily limit — retry after the midnight-UTC reset.",
+      "description": "All four drafts plus the X text and TikTok video for 2 December are ready and self-approved, but the LinkedIn post could not be scheduled tonight because SolMarrow hit its daily API limit; the photo is already in its media library, so it can be scheduled after the reset for the 09:30 slot.",
+      "effective_at": "2026-12-01T17:43:58Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "2 December posts prepared — LinkedIn scheduling blocked by SolMarrow limit",
+      "update_id": "goal_update_0fcea16b4be4",
+      "updated_at": "2026-12-01T17:43:58Z"
+    },
+    {
+      "created_at": "2026-12-01T16:51:21Z",
+      "current_state": "৪টি নতুন Facebook কমেন্টে সাথে সাথে উত্তর দেওয়া হয়েছে; ১টি উত্তর (Naima Akter) অনুমোদন-কার্ডে আটকে গেছে, পরের চেকে আবার চেষ্টা হবে।",
+      "description": "সাড়ার ২১:৪৬ চেকে Founder Story পোস্টে ৫টি নতুন কমেন্ট পাওয়া গেছে — ৪টিতে বসের ভাষায় উত্তর দেওয়া হয়েছে, আর Instagram, Threads ও LinkedIn-এ কোনো নতুন কমেন্ট ছিল না।",
+      "effective_at": "2026-12-01T16:51:21Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "কমেন্ট চেক ২১:৪৬ — ৪টি উত্তর দেওয়া হয়েছে",
+      "update_id": "goal_update_b6c8ece65e2d",
+      "updated_at": "2026-12-01T16:51:21Z"
+    },
+    {
+      "created_at": "2026-12-01T15:22:09Z",
+      "current_state": "২১:১৬ চেকে Founder Story পোস্টের ১টি নতুন কমেন্টের উত্তর দেওয়া হয়েছে; অন্য প্ল্যাটফর্মে নতুন কমেন্ট নেই।",
+      "description": "সাড়া Ruhul Amin Bhuiyan-Rahul-এর \"দোয়া রইলো বন্ধু\" কমেন্টের উত্তর বসের ভাষায় দিয়েছে, আর Facebook, Instagram, Threads ও LinkedIn-এ নতুন কোনো কমেন্ট পায়নি।",
+      "effective_at": "2026-12-01T15:22:09Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "কমেন্ট রিপ্লাই — ২১:১৬ চেক",
+      "update_id": "goal_update_75f1365e0f8c",
+      "updated_at": "2026-12-01T15:22:09Z"
+    },
+    {
+      "created_at": "2026-12-01T15:09:58Z",
+      "current_state": "৩টি নতুন কমেন্টের উত্তর দেওয়া হয়েছে — Founder Story পোস্টে Ak Emran, John Istiaque ও Md Saymon।",
+      "description": "সাড়ার ২১:০১ চেকে ফেসবুকের নতুন Founder Story পোস্টে ৩টি নতুন কমেন্ট পাওয়া গেছে এবং বসের ভাষায় উষ্ণ উত্তর দেওয়া হয়েছে; ইনস্টাগ্রাম, থ্রেডস ও লিংকডইনে নতুন কমেন্ট ছিল না।",
+      "effective_at": "2026-12-01T15:09:58Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "কমেন্টের উত্তর — ৩টি নতুন কমেন্ট",
+      "update_id": "goal_update_88a0bc63f31f",
+      "updated_at": "2026-12-01T15:09:58Z"
+    },
+    {
+      "created_at": "2026-12-01T15:02:21Z",
+      "current_state": "১ ডিসেম্বর ২১:০০ মাপ সম্পন্ন — Facebook ৩,৫৯৫ (+১), বাকি সব অপরিবর্তিত; আজকের FB ফাউন্ডার স্টোরি ২৩ মিনিটে ২৭ রিঅ্যাকশন।",
+      "description": "হিসাব আজকের ফলোয়ার মাপ ও পোস্ট পারফরম্যান্স লগ করেছে এবং ৩ লাইনের সারাংশ আফাজকে পাঠিয়েছে।",
+      "effective_at": "2026-12-01T15:02:21Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "দৈনিক হিসাব — ১ ডিসেম্বর ২১:০০",
+      "update_id": "goal_update_973d62d15fb8",
+      "updated_at": "2026-12-01T15:02:21Z"
+    },
+    {
+      "created_at": "2026-12-01T15:02:01Z",
+      "current_state": "1 Dec Threads founder-story post published and verified live.",
+      "description": "Boss's self-approved Threads post for 1 December (founder story, part 1) was published to @jahidul_hasan_jubair with the exact draft text and photo, verified live and public, and reported to the Social Media Marketing chat.",
+      "effective_at": "2026-12-01T15:02:01Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Threads post published — 1 Dec 2026",
+      "update_id": "goal_update_ff749b1f58da",
+      "updated_at": "2026-12-01T15:02:01Z"
+    },
+    {
+      "created_at": "2026-12-01T14:36:58Z",
+      "current_state": "1 December Facebook post published live at 20:36.",
+      "description": "Boss's self-approved founder-story post (Jafarganj to Uttara) went live on Facebook with the exact draft caption and photo, Facebook-only with Instagram and Threads crossposting off.",
+      "effective_at": "2026-12-01T14:36:58Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "1 Dec Facebook post published",
+      "update_id": "goal_update_d364a2e43151",
+      "updated_at": "2026-12-01T14:36:58Z"
+    },
+    {
+      "created_at": "2026-12-01T14:05:06Z",
+      "current_state": "1 Dec Instagram post published live as a photo reel on @jahidul_hasan_jubair.",
+      "description": "Today's 19:30 Instagram post went live as a 21-second photo reel with the exact approved caption and hashtags, and the link was reported in the Social Media Marketing chat.",
+      "effective_at": "2026-12-01T14:05:06Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Instagram post published — 1 Dec 2026",
+      "update_id": "goal_update_70e2b5348972",
+      "updated_at": "2026-12-01T14:05:06Z"
+    },
+    {
+      "created_at": "2026-12-01T12:16:32Z",
+      "current_state": "Aranya's 18:15 hourly research logged three fresh RMG trends, with no new people added.",
+      "description": "This hour found buyers agreeing to raise prices slightly after the wage hike, factories turning to automation and helper cuts, and a new survival analysis of the sector — all logged with ready post angles for Boss.",
+      "effective_at": "2026-12-01T12:16:32Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 18:15 trends logged",
+      "update_id": "goal_update_011d1b1191bf",
+      "updated_at": "2026-12-01T12:16:32Z"
+    },
+    {
+      "created_at": "2026-12-01T11:16:06Z",
+      "current_state": "Aranya's 17:15 hourly check found three fresh RMG angles for Boss's posts, with the target list still at its 40-person cap.",
+      "description": "This hour's research surfaced the wage-bill scale behind the loan ask, the new three-year wage-review cycle to 2029, and the Indian rival Gokaldas Exports' own take that buyer diversification is structural but slow.",
+      "effective_at": "2026-12-01T11:16:06Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 17:15 trends logged",
+      "update_id": "goal_update_57c48a058e54",
+      "updated_at": "2026-12-01T11:16:06Z"
+    },
+    {
+      "created_at": "2026-12-01T08:16:45Z",
+      "current_state": "Aranya's 14:15 hourly check found one fresh trend: major buyers agreed to raise garment prices slightly after the wage hike.",
+      "description": "The hourly trend sweep surfaced a Prothom Alo report that buyers will share the wage cost, plus a new BGMEA figure of 922 factories disrupted; the target-people list stays full at 40 and no new contacts were added.",
+      "effective_at": "2026-12-01T08:16:45Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 14:15 trend check",
+      "update_id": "goal_update_7132ccb9e2c0",
+      "updated_at": "2026-12-01T08:16:45Z"
+    },
+    {
+      "created_at": "2026-12-01T07:17:19Z",
+      "current_state": "13:15 hourly check done — new watch item flagged: unverified layoff claims are spreading; two fresh post angles logged.",
+      "description": "Aranya's hourly research found a single-source claim of around 800 workers terminated in three days, still unverified and flagged watch-only, plus a green-transition jobs angle and a 95% Gazipur reopening figure for today's posts.",
+      "effective_at": "2026-12-01T07:17:19Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 13:15 check",
+      "update_id": "goal_update_3ff8947c3830",
+      "updated_at": "2026-12-01T07:17:19Z"
+    },
+    {
+      "created_at": "2026-12-01T05:32:26Z",
+      "current_state": "আজ ৫ জনকে Instagram-এ ফলো করা হয়েছে; ডেইলি লিমিট পূর্ণ, বাকি ২৬ জন পেন্ডিং।",
+      "description": "আজকের ৫টি ফলো সম্পন্ন হয়েছে — @garmenttechbd, @essentialgarmentsbd, @verostylelimited, @esnl_group ও @mosh.arof5744 — এবং তালিকায় মোট ১৪ জন ফলো হয়েছে।",
+      "effective_at": "2026-12-01T05:32:26Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Instagram-এ আজ ৫ জন ফলো সম্পন্ন",
+      "update_id": "goal_update_2f4fca206268",
+      "updated_at": "2026-12-01T05:32:26Z"
+    },
+    {
+      "created_at": "2026-12-01T03:52:55Z",
+      "current_state": "১টি নতুন Facebook কমেন্টের উত্তর দেওয়া হয়েছে; Instagram, Threads ও LinkedIn-এ নতুন কমেন্ট নেই।",
+      "description": "সাড়ার ০৯:৪৮ চেকে \"বায়ারই সব\" পোস্টে Abdul Quddus-এর নতুন কমেন্টের বসের ভাষায় সাথে সাথে উত্তর দেওয়া হয়েছে; অন্য প্ল্যাটফর্মগুলোতে নতুন কমেন্ট পাওয়া যায়নি।",
+      "effective_at": "2026-12-01T03:52:55Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "নতুন কমেন্টের উত্তর — ০৯:৪৮ চেক",
+      "update_id": "goal_update_c725d06d9368",
+      "updated_at": "2026-12-01T03:52:55Z"
+    },
+    {
+      "created_at": "2026-12-01T02:59:26Z",
+      "current_state": "1 Dec reminder ready: today's X draft and TikTok video both verified and prepared for Boss to post.",
+      "description": "Both of Boss's own posts for today were checked and are ready — the X draft text and the TikTok video — and the short Bengali reminder is prepared for delivery.",
+      "effective_at": "2026-12-01T02:59:26Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "1 Dec morning reminder prepared",
+      "update_id": "goal_update_ebdac068ced7",
+      "updated_at": "2026-12-01T02:59:26Z"
+    },
+    {
+      "created_at": "2026-11-30T23:18:04Z",
+      "current_state": "Aranya's 05:15 hourly check logged: one new trend detail found (wage-board negotiation numbers), no new people added — target list is full at 40.",
+      "description": "The hourly research run found the Daily Star's account of how the Tk 17,000 wage was actually set — the employers' offer rose from Tk 15,000 in four steps and the final vote was 3–2 — plus the \"smallest hike in 40 years\" framing now travelling abroad; everything else was recycled 30 Nov material.",
+      "effective_at": "2026-11-30T23:18:04Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 05:15",
+      "update_id": "goal_update_fbf6ce7f4346",
+      "updated_at": "2026-11-30T23:18:04Z"
+    },
+    {
+      "created_at": "2026-11-30T21:08:10Z",
+      "current_state": "৩টি পুরনো Instagram কমেন্টের উত্তর দেওয়া হয়েছে; Facebook, Threads ও LinkedIn-এ নতুন কমেন্ট ছিল না।",
+      "description": "সাড়ার ০৩:০১ চেকে Instagram-এ নতুন অফিসের রিলে ৩টি পুরনো কমেন্ট পাওয়া গেছে যেগুলো আগের চেকগুলোতে ধরা পড়েনি — তিনটিতেই বসের ভাষায় উত্তর দেওয়া হয়েছে এবং রিডব্যাকে যাচাই করা হয়েছে।",
+      "effective_at": "2026-11-30T21:08:10Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Instagram-এ ৩টি পুরনো কমেন্টের উত্তর",
+      "update_id": "goal_update_1e3630485885",
+      "updated_at": "2026-11-30T21:08:10Z"
+    },
+    {
+      "created_at": "2026-11-30T19:18:26Z",
+      "current_state": "Hourly trend research done for 01:15 — three fresh angles logged and one senior voice added.",
+      "description": "Aranya's 01:15 hourly slice found BTMA's move to revise textile-mill wages, a TRT World analysis on fashion giants and the wage crisis, and a sourcing comparison of Bangladesh, Cambodia and Türkiye wages, plus BGMEA Vice-President Shihab Uddoja Chowdhury as the day's second senior voice; the target list stays at its 40-person cap with no additions.",
+      "effective_at": "2026-11-30T19:18:26Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 01:15",
+      "update_id": "goal_update_0d117fee2ad1",
+      "updated_at": "2026-11-30T19:18:26Z"
+    },
+    {
+      "created_at": "2026-11-30T18:06:41Z",
+      "current_state": "অরণ্যর ৩০ নভেম্বরের রাত ১২টার রিপোর্ট বসকে পাঠানো হয়েছে; ১ ডিসেম্বরের গ্রোথ মডেল তৈরি।",
+      "description": "২৪ রাউন্ড রিসার্চ, ৪১ জন নতুন টার্গেটেড মানুষ পাওয়া গেছে, ফলোয়ার Facebook ৩,৫৯৪ (+১), Instagram ২০৬ অপরিবর্তিত — কালকের সেরা ট্রেন্ড H&M-এর বক্তব্য আর ১ ডিসেম্বর নতুন মজুরির প্রথম দিন।",
+      "effective_at": "2026-11-30T18:06:41Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "অরণ্য দৈনিক রাত ১২টার রিপোর্ট — ৩০ নভেম্বর",
+      "update_id": "goal_update_38c68c162f3b",
+      "updated_at": "2026-11-30T18:06:41Z"
+    },
+    {
+      "created_at": "2026-11-30T17:18:14Z",
+      "current_state": "Aranya's 23:15 hourly check found two fresh RMG angles and logged them; target list stays full at 40.",
+      "description": "The late-evening trend check surfaced factory owners seeking a low-cost loan to absorb the wage hike and a fresh strike in Narayanganj, both logged with post angles for Boss.",
+      "effective_at": "2026-11-30T17:18:14Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 23:15",
+      "update_id": "goal_update_d849a66cf7ee",
+      "updated_at": "2026-11-30T17:18:14Z"
+    },
+    {
+      "created_at": "2026-11-30T17:12:49Z",
+      "current_state": "1 Dec drafts ready and LinkedIn scheduled for 09:30; TikTok video and X draft ready for Boss to post.",
+      "description": "Tomorrow's founder-story posts are prepared and self-approved, with the LinkedIn post scheduled in SolMarrow and a fresh 21-second TikTok video ready.",
+      "effective_at": "2026-11-30T17:12:49Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "1 Dec posts prepared — LinkedIn scheduled",
+      "update_id": "goal_update_1724c02ac7a3",
+      "updated_at": "2026-11-30T17:12:49Z"
+    },
+    {
+      "created_at": "2026-11-30T16:36:29Z",
+      "current_state": "One new Facebook comment answered instantly; no new comments on Instagram, Threads or LinkedIn.",
+      "description": "Sara's 22:31 check found one new comment from Hazi Amzad Khan on the BGMEA post and replied warmly as Boss right away; other platforms had no new comments.",
+      "effective_at": "2026-11-30T16:36:29Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Comment replied instantly on Facebook",
+      "update_id": "goal_update_f9e9c381dc74",
+      "updated_at": "2026-11-30T16:36:29Z"
+    },
+    {
+      "created_at": "2026-11-30T16:19:32Z",
+      "current_state": "H&M told TBS that Bangladesh remains a key sourcing market and it will protect the new wage rise in its costing.",
+      "description": "The biggest single buyer of Bangladeshi apparel confirmed it will update its costing tool for the ৳17,000 wage from 1 December — the strongest buyer-reassurance angle for tonight's content.",
+      "effective_at": "2026-11-30T16:19:32Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "H&M speaks: Bangladesh stays a key sourcing market",
+      "update_id": "goal_update_2e8004d50563",
+      "updated_at": "2026-11-30T16:19:32Z"
+    },
+    {
+      "created_at": "2026-11-30T15:53:14Z",
+      "current_state": "New Facebook comment replied to within minutes; no other new comments across platforms.",
+      "description": "Sara's 21:46 check found one new comment on Boss's new BGMEA post and replied warmly in his voice right away; Instagram, Threads and LinkedIn had no new comments.",
+      "effective_at": "2026-11-30T15:53:14Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Comment reply — Facebook BGMEA post",
+      "update_id": "goal_update_5d6840c42b42",
+      "updated_at": "2026-11-30T15:53:14Z"
+    },
+    {
+      "created_at": "2026-11-30T15:28:57Z",
+      "current_state": "আলোর ৬ ছবির ব্যাচ যাচাই করে WhatsApp-এ Boss-এর কাছে পাঠানোর জন্য প্রস্তুত।",
+      "description": "৬টি ছবিই যাচাই করা হয়েছে এবং সঠিক ক্রমে সাজানো হয়েছে, আর বার্তাটি Boss-এর WhatsApp চ্যাটে ডেলিভারির জন্য তৈরি।",
+      "effective_at": "2026-11-30T15:28:57Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "আলোর ফটো ব্যাচ WhatsApp-এ পাঠানো হলো",
+      "update_id": "goal_update_89e3b84a9898",
+      "updated_at": "2026-11-30T15:28:57Z"
+    },
+    {
+      "created_at": "2026-11-30T15:04:52Z",
+      "current_state": "Daily 21:00 measurement done: Facebook 3,594 (+1), Instagram 206, Threads 25, TikTok 307; today's four posts logged, best was the Facebook BGMEA post with 11 reactions.",
+      "description": "Hisab completed the nightly follower check and logged today's posts across Facebook, Instagram, LinkedIn and Threads, flagging Instagram stuck at 206 and the TikTok video not yet posted.",
+      "effective_at": "2026-11-30T15:04:52Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Hisab nightly measurement — 30 Nov 21:00",
+      "update_id": "goal_update_4c3f1234cfab",
+      "updated_at": "2026-11-30T15:04:52Z"
+    },
+    {
+      "created_at": "2026-11-30T14:58:49Z",
+      "current_state": "30 Nov Threads post is live on @jahidul_hasan_jubair.",
+      "description": "Boss's approved Threads post for Monday 30 November is published and verified live with its photo.",
+      "effective_at": "2026-11-30T14:58:49Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Threads post published — 30 Nov 2026",
+      "update_id": "goal_update_72728922de71",
+      "updated_at": "2026-11-30T14:58:49Z"
+    },
+    {
+      "created_at": "2026-11-30T14:34:10Z",
+      "current_state": "Facebook post for 30 Nov is live: https://facebook.com/100002548825013/posts/pfbid0Q26jcEBs2HfL3tmRQMoCixio5xErcZ1kZBCbec7DBK8wdvB8D9tgFXufYPN9rSrkl/",
+      "description": "Boss's approved 30 Nov Facebook post published exactly as drafted, Facebook-only with no crosspost to Instagram or Threads, and the live link was reported in the Social Media Marketing chat.",
+      "effective_at": "2026-11-30T14:34:10Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "30 Nov Facebook post published",
+      "update_id": "goal_update_56e09bbe3762",
+      "updated_at": "2026-11-30T14:34:10Z"
+    },
+    {
+      "created_at": "2026-11-30T14:14:39Z",
+      "current_state": "Boss's 30 Nov Instagram post is LIVE — verified at https://www.instagram.com/p/DgXl84ND00u/",
+      "description": "Published the approved UDYOG young-entrepreneur photo post on @jahidul_hasan_jubair with the exact caption, hashtags and 4:5 portrait photo, and reported the live link to the Social Media Marketing chat.",
+      "effective_at": "2026-11-30T14:14:39Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Instagram post for 30 Nov published live",
+      "update_id": "goal_update_13458e6c11e9",
+      "updated_at": "2026-11-30T14:14:39Z"
+    },
+    {
+      "created_at": "2026-11-30T09:18:15Z",
+      "current_state": "Hourly trend check done for 15:15 — one fresh market angle found, target list still full at 40.",
+      "description": "Aranya's hourly check found Indian textile stocks rallying on the order-shift story and the factory-reopening story going global, with one new creator noted for the next list opening.",
+      "effective_at": "2026-11-30T09:18:15Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 15:15 trends logged",
+      "update_id": "goal_update_99bbebb26f36",
+      "updated_at": "2026-11-30T09:18:15Z"
+    },
+    {
+      "created_at": "2026-11-30T06:37:02Z",
+      "current_state": "Boss's 30 Nov LinkedIn post is LIVE — verified published at 12:27 Dhaka.",
+      "description": "Checked SolMarrow and confirmed the post on \"Engr. Md. Jahidul Hasan\" went live at 12:27, and the live link was reported to the Social Media Marketing chat.",
+      "effective_at": "2026-11-30T06:37:02Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "LinkedIn post for 30 Nov verified live",
+      "update_id": "goal_update_3ae3859426f9",
+      "updated_at": "2026-11-30T06:37:02Z"
+    },
+    {
+      "created_at": "2026-11-30T06:19:39Z",
+      "current_state": "30 Nov LinkedIn post scheduled for 12:27 Dhaka via SolMarrow (09:30 slot missed — instant publish is blocked for AI agents).",
+      "description": "Boss's approved Section 301 tariffs post was scheduled on LinkedIn with the exact caption and headshot photo, and verified in SolMarrow with no errors; the live URL still needs to be collected after it publishes at 12:27.",
+      "effective_at": "2026-11-30T06:19:39Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "LinkedIn post 30 Nov scheduled",
+      "update_id": "goal_update_dd4212c151dd",
+      "updated_at": "2026-11-30T06:19:39Z"
+    },
+    {
+      "created_at": "2026-11-30T06:17:30Z",
+      "current_state": "Aranya's 12:15 hourly research logged: 3 fresh trends and 3 new target people found.",
+      "description": "This hour's research found Bangladesh's RMG wage now tops India and Pakistan, brands pledging to fund the wage rise, and a viral household-budget video format — plus three new labour and entrepreneur contacts added to the target list.",
+      "effective_at": "2026-11-30T06:17:30Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 12:15",
+      "update_id": "goal_update_d6d7ed6f315f",
+      "updated_at": "2026-11-30T06:17:30Z"
+    },
+    {
+      "created_at": "2026-11-30T05:31:54Z",
+      "current_state": "আজ ৫ জনকে Instagram-এ ফলো করা হয়েছে (দৈনিক লিমিট পূর্ণ); List 1-এ বাকি শুধু @garmenttechbd, আগামীকাল হবে।",
+      "description": "Aranya-র ফলো লিস্ট থেকে আজ @apparels_sourcing_bangladesh, @estilosourcingbangladesh, @sourcingbangladesh, @jobintex_sourcing_bangladesh_ ও @brandsclbd — এই ৫ জনকে ফলো করা হয়েছে।",
+      "effective_at": "2026-11-30T05:31:54Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Instagram-এ আজ ৫ জনকে ফলো করা হয়েছে",
+      "update_id": "goal_update_0ba32b02dec2",
+      "updated_at": "2026-11-30T05:31:54Z"
+    },
+    {
+      "created_at": "2026-11-30T05:17:49Z",
+      "current_state": "Aranya's 11:15 hourly run found fresh RMG angles: owners seek a Tk 9,000 crore low-cost loan for the wage hike, the Daily Star questioned the wage board's fairness, and textile mills are next for a wage review.",
+      "description": "Three new target people were logged (Mahdi Amin, Brief Bangla, The Apparel), and the UDYOG young-entrepreneur deadline closes today.",
+      "effective_at": "2026-11-30T05:17:49Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 11:15",
+      "update_id": "goal_update_d873e4de26df",
+      "updated_at": "2026-11-30T05:17:49Z"
+    },
+    {
+      "created_at": "2026-11-30T04:17:44Z",
+      "current_state": "Aranya's 10:15 hourly research logged: 3 fresh trends and 3 new target people found.",
+      "description": "The 10:15 research run found buyers (H&M, Inditex) asking BGMEA for clarity before fresh orders, factory owners lobbying buyers to offset losses, and a new \"what does each country do best?\" sourcing-comparison video format — plus three new connects: Ruh rose (small-run manufacturer), Salman Siddiki (wholesale fabric), and Agamir Somoy English.",
+      "effective_at": "2026-11-30T04:17:44Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 10:15",
+      "update_id": "goal_update_fb6e1d85c03f",
+      "updated_at": "2026-11-30T04:17:44Z"
+    },
+    {
+      "created_at": "2026-11-30T03:18:05Z",
+      "current_state": "Aranya's 09:15 hourly run logged 3 fresh trends and 3 new target people.",
+      "description": "This hour's research found the TBS correction that garment orders moved inside Bangladesh rather than abroad, the BGBA call for buyers and factories to share wage costs, and the Daily Star explainer on how the ৳17,000 wage was set.",
+      "effective_at": "2026-11-30T03:18:05Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 09:15 trends and new connects",
+      "update_id": "goal_update_7b863d6749f1",
+      "updated_at": "2026-11-30T03:18:05Z"
+    },
+    {
+      "created_at": "2026-11-30T02:59:33Z",
+      "current_state": "Today's X draft and TikTok video are both ready for Boss to post.",
+      "description": "Checked this morning's two items for Boss: the X post text and the TikTok video are both prepared and ready for him to post during the day.",
+      "effective_at": "2026-11-30T02:59:33Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Morning reminder check — 30 Nov X draft + TikTok ready",
+      "update_id": "goal_update_d8d2b8bc8565",
+      "updated_at": "2026-11-30T02:59:33Z"
+    },
+    {
+      "created_at": "2026-11-30T01:18:51Z",
+      "current_state": "Aranya's 07:15 hourly research done: factories nearly back to normal (360 → 34 closed) and 3 new target people logged.",
+      "description": "This hour's research found factories nearly back to normal with BGMEA expecting full normalisation in 1–2 days, plus three new people for Boss to connect with, including the data creator MacroGlide and two figures from the wage settlement.",
+      "effective_at": "2026-11-30T01:18:51Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 07:15",
+      "update_id": "goal_update_9c1ebec3c19b",
+      "updated_at": "2026-11-30T01:18:51Z"
+    },
+    {
+      "created_at": "2026-11-30T00:17:20Z",
+      "current_state": "Aranya's 06:15 hourly run logged 3 fresh trends and 3 new target people.",
+      "description": "This hour found factories back to normal production, the government's 25,000-new-SME-entrepreneurs plan, and startup grants up to ৳50 lakh — plus three new people to connect with, including a labour leader and a startup founder.",
+      "effective_at": "2026-11-30T00:17:20Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 06:15",
+      "update_id": "goal_update_18a748cb5f7e",
+      "updated_at": "2026-11-30T00:17:20Z"
+    },
+    {
+      "created_at": "2026-11-29T23:17:07Z",
+      "current_state": "Aranya's 05:15 hourly research logged: 3 fresh wage-story angles and 3 new target people.",
+      "description": "This hour's research found the inside story of how the wage board reached ৳17,000, the continuing fair-wage question, and the buyer-facing \"will clothes cost more?\" angle, plus three new people to connect with.",
+      "effective_at": "2026-11-29T23:17:07Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 05:15",
+      "update_id": "goal_update_85ba772cfad6",
+      "updated_at": "2026-11-29T23:17:07Z"
+    },
+    {
+      "created_at": "2026-11-29T22:17:12Z",
+      "current_state": "Aranya's 04:15 hourly research logged: 3 fresh trends and 3 new target people.",
+      "description": "Aranya found Bangladesh's garment wage is now higher than India and Pakistan, plus BTMA's coming textile wage structure, and added three new contacts to the target list.",
+      "effective_at": "2026-11-29T22:17:12Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 04:15",
+      "update_id": "goal_update_f2b9014d87b3",
+      "updated_at": "2026-11-29T22:17:12Z"
+    },
+    {
+      "created_at": "2026-11-29T20:17:33Z",
+      "current_state": "Aranya's 02:15 hourly run logged 3 fresh trends and 3 new target people; Rubana Huq added as a senior voice to learn from.",
+      "description": "The new RMG wage takes effect tomorrow (1 Dec), former BGMEA president Dr. Rubana Huq's sharp wage quote is going viral, and a worker's \"started on ৳1,700\" story is spreading — all logged with post angles for Boss.",
+      "effective_at": "2026-11-29T20:17:33Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 02:15",
+      "update_id": "goal_update_4ff2a9e90780",
+      "updated_at": "2026-11-29T20:17:33Z"
+    },
+    {
+      "created_at": "2026-11-29T18:04:45Z",
+      "current_state": "Aranya's midnight report for 29 Nov delivered: 51 new people found, followers verified, tomorrow's model ready with a top-10 list for approval.",
+      "description": "Aranya worked 21 hourly rounds today and found 51 new targeted people; tonight's verified followers are Facebook 3,593, Instagram 206, Threads 25 and TikTok 307, and tomorrow's growth model with the top 10 people to connect with is ready for Boss's approval.",
+      "effective_at": "2026-11-29T18:04:45Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya midnight report — 29 Nov",
+      "update_id": "goal_update_958eece6862b",
+      "updated_at": "2026-11-29T18:04:45Z"
+    },
+    {
+      "created_at": "2026-11-29T17:18:56Z",
+      "current_state": "30 Nov drafts ready for Boss's approval: 4 platform posts + X draft + 21s TikTok video.",
+      "description": "Prepared tomorrow's posts on the verified trend angles (BGMEA fact-check, UDYOG deadline, US tariff explainer) with fresh photos and a QA-checked TikTok video; today's comments were already answered at 10:00 and nothing new needs a reply.",
+      "effective_at": "2026-11-29T17:18:56Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "30 November drafts prepared",
+      "update_id": "goal_update_75005855c9c8",
+      "updated_at": "2026-11-29T17:18:56Z"
+    },
+    {
+      "created_at": "2026-11-29T15:18:02Z",
+      "current_state": "Aranya's 21:15 hourly run found factories reopening (Savar/Ashulia closures 45 → 13) and a settled 17,000 Tk minimum wage, plus 3 new target contacts.",
+      "description": "Aranya's hourly research logged the reopening story and wage settlement as fresh post angles for Boss, and added DBL Group, WaiiPod and BengaliVerse to the target-people list; the BGMEA detailed report still hasn't surfaced.",
+      "effective_at": "2026-11-29T15:18:02Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 21:15",
+      "update_id": "goal_update_8df9eb49a15f",
+      "updated_at": "2026-11-29T15:18:02Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Personal branding master plan approved; Aranya is Branding Manager, Chitra and Kolom hired; 30 Nov model ready.",
+      "description": "Boss gave Afaz total personal-branding responsibility and approved the master plan, and Aranya became Branding Manager with Chitra and Kolom hired and the 30 Nov model ready.",
+      "effective_at": "2026-11-29T14:33:52Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Personal branding master plan approved; Aranya manager, Chitra and Kolom hired",
+      "update_id": "goal_update_a76f1c314221",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T14:18:53Z",
+      "current_state": "Aranya's 20:15 hourly research logged: 3 fresh trends and 3 new target people added.",
+      "description": "Found buyer-level detail on who is actually moving orders, a cost-structure angle on the RMG shift, and three new people to connect with — a trade analyst, a business-news creator, and a video presenter covering the garment story.",
+      "effective_at": "2026-11-29T14:18:53Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 20:15",
+      "update_id": "goal_update_370cf783492c",
+      "updated_at": "2026-11-29T14:18:53Z"
+    },
+    {
+      "created_at": "2026-11-29T13:19:14Z",
+      "current_state": "Aranya's 19:15 hourly run found 3 fresh trends and 3 new people to connect with; target list now at 49.",
+      "description": "This hour's research surfaced exporter recovery voices (Team Group expects ~$30M growth next year), a youth/SME funding wave with the UDYOG deadline on 30 November, and government startup grants up to Tk50 lakh — plus three new contacts, including Sparrow Group MD Shovon Islam.",
+      "effective_at": "2026-11-29T13:19:14Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 19:15",
+      "update_id": "goal_update_d6c67e59a25c",
+      "updated_at": "2026-11-29T13:19:14Z"
+    },
+    {
+      "created_at": "2026-11-29T12:17:00Z",
+      "current_state": "Aranya's 18:15 hourly research logged 3 fresh trends and 3 new people to connect with.",
+      "description": "The US Section 301 tariff proposal reached national TV, the BGMEA detailed report's timing was clarified (member survey closes today), and strong macro data (remittance $2.57B, reserves $34.33B) offered a positive counterweight — with three new contacts added to the target list.",
+      "effective_at": "2026-11-29T12:17:00Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 18:15 trends and new contacts",
+      "update_id": "goal_update_a8e64d191aca",
+      "updated_at": "2026-11-29T12:17:00Z"
+    },
+    {
+      "created_at": "2026-11-29T10:16:43Z",
+      "current_state": "Aranya's 16:15 hourly research logged: BGMEA report still not out, \"temporary or permanent shift?\" is the fresh angle, and 3 new people found.",
+      "description": "Aranya's hourly check found the BGMEA detailed report still hasn't surfaced, spotted creators asking whether diverted orders will return or stay away, and added three new media contacts to the target list.",
+      "effective_at": "2026-11-29T10:16:43Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 16:15",
+      "update_id": "goal_update_8bf6f0f00e8f",
+      "updated_at": "2026-11-29T10:16:43Z"
+    },
+    {
+      "created_at": "2026-11-29T08:17:06Z",
+      "current_state": "Aranya's 14:15 hourly run logged 3 fresh RMG trends and 3 new target people.",
+      "description": "Hourly research found the RMG SME 15-point demands to BGMEA, the destination split of diverted orders, and the BGMEA VP's worker-cost figures, plus three new trade-media and association contacts for Boss's network.",
+      "effective_at": "2026-11-29T08:17:06Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 14:15",
+      "update_id": "goal_update_aba52c0e0f95",
+      "updated_at": "2026-11-29T08:17:06Z"
+    },
+    {
+      "created_at": "2026-11-29T06:29:08Z",
+      "current_state": "আজ Instagram-এর দৈনিক ৫ ফলো লিমিট আগেই শেষ — ০ জনকে ফলো করা হয়েছে, বাকি ৬ জন আগামীকালের জন্য রইল।",
+      "description": "আজকের ফলো রানে প্রথম নাম @apparels_sourcing_bangladesh ফলো করতে গিয়ে Instagram 429 \"Daily Limit Reached\" দিয়েছে, তাই নিয়ম অনুযায়ী সঙ্গে সঙ্গে থেমে গেছি।",
+      "effective_at": "2026-11-29T06:29:08Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Instagram দৈনিক ফলো লিমিট পৌঁছে গেছে",
+      "update_id": "goal_update_37e63ffd9c2c",
+      "updated_at": "2026-11-29T06:29:08Z"
+    },
+    {
+      "created_at": "2026-11-29T04:29:51Z",
+      "current_state": "Morning comment check done: 5 Facebook comments replied to, Instagram/LinkedIn/Threads had none.",
+      "description": "Checked this morning's comments on Boss's posts and replied warmly as Boss to all 5 new Facebook comments; Instagram, LinkedIn and Threads had no new comments.",
+      "effective_at": "2026-11-29T04:29:51Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Morning comment check — 5 Facebook replies",
+      "update_id": "goal_update_f6f5bbabab91",
+      "updated_at": "2026-11-29T04:29:51Z"
+    },
+    {
+      "created_at": "2026-11-29T04:16:48Z",
+      "current_state": "Hourly research done: 3 fresh trends and 3 new people to connect with logged.",
+      "description": "Aranya's 10:15 research found the BGMEA walk-back on the $254M order-shift claim, the CMSME financing gap, and real 2026 youth-entrepreneur funding — plus three new contacts: a Motijheel buying house, SOJA Group/Textiles, and the Business Inspection BD page.",
+      "effective_at": "2026-11-29T04:16:48Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 10:15",
+      "update_id": "goal_update_3b2be543c538",
+      "updated_at": "2026-11-29T04:16:48Z"
+    },
+    {
+      "created_at": "2026-11-29T01:17:42Z",
+      "current_state": "Aranya's 07:15 hourly run logged 3 fresh trends and 2 new target people.",
+      "description": "Aranya found a US buyer warning it is close to shifting orders, the government's 25,000-entrepreneur SME push, and a five-year low in startup funding — plus two new entrepreneur-side contacts, Shikho and iFarmer.",
+      "effective_at": "2026-11-29T01:17:42Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Aranya hourly research — 07:15",
+      "update_id": "goal_update_b4c8337a8c90",
+      "updated_at": "2026-11-29T01:17:42Z"
+    },
+    {
+      "created_at": "2026-11-29T00:46:55Z",
+      "current_state": "Roadmap approved — name Jubair and brand ICP confirmed, with daily 23:00 drafts and TikTok video ready for Boss to post on X and TikTok while Facebook, Instagram, LinkedIn and Threads run automated.",
+      "description": "Manage Boss's personal branding across Facebook, Instagram, LinkedIn, Threads, Twitter and TikTok, with daily 23:00 drafts, comment replies checked at 10:00, and a daily TikTok video ready for Boss to post. X and TikTok stay Boss's to post from Afaz's drafts and videos, while Facebook, Instagram, LinkedIn and Threads are automated. Co-agent Aranya researches trends and target people hourly, prepares follow lists, and reports at midnight, growing Instagram by 5 follows a day.",
+      "effective_at": "2026-11-29T00:46:55Z",
+      "goal_id": "goal_5fae3f8b157f",
+      "title": "Added Social media branding",
+      "update_id": "goal_update_7d364121e37f",
+      "updated_at": "2026-11-29T00:46:55Z"
+    }
+  ]
+}

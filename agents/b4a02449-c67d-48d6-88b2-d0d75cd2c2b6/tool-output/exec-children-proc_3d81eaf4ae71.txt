@@ -1,0 +1,7 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 run81-importinfo.py > run81-importinfo-rerun.log 2>&1 &
+echo started $!'
+
+'python3' 'run81-importinfo.py'
+
