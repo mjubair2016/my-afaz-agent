@@ -1,0 +1,26 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && sed -i '"'"'s/"--max-time", "12"/"--max-time", "25"/; s/timeout=20)/timeout=35)/'"'"' run75-domain-discovery.py && grep -n "max-time\|timeout=35" run75-domain-discovery.py && nohup python3 run75-domain-discovery.py > run75-domain-discovery2.log 2>&1 & echo "retry started pid $!"'
+
+'python3' 'run75-domain-discovery.py'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://mensworkwearguidesandresources.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://bulwarkprotection.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://mlkishigo.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://gsssafety.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://berneapparel.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://portwest.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://tingley.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://ergodyne.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://radians.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://abbeyneckwear.com/'
+

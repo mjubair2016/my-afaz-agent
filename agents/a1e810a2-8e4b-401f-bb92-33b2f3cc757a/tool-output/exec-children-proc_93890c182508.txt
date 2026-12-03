@@ -1,0 +1,26 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && grep -i -E "bulwark|portwest|berne|kishigo|ergodyne|tingley|gss safety|radians" buyer-list/BUYER-LIST.csv | head; echo "---csv-check-done---"; sed -i '"'"'s/"--max-time", "12"/"--max-time", "25"/; s/timeout=20)/timeout=35)/'"'"' run75-importinfo-discovery.py && grep -n "max-time" run75-importinfo-discovery.py && nohup python3 run75-importinfo-discovery.py > run75-importinfo-discovery.log 2>&1 & echo "II-discovery started"'
+
+'python3' 'run75-importinfo-discovery.py'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://aihuaclothing.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://biaoyufashion.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://centurionclothing.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://centricdenimusa.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://dfwmotelsupplyandtextiles.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://eoapparel.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://epamericanfootwear.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://footfashion.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://footwearspecialtiesinternational.com/'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://globefootwear.com/'
+

@@ -1,0 +1,6 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && sed -i '"'"'s/Run 78 Batch B/Run 80 Batch B/'"'"' run80-importinfo.py && nohup python3 run80-importinfo.py > run80-importinfo.log 2>&1 & echo started $!'
+
+'python3' 'run80-importinfo.py'
+

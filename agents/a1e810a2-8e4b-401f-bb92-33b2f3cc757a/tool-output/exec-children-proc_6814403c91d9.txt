@@ -1,0 +1,9 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 run75-importinfo.py > run75-importinfo.log 2>&1 &
+echo started; sleep 2; tail -2 run75-importinfo.log'
+
+'python3' 'run75-importinfo.py'
+
+'curl' '-sS' '-L' '--max-time' '20' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '--compressed' 'https://www.importinfo.com/companies?letter=a&page=43'
+
