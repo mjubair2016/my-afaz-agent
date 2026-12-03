@@ -1,0 +1,30 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 -u run76-fetch3.py > run76-phase1b.log 2>&1 & echo "launched pid $!"'
+
+'python3' '-u' 'run76-fetch3.py'
+
+'curl' '-sS' '-L' '--max-time' '60' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' '-w' '
+__STATUS__:%{http_code}' 'https://alphabroder.com'
+
+'curl' '-sS' '-L' '--max-time' '60' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' '-w' '
+__STATUS__:%{http_code}' 'https://kariban.com'
+
+'curl' '-sS' '-L' '--max-time' '60' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' '-w' '
+__STATUS__:%{http_code}' 'https://celebritypink.com'
+
+'curl' '-sS' '-L' '--max-time' '60' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' '-w' '
+__STATUS__:%{http_code}' 'https://fubu.com'
+
+'curl' '-sS' '-L' '--max-time' '60' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' '-w' '
+__STATUS__:%{http_code}' 'https://totto.com'
+
+'curl' '-sS' '-L' '--max-time' '60' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' '-w' '
+__STATUS__:%{http_code}' 'https://knightsapparel.com'
+
+'curl' '-sS' '-L' '--max-time' '60' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' '-w' '
+__STATUS__:%{http_code}' 'https://lapolar.cl'
+
+'curl' '-sS' '-L' '--max-time' '60' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' '-w' '
+__STATUS__:%{http_code}' 'https://johnsons.cl'
+

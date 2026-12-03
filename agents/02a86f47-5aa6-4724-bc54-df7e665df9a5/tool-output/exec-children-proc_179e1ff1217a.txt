@@ -1,0 +1,4 @@
+Child commands observed after the shell exited:
+
+'sleep' '50'
+
