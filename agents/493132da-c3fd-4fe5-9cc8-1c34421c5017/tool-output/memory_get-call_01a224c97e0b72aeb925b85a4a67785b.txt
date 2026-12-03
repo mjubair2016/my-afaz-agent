@@ -280,7 +280,7 @@
 - **First Instagram Reel PUBLISHED 2026-11-29 06:26 +06, verified live:** https://www.instagram.com/p/DgTiYghqAN2/ — salary v4 (1080×1920, 35s), caption "বেতন পেলেই ভাগ করুন। 💰" + hook lines + #ভুলথেকেশেখা #বেতন #সঞ্চয়; profile then showed 1 post; **NOT shared to Facebook**. Video #1 is now live on all three ready platforms: YouTube Short, Facebook Reel, Instagram Reel.
 
 ## ভুল থেকে শেখা — TikTok signup: both emails already registered; Boss chose official phone (2026-11-29 ~06:22–06:26 +06) — UPDATE superseding the "awaiting Boss's option choice" entry above
-- Boss first gave **Jubair.2011@yahoo.com** for the TikTok page account ("Aita diye khulo"), but TikTok also showed "You've already signed up, Log in" for that address — it too is already registered, so email signup is impossible with either of Boss's emails. The browser did NOT log into any existing account.
+- Boss first gave **[redacted-email]** for the TikTok page account ("Aita diye khulo"), but TikTok also showed "You've already signed up, Log in" for that address — it too is already registered, so email signup is impossible with either of Boss's emails. The browser did NOT log into any existing account.
 - Boss then chose phone signup with his **official Radiant number +880-XXXX-XXXXXX** (he picked it explicitly over his personal number). Signup resumed with that number, DOB [redacted-DOB], username @bhulthekeshikha, password set by Boss via Secure Vault.
 - Status at flush (06:26 +06): TikTok account **NOT yet created — PENDING** the 6-digit SMS code, which goes to Boss's phone; Boss must forward it when it arrives. Yahoo mailbox note from the earlier entry still stands (not connected to Muse), but the phone route superseded the Yahoo route.
 

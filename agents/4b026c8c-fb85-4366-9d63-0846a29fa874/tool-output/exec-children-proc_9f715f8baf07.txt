@@ -1,0 +1,8 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 run104-fetch.py > run104-fetch.log 2>&1 & echo "started pid $!"'
+
+'python3' 'run104-fetch.py'
+
+'curl' '-sS' '-L' '--max-time' '15' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '-o' '-' 'https://balfin.al/contact-us'
+
