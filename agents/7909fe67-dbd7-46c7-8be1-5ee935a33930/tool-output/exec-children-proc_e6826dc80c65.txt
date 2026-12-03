@@ -1,0 +1,6 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd /home/hatch/workspace/radiant-sourcing && nohup /home/hatch/workspace/tools/scrapling-venv/bin/python run103-scrapling.py > run103-scrapling.log 2>&1 & echo started; sleep 55; echo "--- fetch1:"; grep -c " | " run103-fetch.log; echo "--- scrapling:"; cat run103-scrapling.log 2>/dev/null | tail -3'
+
+'/home/hatch/workspace/tools/scrapling-venv/bin/python' 'run103-scrapling.py'
+

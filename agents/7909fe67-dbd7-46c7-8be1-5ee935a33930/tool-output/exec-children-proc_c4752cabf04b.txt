@@ -1,0 +1,8 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 run103-fetch2.py > run103-fetch2.log 2>&1 & echo started; sleep 50; echo "--- fetch1:"; grep -c " | " run103-fetch.log; echo "--- fetch2:"; cat run103-fetch2.log 2>/dev/null | tail -5'
+
+'python3' 'run103-fetch2.py'
+
+'curl' '-sS' '-L' '--max-time' '8' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://deprati.com/contact'
+
