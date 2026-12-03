@@ -1,0 +1,260 @@
+{
+  "results": [
+    {
+      "citation_hash_id": "f722",
+      "excerpt": "Last Updated: Just now\nLast Crawl: Just now\nBTC · Bitcoin\nExchange: Binance | Trading pair: BTC/USDT\nType: crypto\n\nCurrent price and status:\nTrading schedule: 24/7\nLatest available price as of 2026-12-01 18:12:48 UTC: 60416.47 USDT\nQuote snapshot as of 2026-12-01 18:12:48 UTC:\nOpen: 58621.51 USDT | High: 61500 USDT | Low: 57873 USDT | Previous close: 58621.5 USDT | Reported change: 1794.97 USDT | Reported change (%): 3.062%\n\nRequested period: 2026-11-24 to 2026-11-24 (inclusive) (UTC)\nShown dates/periods: 2026-11-24 to 2026-11-24\nHistorical prices (USDT): 1 row\nDate/period (UTC) | Open | High | Low | Close\n2026-11-24 | 61270.92 | 61682.01 | 59260 | 59832\n\nRecent daily prices (USDT):\nDate (UTC) | Open | High | Low | Close\n2026-11-30 | 60013.02 | 60652.01 | 57873 | 59612.76\n2026-11-29 | 59373.34 | 61000 | 58237 | 60013.02\n2026-11-28 | 59923.1 | 60266.01 | 58934.56 | 59373.34\n\nGeneral information (latest stored; not as of requested period):\nMarket cap: 1.22T USD\nPrice returns | 5 sessions: 0.89% | 1 month: -20.44% | 6 months: -8.46% | Year to date: -31.21% | 1 year: -33.05%\nCirculating supply: 20119643 | Total supply: 20119643 | Maximum supply: 21000000\nConsensus: proof of work",
+      "sources": [
+        "MASE"
+      ],
+      "structured_entity": {
+        "candles": {
+          "daily": [
+            {
+              "close": 59832,
+              "high": 61682.01,
+              "low": 59260,
+              "open": 61270.92,
+              "timestamp": 1795478400,
+              "volume": 19707.398
+            }
+          ],
+          "monthly": [],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": null,
+            "52WeekHighDate": null,
+            "52WeekLow": null,
+            "52WeekLowDate": null,
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": 1794.97,
+            "countryCode": "US",
+            "cryptoProfile": {
+              "circulatingSupply": 20119643,
+              "maxSupply": 21000000,
+              "proofType": "PoW",
+              "totalSupply": 20119643
+            },
+            "currency": "USD",
+            "currentPrice": 60416.47,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "binance",
+            "finnhub_industry": null,
+            "fiveDayReturn": 0.89,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "BINANCE": "BTCUSDT",
+              "finnhubSymbol": "BINANCE:BTCUSDT"
+            },
+            "highPrice": 61500,
+            "ipoDate": null,
+            "key": "BINANCE:BTCUSDT",
+            "lastUpdatedAt": 1796148768,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": 57873,
+            "marketCap": 1219628236800,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": -20.44,
+            "oneYearReturn": -33.05,
+            "openPrice": 58621.51,
+            "percentChange": 3.062,
+            "previousClosedPrice": 58621.5,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": -8.46,
+            "symbol": "BTC",
+            "tenYearReturn": null,
+            "tickertype": "crypto",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": -31.21
+          },
+          "domain": "ticker",
+          "kgid": 6052635449212954051,
+          "name": "Bitcoin"
+        },
+        "vertical": "finance"
+      },
+      "title": "Bitcoin (BTC): Financial Market Data",
+      "url": "https://finnhub.io/?q=%22BTC%22",
+      "vertical_data": {
+        "candles": {
+          "daily": [
+            {
+              "close": 59832,
+              "high": 61682.01,
+              "low": 59260,
+              "open": 61270.92,
+              "timestamp": 1795478400,
+              "volume": 19707.398
+            }
+          ],
+          "monthly": [],
+          "one_minute": [],
+          "thirty_minute": [],
+          "weekly": []
+        },
+        "entity": {
+          "attributes": {
+            "52WeekHigh": null,
+            "52WeekHighDate": null,
+            "52WeekLow": null,
+            "52WeekLowDate": null,
+            "afterHoursPrice": null,
+            "afterHoursPriceUpdatedAt": null,
+            "averageVolume": null,
+            "beta": null,
+            "change": 1794.97,
+            "countryCode": "US",
+            "cryptoProfile": {
+              "circulatingSupply": 20119643,
+              "maxSupply": 21000000,
+              "proofType": "PoW",
+              "totalSupply": 20119643
+            },
+            "currency": "USD",
+            "currentPrice": 60416.47,
+            "dividendYield": null,
+            "earningsCalendar": null,
+            "epsAnnual": null,
+            "epsAnnualPeriod": null,
+            "epsEstimates": null,
+            "etfProfile": null,
+            "exchange": "binance",
+            "finnhub_industry": null,
+            "fiveDayReturn": 0.89,
+            "flags/isSensitive": null,
+            "foreignkeys": {
+              "BINANCE": "BTCUSDT",
+              "finnhubSymbol": "BINANCE:BTCUSDT"
+            },
+            "highPrice": 61500,
+            "ipoDate": null,
+            "key": "BINANCE:BTCUSDT",
+            "lastUpdatedAt": 1796148768,
+            "latestDailySession": null,
+            "longName": null,
+            "lowPrice": 57873,
+            "marketCap": 1219628236800,
+            "marketCapChange": null,
+            "marketSession": null,
+            "marketStatus": null,
+            "oneMonthReturn": -20.44,
+            "oneYearReturn": -33.05,
+            "openPrice": 58621.51,
+            "percentChange": 3.062,
+            "previousClosedPrice": 58621.5,
+            "priceEarningRatio": null,
+            "rateSeries": null,
+            "recentCompletedSessions": null,
+            "recentDailySessions": null,
+            "regularSession": null,
+            "revenueEstimates": null,
+            "securityType": null,
+            "shortName": null,
+            "sixMonthReturn": -8.46,
+            "symbol": "BTC",
+            "tenYearReturn": null,
+            "tickertype": "crypto",
+            "totalVolume": null,
+            "weightedShares": null,
+            "ytdReturn": -31.21
+          },
+          "domain": "ticker",
+          "kgid": 6052635449212954051,
+          "name": "Bitcoin"
+        },
+        "vertical": "finance"
+      }
+    },
+    {
+      "citation_hash_id": "a253",
+      "excerpt": "Last Updated: 1 day ago\nLast Crawl: 6 hours ago\nNov 25, 2026, 9:40 AM ETBitcoin USD (BTC-USD) Crypto, BTC , ,  By: Sara Sethiya, SA News Editor 15 Comments\n...\nThe Bitcoin (BTC-USD) price fell to ~$58K on Wednesday, down nearly 2% over the past 24 hours and almost 10% over the past week.\n...\nDescription:** Bitcoin falls nearly 10% in a week to about $58,000, triggering $107.48 million in liquidations; U.S.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin price tests $58K floor as $107M liquidated, ETFs bleed cash",
+      "url": "https://seekingalpha.com/news/4676534-bitcoin-price-tests-58k-floor-as-107m-liquidated-etfs-bleed-cash"
+    },
+    {
+      "citation_hash_id": "5c05",
+      "excerpt": "Last Updated: 19 hours ago\nLast Crawl: 18 hours ago\nBitcoin’s decline during November hit that level after Monday's 3.2% drop. The month that is ending today is the cryptocurrency’s worst since June 2022, when it fell 40%. Bitcoin ended the trading day below $58,300, its lowest 4 p.m. ET level since September 2024.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Ends Worst Month in Four Years",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/bitcoin-ends-worst-month-in-four-years-zVnCg2ZgQh2Jk6HCt2pH"
+    },
+    {
+      "citation_hash_id": "8c9b",
+      "excerpt": "Last Updated: 5 days ago\nLast Crawl: 5 hours ago\nBitcoin Falls 2.3% to $59,832 as the Nvidia Rally Fades; Nasdaq −1.5%, Dow Closes Above 50,000; US Bitcoin ETFs Lose $570 Million on Monday and a Record $4.71 Billion in November (25 November 2026)\n**Bitcoin gave back Monday's Nvidia-driven spike on Tuesday 24 November, closing the Binance daily candle at $59,832, down 2.3%, as the Nasdaq fell 1.5% on a chip sell-off, the Dow closed above 50,000 on a rotation into value stocks, and US spot Bitcoin ETFs reported a fifth straight day of outflows that took November's total to about $4.71 billion, the largest monthly outflow on record.**\n...\n| Binance daily candle, Tue 24 Nov (UTC) | Open | High | Low | Close | Change |\n...\n| **Bitcoin (BTC/USDT)** | $61,270.92 | $61,682.01 | $59,260.00 | **$59,832.00** | **−2.3%** |\n...\nOn Monday, Bitcoin had spiked to $64,603.12 on the news that Nvidia's board had reinstated Jensen Huang, then closed 16 cents below its open (our 24 November story). By Tuesday morning in Europe it was back below $60,000, CoinDesk reported, and Joshua Lim of FalconX noted that Nvidia had recovered more than 80% of its losses since Huang stepped down while Bitcoin had regained only about a quarter of its slide below $56,000. Early on Wednesday 25 November, Bitcoin traded as low as $58,937.50 on Binance.\n...\nRead as three daily candles, Sunday to Tuesday formed what Lesson 14 calls an **evening star**: a green Sunday candle (+1.8%), Monday's doji with the $64,603 wick, and a red Tuesday candle that closed below the middle of Sunday's body. In Lesson 14's scan of Bitcoin daily candles since October 2025, evening stars held their high for five days about as often as any random three-day high did, so the pattern alone adds little; the level traders mark from it is the $64,603.12 high. Glassnode, quoted by CoinDesk, pointed to the June low near $58,500 as the level below current prices that on-chain analysts are watching.\n...\nDescription:** On Tuesday 24 November Bitcoin's Binance daily candle closed at $59,832, down 2.3%, giving back Monday's Nvidia-driven spike.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Falls 2.3% to $59,832 as the Nvidia Rally Fades; Nasdaq −1.5%, Dow Closes Above 50,000; US Bitcoin ETFs Lose $570 Million on Monday and a Record $4.71 Billion in November (25 November 2026)",
+      "url": "https://hunt4coin.com/news/2026-11-25-bitcoin-falls-to-59832-gives-back-nvidia-rally-nasdaq-down-1-5-percent-dow-above-50000-etf-outflows-4-71-billion"
+    },
+    {
+      "citation_hash_id": "3625",
+      "doc_id": "122110631703549199",
+      "excerpt": "Last Updated: 5 days ago\nSummary: The image displays a daily (1D) candlestick chart for BTC/USD dated 24/11/2026. Titled 'BTC/USD 1D' at the top, it shows Bitcoin's price movement against the U.S. dollar over time, with price levels on both vertical axes ranging from approximately $55,640 to $87,683. The chart illustrates a sharp rise to a peak near $87,387.22, followed by a significant decline. A dashed trendline connects the high to a low around $55,152.84, with the number '58000' marked in red near the middle of the drop. The overall presentation is clean, white-background, and informational, typical of a trading analysis screenshot, with no people, text beyond labels, or other contextual elements. Data of event in content: 2026-11-24, Details: Chart dated one day before post indicates recent market data.\n\nPosted 2026-11-26",
+      "sources": [
+        "META_1P_POSTS"
+      ],
+      "title": "Facebook post by Bitcoin-trading",
+      "url": "https://www.facebook.com/Bitcoin2166/posts/pfbid02ZHX5kA98tzDeXgQHqnNLdcHpEJNEfvDkiqaDmR1WBYBRxFvh7KDTn534i1nnVUUwl"
+    },
+    {
+      "citation_hash_id": "a790",
+      "excerpt": "Last Updated: UNKNOWN\nLast Crawl: 3 hours ago\nBitcoin fell from $61,211 to $59,817 on November 24 after trading as low as $59,261. The close below $60,000 keeps the market near its 2026 low and leaves short-term direction unsettled.\n...\nBitcoin closed November 24 at about $59,817, down 2.3% from $61,211, after trading between roughly $59,261 and $61,503.\n...\nThe close left Bitcoin only about 2.1% above its June 30 closing low for 2026, while the break below $60,000 did not by itself confirm the next trend.\n...\nBitcoin opened the UTC session near $61,211 and lost about $1,394 by the close. The intraday low near $59,261 briefly brought the asset close to the year's lowest closing level of about $58,559, recorded on June 30.\n...\nDaily market data can differ slightly among venues because exchanges use different price sources and session cutoffs. The figures here use a consistent UTC daily series rather than mixing intraday quotations from multiple providers.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Closes Below $60,000 After a 2.3% November 24 Decline",
+      "url": "https://www.orangex.com/news/articles/bitcoin-closes-below-60000-november-24-2026"
+    },
+    {
+      "citation_hash_id": "5385",
+      "excerpt": "Last Updated: 18 hours ago\nLast Crawl: 3 hours ago\nBTC**$60,913.11*snapshot* recorded a signed rolling 24-hour price return of +2.90% at the snapshot. BTC's rolling 24-hour dollar turnover was approximately 1.12x its median completed daily turnover; the displayed ratio is rounded.\n...\nDATA CHART Snapshot | CoinMarketCap\n2026-11-01, $78,248.45 2026-11-02, $76,677.30 2026-11-03, $77,345.05 2026-11-04, $80,405.29 2026-11-05, $75,942.12 2026-11-06, $75,746.93 2026-11-07, $75,747.58 2026-11-08, $74,584.65 2026-11-09, $75,223.15 2026-11-10, $73,720.12 2026-11-11, $73,964.47 2026-11-12, $71,342.97 2026-11-13, $68,249.27 2026-11-14, $64,128.05 2026-11-15, $65,305.06 2026-11-16, $64,855.84 2026-11-17, $64,893.95 2026-11-18, $62,987.27 2026-11-19, $61,901.82 2026-11-20, $58,798.98 2026-11-21, $60,094.09 2026-11-22, $61,161.91 2026-11-23, $61,210.98 2026-11-24, $59,747.77 2026-11-25, $60,378.20 2026-11-26, $60,494.71 2026-11-27, $59,866.37 2026-11-28, $59,321.42 2026-11-29, $59,959.48 2026-11-30, $59,535.66 2026-12-01, $60,913.11\nlatest quote, not a completed close\nBTC: 30 completed daily closes and the latest observed quote\n...\nBitcoin was quoted at $60,913.11 after posting a rolling 24-hour price return of +2.90%.\n...\nThe 30-day line chart plots Bitcoin’s USD price across 30 completed daily closes from November 1 through November 30, followed by a dashed final segment that carries the live quote to the current observation date.\n...\nThe current quote sits inside the 90-day range defined by the historical low of $55,149.57 and high of $87,363.76, whose denominator is the high minus the low. Its distance to the nearest arithmetic rung equals 18.26 percent of the $5,000 rung spacing.\nDATA CHART Snapshot | CoinMarketCap\nBTC: observed quote relative to its 90-session range, $55,149.57 to $87,363.76; measured position 17.8913% (within the observed range)\nBTC's last completed-session close was $59,535.66 on 2026-11-30, distinct from the current quote.\n...\nhistory. The 30-day line shows the 30 completed daily closes that ended on 2026-11-30, followed by a dashed segment marking the latest quote. The observed price sits 30.28% below the September high of $87,363.76 and 17.89% of the distance between the November low of $55,149.57 and that high.\n...\nThe 30-day price line records 30 completed daily closes from November 1 to November 30, followed by a dashed segment that ends at the current observed quote.\n...\nOn November 24, 2026, the U.S. House Financial Services Committee reported H.R. 8957, the American Reserve Modernization Act of 2026, placing it on the Union Calendar.\n...\nThe U.S. House Financial Services Committee placed H.R. 8957, the American Reserve Modernization Act of 2026, on the Union Calendar on November 24, 2026, according to congress.gov.\n...\nBitcoin’s latest observed quote stood at $60,913.11 after a rolling 24-hour gain of 2.90 percent, while its turnover reached 1.12 times the 30-day median. The 30-day price line chart covers thirty completed daily closes from 1 November through 30 November, with ",
+      "sources": [
+        "MASE"
+      ],
+      "title": "BTC Posts a +2.90% Move With Turnover at 1.12x Median in CMC Data",
+      "url": "https://coinmarketcap.com/top-stories/6b0e9b54c061811cb4d915be/"
+    },
+    {
+      "citation_hash_id": "273d",
+      "excerpt": "Last Updated: 1 day ago\nLast Crawl: 1 day ago\nThe Bitcoin price today is around US$59,825, nearly flat over 24 hours (down about 0.07%), down about 2.0% over seven days and about 23.0% over 30 days, with a 24-hour range of US$57,848 to US$60,556.\n...\nNovember ended down about 23.1%: from the October 31 close (US$77,437 on Kraken) to the November 30 close (US$59,538 on Kraken).\n- Yesterday, November 30, Bitcoin dipped to US$57,756 and closed at US$59,538, back below the round US$60,000 mark.\n...\nThe Bitcoin price today, Tuesday, December 1, 2026, is around US$59,825.\n...\nCompared with yesterday's edition (US$59,895), the price is about 0.1% lower, and compared with the November 24 edition (US$60,880) about 1.7% lower. Over the past week the price moved between about US$57,211 (November 25) and US$62,139 (November 27) and crossed the US$60,000 mark several times.\n...\n## The Past Week: Moving Between US$57,000 and US$62,000\n| Date | Low | High | Close |\n...\n| November 24 | US$59,197.4 | US$61,592.2 | US$59,741.2 |\n| November 25 | US$57,210.7 | US$60,478.6 | US$60,368.6 |\n| November 26 | US$59,850.0 | US$61,533.1 | US$60,499.2 |\n| November 27 | US$58,728.7 | US$62,139.1 | US$59,863.7 |\n| November 28 | US$58,890.0 | US$60,203.9 | US$59,323.2 |\n| November 29 | US$58,200.0 | US$60,933.1 | US$59,953.9 |\n| November 30 | US$57,756.5 | US$60,567.2 | US$59,538.0 |\n| December 1 (not final) | US$59,200.1 | US$59,977.4 | US$59,977.4* |\nSource: Kraken, daily BTC/USD candles in UTC.\n...\nYesterday Bitcoin moved from a high of US$60,567.2 to a low of US$57,756.5 (a spread of about 4.9%) and closed at US$59,538.0.\n...\nThe weekend low of November 21, about US$55,100 on Kraken, is still last month's lowest point, and the price is now about 8.6% above it.",
+      "sources": [
+        "MASE"
+      ],
+      "title": "Bitcoin Price Today, December 1, 2026: US$59,825",
+      "url": "https://mobee.com/en/mobee-academy/market-update/harga-bitcoin-hari-ini?prefill_CID=339169"
+    }
+  ],
+  "search_engines": [
+    "MASE"
+  ],
+  "search_session_id": "81ef49c16555418bb03678f6bbf4d3e0",
+  "tool": "web_search"
+}

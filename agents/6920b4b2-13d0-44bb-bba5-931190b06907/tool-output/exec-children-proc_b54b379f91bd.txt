@@ -1,0 +1,38 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && rm -f run100-cands-fetch.json run100-fetch.log && setsid python3 run100-cands-fetch.py > run100-fetch.log 2>&1 < /dev/null & disown; echo "launched pid $!"'
+
+'python3' 'run100-cands-fetch.py'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.multiplaza.com.sv'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.siman.com.ni'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.siman.com.cr'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.jumbo.com.do'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.blowfishmalibu.com'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.chalhoubgroup.com'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.altayer.com'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.faiksonmez.com'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.coolmate.me'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.globalmamas.org'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.homesense.com'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.omareffendi.com'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.smartmarkltd.com'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.boardmans.co.za'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.refinery.co.za'
+
+'curl' '-sS' '-L' '--max-time' '6' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36' 'https://www.dahergroup.com'
+
