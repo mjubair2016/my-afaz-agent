@@ -1,0 +1,1409 @@
+{
+  "associations": [
+    {
+      "association_id": "goal-cron:workspace/goals/radiant-sourcing-buyer-outreach/crons/daily/radiant-aslam-daily-report__daily@21:00:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "radiant-aslam-daily-report",
+        "path": "workspace/goals/radiant-sourcing-buyer-outreach/crons/daily/radiant-aslam-daily-report__daily@21:00:00.md",
+        "title": "radiant-aslam-daily-report__daily@21:00:00.md"
+      },
+      "goal_id": "goal_18dc68002404",
+      "target_id": "radiant-aslam-daily-report",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/radiant-sourcing-buyer-outreach/crons/daily/radiant-sheet-daily-sync__daily@21:05:00.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "radiant-sheet-daily-sync",
+        "path": "workspace/goals/radiant-sourcing-buyer-outreach/crons/daily/radiant-sheet-daily-sync__daily@21:05:00.md",
+        "title": "radiant-sheet-daily-sync__daily@21:05:00.md"
+      },
+      "goal_id": "goal_18dc68002404",
+      "target_id": "radiant-sheet-daily-sync",
+      "updated_at": ""
+    },
+    {
+      "association_id": "goal-cron:workspace/goals/radiant-sourcing-buyer-outreach/crons/hourly/radiant-aslam-watchdog__interval@1h.md",
+      "association_type": "cron",
+      "created_at": "",
+      "details": {
+        "id": "radiant-aslam-watchdog",
+        "path": "workspace/goals/radiant-sourcing-buyer-outreach/crons/hourly/radiant-aslam-watchdog__interval@1h.md",
+        "title": "radiant-aslam-watchdog__interval@1h.md"
+      },
+      "goal_id": "goal_18dc68002404",
+      "target_id": "radiant-aslam-watchdog",
+      "updated_at": ""
+    }
+  ],
+  "briefings": [],
+  "goal": {
+    "attention_kind": "user_action_required",
+    "attention_updated_at": "2026-12-03 12:35:24.129+00",
+    "created_at": "2026-11-28T18:14:42Z",
+    "current_state": "Run 131 is running with the master list at 4,385 rows and the Jan 11 batch at 68/100; Mufti still awaits Boss's decision.",
+    "description": "Find and verify new garments buyers for Radiant Sourcing and send outreach by email, with follow-ups, so new buyers are secured. Radiant currently has only one buyer, Crazy Line in Israel, and works across woven, knit and sweater for men, women and kids. Hostinger Mail is connected and tested, the first six mails are sent, the buyer list has grown to 207 in one file and in Notion, and Aslam collects buyers daily for 100 mails a day, finishing by 21:00 with a daily report.",
+    "emoji": "🎯",
+    "goal_id": "goal_18dc68002404",
+    "icon_generation_status": "ready",
+    "last_activity_at": "2026-12-03T12:35:23Z",
+    "momentum": "",
+    "momentum_status": "on_track",
+    "pushable": true,
+    "slug": "radiant-sourcing-buyer-outreach",
+    "sort_order": 6,
+    "source": "assistant_tracking",
+    "status": "active",
+    "title": "Radiant Sourcing buyer outreach",
+    "updated_at": "2026-12-03T12:35:24Z"
+  },
+  "ok": true,
+  "recent_briefing": null,
+  "suggestions": [],
+  "updates": [
+    {
+      "created_at": "2026-12-03T12:35:23Z",
+      "current_state": "Dashboard LIVE at 17:45 confirms Run 130 +13, CSV 4,385, Jan 11 68/100.",
+      "description": "17:45 dashboard refresh verified Run 128b+4, Run 129+5, Run 130+13 totaling +22.",
+      "effective_at": "2026-12-03T11:58:35Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Dashboard 17:45 confirms Run 130",
+      "update_id": "goal_update_c83c76f38d68",
+      "updated_at": "2026-12-03T12:35:23Z"
+    },
+    {
+      "created_at": "2026-12-03T12:35:23Z",
+      "current_state": "Run 130 added 13 leads; master list 4,385 rows, Jan 11 batch 68/100, Run 131 started.",
+      "description": "Run 130 finished with 12 Tier A leads including Freeland, ECS, Bhaane; Run 131 started.",
+      "effective_at": "2026-12-03T11:39:04Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 130 finished — 13 new leads, master 4,385",
+      "update_id": "goal_update_26d0ed229f9d",
+      "updated_at": "2026-12-03T12:35:23Z"
+    },
+    {
+      "created_at": "2026-12-03T12:35:23Z",
+      "current_state": "Run 129 added 5 leads; master list 4,372 rows, Jan 11 batch 55/100.",
+      "description": "Run 129 finished with DABAGIRL, SLOWAND, Ibex and others; Run 130 started.",
+      "effective_at": "2026-12-03T11:18:45Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 129 finished — 5 new leads, master 4,372",
+      "update_id": "goal_update_4893d3e831ab",
+      "updated_at": "2026-12-03T12:35:23Z"
+    },
+    {
+      "created_at": "2026-12-03T01:15:32Z",
+      "current_state": "Aslam Run 113 finished with 6 new leads; master list 4,236 rows, Jan 10 batch 19/100; Run 114 started.",
+      "description": "Run 113 added Beyond The Vines, AS Colour and Shona Joy among 6 new leads, with zero duplicates.",
+      "effective_at": "2026-12-03T00:44:01Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 113 finished",
+      "update_id": "goal_update_b04b552f0e66",
+      "updated_at": "2026-12-03T01:15:32Z"
+    },
+    {
+      "created_at": "2026-12-03T01:15:31Z",
+      "current_state": "Aslam Run 112 finished with 4 new leads; master list 4,230 rows, Jan 10 batch 13/100; Run 113 started.",
+      "description": "Run 112 added Adler, Woolworths SA, Stein Mart and Bealls among 4 new leads, with zero duplicates.",
+      "effective_at": "2026-12-03T00:26:48Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 112 finished",
+      "update_id": "goal_update_0cfdaa9d1127",
+      "updated_at": "2026-12-03T01:15:31Z"
+    },
+    {
+      "created_at": "2026-12-02T18:30:55Z",
+      "current_state": "Run 102 finished: 13 new verified leads filed, CSV at 4,156 rows, Jan 9 batch at 39/100 with 61 slots still to fill.",
+      "description": "Run 102 re-verified and filed 13 of Run 101's leads, synced the sheet and Notion, and left the 9 January batch partly filled; one lead was held for a live site check and the remaining batch slots are being topped up.",
+      "effective_at": "2026-12-02T18:30:55Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 102 finished",
+      "update_id": "goal_update_5c82c027c9d0",
+      "updated_at": "2026-12-02T18:30:55Z"
+    },
+    {
+      "created_at": "2026-12-02T18:25:22Z",
+      "current_state": "Aslam Run 102 started after the watchdog found him idle; Jan 9 batch (26/100) being completed.",
+      "description": "The watchdog check found no Aslam run active — Run 101 had ended with no new leads — so Run 102 was started to keep collecting verified buyers and finish the 9 January batch.",
+      "effective_at": "2026-12-02T18:25:22Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: Run 102 started",
+      "update_id": "goal_update_0409c445a4e8",
+      "updated_at": "2026-12-02T18:25:22Z"
+    },
+    {
+      "created_at": "2026-12-02T17:52:42Z",
+      "current_state": "Run 100 added 14 verified leads (buyer list now 4,143) and the 9 Jan batch reached 26/100; Run 101 is now working to fill the remaining 74 slots.",
+      "description": "The watchdog verified Run 100's results and immediately started Run 101 so Aslam keeps working on the 9 January batch without sitting idle.",
+      "effective_at": "2026-12-02T17:52:42Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 100 done, Run 101 started",
+      "update_id": "goal_update_eb5e262501db",
+      "updated_at": "2026-12-02T17:52:42Z"
+    },
+    {
+      "created_at": "2026-12-02T17:23:29Z",
+      "current_state": "Run 99 ended at timeout with the 9 Jan batch only 12/100; Run 100 is now working to top it up.",
+      "description": "The watchdog found Aslam idle and started Run 100 to complete the 9 January batch of 100 buyers, with the buyer list at 4,129 verified leads.",
+      "effective_at": "2026-12-02T17:23:29Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog — Run 100 started",
+      "update_id": "goal_update_83ea07952331",
+      "updated_at": "2026-12-02T17:23:29Z"
+    },
+    {
+      "created_at": "2026-12-02T16:23:25Z",
+      "current_state": "Run 98 finished at 22:21; Run 99 is now running to top up the 8 January batch and keep finding new buyers.",
+      "description": "The watchdog found Aslam idle after Run 98 ended and immediately started Run 99, first retrying 14 unchecked candidates and then filling the 8 January batch from 92 to 100 leads.",
+      "effective_at": "2026-12-02T16:23:25Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 99 started after idle gap",
+      "update_id": "goal_update_a5a2a226b986",
+      "updated_at": "2026-12-02T16:23:25Z"
+    },
+    {
+      "created_at": "2026-12-02T15:19:42Z",
+      "current_state": "Aslam was idle — Run 97 had been cancelled unfinished; Run 98 spawned to finish its work and keep researching.",
+      "description": "The 21:15 watchdog found no Aslam run active: Run 97 was cancelled before finishing, though its 120 new leads were already saved and the 7 January batch reached 100/100. Run 98 was started to verify the Notion sync, finish the 8 January batch, and continue collecting buyers.",
+      "effective_at": "2026-12-02T15:19:42Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — Run 98 restarted",
+      "update_id": "goal_update_e3769b456e2b",
+      "updated_at": "2026-12-02T15:19:42Z"
+    },
+    {
+      "created_at": "2026-12-02T15:17:10Z",
+      "current_state": "Mufti replied with a concrete ask; 5 human replies and 3 new bounces recorded, 0 mails sent today.",
+      "description": "Mufti/Credo Brands wants Bangladesh buying-agent delivery to its Bangalore warehouse with India GST billing and payment within a week, no LC — needs Boss's decision; Decathlon and Bestseller pointed to supplier forms, V-Mart gave its merchandising inbox, and the 2 December batch of 100 is still unsent.",
+      "effective_at": "2026-12-02T15:17:10Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Radiant daily report — 2 December: first real buyer reply (Mufti)",
+      "update_id": "goal_update_a709984d15c4",
+      "updated_at": "2026-12-02T15:17:10Z"
+    },
+    {
+      "created_at": "2026-12-02T14:16:44Z",
+      "current_state": "Run 96 finished at ~20:05 with the 7 January batch partial at 72/100; Aslam was idle, so Run 97 is now running to fill the batch to 100.",
+      "description": "The 20:15 check found no Aslam run active, so the next research run was started to add new verified buyer leads and complete the 7 January batch.",
+      "effective_at": "2026-12-02T14:16:44Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog — Run 97 started",
+      "update_id": "goal_update_c2a858821cda",
+      "updated_at": "2026-12-02T14:16:44Z"
+    },
+    {
+      "created_at": "2026-12-02T14:08:22Z",
+      "current_state": "Run 96 done: 70 new verified leads, but the 7 January batch is only 72/100 — 28 slots still open.",
+      "description": "Aslam's Run 96 added 70 verified buyer leads, taking the list to 3,989 rows with no duplicates, and the 7 January batch file is ready at 72 of 100 because the sendable sheet is exhausted, so the next run needs fresh regions to fill it.",
+      "effective_at": "2026-12-02T14:08:22Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 96 done: 70 new leads, Jan 7 batch 72/100",
+      "update_id": "goal_update_a73dd4bbb12c",
+      "updated_at": "2026-12-02T14:08:22Z"
+    },
+    {
+      "created_at": "2026-12-02T13:26:13Z",
+      "current_state": "Aslam was idle after Run 95 timed out; Run 96 now dispatched to build the 7 January batch.",
+      "description": "The 19:23 watchdog check found no Aslam run active — Run 95 had just stopped on a cron timeout after finishing the Run 94 salvage — so the next research run was started to keep new buyer leads flowing.",
+      "effective_at": "2026-12-02T13:26:13Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog: Aslam idle, Run 96 dispatched",
+      "update_id": "goal_update_67d3bdf7ff63",
+      "updated_at": "2026-12-02T13:26:13Z"
+    },
+    {
+      "created_at": "2026-12-02T12:22:56Z",
+      "current_state": "Aslam was idle — Run 94 had been cancelled unfinished, so Run 95 was started to salvage its leads and finish the Jan 6 batch.",
+      "description": "The 18:15 watchdog found no Aslam run active (Run 94 was cancelled mid-way with no report), verified the buyer list at 3,913 rows and the Jan 6 batch at 96/100, and started Run 95 to salvage Run 94's verified leads, top up the Jan 6 batch to 100, and begin the Jan 7 batch.",
+      "effective_at": "2026-12-02T12:22:56Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — Run 95 started",
+      "update_id": "goal_update_02771c475e92",
+      "updated_at": "2026-12-02T12:22:56Z"
+    },
+    {
+      "created_at": "2026-12-02T11:47:27Z",
+      "current_state": "Run 93b finished — buyer list at 3,913 rows, Jan 6 batch 96/100; Run 94 started to complete it and build the Jan 7 batch.",
+      "description": "Run 93b added 31 verified leads to the list and Notion, leaving the Jan 6 batch 4 short, so Run 94 was started to top it up to 100 and begin the next day's batch.",
+      "effective_at": "2026-12-02T11:47:27Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 93b done — Run 94 started",
+      "update_id": "goal_update_fa09b7ead50a",
+      "updated_at": "2026-12-02T11:47:27Z"
+    },
+    {
+      "created_at": "2026-12-02T11:24:23Z",
+      "current_state": "Run 93 errored mid-way after adding 23 leads; continuation Run 93b started to finish the rest.",
+      "description": "Run 93 stopped on a token-cap error after appending 23 salvaged leads to the buyer list, so a tighter continuation run was started to sync Notion, complete the Jan 6 batch and write the pipeline entry.",
+      "effective_at": "2026-12-02T11:24:23Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 93 errored — Run 93b started",
+      "update_id": "goal_update_cf3fc2666d59",
+      "updated_at": "2026-12-02T11:24:23Z"
+    },
+    {
+      "created_at": "2026-12-02T11:19:47Z",
+      "current_state": "Aslam was idle — Run 93 started to resume buyer research and finish the Jan 6 batch.",
+      "description": "The watchdog found no Aslam run active (Run 92 was cancelled twice before finishing), so it started Run 93 to salvage Run 92's partial leads and keep collecting verified buyers.",
+      "effective_at": "2026-12-02T11:19:47Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — Run 93 started",
+      "update_id": "goal_update_fa76f0620cf7",
+      "updated_at": "2026-12-02T11:19:47Z"
+    },
+    {
+      "created_at": "2026-12-02T10:19:24Z",
+      "current_state": "Aslam was idle at the 16:15 check; Run 92 restarted to top up the 6 January batch from 65 to 100.",
+      "description": "The hourly watchdog found no Aslam run active — Run 91 had failed twice — so a fresh Run 92 was started to finish the 6 January batch and keep collecting verified buyers.",
+      "effective_at": "2026-12-02T10:19:24Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam restarted — Run 92",
+      "update_id": "goal_update_b42bd92c9663",
+      "updated_at": "2026-12-02T10:19:24Z"
+    },
+    {
+      "created_at": "2026-12-02T10:13:35Z",
+      "current_state": "Run 91 ত্রুটিতে থেমেছিল — পুনরায় শুরু হয়েছে, Jan 6 ব্যাচ পূর্ণ করার কাজ চলছে।",
+      "description": "Run 91 output token cap-এ থেমে গিয়েছিল, তাই ছোট ধাপে কাজ করার নির্দেশ দিয়ে আবার শুরু করা হয়েছে।",
+      "effective_at": "2026-12-02T10:13:35Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 91 ত্রুটি — পুনরায় শুরু",
+      "update_id": "goal_update_bb3dee3d45f0",
+      "updated_at": "2026-12-02T10:13:35Z"
+    },
+    {
+      "created_at": "2026-12-02T10:09:04Z",
+      "current_state": "Run 90 সম্পূর্ণ — ৫৩ নতুন লিড, CSV ৩,৮৮২ রো; Jan 6 ব্যাচ ৬৫/১০০, Run 91 চলছে।",
+      "description": "Run 90-এ ৫৩টি যাচাইকৃত নতুন বায়ার লিড যোগ হয়েছে, Jan 6 ব্যাচ ৬৫/১০০ হয়েছে; বাকি ৩৫টি পূরণ করতে Run 91 শুরু করা হয়েছে।",
+      "effective_at": "2026-12-02T10:09:04Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 90 সম্পূর্ণ, Run 91 শুরু",
+      "update_id": "goal_update_d21f6783d3cc",
+      "updated_at": "2026-12-02T10:09:04Z"
+    },
+    {
+      "created_at": "2026-12-02T09:15:44Z",
+      "current_state": "Aslam idle ছিল — Run 90 শুরু হয়েছে, Jan 6 ব্যাচ পূর্ণ করার কাজ চলছে।",
+      "description": "১৫:১৫ চেকে কোনো Aslam রান চলছিল না, তাই Run 90 শুরু করা হয়েছে — নতুন যাচাইকৃত বায়ার লিড সংগ্রহ করে Jan 6 ব্যাচ ১০০-এ পূর্ণ করবে।",
+      "effective_at": "2026-12-02T09:15:44Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 90 শুরু",
+      "update_id": "goal_update_b1c1b4fcc1b7",
+      "updated_at": "2026-12-02T09:15:44Z"
+    },
+    {
+      "created_at": "2026-12-02T08:36:36Z",
+      "current_state": "Jan 5 batch is complete at 100/100 and the 94 Notion pages are fixed to Jan 5.",
+      "description": "Aslam added 18 new verified buyer leads and queued 12 more for Jan 6.",
+      "effective_at": "2026-12-02T08:36:36Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 89 — Jan 5 batch complete",
+      "update_id": "goal_update_dff734b98ab3",
+      "updated_at": "2026-12-02T08:36:36Z"
+    },
+    {
+      "created_at": "2026-12-02T08:16:23Z",
+      "current_state": "Aslam Run 89 started — building the Jan 5 batch of 100 buyers.",
+      "description": "The watchdog found Aslam idle after Run 88 finished the Jan 4 batch (100/100) and immediately restarted him on Run 89 to build the Jan 5 batch from the 94 rolled-over verified leads plus new research.",
+      "effective_at": "2026-12-02T08:16:23Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 89 started — Jan 5 batch",
+      "update_id": "goal_update_0046a30b7989",
+      "updated_at": "2026-12-02T08:16:23Z"
+    },
+    {
+      "created_at": "2026-12-02T08:15:17Z",
+      "current_state": "Aslam run 88 finished — the 4 January batch is now complete at 100/100 and the buyer list grew to 3,811 rows.",
+      "description": "Run 88 added 167 newly verified buyer leads, including 126 from a published brand-contact document, and the 4 January batch is ready with 94 extra leads carried into the 5 January batch.",
+      "effective_at": "2026-12-02T08:15:17Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 88 finished — Jan 4 batch complete",
+      "update_id": "goal_update_ca1ccaa8a35b",
+      "updated_at": "2026-12-02T08:15:17Z"
+    },
+    {
+      "created_at": "2026-12-02T07:16:17Z",
+      "current_state": "Aslam run 88 started — filling the 4 January batch (27/100) with new verified buyer leads.",
+      "description": "The watchdog found no Aslam run active after run 87 finished, so it started run 88 to keep collecting verified buyer leads and complete the 4 January batch of 100.",
+      "effective_at": "2026-12-02T07:16:17Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 88 started",
+      "update_id": "goal_update_84e3f7c1c840",
+      "updated_at": "2026-12-02T07:16:17Z"
+    },
+    {
+      "created_at": "2026-12-02T07:05:44Z",
+      "current_state": "Run 87 done: master list 3,644 rows, Jan 3 batch complete 100/100, Jan 4 batch at 27/100.",
+      "description": "Aslam added 21 new verified buyer leads, rebuilt the Jan 3 batch file from the CSV, finished Run 86's Notion sync, and kept the Google Sheet in sync.",
+      "effective_at": "2026-12-02T07:05:44Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 87 complete",
+      "update_id": "goal_update_e61a1849a4b0",
+      "updated_at": "2026-12-02T07:05:44Z"
+    },
+    {
+      "created_at": "2026-12-02T06:19:38Z",
+      "current_state": "Aslam Run 87 started; Jan 3 batch's 98 leads already in the master list, batch file to be rebuilt from the CSV.",
+      "description": "The watchdog found Aslam idle after Run 86 was cancelled, so Run 87 was started to rebuild the Jan 3 batch file from the CSV and keep collecting verified buyer leads.",
+      "effective_at": "2026-12-02T06:19:38Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 87 started after Run 86 cancelled",
+      "update_id": "goal_update_11fb1d74e987",
+      "updated_at": "2026-12-02T06:19:38Z"
+    },
+    {
+      "created_at": "2026-12-02T05:16:13Z",
+      "current_state": "আসলাম রান ৮৬ শুরু — ৩ জানুয়ারির ব্যাচ ২/১০০ থেকে ১০০-তে পূর্ণ করার কাজে।",
+      "description": "ওয়াচডগ চেকে আসলাম থেমে থাকা ধরা পড়ে, তাই রান ৮৬ শুরু করা হয়েছে; ২ জানুয়ারির ব্যাচ আগেই ১০০/১০০ সম্পূর্ণ।",
+      "effective_at": "2026-12-02T05:16:13Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম রান ৮৬ শুরু — ৩ জানুয়ারির ব্যাচ সম্পূর্ণ করার কাজে",
+      "update_id": "goal_update_ddb792c86324",
+      "updated_at": "2026-12-02T05:16:13Z"
+    },
+    {
+      "created_at": "2026-12-02T04:40:15Z",
+      "current_state": "Run 85 complete — the 2 January batch is now 100/100 and the buyer list is at 3,519 rows.",
+      "description": "Aslam found 3 new verified leads (Calliope, Exact, Jules B), completed the 2 January batch, started the 3 January batch at 2/100, and synced Notion and the Google Sheet.",
+      "effective_at": "2026-12-02T04:40:15Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 85 done — Jan 2 batch complete",
+      "update_id": "goal_update_2da31b9d9fdc",
+      "updated_at": "2026-12-02T04:40:15Z"
+    },
+    {
+      "created_at": "2026-12-02T04:25:30Z",
+      "current_state": "Aslam was idle — Run 84 had been cancelled unfinished — so watchdog restarted him as Run 85.",
+      "description": "The 10:25 watchdog check found no Aslam run active and the buyer list at 3,517 rows, so Aslam Run 85 was started to keep collecting verified buyer leads and finish the 2 January batch.",
+      "effective_at": "2026-12-02T04:25:30Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam restarted — Run 85",
+      "update_id": "goal_update_f465a30e5f89",
+      "updated_at": "2026-12-02T04:25:30Z"
+    },
+    {
+      "created_at": "2026-12-02T03:22:40Z",
+      "current_state": "Aslam Run 84 started after Run 83 was cancelled unfinished; Jan 2 batch still needs 44 leads.",
+      "description": "The watchdog found no Aslam run active — Run 83 had been cancelled before finishing — and started Run 84 to keep collecting verified buyer leads and complete the partial Jan 2 batch.",
+      "effective_at": "2026-12-02T03:22:40Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: Run 84 started",
+      "update_id": "goal_update_318918e964b8",
+      "updated_at": "2026-12-02T03:22:40Z"
+    },
+    {
+      "created_at": "2026-12-02T02:51:29Z",
+      "current_state": "Run 82 finished with 19 new leads; Run 83 started to complete the Jan 2 batch (56/100).",
+      "description": "Run 82 added 19 verified buyer leads and took the list to 3,473 rows, but the 2 January batch is still only 56 of 100, so a new Aslam run was started to finish it and keep collecting leads.",
+      "effective_at": "2026-12-02T02:51:29Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 82 done (19 leads) — Run 83 started",
+      "update_id": "goal_update_b0b060b883f4",
+      "updated_at": "2026-12-02T02:51:29Z"
+    },
+    {
+      "created_at": "2026-12-02T02:50:49Z",
+      "current_state": "Run 82 added 19 verified buyer leads; Jan 2 batch now 56 of 100, 44 more needed.",
+      "description": "Aslam found 19 new verified-public buyer leads and the buyer list grew to 3,473 rows, with the Jan 2 batch now 56 of 100 and the sheet and Notion kept in sync.",
+      "effective_at": "2026-12-02T02:50:49Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 82 — 19 new leads, Jan 2 batch 56/100",
+      "update_id": "goal_update_5d2ca2efc5dd",
+      "updated_at": "2026-12-02T02:50:49Z"
+    },
+    {
+      "created_at": "2026-12-02T02:19:40Z",
+      "current_state": "Aslam was idle — Run 81 had been cancelled unfinished — so Run 82 was started to finish the Jan 2 batch.",
+      "description": "The watchdog found no Aslam run active and the 2 January batch still partial at 31 of 100, so a new Aslam research run was started to complete it and keep collecting verified buyer leads.",
+      "effective_at": "2026-12-02T02:19:40Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — Run 82 started",
+      "update_id": "goal_update_3ed8ee5ea7aa",
+      "updated_at": "2026-12-02T02:19:40Z"
+    },
+    {
+      "created_at": "2026-12-02T01:54:32Z",
+      "current_state": "Aslam Run 81 started — completing the Jan 2 batch (37/100, 63 more leads needed).",
+      "description": "Run 80 added 6 verified leads and was verified against the CSV, then the watchdog immediately restarted Aslam on Run 81 to finish the 2 January batch of 100.",
+      "effective_at": "2026-12-02T01:54:32Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 81 spawned",
+      "update_id": "goal_update_ba2d4239f854",
+      "updated_at": "2026-12-02T01:54:32Z"
+    },
+    {
+      "created_at": "2026-12-02T01:17:11Z",
+      "current_state": "Aslam Run 80 started — completing the Jan 2 batch (31/100, 69 more leads needed).",
+      "description": "The watchdog found Aslam idle after Run 79 finished with 22 new leads, and immediately restarted him on Run 80 to finish the 2 January batch of 100.",
+      "effective_at": "2026-12-02T01:17:11Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 80 spawned",
+      "update_id": "goal_update_0b24197b2338",
+      "updated_at": "2026-12-02T01:17:11Z"
+    },
+    {
+      "created_at": "2026-12-02T01:00:13Z",
+      "current_state": "Run 79 finished: 22 new verified buyers added; the 2 January batch is now 31 of 100.",
+      "description": "Aslam's Run 79 added 22 verified-public leads, taking the buyer list to 3,448 rows with no duplicates, and the 2 January batch grew from 9 to 31 of 100; 69 more leads are still needed for that batch.",
+      "effective_at": "2026-12-02T01:00:13Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 79 complete — 22 new buyers",
+      "update_id": "goal_update_755b42596583",
+      "updated_at": "2026-12-02T01:00:13Z"
+    },
+    {
+      "created_at": "2026-12-02T00:23:05Z",
+      "current_state": "Aslam was idle at the 06:15 check; Run 79 is now working on new buyer leads.",
+      "description": "The watchdog found no Aslam run active — Run 78 had finished with zero leads and its resume agents were cancelled — so Run 79 was started to keep collecting verified buyers and fill the 2 January batch, which is only 9 of 100.",
+      "effective_at": "2026-12-02T00:23:05Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — Run 79 restarted",
+      "update_id": "goal_update_0764802a6284",
+      "updated_at": "2026-12-02T00:23:05Z"
+    },
+    {
+      "created_at": "2026-12-02T00:08:26Z",
+      "current_state": "রান ৭৭ শেষ: ৪৩টি নতুন লিড, তালিকা ৩,৪২৬ সারি, ১ জানুয়ারির ব্যাচ ১০০/১০০ সম্পূর্ণ; রান ৭৮ শুরু — ২ জানুয়ারির ব্যাচ পূর্ণ করছে।",
+      "description": "রান ৭৭ যাচাই করে দেখা গেছে ৪৩টি যাচাইকৃত লিড যোগ হয়েছে ও ১ জানুয়ারির ব্যাচ সম্পূর্ণ, তাই ২ জানুয়ারির ব্যাচের বাকি ৯১টির জন্য রান ৭৮ শুরু করা হয়েছে।",
+      "effective_at": "2026-12-02T00:08:26Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম রান ৭৭ সম্পূর্ণ, রান ৭৮ শুরু",
+      "update_id": "goal_update_0efee11f686d",
+      "updated_at": "2026-12-02T00:08:26Z"
+    },
+    {
+      "created_at": "2026-12-02T14:07:09Z",
+      "current_state": "Jan 7 batch PARTIAL 72/100 — 70 new verified buyer leads added; 28 slots still open for Run 97.",
+      "description": "Run 96 found 70 new verified-public buyer leads (34 Tier A + 36 Tier B) and built the Jan 7 batch at 72 of 100. Master list now 3,989 rows, Notion and Google Sheet both in sync. VM internet was down all run, so all verification ran through the browser. 28 slots remain open — the next run continues with fresh regions.",
+      "effective_at": "2026-12-02T00:00:00Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 96: 70 new leads, Jan 7 batch 72/100",
+      "update_id": "goal_update_6be3e679f0cc",
+      "updated_at": "2026-12-02T14:07:09Z"
+    },
+    {
+      "created_at": "2026-12-01T23:19:53Z",
+      "current_state": "আসলাম অলস ছিল — নতুন রান ৭৭ শুরু হয়েছে, রান ৭৬-এর অসমাপ্ত লিড আগে তালিকায় তুলছে।",
+      "description": "০৫:১৫-র চেকে কোনো আসলাম রান চলছিল না — আগের রান ৭৬ টাইমআউটে থেমে গিয়েছিল, তাই রান ৭৭ শুরু করা হয়েছে।",
+      "effective_at": "2026-12-01T23:19:53Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম রান ৭৭ শুরু",
+      "update_id": "goal_update_7a6439aa32e5",
+      "updated_at": "2026-12-01T23:19:53Z"
+    },
+    {
+      "created_at": "2026-12-01T22:16:40Z",
+      "current_state": "Aslam Run 75 finished (~04:14) and Run 76 is now working on the next batch of buyer leads.",
+      "description": "The 04:15 watchdog found Aslam idle after Run 75 completed, so the next research run was started immediately to keep buyer collection continuous.",
+      "effective_at": "2026-12-01T22:16:40Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 76 started after Run 75 finished",
+      "update_id": "goal_update_e8aaf83f7e9f",
+      "updated_at": "2026-12-01T22:16:40Z"
+    },
+    {
+      "created_at": "2026-12-01T22:15:04Z",
+      "current_state": "Aslam Run 75 finished: 25 new verified leads added (CSV now 3,383 rows); Jan 1 batch is 66/100, with 34 more to go in Run 76.",
+      "description": "Run 75 added 25 verified-public buyer leads (12 Tier A, 13 Tier B) to the buyer list and Notion, and synced the Google Sheet — but the Jan 1 batch is only 66 of 100, so the next watchdog run will restart Aslam to finish it.",
+      "effective_at": "2026-12-01T22:15:04Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 75 complete: 25 new leads",
+      "update_id": "goal_update_e2992c6a86d4",
+      "updated_at": "2026-12-01T22:15:04Z"
+    },
+    {
+      "created_at": "2026-12-01T21:16:50Z",
+      "current_state": "Aslam was idle after Run 74; watchdog restarted him on Run 75 and notified the Radiant chat.",
+      "description": "The 03:15 watchdog check found no Aslam run active (Run 74 had finished at ~02:40 with 4 new verified leads), so Aslam Run 75 was spawned to keep collecting verified buyer leads and building the next 100-batch.",
+      "effective_at": "2026-12-01T21:16:50Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: Run 75 started after idle gap",
+      "update_id": "goal_update_bd7a9f85877e",
+      "updated_at": "2026-12-01T21:16:50Z"
+    },
+    {
+      "created_at": "2026-12-01T20:40:33Z",
+      "current_state": "Run 74 done: 4 new verified leads; the 1 January batch is now 41/100.",
+      "description": "Aslam's Run 74 added 4 verified Tier A buyers (Classic Threads, Apparel Zone, Ooh! La, La! Couture, Flynn & O'Hara), synced to the CSV, Notion and the sheet, and moved the 1 January batch from 37 to 41 of 100.",
+      "effective_at": "2026-12-01T20:40:33Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 74 complete — 4 new buyers",
+      "update_id": "goal_update_e401f3338886",
+      "updated_at": "2026-12-01T20:40:33Z"
+    },
+    {
+      "created_at": "2026-12-01T20:16:10Z",
+      "current_state": "Aslam was idle; watchdog started Run 74 to keep buyer research going.",
+      "description": "The 02:15 check found no Aslam run active after Run 73 finished with 5 new verified leads, so the watchdog started Run 74 to keep filling the 1 January batch toward 100.",
+      "effective_at": "2026-12-01T20:16:10Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — Run 74 started",
+      "update_id": "goal_update_46cb155b7394",
+      "updated_at": "2026-12-01T20:16:10Z"
+    },
+    {
+      "created_at": "2026-12-01T19:05:30Z",
+      "current_state": "Run 72 added one verified buyer (Bentee Clothing) and the 1 January batch is now 32 of 100; Run 73 is already working on the remaining 68.",
+      "description": "The watchdog restarted Aslam immediately after Run 72 finished, with the two discovery pushes Run 72 could not attempt.",
+      "effective_at": "2026-12-01T19:05:30Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 72 done — 1 new lead; Run 73 started",
+      "update_id": "goal_update_20147cc96e59",
+      "updated_at": "2026-12-01T19:05:30Z"
+    },
+    {
+      "created_at": "2026-12-01T18:27:31Z",
+      "current_state": "Run 71 was cut short by a timeout, so Aslam is back at work on Run 72 to finish the 1 January batch.",
+      "description": "The watchdog found no Aslam run active and started the next run to complete the 1 January batch, currently at 31 of 100 verified leads.",
+      "effective_at": "2026-12-01T18:27:31Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restarted Aslam — Run 72",
+      "update_id": "goal_update_af523c46fbe1",
+      "updated_at": "2026-12-01T18:27:31Z"
+    },
+    {
+      "created_at": "2026-12-01T17:23:56Z",
+      "current_state": "Aslam idle at the 23:15 check — Run 71 spawned to finish the Jan 1 batch.",
+      "description": "The 23:15 watchdog found no Aslam run active (Run 70 timed out before research began), so Run 71 was started to collect more verified buyer leads and complete the 1 January batch of 100, currently at 19/100 with the master list at 3,336 rows.",
+      "effective_at": "2026-12-01T17:23:56Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog 23:15 — Run 71 started",
+      "update_id": "goal_update_8fd9040a0d57",
+      "updated_at": "2026-12-01T17:23:56Z"
+    },
+    {
+      "created_at": "2026-12-01T17:20:37Z",
+      "current_state": "Aslam Run 69 added 16 verified buyer leads; Jan 1 batch now 19 of 100, master list 3,336 rows.",
+      "description": "Run 69 salvaged run 67's unconsolidated leads and researched 400 fresh candidates across 8 niches, adding 16 verified buyers with Notion and the Google Sheet kept in sync.",
+      "effective_at": "2026-12-01T17:20:37Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 69: 16 new verified buyer leads",
+      "update_id": "goal_update_19cef6792e0e",
+      "updated_at": "2026-12-01T17:20:37Z"
+    },
+    {
+      "created_at": "2026-12-01T16:23:27Z",
+      "current_state": "Aslam was idle — Run 68 had been cancelled unfinished — so Run 69 was started to resume the research and complete the 2027-01-01 batch.",
+      "description": "The watchdog check found no Aslam run active and the 1 January batch only 3 of 100 complete, so a new Aslam research run was started to keep the buyer list growing.",
+      "effective_at": "2026-12-01T16:23:27Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: Run 69 started after idle check",
+      "update_id": "goal_update_985795eb6310",
+      "updated_at": "2026-12-01T16:23:27Z"
+    },
+    {
+      "created_at": "2026-12-01T15:20:21Z",
+      "current_state": "আসলাম নিষ্ক্রিয় পাওয়া গেছে — রান ৬৭ শেষ না করেই বাতিল হয়েছিল; রান ৬৮ শুরু করা হয়েছে।",
+      "description": "২১:১৯-এর চেক-এ দেখা গেল আসলামের কোনো রান চলছে না — রান ৬৭ শেষ হওয়ার আগেই বাতিল হয়ে গিয়েছিল। মাস্টার তালিকায় ৩,৩২০টি লিড, ৩১ ডিসেম্বরের ব্যাচ ১০০/১০০ সম্পূর্ণ, ১ জানুয়ারির ব্যাচ মাত্র ৩/১০০ — তাই রান ৬৮ শুরু করা হয়েছে, প্রথমে ১ জানুয়ারির ব্যাচটি সম্পূর্ণ করবে।",
+      "effective_at": "2026-12-01T15:20:21Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম নিষ্ক্রিয় ছিল — রান ৬৮ শুরু",
+      "update_id": "goal_update_c39ce6829862",
+      "updated_at": "2026-12-01T15:20:21Z"
+    },
+    {
+      "created_at": "2026-12-02T00:47:54Z",
+      "current_state": "Google Sheet sync recovered — all 3,320 rows plus header are in the Sheet after the 21:05 timeout.",
+      "description": "After sheets.googleapis.com timeouts caused the 21:05 failure, the retry completed a full rewrite; CSV and Notion were untouched throughout.",
+      "effective_at": "2026-12-01T15:18:42Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Sheet sync retry succeeded — 3,320 rows",
+      "update_id": "goal_update_8e04bea0624b",
+      "updated_at": "2026-12-02T00:47:54Z"
+    },
+    {
+      "created_at": "2026-12-01T15:07:10Z",
+      "current_state": "Daily Sheet safety-net sync failed tonight — the Sheet API returned an HTTP error; the buyer CSV and Notion are unaffected.",
+      "description": "The nightly safety-net sync to the Radiant buyer Sheet failed at the Sheet read step, so today's 3,320 buyers did not land in the Sheet. A failure notice was posted in the Radiant chat; the CSV and Notion remain intact and the next run will retry.",
+      "effective_at": "2026-12-01T15:07:10Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Radiant Sheet sync failed — 1 Dec 21:05",
+      "update_id": "goal_update_8e78eb8e9541",
+      "updated_at": "2026-12-01T15:07:10Z"
+    },
+    {
+      "created_at": "2026-12-01T15:02:22Z",
+      "current_state": "1 December: 100 mails sent (93 delivered, 7 bounced), 53 new verified leads added, master list now 3,320; no buyer reply yet.",
+      "description": "Today's daily report is done and sent to the Radiant Sourcing chat with a Bengali voice note; tomorrow's batch of 100 is ready for 2 December.",
+      "effective_at": "2026-12-01T15:02:22Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Daily report — 1 December 2026",
+      "update_id": "goal_update_1510b8d6fc0f",
+      "updated_at": "2026-12-01T15:02:22Z"
+    },
+    {
+      "created_at": "2026-12-01T14:16:13Z",
+      "current_state": "Aslam was idle at the 20:15 check; watchdog spawned Run 67 to fill the 1 January batch.",
+      "description": "Run 66 had just finished with the 31 December batch complete at 100/100, so the watchdog started the next Aslam run to complete the partially filled 1 January batch.",
+      "effective_at": "2026-12-01T14:16:13Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog: Aslam idle — Run 67 spawned",
+      "update_id": "goal_update_18d48a9adf1b",
+      "updated_at": "2026-12-01T14:16:13Z"
+    },
+    {
+      "created_at": "2026-12-01T12:49:38Z",
+      "current_state": "Run 65 added 18 verified leads (list now 3,267); Run 66 is filling the rest of the Dec 31 batch.",
+      "description": "Aslam's Run 65 found 18 new verified buyer leads and took the Dec 31 batch to 50 of 100, so the watchdog started Run 66 right away to find the remaining 50.",
+      "effective_at": "2026-12-01T12:49:38Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 65 done — 18 new leads, Run 66 started",
+      "update_id": "goal_update_7dd75782335f",
+      "updated_at": "2026-12-01T12:49:38Z"
+    },
+    {
+      "created_at": "2026-12-01T12:16:10Z",
+      "current_state": "Aslam was idle at the 18:15 check; Run 65 is now running.",
+      "description": "The watchdog found no Aslam research run active after Run 64 finished, so it started Run 65 to keep collecting verified buyer leads and building the next 100-buyer batch, and told Boss in the Radiant chat that Aslam is back at work.",
+      "effective_at": "2026-12-01T12:16:10Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — Run 65 started",
+      "update_id": "goal_update_055f1e287b06",
+      "updated_at": "2026-12-01T12:16:10Z"
+    },
+    {
+      "created_at": "2026-12-01T11:26:05Z",
+      "current_state": "আসলাম Run 64 শেষ — ২টি নতুন যাচাইকৃত বায়ার পাওয়া গেছে, তালিকা এখন ৩,২৪৯টি।",
+      "description": "Run 64-এ ১২৫টি প্রার্থী যাচাই করে Carinthia ও Gamehide-এর ২টি নতুন বায়ার যোগ করা হয়েছে; ৩১ ডিসেম্বরের ব্যাচ এখন ৩২/১০০, বাকি ৬৮টি পরের রানে আসবে।",
+      "effective_at": "2026-12-01T11:26:05Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম Run 64 সম্পন্ন",
+      "update_id": "goal_update_98645548edf0",
+      "updated_at": "2026-12-01T11:26:05Z"
+    },
+    {
+      "created_at": "2026-12-01T11:15:44Z",
+      "current_state": "আসলাম Run 63 শেষের পর বসে ছিল — Run 64 শুরু করে দেওয়া হয়েছে।",
+      "description": "ওয়াচডগ চেকে দেখা গেল কোনো আসলাম রান চালু নেই, তাই পরের রান (Run 64) শুরু করা হয়েছে — নতুন বায়ার খোঁজা ও ৩১ ডিসেম্বরের ব্যাচ ১০০-তে পৌঁছানোর কাজ চলছে।",
+      "effective_at": "2026-12-01T11:15:44Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম Run 64 শুরু",
+      "update_id": "goal_update_2b33ae9aeb1f",
+      "updated_at": "2026-12-01T11:15:44Z"
+    },
+    {
+      "created_at": "2026-12-01T10:35:58Z",
+      "current_state": "Run 63 complete: 15 new verified leads, Dec 31 batch now 30/100.",
+      "description": "Aslam's Run 63 added 15 verified buyer leads, taking the list to 3,247 rows, and the 31 December batch is now 30 of 100, with 70 more to go.",
+      "effective_at": "2026-12-01T10:35:58Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 63 complete — 15 new leads",
+      "update_id": "goal_update_7ea1b57b9596",
+      "updated_at": "2026-12-01T10:35:58Z"
+    },
+    {
+      "created_at": "2026-12-01T10:16:02Z",
+      "current_state": "Aslam was idle at the 16:15 check; Run 63 spawned to finish the Dec 31 batch.",
+      "description": "The watchdog found no Aslam run active, so the next research run was started to complete the 31 December batch of 100 buyers and keep collecting verified leads.",
+      "effective_at": "2026-12-01T10:16:02Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — Run 63 started",
+      "update_id": "goal_update_4580b413a16f",
+      "updated_at": "2026-12-01T10:16:02Z"
+    },
+    {
+      "created_at": "2026-12-01T09:43:17Z",
+      "current_state": "Run 62 finished: 15 new verified leads added; the 31 December batch is 15 of 100 and run 63 continues it.",
+      "description": "Aslam's run 62 added 15 verified buyer leads, bringing the list to 3,232 rows, with the 31 December batch now 15 of 100.",
+      "effective_at": "2026-12-01T09:43:17Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 62 complete: 15 new leads",
+      "update_id": "goal_update_7797fe6bd69b",
+      "updated_at": "2026-12-01T09:43:17Z"
+    },
+    {
+      "created_at": "2026-12-01T09:15:46Z",
+      "current_state": "Aslam was idle after run 61 finished; run 62 now working on the 31 December batch.",
+      "description": "The watchdog found no Aslam run active and the 30 December batch complete at 100 of 100, so it started run 62 to fill the 31 December batch.",
+      "effective_at": "2026-12-01T09:15:46Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: run 62 started",
+      "update_id": "goal_update_e2bb9dd7d356",
+      "updated_at": "2026-12-01T09:15:46Z"
+    },
+    {
+      "created_at": "2026-12-01T08:49:51Z",
+      "current_state": "Run 61 finished: Dec 30 batch is now complete at 100/100 and the buyer list stands at 3,217 rows.",
+      "description": "Aslam added 23 new verified buyer leads, synced them to the CSV, Notion and Google Sheet, and created the Dec 31 batch stub for the next run — but two run-61 agents were spawned 3 seconds apart, the second collision in a row, so the duplicate spawn needs preventing.",
+      "effective_at": "2026-12-01T08:49:51Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 61 complete — Dec 30 batch 100/100",
+      "update_id": "goal_update_2b1f5eb42b14",
+      "updated_at": "2026-12-01T08:49:51Z"
+    },
+    {
+      "created_at": "2026-12-01T08:17:35Z",
+      "current_state": "Aslam was idle after run 60 finished; watchdog started run 61 to keep buyer research going.",
+      "description": "The watchdog check found no Aslam run active and the buyer list last updated at 06:48, so it started the next continuous research run to collect new verified buyer leads and build the next 100-mail batch.",
+      "effective_at": "2026-12-01T08:17:35Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog restarted research (run 61)",
+      "update_id": "goal_update_6ae2ed081a63",
+      "updated_at": "2026-12-01T08:17:35Z"
+    },
+    {
+      "created_at": "2026-12-01T07:16:18Z",
+      "current_state": "আসলাম রান ৬০ শুরু হয়েছে — নতুন যাচাইকৃত বায়ার লিড সংগ্রহ চলছে।",
+      "description": "ওয়াচডগ চেকে দেখা গেল আসলাম অলস বসে ছিল (রান ৫৯ শেষ), তাই রান ৬০ চালু করা হয়েছে — ৩০ ডিসেম্বরের ব্যাচ ৬৭/১০০ থেকে ১০০-এ পূর্ণ করা ও নতুন লিড সংগ্রহের কাজ চলছে।",
+      "effective_at": "2026-12-01T07:16:18Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম রান ৬০ চালু",
+      "update_id": "goal_update_6d25b6d2c465",
+      "updated_at": "2026-12-01T07:16:18Z"
+    },
+    {
+      "created_at": "2026-12-01T06:50:30Z",
+      "current_state": "Run 59 done: 9 new verified leads added; buyer list now 3,184 rows; Dec 30 batch 67/100.",
+      "description": "Aslam's run 59 finished with 9 new verified buyer leads added to the list and Notion, and the Dec 30 batch is now 67 of 100 — 33 more are still needed for the next send day.",
+      "effective_at": "2026-12-01T06:50:30Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 59 complete — 9 new leads",
+      "update_id": "goal_update_5420992446d5",
+      "updated_at": "2026-12-01T06:50:30Z"
+    },
+    {
+      "created_at": "2026-12-01T06:16:26Z",
+      "current_state": "Aslam was idle after run 58 finished; watchdog restarted him as run 59 at 12:15.",
+      "description": "The watchdog found no Aslam research run active and restarted him on the next run — collecting new verified buyer leads, updating the buyer list and Notion, and building the next 100-mail batch.",
+      "effective_at": "2026-12-01T06:16:26Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam restarted — run 59",
+      "update_id": "goal_update_fdb7a8dcc2d1",
+      "updated_at": "2026-12-01T06:16:26Z"
+    },
+    {
+      "created_at": "2026-12-01T05:26:35Z",
+      "current_state": "Run 57 stopped before appending: a duplicate run-57 agent is running the same pipeline, so no leads were added and the buyer list is unchanged.",
+      "description": "The watchdog's run-57 agent found a second Aslam agent already running the same pipeline and halted to avoid duplicate rows; run 56's fetcher process is still alive in the background, and 163 salvaged leads with a scope review are saved for a careful follow-up pass.",
+      "effective_at": "2026-12-01T05:26:35Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 57 halted on duplicate-agent collision",
+      "update_id": "goal_update_24143d98d467",
+      "updated_at": "2026-12-01T05:26:35Z"
+    },
+    {
+      "created_at": "2026-12-01T05:19:01Z",
+      "current_state": "Aslam was idle after run 56 timed out; run 57 spawned and is now researching new verified buyers.",
+      "description": "The watchdog found no Aslam run active — run 56 had been cut off by a timeout with no leads added — so it started run 57 to keep buyer research going.",
+      "effective_at": "2026-12-01T05:19:01Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: run 57 started after run 56 timeout",
+      "update_id": "goal_update_44bc118f660f",
+      "updated_at": "2026-12-01T05:19:01Z"
+    },
+    {
+      "created_at": "2026-12-01T05:02:53Z",
+      "current_state": "Run 55 added 15 verified leads (CSV now 3,080 rows, Dec 29 batch 63/100) and watchdog immediately spawned run 56 to keep Aslam working.",
+      "description": "Run 55's 15 new leads were verified in the files, and a fresh run was started to fill the 29 December batch to 100 and then complete the 30 December batch.",
+      "effective_at": "2026-12-01T05:02:53Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 55 done — 15 new leads, run 56 started",
+      "update_id": "goal_update_9b13e767a3b7",
+      "updated_at": "2026-12-01T05:02:53Z"
+    },
+    {
+      "created_at": "2026-12-01T04:37:59Z",
+      "current_state": "Run 54 added 12 verified leads (CSV now 3,065 rows, Dec 29 batch 48/100) and watchdog immediately spawned run 55 to keep Aslam working.",
+      "description": "Run 54's 12 new leads were verified in the files, and a fresh run was started to fill the 29 December batch to 100 and then complete the 30 December batch.",
+      "effective_at": "2026-12-01T04:37:59Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 54 done — 12 new leads, run 55 started",
+      "update_id": "goal_update_d77b2daa6d06",
+      "updated_at": "2026-12-01T04:37:59Z"
+    },
+    {
+      "created_at": "2026-12-01T04:17:05Z",
+      "current_state": "Aslam was idle at the 10:15 check, so watchdog spawned research run 54 to collect new verified buyer leads.",
+      "description": "No Aslam run was active and the buyer list stood at 3,054 lines, so a fresh run was started to find new leads and complete the 30 December batch.",
+      "effective_at": "2026-12-01T04:17:05Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — run 54 restarted",
+      "update_id": "goal_update_7c88c71af3f1",
+      "updated_at": "2026-12-01T04:17:05Z"
+    },
+    {
+      "created_at": "2026-12-01T03:46:25Z",
+      "current_state": "রান ৫৩ শেষ — ১২টি নতুন যাচাই করা লিড যোগ হয়েছে; ২৯ ডিসেম্বরের ব্যাচ এখন ৩৬/১০০।",
+      "description": "আসলামের রান ৫৩ সম্পূর্ণ হয়েছে: ১২টি নতুন যাচাই করা বায়ার লিড (YMI Jeans সহ) তালিকায় যোগ হয়েছে, মোট এখন ৩,০৫৩টি; Notion ও Google Sheet-ও আপডেট করা হয়েছে। ২৯ ডিসেম্বরের ব্যাচে এখনো ৬৪টি লিড লাগবে, পরের রান সেটা চালিয়ে যাবে।",
+      "effective_at": "2026-12-01T03:46:25Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম রান ৫৩ সম্পূর্ণ — ১২ নতুন লিড",
+      "update_id": "goal_update_b5ba580ecdd0",
+      "updated_at": "2026-12-01T03:46:25Z"
+    },
+    {
+      "created_at": "2026-12-01T03:16:28Z",
+      "current_state": "আসলাম আবার কাজে ফিরেছে — রান ৫৩ চলছে।",
+      "description": "সকাল ০৯:১৫-র চেকে দেখা গেল আসলাম বসে ছিল (রান ৫২ শেষ হয়েছিল, নতুন লিড আর আসছিল না), তাই তাকে আবার চালু করা হয়েছে — নতুন যাচাই করা বায়ার লিড খুঁজে তালিকায় যোগ করছে এবং পরের দিনের ১০০ জনের ব্যাচ বানাচ্ছে।",
+      "effective_at": "2026-12-01T03:16:28Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম রান ৫৩ চালু",
+      "update_id": "goal_update_c93e9c3141a6",
+      "updated_at": "2026-12-01T03:16:28Z"
+    },
+    {
+      "created_at": "2026-12-01T02:30:09Z",
+      "current_state": "আসলাম রান ৫২ সম্পূর্ণ — ৫ নতুন যাচাইকৃত বায়ার যোগ, মোট ৩,০৪১ সারি; ২৯ ডিসেম্বরের ব্যাচ ২৪/১০০।",
+      "description": "ইন্টারনেট সংযোগ ফিরে আসায় আসলাম পুরনো যাচাই-বাকি পাঁচটি লিডই নিজেদের সাইট থেকে নিশ্চিত করেছে, আর ২৯ ডিসেম্বরের ব্যাচে আরও পাঁচটি ঠিকানা যোগ হয়েছে।",
+      "effective_at": "2026-12-01T02:30:09Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম রান ৫২ সম্পূর্ণ — ৫ নতুন বায়ার",
+      "update_id": "goal_update_f0201923b0c1",
+      "updated_at": "2026-12-01T02:30:09Z"
+    },
+    {
+      "created_at": "2026-12-01T02:18:54Z",
+      "current_state": "আসলাম নিষ্ক্রিয় পাওয়া গেছে — নতুন রান ৫২ শুরু হয়েছে, বায়ার খোঁজা আবার চলছে।",
+      "description": "সকাল ০৮:১৫-র চেকে দেখা গেল রান ৫১ শেষ হয়ে গেছে, তাই আসলামকে আবার কাজে লাগানো হয়েছে — সে এখন ২৯ ডিসেম্বরের আংশিক ব্যাচ ভরাট ও নতুন যাচাইকৃত বায়ার খুঁজছে।",
+      "effective_at": "2026-12-01T02:18:54Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "আসলাম নিষ্ক্রিয় — রান ৫২ শুরু",
+      "update_id": "goal_update_1dbecc849eca",
+      "updated_at": "2026-12-01T02:18:54Z"
+    },
+    {
+      "created_at": "2026-11-30T15:02:03Z",
+      "current_state": "Daily report delivered for 30 Nov: 2 new replies (Varner, Asda), no batch mail sent, 687 new buyer leads added.",
+      "description": "Aslam added 687 new buyer emails to the master list today and the 21:00 report went to Boss in the Radiant Sourcing chat with a Bengali voice note; no batch mail went out because the 100-vs-140 decision is still pending.",
+      "effective_at": "2026-11-30T15:02:03Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Radiant daily report — 30 November",
+      "update_id": "goal_update_36e9849bba83",
+      "updated_at": "2026-11-30T15:02:03Z"
+    },
+    {
+      "created_at": "2026-11-30T00:31:08Z",
+      "current_state": "Aslam was idle after run 29 timed out with no work done; the watchdog restarted him on run 30 to finish the 20 December batch.",
+      "description": "The 20 December batch was only 42 of 100 rows, so completing it is the priority before collecting new verified buyer leads.",
+      "effective_at": "2026-11-30T00:31:08Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam back at work — run 30 started",
+      "update_id": "goal_update_f0acd471160e",
+      "updated_at": "2026-11-30T00:31:08Z"
+    },
+    {
+      "created_at": "2026-11-30T00:24:59Z",
+      "current_state": "Run 28 added 133 verified buyer leads and finished the Dec 19 batch; Run 29 is now working to complete the Dec 20 batch.",
+      "description": "Aslam's Run 28 found 133 new verified-public leads, grew the buyer list to 2,158 rows, and completed the 19 December batch at 100 of 100; the 20 December batch is at 42 of 100, so a new run was started right away to find the remaining 58 leads.",
+      "effective_at": "2026-11-30T00:24:59Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam Run 28 done, Run 29 started",
+      "update_id": "goal_update_fa41bab8764c",
+      "updated_at": "2026-11-30T00:24:59Z"
+    },
+    {
+      "created_at": "2026-11-29T23:30:17Z",
+      "current_state": "Aslam was idle after Run 27 timed out; a new run (Run 28) is now working on the next batch.",
+      "description": "The watchdog found no Aslam run active — the previous run had finished about 40 minutes earlier with its consolidation incomplete — and started a fresh run to pick up that work and build the next day's buyer batch.",
+      "effective_at": "2026-11-29T23:30:17Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog restarted idle researcher",
+      "update_id": "goal_update_101a5b22123e",
+      "updated_at": "2026-11-29T23:30:17Z"
+    },
+    {
+      "created_at": "2026-11-29T22:27:53Z",
+      "current_state": "Aslam was idle at the 04:15 check; a new research run has been started.",
+      "description": "The watchdog found no Aslam run active, so it started the next buyer-research run to keep collecting verified leads and building the next 100-buyer batch.",
+      "effective_at": "2026-11-29T22:27:53Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog restarted idle research run",
+      "update_id": "goal_update_5f84e49f96d5",
+      "updated_at": "2026-11-29T22:27:53Z"
+    },
+    {
+      "created_at": "2026-11-29T21:24:51Z",
+      "current_state": "Aslam was idle — the previous research run had been cancelled unfinished — so a fresh research run is now working on the next batch of verified buyer leads.",
+      "description": "The 03:15 watchdog check found no Aslam run active, so the next continuous-research run was started to keep collecting verified buyer leads and build the next 100-buyer batch.",
+      "effective_at": "2026-11-29T21:24:51Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: idle run restarted",
+      "update_id": "goal_update_2e38c6293d56",
+      "updated_at": "2026-11-29T21:24:51Z"
+    },
+    {
+      "created_at": "2026-11-29T20:20:16Z",
+      "current_state": "Aslam run 25 finished: 103 new verified leads; Dec 16 batch complete at 100/100, Dec 17 batch partial at 42/100.",
+      "description": "The restarted Aslam run added 103 verified buyer leads to the list and Notion, completed the 16 December batch, and started the 17 December batch, which still needs 58 more leads.",
+      "effective_at": "2026-11-29T20:20:16Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 25: 103 new verified leads",
+      "update_id": "goal_update_4ec1e9430c91",
+      "updated_at": "2026-11-29T20:20:16Z"
+    },
+    {
+      "created_at": "2026-11-29T20:19:17Z",
+      "current_state": "Dec 16 batch complete at 100/100; Dec 17 batch built at 42/100 with 103 new verified buyer leads found.",
+      "description": "Aslam's 25th research run found 103 new verified-public buyer leads across Japan, Korea, China, Latin America and Europe, completing the Dec 16 batch at 100 and starting the Dec 17 batch at 42 of 100.",
+      "effective_at": "2026-11-29T20:19:17Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 25: 103 new buyer leads, Dec 16 batch complete",
+      "update_id": "goal_update_a4f0a4a1c16c",
+      "updated_at": "2026-11-29T20:19:17Z"
+    },
+    {
+      "created_at": "2026-11-29T19:30:08Z",
+      "current_state": "Aslam was idle — the previous run had been cancelled unfinished — so a fresh research run was started.",
+      "description": "The watchdog found no Aslam research run active and the buyer list unchanged since 29 November, so it restarted Aslam on the next research run and notified the Radiant chat.",
+      "effective_at": "2026-11-29T19:30:08Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: idle run restarted",
+      "update_id": "goal_update_45093578eaa0",
+      "updated_at": "2026-11-29T19:30:08Z"
+    },
+    {
+      "created_at": "2026-11-29T18:26:21Z",
+      "current_state": "Aslam was idle and is now back at work on the next buyer-research run.",
+      "description": "The watchdog found no Aslam run active — the previous run had been cancelled before finishing — so it started a fresh Aslam run to keep collecting verified buyer leads and build the next 100-buyer batch, and told the Radiant chat he is back at work.",
+      "effective_at": "2026-11-29T18:26:21Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog restarted idle Aslam run",
+      "update_id": "goal_update_6fa5da3f5342",
+      "updated_at": "2026-11-29T18:26:21Z"
+    },
+    {
+      "created_at": "2026-11-29T17:23:32Z",
+      "current_state": "Aslam was idle after run 21 finished; watchdog restarted him on the next research run.",
+      "description": "The 23:15 watchdog check found no Aslam run active, so a new continuous research run was started to collect verified buyer leads and build the next 100-mail batch.",
+      "effective_at": "2026-11-29T17:23:32Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restarted Aslam research run",
+      "update_id": "goal_update_2a00bfa6302c",
+      "updated_at": "2026-11-29T17:23:32Z"
+    },
+    {
+      "created_at": "2026-11-29T16:53:06Z",
+      "current_state": "Aslam's 21st run added 11 new verified buyers and completed the Dec 15 batch at 100/100; run 22 is now working on the Dec 16 batch.",
+      "description": "Buyer list grew to 1,715 rows with 11 new verified leads synced to Notion, and the Dec 15 send batch is now full.",
+      "effective_at": "2026-11-29T16:53:06Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 21 done: Dec 15 batch complete at 100",
+      "update_id": "goal_update_5de6a02c20c0",
+      "updated_at": "2026-11-29T16:53:06Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "20 mails sent, Zeeman, ASOS and Sainsbury bounced and will not be resent; remaining 80 sending to finish by 12.",
+      "description": "First 20 mails went out, then 3 bounced — Zeeman, ASOS and Sainsbury — so sending paused; those 3 will not be resent and the remaining 80 are sending again to finish by 12.",
+      "effective_at": "2026-11-29T16:34:38Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "20 sent, 3 bounced; sending resumed for remaining 80",
+      "update_id": "goal_update_5797f138d325",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T16:19:38Z",
+      "current_state": "Aslam was idle at the 22:15 check, so the watchdog started his next research run.",
+      "description": "The 22:15 watchdog found no Aslam run active and restarted him on the next batch of verified buyer research, keeping the 100-a-day pipeline moving.",
+      "effective_at": "2026-11-29T16:19:38Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: idle Aslam restarted",
+      "update_id": "goal_update_3a02c89d0c0c",
+      "updated_at": "2026-11-29T16:19:38Z"
+    },
+    {
+      "created_at": "2026-11-29T20:44:30Z",
+      "current_state": "Sending resumed — first mail to Kohl's sent, with the 100-buyer batch to finish by 12.",
+      "description": "Boss ordered the 100-buyer batch completed by 12 and Aslam to keep searching; Afaz resumed sending, with Kohl's first.",
+      "effective_at": "2026-11-29T16:13:09Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "100-buyer batch ordered by noon; sending resumed",
+      "update_id": "goal_update_5efdb104d2f9",
+      "updated_at": "2026-11-29T20:44:30Z"
+    },
+    {
+      "created_at": "2026-11-29T15:56:10Z",
+      "current_state": "Aslam run 20 added 9 verified leads; run 21 is now underway.",
+      "description": "Run 20 checked 67 companies and added 9 verified buyer leads, taking the list to 1,704 rows and the 15 December batch to 89 of 100, and the next run was started right away so Aslam keeps working.",
+      "effective_at": "2026-11-29T15:56:10Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 20 done — 9 new leads",
+      "update_id": "goal_update_9062f6308326",
+      "updated_at": "2026-11-29T15:56:10Z"
+    },
+    {
+      "created_at": "2026-11-29T15:36:55Z",
+      "current_state": "Aslam run 19 added 12 verified leads; run 20 is now underway.",
+      "description": "Run 19 checked 68 companies and added 12 verified buyer leads, taking the list to 1,695 rows and the 15 December batch to 80 of 100, and the next run was started right away so Aslam keeps working.",
+      "effective_at": "2026-11-29T15:36:55Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 19 done — 12 new leads",
+      "update_id": "goal_update_7278ca555d64",
+      "updated_at": "2026-11-29T15:36:55Z"
+    },
+    {
+      "created_at": "2026-11-29T15:16:21Z",
+      "current_state": "Aslam was idle at the 21:15 check, so a new research run was started.",
+      "description": "The watchdog found no Aslam run active and started the next one to keep collecting verified buyer leads and building the next 100-mail batch.",
+      "effective_at": "2026-11-29T15:16:21Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam restarted — new research run",
+      "update_id": "goal_update_8f9173c7aeed",
+      "updated_at": "2026-11-29T15:16:21Z"
+    },
+    {
+      "created_at": "2026-11-29T15:02:17Z",
+      "current_state": "Daily report for 29 Nov 2026: no mails sent today, 10 new verified leads found, Dec 15 batch now 68 of 100.",
+      "description": "Aslam found 10 new verified buyers today (Heine, Klingel, Mona, Bader, Engelhorn, Lodenfrey, Hirmer, Courrèges, Oxemberg, Volt) and the buyer list now holds 1,683 addresses with no duplicates, but no outreach mail went out today — the 100-mail batch for 29 November is still queued unsent, and none of the six buyers mailed on 28 November has replied yet.",
+      "effective_at": "2026-11-29T15:02:17Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Radiant daily report — 29 November 2026",
+      "update_id": "goal_update_750d60736278",
+      "updated_at": "2026-11-29T15:02:17Z"
+    },
+    {
+      "created_at": "2026-11-29T14:38:24Z",
+      "current_state": "Aslam found 10 new verified buyers by direct-site research; the 15 December batch is now 68 of 100, still 32 short.",
+      "description": "The search quota was still dead, so Aslam worked around it by checking companies' own websites directly and added 10 verified buyers to the list and Notion, topping up the 15 December batch from 58 to 68 of 100.",
+      "effective_at": "2026-11-29T14:38:24Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 18 — 10 new buyers, Dec 15 batch now 68/100",
+      "update_id": "goal_update_1fc23eb41c4d",
+      "updated_at": "2026-11-29T14:38:24Z"
+    },
+    {
+      "created_at": "2026-11-29T14:17:59Z",
+      "current_state": "Aslam was idle; a new research run has started to top up the 15 December batch and build the next one.",
+      "description": "The 20:15 watchdog check found no Aslam run active, so the next run was started — it will first top up the partial 58-of-100 batch for 15 December, then build the 16 December batch, switching to skill-up work if the search quota is still exhausted.",
+      "effective_at": "2026-11-29T14:17:59Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam back at work — next research run started",
+      "update_id": "goal_update_2092edacb6fe",
+      "updated_at": "2026-11-29T14:17:59Z"
+    },
+    {
+      "created_at": "2026-11-29T13:20:03Z",
+      "current_state": "Aslam's run 17 finished with no new leads — the search quota is still exhausted and the Dec 15 batch stays partial at 58/100.",
+      "description": "The restarted run confirmed the web-search quota is still dead, so no new verified leads could be found; it used the time to re-check weak-source leads and audit the buyer list, which is clean with 1,673 unique emails and no duplicates.",
+      "effective_at": "2026-11-29T13:20:03Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 17 finished — quota still dead, no new leads",
+      "update_id": "goal_update_8c3e1f52c1c5",
+      "updated_at": "2026-11-29T13:20:03Z"
+    },
+    {
+      "created_at": "2026-11-29T13:17:02Z",
+      "current_state": "Aslam was idle, so the watchdog restarted him on the next research run.",
+      "description": "The 19:15 watchdog check found no Aslam run active (last run ended with no new leads because the search quota was exhausted), so a new run was started to keep collecting verified buyer leads and preparing the next batch.",
+      "effective_at": "2026-11-29T13:17:02Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog restarted the next research run",
+      "update_id": "goal_update_4f57b13bf608",
+      "updated_at": "2026-11-29T13:17:02Z"
+    },
+    {
+      "created_at": "2026-11-29T12:21:32Z",
+      "current_state": "Aslam's run finished with the Dec 15 batch only partly built (58 of 100) because the search quota ran out; the Sendable sheet is now exhausted.",
+      "description": "Aslam found no new leads — the web-search quota was already exhausted — but added 58 verified Sendable-sheet buyers to the list and Notion, bringing the total to 1,673 rows; the Dec 15 batch needs topping up to 100 once the quota resets.",
+      "effective_at": "2026-11-29T12:21:32Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 16 done: Dec 15 batch partial (58/100)",
+      "update_id": "goal_update_e11d828c2044",
+      "updated_at": "2026-11-29T12:21:32Z"
+    },
+    {
+      "created_at": "2026-11-29T12:15:55Z",
+      "current_state": "Aslam was idle, so a new research run was started to build the 15 December batch.",
+      "description": "The 18:15 watchdog check found no Aslam run active and the 14 December batch already complete, so a new Aslam run was started to collect verified buyer leads and build the 100-mail batch for 15 December.",
+      "effective_at": "2026-11-29T12:15:55Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: new run started for Dec 15 batch",
+      "update_id": "goal_update_221e1bc604f2",
+      "updated_at": "2026-11-29T12:15:55Z"
+    },
+    {
+      "created_at": "2026-11-29T13:37:40Z",
+      "current_state": "Dec 13 batch back to exactly 100 with the 5 second inboxes held; buyer list at 1,615 rows.",
+      "description": "Five same-company second inboxes were dropped to Held — do not send — and five replacements were added from the Sendable continuation, with the batch re-verified at exactly 100.",
+      "effective_at": "2026-11-29T11:28:39Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Dec 13 batch fixed — 5 second inboxes dropped, 5 replacements added",
+      "update_id": "goal_update_c5787e974052",
+      "updated_at": "2026-11-29T13:37:40Z"
+    },
+    {
+      "created_at": "2026-11-29T11:23:42Z",
+      "current_state": "Run 15 done and verified: buyer list at 1,610 rows and the 14 December batch of 100 is ready.",
+      "description": "Aslam found 4 new verified buyers and completed the 14 December batch; about 260 candidates still await a re-check once the search quota resets.",
+      "effective_at": "2026-11-29T11:23:42Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 15 complete — Dec 14 batch ready",
+      "update_id": "goal_update_f1494a004ab4",
+      "updated_at": "2026-11-29T11:23:42Z"
+    },
+    {
+      "created_at": "2026-11-29T11:23:20Z",
+      "current_state": "Dec 14 batch is complete with 100 buyers queued; buyer list now holds 1,610 verified rows.",
+      "description": "Aslam's fifteenth research run found 4 new verified buyer leads and built the complete 100-buyer batch for 14 December, with the buyer list and Notion kept in sync.",
+      "effective_at": "2026-11-29T11:23:20Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 15: 4 new buyer leads, Dec 14 batch of 100 built",
+      "update_id": "goal_update_42dab455c582",
+      "updated_at": "2026-11-29T11:23:20Z"
+    },
+    {
+      "created_at": "2026-11-29T11:15:49Z",
+      "current_state": "Aslam was idle; watchdog restarted him on run 15 to build the Dec 14 batch of 100 buyers.",
+      "description": "The 17:15 watchdog check found no Aslam run active, so the next research run was started to find new verified buyers and complete the 14 December batch.",
+      "effective_at": "2026-11-29T11:15:49Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restarted Aslam — run 15",
+      "update_id": "goal_update_1ebb96361729",
+      "updated_at": "2026-11-29T11:15:49Z"
+    },
+    {
+      "created_at": "2026-11-29T10:33:25Z",
+      "current_state": "Dec 13 batch of 100 is ready; buyer list now at 1,514 rows with 4 leads queued for Dec 14.",
+      "description": "Aslam's 14th research run added 26 verified buyer leads and completed the Dec 13 batch of 100, with the buyer list and Notion now in sync at 1,514 rows.",
+      "effective_at": "2026-11-29T10:33:25Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Run 14: 26 new leads, Dec 13 batch complete",
+      "update_id": "goal_update_76dd4f6ee773",
+      "updated_at": "2026-11-29T10:33:25Z"
+    },
+    {
+      "created_at": "2026-11-29T10:19:21Z",
+      "current_state": "Aslam was idle at the 16:15 check; a new research run was started and is now collecting verified buyer leads.",
+      "description": "The hourly watchdog found no Aslam run active, so it restarted him on the next research run to keep collecting verified buyer leads and building the next 100-mail batch.",
+      "effective_at": "2026-11-29T10:19:21Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog restart — 16:15 check",
+      "update_id": "goal_update_3f03cc265d36",
+      "updated_at": "2026-11-29T10:19:21Z"
+    },
+    {
+      "created_at": "2026-11-29T09:16:51Z",
+      "current_state": "Aslam was idle after Run 13 finished; watchdog restarted him on the next research run.",
+      "description": "The hourly watchdog found no Aslam run active, so it started the next run to collect new verified buyer leads and build the 12 December 100-mail batch.",
+      "effective_at": "2026-11-29T09:16:51Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restarted Aslam — 15:15 check",
+      "update_id": "goal_update_59f2a12709c7",
+      "updated_at": "2026-11-29T09:16:51Z"
+    },
+    {
+      "created_at": "2026-11-29T08:46:03Z",
+      "current_state": "Aslam run 13 done: 183 new verified leads, Dec 11 batch of 100 ready.",
+      "description": "The restarted research run finished with 183 new verified buyer leads, the buyer list grew to 1,422 rows, and the Dec 11 batch of 100 is ready to send.",
+      "effective_at": "2026-11-29T08:46:03Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 13 completed",
+      "update_id": "goal_update_c828663ea48a",
+      "updated_at": "2026-11-29T08:46:03Z"
+    },
+    {
+      "created_at": "2026-11-29T08:45:22Z",
+      "current_state": "Dec 11 batch of 100 buyer mails is ready; 183 new verified leads found and 112 more queued for Dec 12.",
+      "description": "Aslam's 13th research run added 183 new verified buyer leads, and the Dec 11 batch of exactly 100 is built and synced in the CSV and Notion.",
+      "effective_at": "2026-11-29T08:45:22Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 13: 183 new leads, Dec 11 batch ready",
+      "update_id": "goal_update_5b937a3b60a5",
+      "updated_at": "2026-11-29T08:45:22Z"
+    },
+    {
+      "created_at": "2026-11-29T08:16:26Z",
+      "current_state": "Aslam was idle, so watchdog restarted him on run 13 to build the Dec 11 batch.",
+      "description": "The hourly check found no Aslam research run active, so a new run was started to collect fresh verified buyer leads and prepare the next 100-buyer batch.",
+      "effective_at": "2026-11-29T08:16:26Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog restarted run 13",
+      "update_id": "goal_update_817d3ce749c1",
+      "updated_at": "2026-11-29T08:16:26Z"
+    },
+    {
+      "created_at": "2026-11-29T07:31:58Z",
+      "current_state": "Aslam run 12 finished: 129 new verified buyers found and the Dec 10 batch of 100 is ready.",
+      "description": "The buyer list grew to 1,239 rows and the 10 December batch (100 mails, 4 Tier S + 96 Tier A) is built and synced to Notion, with 29 more leads queued for Dec 11.",
+      "effective_at": "2026-11-29T07:31:58Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 12 done — Dec 10 batch ready",
+      "update_id": "goal_update_07895420e008",
+      "updated_at": "2026-11-29T07:31:58Z"
+    },
+    {
+      "created_at": "2026-11-29T07:16:42Z",
+      "current_state": "Aslam was idle at the 13:15 check, so a new research run was started to collect verified buyers and build the Dec 10 batch.",
+      "description": "The hourly watchdog found no Aslam run active, so it restarted him on the next run: new verified-public buyer leads plus the 100-mail batch for 10 December, and Boss was told in the Radiant chat that Aslam is back at work.",
+      "effective_at": "2026-11-29T07:16:42Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restarted Aslam — Dec 10 batch run",
+      "update_id": "goal_update_453aa5b0f5b2",
+      "updated_at": "2026-11-29T07:16:42Z"
+    },
+    {
+      "created_at": "2026-11-29T06:40:52Z",
+      "current_state": "Dec 9 batch of 100 buyers is ready; buyer list now at 1,109 rows, in sync with Notion.",
+      "description": "Aslam run 11 found 34 new verified buyers and completed the 9 December batch of 100, with the buyer list and Notion now at 1,109 rows; nothing is queued beyond 9 December yet.",
+      "effective_at": "2026-11-29T06:40:52Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Dec 9 batch complete — 34 new verified buyers",
+      "update_id": "goal_update_b1fd4f396a36",
+      "updated_at": "2026-11-29T06:40:52Z"
+    },
+    {
+      "created_at": "2026-11-29T06:21:11Z",
+      "current_state": "Aslam was idle; watchdog restarted him on run 11 to build the 9 December batch of 100 buyers.",
+      "description": "The hourly watchdog found no Aslam research run active, so it started run 11 to collect new verified buyers and build the 9 December batch, and told the Radiant chat he is back at work.",
+      "effective_at": "2026-11-29T06:21:11Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restarted Aslam — run 11 building Dec 9 batch",
+      "update_id": "goal_update_5fcf35bbf4c3",
+      "updated_at": "2026-11-29T06:21:11Z"
+    },
+    {
+      "created_at": "2026-11-29T05:46:47Z",
+      "current_state": "Run 9 found 85 new verified buyers (list now 909) and built the 7 December batch of 100; run 10 is now working on the 8 December batch.",
+      "description": "The December 7 batch is ready with exactly 100 verified buyers, and Aslam is already collecting leads for December 8 so the daily outreach never stalls.",
+      "effective_at": "2026-11-29T05:46:47Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 9 done, run 10 started",
+      "update_id": "goal_update_84e69eedd8f7",
+      "updated_at": "2026-11-29T05:46:47Z"
+    },
+    {
+      "created_at": "2026-11-29T05:16:45Z",
+      "current_state": "Aslam was idle after run 8 finished; watchdog restarted him on run 9 to collect new verified buyers and build the 7 December batch of 100.",
+      "description": "The hourly check found no Aslam research running, so a new run was started to keep buyer research continuous and a short Bengali notice was sent to the Radiant chat.",
+      "effective_at": "2026-11-29T05:16:45Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam watchdog: idle Aslam restarted (run 9)",
+      "update_id": "goal_update_30e6e8eb2554",
+      "updated_at": "2026-11-29T05:16:45Z"
+    },
+    {
+      "created_at": "2026-11-29T04:49:57Z",
+      "current_state": "Dec 6 batch ready: 809 rows in the buyer list, 100 mails queued for 2026-12-06 (70 new verified leads + 30 Sendable).",
+      "description": "Aslam run 8 finished: 70 new verified-public buyer leads (1 Tier S TOAST wholesale inbox, 68 Tier A, 1 Tier B) added to BUYER-LIST.csv and Notion, and NEXT-BATCH-100-2026-12-06.md built with exactly 100 rows. Pipeline now 613 companies / 595 verified-public. Flag: Cue Clothing Co. must be re-verified before the Dec 2 send — Veronika Maine's current T&Cs still describe Cue & Co as in administration.",
+      "effective_at": "2026-11-29T04:49:57Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 8 complete — Dec 6 batch ready (100 mails)",
+      "update_id": "goal_update_82abceb15d90",
+      "updated_at": "2026-11-29T04:49:57Z"
+    },
+    {
+      "created_at": "2026-11-29T04:16:33Z",
+      "current_state": "Aslam was idle; watchdog restarted him on the next research run for the 6 December batch.",
+      "description": "The hourly check found no Aslam run active, so a new run was started to collect verified buyer leads and build the 100-mail batch for 6 December.",
+      "effective_at": "2026-11-29T04:16:33Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restarted Aslam (run 8)",
+      "update_id": "goal_update_cfdaa6a4fc97",
+      "updated_at": "2026-11-29T04:16:33Z"
+    },
+    {
+      "created_at": "2026-11-29T03:50:35Z",
+      "current_state": "Aslam run 7 finished: 87 new verified leads added and the 5 December batch of 100 is ready.",
+      "description": "The buyer list grew to 709 rows with 100 mails planned for 5 December, and the batch file is ready — but five companies in it need a trading-status check before mailing.",
+      "effective_at": "2026-11-29T03:50:35Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 7 complete: Dec 5 batch ready",
+      "update_id": "goal_update_3ad95ba5167d",
+      "updated_at": "2026-11-29T03:50:35Z"
+    },
+    {
+      "created_at": "2026-11-29T03:17:21Z",
+      "current_state": "Aslam was idle at the 09:15 check and has been restarted to collect new leads and build the 5 December batch.",
+      "description": "The hourly watchdog found no Aslam run active and the buyer list untouched since 08:30, so a fresh Aslam run was started to find new verified buyer leads and prepare the 5 December batch of 100.",
+      "effective_at": "2026-11-29T03:17:21Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restart: Aslam back at work",
+      "update_id": "goal_update_66fcdc5b1542",
+      "updated_at": "2026-11-29T03:17:21Z"
+    },
+    {
+      "created_at": "2026-11-29T02:38:10Z",
+      "current_state": "Aslam's sixth run finished: 60 new verified leads added, and the 4 December batch of 100 is ready.",
+      "description": "The buyer list now has 609 rows and the 4 December batch is complete, with Notion in sync and no mail sent.",
+      "effective_at": "2026-11-29T02:38:10Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam sixth run complete — Dec 4 batch ready",
+      "update_id": "goal_update_e06662b71c71",
+      "updated_at": "2026-11-29T02:38:10Z"
+    },
+    {
+      "created_at": "2026-11-29T02:16:26Z",
+      "current_state": "Aslam was idle at the 08:15 check; a new research run was started to complete the 4 December batch.",
+      "description": "The watchdog found no Aslam run active, so it restarted him to collect new verified buyer leads and finish the 4 December batch of 100.",
+      "effective_at": "2026-11-29T02:16:26Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle — restarted for the 4 December batch",
+      "update_id": "goal_update_510326e3a273",
+      "updated_at": "2026-11-29T02:16:26Z"
+    },
+    {
+      "created_at": "2026-11-29T01:57:54Z",
+      "current_state": "Aslam run 5 finished: 40 new verified buyer leads, list now 549 rows, and the Dec 3 batch of 100 is ready.",
+      "description": "The restarted run checked 110 companies, added 40 verified leads including Free People's wholesale inbox, synced Notion to 549 rows, and fixed Patrizia Pepe to Held in both the CSV and Notion.",
+      "effective_at": "2026-11-29T01:57:54Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam run 5 complete — 40 new leads",
+      "update_id": "goal_update_9747be8a502f",
+      "updated_at": "2026-11-29T01:57:54Z"
+    },
+    {
+      "created_at": "2026-11-29T01:17:19Z",
+      "current_state": "Aslam was idle, so the watchdog restarted him — his 5th research run is now under way.",
+      "description": "The hourly check found no Aslam run active and the buyer list at 480 rows, so a new Aslam run was started to keep collecting verified buyer leads and build the next 100-mail batch.",
+      "effective_at": "2026-11-29T01:17:19Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Watchdog restarted idle Aslam run",
+      "update_id": "goal_update_25ab423349f0",
+      "updated_at": "2026-11-29T01:17:19Z"
+    },
+    {
+      "created_at": "2026-11-29T00:46:56Z",
+      "current_state": "Aslam restarted on a fourth run, building the 2 December batch and re-checking Patrizia Pepe and Cue.",
+      "description": "Aslam finished his third run at 04:09 and sat idle until Boss asked what he was doing; he was then restarted to build the 2 December batch of 100, re-check Patrizia Pepe and Cue, and keep finding new buyers.",
+      "effective_at": "2026-11-29T00:00:14Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam idle since 04:09, then restarted on fourth run",
+      "update_id": "goal_update_7e4a4932cb43",
+      "updated_at": "2026-11-29T00:46:56Z"
+    },
+    {
+      "created_at": "2026-11-29T00:46:56Z",
+      "current_state": "Buyer list now 344; 1 December batch of 100 ready, with Patrizia Pepe and Cue held and Myntra dropped.",
+      "description": "Aslam checked 185 companies and found 136 new verified leads, including John Lewis, REI, Dick's Sporting Goods and Mayoral; the 1 December batch is exactly 100, 36 are queued for 2 December, Patrizia Pepe and Cue are held in administration, and Myntra was dropped.",
+      "effective_at": "2026-11-28T22:10:12Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam's third run: buyer list now 344; 1 December batch ready",
+      "update_id": "goal_update_9e34c02d2c7c",
+      "updated_at": "2026-11-29T00:46:56Z"
+    },
+    {
+      "created_at": "2026-11-29T00:46:56Z",
+      "current_state": "Galeria and Belk excluded; 30 November batch rebuilt to exactly 100.",
+      "description": "Belk was removed from the 30 November batch and replaced from the Sendable list, keeping the batch at 100, and both companies are marked Excluded — do not send.",
+      "effective_at": "2026-11-28T21:45:00Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Galeria and Belk dropped; 30 November batch rebuilt to 100",
+      "update_id": "goal_update_538ca80dae56",
+      "updated_at": "2026-11-29T00:46:56Z"
+    },
+    {
+      "created_at": "2026-11-29T00:46:56Z",
+      "current_state": "Aslam is on 24-hour research, adding to the buyer list continuously.",
+      "description": "Boss told Afaz to keep Aslam researching around the clock rather than leaving him idle, and to keep adding to the list.",
+      "effective_at": "2026-11-28T21:44:59Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Aslam put on 24-hour research",
+      "update_id": "goal_update_2ae8f9dfdbc2",
+      "updated_at": "2026-11-29T00:46:56Z"
+    },
+    {
+      "created_at": "2026-11-28T18:14:42Z",
+      "current_state": "Buyer list now 207 in one file and Notion; 100-mail batch for Nov 30 ready, with Galeria excluded and Belk flagged.",
+      "description": "Find and verify new garments buyers for Radiant Sourcing and send outreach by email, with follow-ups, so new buyers are secured. Radiant currently has only one buyer, Crazy Line in Israel, and works across woven, knit and sweater for men, women and kids. Hostinger Mail is connected and tested, the first six mails are sent, the buyer list has grown to 207 in one file and in Notion, and Aslam collects buyers daily for 100 mails a day, finishing by 21:00 with a daily report.",
+      "effective_at": "2026-11-28T18:14:42Z",
+      "goal_id": "goal_18dc68002404",
+      "title": "Added Radiant Sourcing buyer outreach",
+      "update_id": "goal_update_b342469984da",
+      "updated_at": "2026-11-28T18:14:42Z"
+    }
+  ]
+}
