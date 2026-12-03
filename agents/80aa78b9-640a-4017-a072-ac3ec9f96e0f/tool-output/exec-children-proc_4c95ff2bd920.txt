@@ -1,0 +1,8 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; mkdir -p /tmp/run84 && cd ~/workspace/radiant-sourcing/run84 && nohup python3 fetch2.py 0 78 > /tmp/run84/fetch2.log 2>&1 & echo started; sleep 30; tail -5 /tmp/run84/fetch2.log'
+
+'python3' 'fetch2.py' '0' '78'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://lacuracao.com/servicio-al-cliente'
+

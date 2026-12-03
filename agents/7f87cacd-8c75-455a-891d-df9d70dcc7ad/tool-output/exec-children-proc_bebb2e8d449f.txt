@@ -1,0 +1,9 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 run109-fetch2.py run109-cands-I.json I > run109-fetch-I.log 2>&1 & echo started $!'
+
+'python3' 'run109-fetch2.py' 'run109-cands-I.json' 'I'
+
+'curl' '-sL' '--max-time' '8' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' '-o' '-' '-w' '
+%{http_code}' 'https://sportchek.ca'
+
