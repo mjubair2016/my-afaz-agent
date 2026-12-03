@@ -1,0 +1,31 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && sed '"'"'s/run75-batch/run76-batch/g; s/"--max-time", "12"/"--max-time", "25"/; s/timeout=20/timeout=35/'"'"' run75-fetch.py > run76-fetch-AS.py && python3 -c "import ast; ast.parse(open('"'"'run76-fetch-AS.py'"'"').read()); print('"'"'parse OK'"'"')" && nohup python3 -u run76-fetch-AS.py run76-batchAS.json > run76-batchAS-fetch.log 2>&1 &
+echo started; sleep 2; tail -2 run76-batchAS-fetch.log'
+
+'python3' '-u' 'run76-fetch-AS.py' 'run76-batchAS.json'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://mommy-long-legs.com'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://sweetdreams.us'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://apparelcandy.com'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://goldenages.net'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://conradc.net'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://immediateapparel.com'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://targetresources.com'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://snmteam.com'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://komar.com'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://papinelle.net'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://theimmediateresource.com'
+
+'curl' '-sS' '-L' '--max-time' '25' '-A' 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36' '-H' 'Accept: text/html,application/xhtml+xml' '--compressed' 'https://donniesdresses.com'
+
