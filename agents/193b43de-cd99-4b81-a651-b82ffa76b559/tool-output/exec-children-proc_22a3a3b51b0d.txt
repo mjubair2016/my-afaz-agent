@@ -1,0 +1,31 @@
+Child commands observed after the shell exited:
+
+'/bin/bash' '--norc' '--noprofile' '-c' 'umask 0007; cd ~/workspace/radiant-sourcing && nohup python3 run91-fetchABC.py > run91-fetchABC.log 2>&1 &
+echo "started pid $!"; grep -i "bonprix\|madeleine\|peter hahn\|ulla popken\|witt weiden\|otto group\|baur\|schwab\|sheego\|happy size" buyer-list/BUYER-LIST.csv | cut -d, -f2,4 | head -20'
+
+'python3' 'run91-fetchABC.py'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.jarrolds.co.uk/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.morleys.co.uk/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.fenwick.co.uk/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.barkersnorthallerton.co.uk/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.leekes.co.uk/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.hoopers.co.uk/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.east.co.uk/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.phase-eight.com/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.hobbs.com/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.jigsaw-online.com/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.mintvelvet.co.uk/'
+
+'curl' '-sS' '-L' '--max-time' '12' '-A' 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' 'https://www.meandem.com/'
+
